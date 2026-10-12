@@ -121,7 +121,7 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: hts.memo.ru
-- id: kavkaz-memo-ru
+- id: kavkaz-memo-ru-20211122
   name: Кавказский узел
   url: https://kavkaz.memo.ru
   status: собран

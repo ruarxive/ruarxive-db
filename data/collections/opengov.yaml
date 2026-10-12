@@ -13,22 +13,22 @@ records:
   url: https://apps4russia.ru
   created: '2015-04-03T13:59:31'
   domain: apps4russia.ru
-- id: budgetapps-ru
+- id: budgetapps-ru-20150403
   name: budgetapps.ru (2015-04-03)
   url: https://budgetapps.ru
   created: '2015-04-03T13:53:10'
   domain: budgetapps.ru
-- id: open-gov-ru
+- id: open-gov-ru-20150925
   name: open.gov.ru (2015-09-25)
   url: https://open.gov.ru
   created: '2015-09-25T16:50:11'
   domain: open.gov.ru
-- id: opendatacontest-ru
+- id: opendatacontest-ru-20151206
   name: opendatacontest.ru (2015-12-06)
   url: https://opendatacontest.ru
   created: '2015-12-06T16:09:17'
   domain: opendatacontest.ru
-- id: openstandard-ru
+- id: openstandard-ru-20151206
   name: openstandard.ru (2015-12-06)
   url: https://openstandard.ru
   created: '2015-12-06T13:08:22'

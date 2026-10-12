@@ -3,12 +3,12 @@ slug: data
 name: Государственные данные
 num_records: 2
 records:
-- id: data-gov-ru
+- id: data-gov-ru-20140920
   name: data.gov.ru (2014-09-20)
   url: https://data.gov.ru
   created: '2014-09-20T20:31:27'
   domain: data.gov.ru
-- id: data-mos-ru
+- id: data-mos-ru-20141007
   name: data.mos.ru (2014-10-07)
   url: https://data.mos.ru
   created: '2014-10-07T01:26:14'

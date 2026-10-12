@@ -3,7 +3,7 @@ slug: opengov2017
 name: Открытое правительство РФ 2017
 num_records: 32
 records:
-- id: budgetapps-ru
+- id: budgetapps-ru-20170217
   name: budgetapps.ru (2017-02-17)
   url: https://budgetapps.ru
   created: '2017-02-17T09:04:16'
@@ -23,7 +23,7 @@ records:
   url: https://data.kzn.ru
   created: '2017-02-18T14:11:49'
   domain: data.kzn.ru
-- id: data-mos-ru
+- id: data-mos-ru-20170221
   name: data.mos.ru (2017-02-21)
   url: https://data.mos.ru
   created: '2017-02-21T10:15:48'
@@ -43,7 +43,7 @@ records:
   url: https://data.ulgov.ru
   created: '2017-02-19T03:28:11'
   domain: data.ulgov.ru
-- id: open-gov-ru
+- id: open-gov-ru-20170219
   name: open.gov.ru (2017-02-19)
   url: https://open.gov.ru
   created: '2017-02-19T04:03:29'
@@ -148,17 +148,17 @@ records:
   url: https://opendata.yarregion.ru
   created: '2017-02-21T15:52:52'
   domain: opendata.yarregion.ru
-- id: opendatacontest-ru
+- id: opendatacontest-ru-20170217
   name: opendatacontest.ru (2017-02-17)
   url: https://opendatacontest.ru
   created: '2017-02-17T09:07:06'
   domain: opendatacontest.ru
-- id: opendatasummit-ru
+- id: opendatasummit-ru-20170217
   name: opendatasummit.ru (2017-02-17)
   url: https://opendatasummit.ru
   created: '2017-02-17T08:52:34'
   domain: opendatasummit.ru
-- id: openstandard-ru
+- id: openstandard-ru-20170217
   name: openstandard.ru (2017-02-17)
   url: https://openstandard.ru
   created: '2017-02-17T08:49:45'

@@ -1,9 +1,10 @@
 id: python-math-hse-info-8080-github-ischurov-2018-03-13-fe9f5328
 name: python.math-hse.info-8080-github-ischurov (2018-03-13)
-domain: python.math-hse.info-8080-github-ischurov
+domain: python.math-hse.info
 collection:
+  id: hse
   slug: hse
-  name: hse
+  name: НИУ ВШЭ
 resources:
 - name: python.math-hse.info-8080-github-ischurov-2018-03-13-fe9f5328.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/hse/python.math-hse.info-8080-github-ischurov-2018-03-13-fe9f5328/python.math-hse.info-8080-github-ischurov-2018-03-13-fe9f5328.cdx
@@ -35,5 +36,5 @@ resources:
   modified: '2018-03-13T19:29:18'
   type: ''
   extension: .mdb
-url: https://python.math-hse.info-8080-github-ischurov
+url: http://python.math-hse.info:8080/github/ischurov
 created: '2018-03-13'

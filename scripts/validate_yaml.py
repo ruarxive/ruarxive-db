@@ -1,335 +1,249 @@
 #!/usr/bin/env python3
 """
 Validate YAML database structure and reference consistency.
+
+Errors (exit code 1):
+- collections: missing id/slug/name, id or slug differs from the file name, records list or
+  num_records out of sync with data/records/<slug>/;
+- records: missing id/name/collection, duplicate IDs, file name differs from the ID, folder without
+  a collection file, collection reference differs from the folder, unknown metadata IDs,
+  malformed resources.
+
+Warnings: empty collections, collection names out of sync, and, when data/filelists/ is present,
+resource URLs on cdn.ruarxive.org that are not found in any storage listing.
 """
 
-import yaml
-import json
+import argparse
 import sys
+from collections import Counter, defaultdict
 from pathlib import Path
-from typing import Dict, List, Set, Any
-from collections import defaultdict
+from typing import Dict, List, Optional, Set
+
+import yaml
+
+try:
+    from yaml import CSafeLoader as SafeLoader
+except ImportError:
+    from yaml import SafeLoader
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PUBLIC_PREFIX = 'https://cdn.ruarxive.org/public/'
+
+METADATA_FIELDS = {
+    'status_id': 'status.yaml',
+    'resource_type_id': 'resource_types.yaml',
+    'format_id': 'formats.yaml',
+    'reason_id': 'reasons.yaml',
+}
 
 
-def load_yaml_file(file_path: Path) -> Dict:
-    """Load YAML file."""
+def load_yaml_file(file_path: Path):
     with open(file_path, 'r', encoding='utf-8') as f:
-        return yaml.safe_load(f)
+        return yaml.load(f, Loader=SafeLoader)
 
 
-def validate_collections(collections_dir: Path, records_dir: Path) -> Dict[str, Any]:
-    """Validate collection YAML files."""
-    errors = []
-    warnings = []
-    stats = {
-        'total': 0,
-        'valid': 0,
-        'missing_records': 0,
-    }
-    
-    collection_files = list(collections_dir.glob('*.yaml'))
-    stats['total'] = len(collection_files)
-    
-    # Load all record IDs (using rglob to handle subdirectories)
-    record_ids = set()
-    for record_file in records_dir.rglob('*.yaml'):
-        if record_file.name.endswith('_files.yaml'):
+class Report:
+    def __init__(self):
+        self.errors: List[str] = []
+        self.warnings: List[str] = []
+
+    def error(self, path: Path, message: str) -> None:
+        self.errors.append(f'{path.relative_to(PROJECT_ROOT)}: {message}')
+
+    def warning(self, path: Path, message: str) -> None:
+        self.warnings.append(f'{path.relative_to(PROJECT_ROOT)}: {message}')
+
+
+def load_entities(directory: Path, pattern: str, report: Report) -> Dict[Path, Dict]:
+    entities = {}
+    for path in sorted(directory.glob(pattern)):
+        try:
+            data = load_yaml_file(path)
+        except yaml.YAMLError as e:
+            report.error(path, f'invalid YAML: {e}')
             continue
-        record_data = load_yaml_file(record_file)
-        if 'id' in record_data:
-            record_ids.add(record_data['id'])
-    
-    for collection_file in collection_files:
-        try:
-            collection = load_yaml_file(collection_file)
-            
-            # Check required fields
-            required_fields = ['id', 'slug', 'name']
-            for field in required_fields:
-                if field not in collection:
-                    errors.append(f"{collection_file.name}: Missing required field '{field}'")
-                    continue
-            
-            # Check record references
-            if 'records' in collection:
-                for record_ref in collection['records']:
-                    if 'id' in record_ref:
-                        record_id = record_ref['id']
-                        if record_id not in record_ids:
-                            warnings.append(f"{collection_file.name}: Referenced record {record_id} not found")
-                            stats['missing_records'] += 1
-            
-            stats['valid'] += 1
-            
-        except Exception as e:
-            errors.append(f"{collection_file.name}: Error loading - {e}")
-    
-    return {
-        'errors': errors,
-        'warnings': warnings,
-        'stats': stats,
-    }
-
-
-def validate_records(records_dir: Path, collections_dir: Path, metadata_dir: Path) -> Dict[str, Any]:
-    """Validate record YAML files."""
-    errors = []
-    warnings = []
-    stats = {
-        'total': 0,
-        'valid': 0,
-        'missing_collections': 0,
-        'missing_metadata': 0,
-    }
-    
-    record_files = [f for f in records_dir.rglob('*.yaml') if not f.name.endswith('_files.yaml')]
-    stats['total'] = len(record_files)
-    
-    # Load collection IDs
-    collection_ids = set()
-    for collection_file in collections_dir.glob('*.yaml'):
-        collection_data = load_yaml_file(collection_file)
-        if 'id' in collection_data:
-            collection_ids.add(collection_data['id'])
-    
-    # Load metadata IDs (now using slug-based IDs with prefixes)
-    metadata_ids = {
-        'status': set(),
-        'resource_type': set(),
-        'format': set(),
-        'reason': set(),
-        'source': set(),
-    }
-    
-    for metadata_file in metadata_dir.glob('*.yaml'):
-        metadata_data = load_yaml_file(metadata_file)
-        if 'items' in metadata_data:
-            for item in metadata_data['items']:
-                if 'id' in item:
-                    item_id = item['id']
-                    # Map file names to metadata types
-                    if metadata_file.name == 'status.yaml':
-                        metadata_ids['status'].add(item_id)
-                    elif metadata_file.name == 'resource_types.yaml':
-                        metadata_ids['resource_type'].add(item_id)
-                    elif metadata_file.name == 'formats.yaml':
-                        metadata_ids['format'].add(item_id)
-                    elif metadata_file.name == 'reasons.yaml':
-                        metadata_ids['reason'].add(item_id)
-                    elif metadata_file.name == 'sources.yaml':
-                        metadata_ids['source'].add(item_id)
-    
-    for record_file in record_files:
-        try:
-            record = load_yaml_file(record_file)
-            
-            # Check required fields
-            if 'id' not in record:
-                errors.append(f"{record_file.name}: Missing required field 'id'")
-                continue
-            
-            if 'name' not in record:
-                errors.append(f"{record_file.name}: Missing required field 'name'")
-                continue
-            
-            # Check collection reference
-            if 'collection' in record:
-                coll = record['collection']
-                if isinstance(coll, dict) and 'id' in coll:
-                    coll_id = coll['id']
-                    if coll_id not in collection_ids:
-                        warnings.append(f"{record_file.name}: Referenced collection {coll_id} not found")
-                        stats['missing_collections'] += 1
-            
-            # Check metadata references (now using slug-based IDs)
-            if 'status_id' in record:
-                status_id = record['status_id']
-                if status_id not in metadata_ids['status']:
-                    warnings.append(f"{record_file.name}: Referenced status '{status_id}' not found")
-                    stats['missing_metadata'] += 1
-            
-            if 'resource_type_id' in record:
-                rt_id = record['resource_type_id']
-                if rt_id not in metadata_ids['resource_type']:
-                    warnings.append(f"{record_file.name}: Referenced resource_type '{rt_id}' not found")
-                    stats['missing_metadata'] += 1
-            
-            if 'format_id' in record:
-                format_id = record['format_id']
-                if format_id not in metadata_ids['format']:
-                    warnings.append(f"{record_file.name}: Referenced format '{format_id}' not found")
-                    stats['missing_metadata'] += 1
-            
-            if 'reason_id' in record:
-                reason_id = record['reason_id']
-                if reason_id not in metadata_ids['reason']:
-                    warnings.append(f"{record_file.name}: Referenced reason '{reason_id}' not found")
-                    stats['missing_metadata'] += 1
-            
-            if 'source' in record and isinstance(record['source'], dict):
-                if 'id' in record['source']:
-                    source_id = record['source']['id']
-                    if source_id not in metadata_ids['source']:
-                        warnings.append(f"{record_file.name}: Referenced source '{source_id}' not found")
-                        stats['missing_metadata'] += 1
-            
-            stats['valid'] += 1
-            
-        except Exception as e:
-            errors.append(f"{record_file.name}: Error loading - {e}")
-    
-    return {
-        'errors': errors,
-        'warnings': warnings,
-        'stats': stats,
-    }
-
-
-def validate_file_lists(files_dir: Path, records_dir: Path) -> Dict[str, Any]:
-    """Validate file list YAML files."""
-    errors = []
-    warnings = []
-    stats = {
-        'total': 0,
-        'valid': 0,
-        'missing_records': 0,
-    }
-    
-    file_list_files = list(files_dir.glob('*_files.yaml'))
-    stats['total'] = len(file_list_files)
-    
-    # Load record IDs (using rglob to handle subdirectories)
-    record_ids = set()
-    for record_file in records_dir.rglob('*.yaml'):
-        if record_file.name.endswith('_files.yaml'):
+        if not isinstance(data, dict):
+            report.error(path, 'not a mapping')
             continue
-        record_data = load_yaml_file(record_file)
-        if 'id' in record_data:
-            record_ids.add(record_data['id'])
-    
-    for file_list_file in file_list_files:
-        try:
-            file_list = load_yaml_file(file_list_file)
-            
-            # Check required fields
-            if 'record_id' not in file_list:
-                errors.append(f"{file_list_file.name}: Missing required field 'record_id'")
+        entities[path] = data
+    return entities
+
+
+def load_metadata(metadata_dir: Path, report: Report) -> Dict[str, Set[str]]:
+    ids = {}
+    for file_name in [*METADATA_FIELDS.values(), 'sources.yaml']:
+        path = metadata_dir / file_name
+        if not path.exists():
+            report.error(path, 'metadata file not found')
+            ids[file_name] = set()
+            continue
+        ids[file_name] = {item['id'] for item in (load_yaml_file(path) or {}).get('items', []) if 'id' in item}
+    return ids
+
+
+def validate_collections(collections: Dict[Path, Dict], records_by_slug: Dict[str, Dict[str, Path]],
+                         report: Report) -> None:
+    for path, collection in collections.items():
+        missing = [field for field in ('id', 'slug', 'name') if not collection.get(field)]
+        if missing:
+            report.error(path, f"missing {', '.join(missing)}")
+            continue
+        if collection['slug'] != path.stem or collection['id'] != path.stem:
+            report.error(path, f"id '{collection['id']}' and slug '{collection['slug']}' must equal the file name")
+
+        actual = records_by_slug.get(collection['slug'], {})
+        listed = [r.get('id') for r in collection.get('records') or []]
+        duplicates = sorted(i for i, n in Counter(listed).items() if n > 1)
+        if duplicates:
+            report.error(path, f"records listed more than once: {', '.join(duplicates)}")
+        unknown = sorted(set(listed) - set(actual))
+        if unknown:
+            report.error(path, f"records not in data/records/{collection['slug']}/: {', '.join(unknown)}")
+        unlisted = sorted(set(actual) - set(listed))
+        if unlisted:
+            report.error(path, f"records missing from the records list: {', '.join(unlisted)}")
+        if collection.get('num_records') != len(actual):
+            report.error(path, f"num_records is {collection.get('num_records')}, data/records has {len(actual)}")
+        if not actual:
+            report.warning(path, 'collection has no records')
+
+
+def validate_resources(path: Path, record: Dict, report: Report) -> None:
+    resources = record.get('resources')
+    if resources is None:
+        return
+    if not isinstance(resources, list):
+        report.error(path, 'resources must be a list')
+        return
+    urls = Counter()
+    for i, resource in enumerate(resources):
+        if not isinstance(resource, dict) or not resource.get('name') or not resource.get('url'):
+            report.error(path, f'resources[{i}] needs name and url')
+            continue
+        if not str(resource['url']).startswith(('https://', 'http://')):
+            report.error(path, f"resources[{i}] url is not absolute: {resource['url']}")
+        if 'size' in resource and not isinstance(resource['size'], int):
+            report.error(path, f"resources[{i}] size is not an integer: {resource['size']!r}")
+        urls[resource['url']] += 1
+    for url, count in urls.items():
+        if count > 1:
+            report.warning(path, f'resource listed {count} times: {url}')
+
+
+def validate_records(records: Dict[Path, Dict], collections_by_slug: Dict[str, Dict],
+                     metadata: Dict[str, Set[str]], report: Report) -> None:
+    paths_by_id = defaultdict(list)
+    for path, record in records.items():
+        missing = [field for field in ('id', 'name', 'collection') if not record.get(field)]
+        if missing:
+            report.error(path, f"missing {', '.join(missing)}")
+            if 'id' in missing:
                 continue
-            
-            record_id = file_list['record_id']
-            if record_id not in record_ids:
-                warnings.append(f"{file_list_file.name}: Referenced record {record_id} not found")
-                stats['missing_records'] += 1
-            
-            # Check file count consistency
-            if 'total_count' in file_list and 'files' in file_list:
-                expected_count = file_list['total_count']
-                actual_count = len(file_list['files'])
-                if expected_count != actual_count and actual_count < expected_count:
-                    warnings.append(f"{file_list_file.name}: File count mismatch (expected {expected_count}, found {actual_count})")
-            
-            stats['valid'] += 1
-            
-        except Exception as e:
-            errors.append(f"{file_list_file.name}: Error loading - {e}")
-    
-    return {
-        'errors': errors,
-        'warnings': warnings,
-        'stats': stats,
-    }
+        record_id = record['id']
+        paths_by_id[record_id].append(path)
+        if path.stem != record_id:
+            report.error(path, f"id '{record_id}' must equal the file name")
+
+        folder = path.parent.name
+        collection = collections_by_slug.get(folder)
+        if collection is None:
+            report.error(path, f'no collection file data/collections/{folder}.yaml')
+        ref = record.get('collection')
+        if isinstance(ref, dict):
+            if ref.get('id') != folder or ref.get('slug') != folder:
+                report.error(path, f"collection id/slug {ref.get('id')}/{ref.get('slug')} must equal the folder '{folder}'")
+            elif collection is not None and ref.get('name') != collection.get('name'):
+                report.warning(path, f"collection name '{ref.get('name')}' differs from '{collection.get('name')}'")
+        elif ref is not None:
+            report.error(path, 'collection must be a mapping with id, slug and name')
+
+        for field, file_name in METADATA_FIELDS.items():
+            if field in record and record[field] not in metadata[file_name]:
+                report.error(path, f"unknown {field} '{record[field]}' (data/metadata/{file_name})")
+        source = record.get('source')
+        if isinstance(source, dict) and source.get('id') not in metadata['sources.yaml']:
+            report.error(path, f"unknown source id '{source.get('id')}' (data/metadata/sources.yaml)")
+
+        validate_resources(path, record, report)
+
+    for record_id, paths in paths_by_id.items():
+        if len(paths) > 1:
+            others = ', '.join(str(p.relative_to(PROJECT_ROOT)) for p in paths[1:])
+            report.error(paths[0], f"duplicate id '{record_id}', also in {others}")
 
 
-def main():
-    """Main validation function."""
-    # Find project root by going up from dev/scripts/validate_yaml.py
-    project_root = Path(__file__).resolve().parent.parent
-    data_dir = project_root / 'data'
-    
-    collections_dir = data_dir / 'collections'
-    records_dir = data_dir / 'records'
-    files_dir = data_dir / 'files'
-    metadata_dir = data_dir / 'metadata'
-    
-    print("=" * 60)
-    print("YAML Database Validation")
-    print("=" * 60)
-    
-    all_errors = []
-    all_warnings = []
-    
-    # Validate collections
-    print("\n[1/3] Validating collections...")
-    if collections_dir.exists():
-        result = validate_collections(collections_dir, records_dir)
-        all_errors.extend(result['errors'])
-        all_warnings.extend(result['warnings'])
-        print(f"  Total: {result['stats']['total']}")
-        print(f"  Valid: {result['stats']['valid']}")
-        if result['errors']:
-            print(f"  Errors: {len(result['errors'])}")
-        if result['warnings']:
-            print(f"  Warnings: {len(result['warnings'])}")
+def load_storage_paths(filelists_dir: Path) -> Optional[Set[str]]:
+    """Paths under PUBLIC_PREFIX from all storage listings, or None if there are none."""
+    if not filelists_dir.is_dir():
+        return None
+    sys.path.insert(0, str(PROJECT_ROOT))
+    import site_export
+    try:
+        listings = site_export.load_listings(filelists_dir)
+    except FileNotFoundError:
+        return None
+    return {r['dir'] + r['filename'] for listing in listings for r in listing['rows']}
+
+
+def validate_storage_links(records: Dict[Path, Dict], storage_paths: Set[str], report: Report) -> None:
+    for path, record in records.items():
+        for resource in record.get('resources') or []:
+            url = resource.get('url', '') if isinstance(resource, dict) else ''
+            if url.startswith(PUBLIC_PREFIX) and url[len(PUBLIC_PREFIX):] not in storage_paths:
+                report.warning(path, f'not found in storage listings: {url}')
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    parser = argparse.ArgumentParser(description='Validate the YAML database')
+    parser.add_argument('--skip-storage', action='store_true',
+                        help='Do not check resource URLs against data/filelists/')
+    parser.add_argument('--max-warnings', type=int, default=20,
+                        help='Number of warnings to print (default: 20, all errors are always printed)')
+    args = parser.parse_args(argv)
+
+    data_dir = PROJECT_ROOT / 'data'
+    report = Report()
+
+    print('Loading data...')
+    collections = load_entities(data_dir / 'collections', '*.yaml', report)
+    records = load_entities(data_dir / 'records', '*/*.yaml', report)
+    for stray in sorted((data_dir / 'records').glob('*.yaml')):
+        report.error(stray, 'records must be stored in data/records/<collection>/')
+    metadata = load_metadata(data_dir / 'metadata', report)
+    print(f'  Collections: {len(collections)}, records: {len(records)}')
+
+    collections_by_slug = {c['slug']: c for c in collections.values() if c.get('slug')}
+    records_by_slug: Dict[str, Dict[str, Path]] = defaultdict(dict)
+    for path, record in records.items():
+        if record.get('id'):
+            records_by_slug[path.parent.name][record['id']] = path
+
+    validate_collections(collections, records_by_slug, report)
+    validate_records(records, collections_by_slug, metadata, report)
+
+    storage_paths = None if args.skip_storage else load_storage_paths(data_dir / 'filelists')
+    if storage_paths is None:
+        print('  Storage check: skipped (no file lists in data/filelists/)')
     else:
-        print("  Collections directory not found")
-    
-    # Validate records
-    print("\n[2/3] Validating records...")
-    if records_dir.exists():
-        result = validate_records(records_dir, collections_dir, metadata_dir)
-        all_errors.extend(result['errors'])
-        all_warnings.extend(result['warnings'])
-        print(f"  Total: {result['stats']['total']}")
-        print(f"  Valid: {result['stats']['valid']}")
-        if result['errors']:
-            print(f"  Errors: {len(result['errors'])}")
-        if result['warnings']:
-            print(f"  Warnings: {len(result['warnings'])}")
-    else:
-        print("  Records directory not found")
-    
-    # Validate file lists
-    print("\n[3/3] Validating file lists...")
-    if files_dir.exists():
-        result = validate_file_lists(files_dir, records_dir)
-        all_errors.extend(result['errors'])
-        all_warnings.extend(result['warnings'])
-        print(f"  Total: {result['stats']['total']}")
-        print(f"  Valid: {result['stats']['valid']}")
-        if result['errors']:
-            print(f"  Errors: {len(result['errors'])}")
-        if result['warnings']:
-            print(f"  Warnings: {len(result['warnings'])}")
-    else:
-        print("  Files directory not found")
-    
-    # Summary
-    print("\n" + "=" * 60)
-    print("Validation Summary")
-    print("=" * 60)
-    print(f"Total Errors: {len(all_errors)}")
-    print(f"Total Warnings: {len(all_warnings)}")
-    
-    if all_errors:
-        print("\nErrors:")
-        for error in all_errors[:10]:  # Show first 10
-            print(f"  - {error}")
-        if len(all_errors) > 10:
-            print(f"  ... and {len(all_errors) - 10} more")
-    
-    if all_warnings:
-        print("\nWarnings (first 10):")
-        for warning in all_warnings[:10]:
-            print(f"  - {warning}")
-        if len(all_warnings) > 10:
-            print(f"  ... and {len(all_warnings) - 10} more")
-    
-    if not all_errors:
-        print("\n✓ Validation passed! (warnings are non-critical)")
-        return 0
-    else:
-        print("\n✗ Validation failed!")
+        print(f'  Storage check: {len(storage_paths)} files in listings')
+        validate_storage_links(records, storage_paths, report)
+
+    if report.errors:
+        print(f'\nErrors ({len(report.errors)}):')
+        for error in report.errors:
+            print(f'  - {error}')
+    if report.warnings:
+        print(f'\nWarnings ({len(report.warnings)}):')
+        for warning in report.warnings[:args.max_warnings]:
+            print(f'  - {warning}')
+        if len(report.warnings) > args.max_warnings:
+            print(f'  ... and {len(report.warnings) - args.max_warnings} more')
+
+    if report.errors:
+        print(f'\n✗ Validation failed: {len(report.errors)} errors, {len(report.warnings)} warnings')
         return 1
+    print(f'\n✓ Validation passed: {len(report.warnings)} warnings')
+    return 0
 
 
 if __name__ == '__main__':

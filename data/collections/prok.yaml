@@ -68,7 +68,7 @@ records:
   url: https://dagproc.ru
   created: '2017-04-03'
   domain: dagproc.ru
-- id: domains-txt
+- id: domains-txt-20170404
   name: domains.txt (2017-04-04)
   url: https://domains.txt
   created: '2017-04-04T07:24:53'
