@@ -213,18 +213,11 @@ items:
 
 ## Usage
 
-### Generating the Database
+### Editing the Database
 
-Run the main merge script to generate the YAML database:
+The YAML files are the source of truth and are edited directly. After adding or moving records, run `scripts/update_collections_from_records.py` and `scripts/update_record_collections.py` to keep collections and records in sync.
 
-```bash
-python3 scripts/merge_datasets.py
-```
-
-This script:
-1. Transforms Airtable JSON data to normalized structure
-2. Matches filelists to records (if available)
-3. Generates YAML files for all entities
+The initial import from Airtable (`dev/migrations/merge_datasets.py`) has already been applied, and the IDs were later migrated from Airtable record IDs to slugs. Re-running the import would overwrite `data/collections/` and `data/metadata/` with the old IDs.
 
 ### Validating the Database
 

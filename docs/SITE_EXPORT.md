@@ -19,7 +19,7 @@ Both files are committed, so the website can fetch them from `https://raw.github
 
 The export reads every storage file list in `data/filelists/` (the folder is not committed):
 
-- `files_YYYYMMDD_HHMMSS.jsonl.zst` — SFTP snapshots made by `dev/scripts/collect_files.py`;
+- `files_YYYYMMDD_HHMMSS.jsonl.zst` — SFTP snapshots made by `scripts/collect_files.py`;
 - `allarchives_YYYYMMDD.csv.zst` — copies of the registry [allarchives.csv](https://cdn.ruarxive.org/public/allarchives.csv).
 
 For every top-level storage folder the **newest listing that contains it** is used. A partial snapshot therefore replaces only the folders it covers; other folders keep their figures from older listings. Folders listed in `data/reference/dirlist.txt` but absent from every listing are reported in `unknownDirs`: their volume is unknown and not counted.

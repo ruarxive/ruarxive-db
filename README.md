@@ -30,16 +30,16 @@ data/
 pip install -r requirements.txt
 ```
 
-### Generate YAML Database
+### Editing the Database
+
+The YAML files in `data/collections/`, `data/records/` and `data/metadata/` are the source of truth and are edited directly. After adding or moving records, sync the collection files:
 
 ```bash
-python3 scripts/merge_datasets.py
+python3 scripts/update_collections_from_records.py   # records lists and num_records in collections
+python3 scripts/update_record_collections.py         # collection names in records
 ```
 
-This will:
-1. Transform Airtable data to normalized structure
-2. Match files to records (if filelists are available)
-3. Generate YAML files for all entities
+The database was originally generated from Airtable and then migrated to slug-based IDs; those one-off scripts are kept in `dev/migrations/` for reference. Do not re-run them: `dev/migrations/merge_datasets.py` overwrites `data/collections/` and `data/metadata/` with the old Airtable IDs.
 
 ### Validate Database
 
@@ -85,13 +85,18 @@ See [docs/YAML_DATABASE.md](docs/YAML_DATABASE.md) for detailed documentation on
 ### Main Scripts
 
 - `builder.py` - Build datasets in multiple formats (JSONL, Parquet, DuckDB) from YAML database
-- `scripts/merge_datasets.py` - Main pipeline to merge and generate YAML database
-- `scripts/transform_airtable.py` - Transform Airtable JSON to normalized structure
-- `scripts/match_files.py` - Match filelists to records
-- `scripts/generate_yaml.py` - Generate YAML files from normalized data
+- `site_export.py` - Build the website export (`data/datasets/site/`)
 - `scripts/validate_yaml.py` - Validate YAML database structure
-- `scripts/fetch_airtable.py` - Fetch data from Airtable API
-- `collect_files.py` - Collect file metadata from SFTP server
+- `scripts/update_collections_from_records.py` - Rebuild record lists and counts in collection files
+- `scripts/update_record_collections.py` - Sync collection names into record files
+- `scripts/collect_files.py` - Collect file metadata from the SFTP storage into `data/filelists/`
+- `scripts/collect_files_local.py` - The same, run directly on the storage server
+
+`collect_files.py` reads the connection settings from the environment: `SFTP_HOST`, `SFTP_PORT` (default 22), `SFTP_USERNAME` and either `SFTP_PASSWORD` or `SFTP_KEY_FILE`. It writes uncompressed `files_YYYYMMDD_HHMMSS.jsonl`; compress it with `zstd` before running `site_export.py`, which reads `*.jsonl.zst`.
+
+### Historical Scripts
+
+`dev/migrations/` contains the one-off scripts that imported the database from Airtable (`fetch_airtable.py`, `transform_airtable.py`, `match_files.py`, `generate_yaml.py`, `merge_datasets.py`) and later migrated its schema and IDs. They have already been applied and are not part of the regular workflow.
 
 ## Data Sources
 

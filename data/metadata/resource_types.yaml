@@ -1,0 +1,25 @@
+items:
+- id: social-account
+  name: Аккаунт в социальной сети
+- id: blog
+  name: блог
+- id: video-archive
+  name: видеоархив
+- id: personal-site
+  name: личный сайт
+- id: official-site
+  name: официальный сайт организации
+- id: vk-page
+  name: публичная страница Вконтакте
+- id: site-section
+  name: раздел сайта
+- id: site
+  name: сайт
+- id: portfolio
+  name: сайт портфолио
+- id: project-site
+  name: сайт проекта
+- id: fb-page
+  name: страница fb
+- id: telegram
+  name: телеграм канал

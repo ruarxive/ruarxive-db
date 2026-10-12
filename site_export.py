@@ -3,7 +3,7 @@
 Build the export consumed by the project website (ruarxive.org).
 
 Sources are the storage file lists in data/filelists/:
-- files_YYYYMMDD_HHMMSS.jsonl.zst — SFTP snapshots made by dev/scripts/collect_files.py;
+- files_YYYYMMDD_HHMMSS.jsonl.zst — SFTP snapshots made by scripts/collect_files.py;
 - allarchives_YYYYMMDD.csv.zst — copies of the registry https://cdn.ruarxive.org/public/allarchives.csv.
 
 For every top-level storage folder the newest listing that contains it is used, so a partial
