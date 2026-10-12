@@ -1,312 +1,233 @@
 # YAML Database Structure
 
-This document describes the unified YAML database structure for the Ruarxive archive database.
+This document describes the YAML database of the Ruarxive archive: collections, records (archived resources) and metadata lookup tables.
 
 ## Overview
 
-The YAML database merges metadata from Airtable (collections, plans, status) with file metadata from SFTP storage into a hierarchical, human-readable structure. Each entity (collection, record, file list) is stored in its own YAML file for better version control and maintainability.
+The database was imported from Airtable and matched to the storage file lists; since then the YAML files are the source of truth and are edited directly. Each collection and each record is a separate YAML file, so changes are easy to review in git. `scripts/validate_yaml.py` checks the rules below and runs in CI on every pull request.
 
 ## Directory Structure
 
 ```
 data/
-├── collections/           # One YAML file per collection
+├── collections/              # One YAML file per collection: <slug>.yaml
 │   ├── memorial2021.yaml
-│   ├── echomskru2022.yaml
 │   └── ...
-├── records/              # Records organized by collection subdirectories
-│   ├── memorial2021/     # Records for memorial2021 collection
+├── records/                  # One folder per collection, one YAML file per record: <slug>/<id>.yaml
+│   ├── memorial2021/
 │   │   ├── 1937-memo-ru.yaml
-│   │   ├── 1968-memo-ru.yaml
-│   │   └── ...
-│   ├── artculturemedia_sygma/  # Records for artculturemedia_sygma collection
-│   │   ├── syg-ma.yaml
 │   │   └── ...
 │   └── ...
-├── files/                 # File metadata (one file per record with files)
-│   ├── recQ8yUy0OvPjvnCB_files.yaml
-│   └── ...
-└── metadata/             # Lookup tables
-    ├── status.yaml
-    ├── sources.yaml
-    ├── resource_types.yaml
-    ├── formats.yaml
-    └── reasons.yaml
+├── metadata/                 # Lookup tables referenced by records
+│   ├── status.yaml
+│   ├── sources.yaml
+│   ├── resource_types.yaml
+│   ├── formats.yaml
+│   └── reasons.yaml
+├── reference/dirlist.txt     # Top-level storage folders with web and data archives
+├── datasets/                 # Built exports (builder.py, site_export.py)
+└── filelists/                # Storage file lists, not committed
 ```
 
-## Schema Definitions
+## Identifiers
 
-### Collection Schema
+Record and metadata IDs are slugs of lowercase Latin letters, digits and hyphens. Collection slugs follow the names of the storage folders and may also contain underscores (`artculturemedia_garage`).
 
-Each collection file (`collections/{slug}.yaml`) represents a top-level grouping of archived resources.
+- A collection ID equals its slug and its file name: `data/collections/memorial2021.yaml` has `id: memorial2021` and `slug: memorial2021`.
+- A record ID is unique across the whole database and equals its file name: `data/records/memorial2021/1937-memo-ru.yaml` has `id: 1937-memo-ru`. A record lives in the folder of its collection.
+- When the same site was captured several times, each capture is a separate record and the ID gets the capture date: `data-gov-ru-20140920`, `data-gov-ru-20170221`, `data-gov-ru-20220202`. Records imported from crawl folders keep the crawl suffix, e.g. `adygproc-ru-2017-04-03-9722fcd9`.
+- Metadata IDs are English slugs: `status_id: collected`, `reason_id: prosecutor-liquidation`.
 
-**Required Fields:**
-- `id`: Airtable record ID (e.g., `recLy818jKOknCZuK`)
-- `slug`: Filesystem-safe identifier (e.g., `memorial2021`)
-- `name`: Display name (e.g., `Мемориал 2021`)
+## Collection Schema
 
-**Optional Fields:**
-- `created`: ISO 8601 timestamp when collection was created
-- `description`: Description of the collection
-- `collection_type`: Type of collection (e.g., `единовременная`)
-- `collection_date`: Date when collection was created (YYYY-MM-DD)
-- `reason`: Reason for archiving
-- `reason_url`: URL with more information about the reason
-- `num_records`: Number of records in this collection
-- `records`: List of record summaries (see below)
-- `files`: Aggregate file statistics (see below)
+`data/collections/<slug>.yaml`
+
+**Required fields:**
+- `id`, `slug`: the collection slug (equal to the file name)
+- `name`: display name, e.g. `Мемориал 2021`
+- `num_records`: number of records in `data/records/<slug>/`
+- `records`: summary of every record in the collection (`id`, `name`, and when known `url`, `domain`, `created`, `status`, `status_id`)
+
+**Optional fields:**
+- `created`: when the collection was created (ISO 8601)
+- `description`
+- `collection_type`: e.g. `единовременная`
+- `collection_date`: YYYY-MM-DD
+- `reason`, `reason_url`: why the collection was archived
+- `files`: storage statistics recorded at import time — `total_count`, `total_size` (bytes), `directories` (top-level storage folders)
+
+`records` and `num_records` must match the record files exactly; after adding, moving or deleting records run `python3 scripts/update_collections_from_records.py`.
 
 **Example:**
 ```yaml
-id: recLy818jKOknCZuK
+id: memorial2021
 slug: memorial2021
 name: Мемориал 2021
+created: '2021-11-22T08:25:09.000Z'
 description: Архив Мемориала
 collection_type: единовременная
-created: 2021-11-22T08:25:09Z
-collection_date: 2021-11-22
+collection_date: '2021-11-22'
 reason: Требование Генпрокуратуры РФ ликвидировать Международный Мемориал
 reason_url: https://www.memo.ru/ru-ru/memorial/departments/intermemorial/news/626
-num_records: 67
+num_records: 45
 records:
-  - id: recQ8yUy0OvPjvnCB
-    name: Название ресурса
-    url: https://example.com
-    status: собран
-files:
-  total_count: 1234
-  total_size: 1234567890
-  directories:
-    - webcollect2021
-    - webcollect2022
+- id: 1937-memo-ru
+  name: 1937-год к 70 летию большошо террора
+  url: https://1937.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-22T14:19:47.000Z'
+  domain: 1937.memo.ru
 ```
 
-### Record Schema
+## Record Schema
 
-Each record file (`records/{collection_id}/{id}.yaml`) represents an individual archive plan/resource. Records are organized into subdirectories by collection ID for better organization and faster access.
+`data/records/<collection>/<id>.yaml` — one archived resource (usually one capture of a website).
 
-**Required Fields:**
-- `id`: Airtable record ID
-- `name`: Name of the resource
+**Required fields:**
+- `id`: record ID (equal to the file name)
+- `name`: name of the resource
+- `collection`: `id`, `slug` and `name` of the collection; `id` and `slug` equal the folder name
 
-**Optional Fields:**
-- `url`: Original URL of the resource
-- `domain`: Extracted domain from URL (for file matching)
-- `created`: ISO 8601 timestamp when record was created
-- `date`: Archive date (ISO 8601)
-- `status`: Current status (e.g., `собран`, `не собран`)
-- `status_id`: Reference to status metadata
-- `resource_type`: Type of resource (e.g., `официальный сайт организации`)
-- `resource_type_id`: Reference to resource_type metadata
-- `reason`: Reason for archiving
-- `reason_id`: Reference to reason metadata
-- `reason_url`: URL with more information
-- `strategy`: Archiving strategy (e.g., `стандартная веб архивация`)
-- `tools`: List of tools used (e.g., `[wpull]`)
-- `format`: Archive format (e.g., `warc`)
-- `format_id`: Reference to format metadata
-- `collection`: Collection reference (object with `id`, `slug`, `name`)
-- `source`: Source organization (object with `id`, `name`)
-- `priority`: Priority level (e.g., `высокий`)
-- `storage_url`: URL to storage location
-- `cloud_url`: URL to cloud storage
-- `files`: File information (see below)
+**Optional fields:**
+- `url`: original URL of the resource
+- `domain`: host name of the resource
+- `created`: when the record was created or, for records imported from storage, the capture date
+- `date`: archive date (ISO 8601)
+- `status`, `status_id`: archiving status (`data/metadata/status.yaml`)
+- `resource_type`, `resource_type_id`: type of the resource (`data/metadata/resource_types.yaml`)
+- `reason`, `reason_id`, `reason_url`: reason for archiving (`data/metadata/reasons.yaml`)
+- `strategy`: archiving strategy, e.g. `стандартная веб архивация`
+- `tools`: list of tools used, e.g. `[wpull]`
+- `format`, `format_id`: archive format (`data/metadata/formats.yaml`)
+- `source`: `id` and `name` of the organisation that asked for or provided the archive (`data/metadata/sources.yaml`)
+- `priority`: e.g. `высокий`
+- `resources`: archived files (see below)
+
+Status, source, reason and resource type are filled for the records curated in Airtable (about 10% of the records, mostly since 2021). Records imported from the storage file lists (2010–2020 captures) usually have only `id`, `name`, `url`, `domain`, `created`, `collection` and `resources`.
+
+### Resources
+
+`resources` lists the files of the capture in storage. Each resource has:
+
+- `name`: file name
+- `url`: download URL — `https://cdn.ruarxive.org/public/...` (main storage) or a mirror such as Backblaze B2
+- `type`: kind of file — `WARC`, `CDX`, `wpull database`, `wpull log`, `httrack archive`, `storage`, `cloud`, or empty when unknown
+- `size`: size in bytes (optional)
+- `modified`: modification time in storage (optional)
+- `extension`: e.g. `.warc.gz` (optional)
+
+A few resources point to a folder (`url` ends with `/`) rather than to a single file.
 
 **Example:**
 ```yaml
-id: recQ8yUy0OvPjvnCB
-name: Название ресурса
-url: https://example.com
-domain: example.com
-created: 2022-03-29T16:16:48Z
-date: 2022-04-05T14:22:00Z
+id: 1937-memo-ru
+name: 1937-год к 70 летию большошо террора
+url: https://1937.memo.ru
+domain: 1937.memo.ru
+created: '2021-11-22T14:19:47.000Z'
+date: '2021-11-21T21:00:00.000Z'
 status: собран
-status_id: reczw1cLd9zjVZJnL
-resource_type: официальный сайт организации
-resource_type_id: recITNS4632k0mowN
-reason: Сохранение культурного наследия
-reason_id: recdVNcTUdSUA1SLp
+status_id: collected
+resource_type: сайт проекта
+resource_type_id: project-site
+reason: Требование Генпрокуратуры РФ ликвидировать Международный Мемориал
+reason_id: prosecutor-liquidation
 strategy: стандартная веб архивация
 tools:
-  - wpull
+- wpull
 format: warc
-format_id: rec4xC693Wnu2ASjB
+format_id: warc
 collection:
-  id: recLy818jKOknCZuK
-  slug: memorial2021
+  id: memorial2021
   name: Мемориал 2021
+  slug: memorial2021
 source:
-  id: recVSGsVT2ZPnhEHT
+  id: international-memorial
   name: Международный мемориал
-files:
-  total_count: 45
-  total_size: 123456789
-  source_directories:
-    - webcollect2021
-  file_list: files/recQ8yUy0OvPjvnCB_files.yaml
+priority: высокий
+resources:
+- type: WARC
+  name: 1937.memo.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/1937.memo.ru/1937.memo.ru.warc.gz
 ```
 
-### File List Schema
+## Metadata Schema
 
-File lists are stored separately for records with many files (`files/{record_id}_files.yaml`).
+`data/metadata/*.yaml` — lookup tables; records refer to them by `*_id` (and `source.id`).
 
-**Required Fields:**
-- `record_id`: Reference to record ID
-- `record_name`: Name of the record
-- `total_count`: Total number of files
-- `total_size`: Total size in bytes
-
-**Optional Fields:**
-- `record_url`: Original URL of the resource
-- `source_directories`: List of source directories
-- `files`: List of file metadata (see below)
-
-**File Metadata Fields:**
-- `path`: Full path to file
-- `filename`: Filename
-- `size`: File size in bytes
-- `modified`: Modification timestamp (ISO 8601)
-- `permissions`: File permissions (octal string)
-- `uid`: User ID
-- `gid`: Group ID
-- `source_directory`: Source directory name
-
-**Example:**
-```yaml
-record_id: recQ8yUy0OvPjvnCB
-record_name: Название ресурса
-record_url: https://example.com
-total_count: 45
-total_size: 123456789
-source_directories:
-  - webcollect2021
-files:
-  - path: /pool2/archive/public/webcollect2021/site/index.html
-    filename: index.html
-    size: 12345
-    modified: 2022-04-05T14:22:00Z
-    permissions: "644"
-    source_directory: webcollect2021
-```
-
-### Metadata Schema
-
-Metadata lookup tables are stored in `metadata/` directory.
-
-**Structure:**
 ```yaml
 items:
-  - id: rec4r3omE6WhWzQWm
-    name: не собран
-    created: 2022-12-28T11:33:41Z
-  - id: recAT2fBxxOtHxaZT
-    name: собирается
-    created: 2022-12-28T11:33:41Z
+- id: planned
+  name: запланирован
+- id: collected
+  name: собран
 ```
 
-**Available Metadata Files:**
-- `status.yaml`: Archive status values
-- `sources.yaml`: Source organizations
-- `resource_types.yaml`: Resource type classifications
-- `formats.yaml`: Archive format types
-- `reasons.yaml`: Reasons for archiving
+| File | Referenced by |
+|---|---|
+| `status.yaml` | `status_id` |
+| `sources.yaml` | `source.id` |
+| `resource_types.yaml` | `resource_type_id` |
+| `formats.yaml` | `format_id` |
+| `reasons.yaml` | `reason_id` |
 
-## Usage
-
-### Editing the Database
-
-The YAML files are the source of truth and are edited directly. After adding or moving records, run `scripts/update_collections_from_records.py` and `scripts/update_record_collections.py` to keep collections and records in sync.
-
-The initial import from Airtable (`dev/migrations/merge_datasets.py`) has already been applied, and the IDs were later migrated from Airtable record IDs to slugs. Re-running the import would overwrite `data/collections/` and `data/metadata/` with the old IDs.
-
-### Validating the Database
-
-Validate the generated YAML structure:
+## Validation
 
 ```bash
 python3 scripts/validate_yaml.py
 ```
 
-This checks:
-- Required fields are present
-- References between entities are valid
-- File counts are consistent
+Errors (exit code 1):
+- a collection without `id`, `slug` or `name`, or whose `id`/`slug` differ from the file name;
+- `records` or `num_records` of a collection out of sync with `data/records/<slug>/`;
+- a record without `id`, `name` or `collection`, a duplicate record ID, a file name different from the ID, a record folder without a collection file, or a `collection` reference different from the folder;
+- unknown metadata IDs;
+- malformed resources (no `name`/`url`, relative URL, non-integer `size`).
 
-### Building Datasets
+Warnings: empty collections, collection names out of sync, and — when `data/filelists/` is present — resource URLs on `cdn.ruarxive.org` that are not found in any storage listing (skip with `--skip-storage`).
 
-Build datasets in multiple formats from the YAML database:
+## Building Datasets
 
 ```bash
-python3 builder.py build
+python3 builder.py build                          # into data/datasets/
+python3 builder.py build --output-dir /tmp/out    # elsewhere
 ```
 
 This generates:
-- **JSONL files** (compressed with zstandard): Collections, records, and resources as separate compressed JSONL files
-- **Parquet files**: Columnar format optimized for analytics, with zstandard compression
-- **DuckDB database**: SQL database with separate tables for collections, records, and resources
+- **JSONL** (zstandard-compressed): `collections.jsonl.zst`, `records.jsonl.zst`, `resources.jsonl.zst`
+- **Parquet** (zstandard-compressed): `collections.parquet`, `records.parquet`, `resources.parquet`
+- **DuckDB**: `ruarxive.duckdb` with the tables `collections`, `records` and `resources`
 
-The builder:
-1. Loads all collections and records from YAML files
-2. Normalizes the data structures
-3. Extracts resources from records into a separate dataset
-4. Exports to all three formats
+Records are flattened (`collection_id`, `collection_slug`, `collection_name`, `source_id`, `source_name`); resources become a separate table with a `record_id` column.
 
-Output is written to `data/datasets/` by default. Use `--output-dir` to specify a different location.
+## Querying
 
-**Example usage:**
-```bash
-# Build with default output directory
-python3 builder.py build
-
-# Build to custom directory
-python3 builder.py build --output-dir /path/to/output
+**DuckDB:**
+```sql
+-- volume of each collection by resource type
+SELECT r.collection_slug, res.type, count(*) AS files, sum(res.size) AS bytes
+FROM records r JOIN resources res ON res.record_id = r.id
+GROUP BY ALL ORDER BY bytes DESC;
 ```
 
-### Querying the Database
-
-You can use standard YAML tools to query the database:
-
-**Using `yq` (YAML processor):**
+**yq:**
 ```bash
-# Find all collections
-yq eval '.name' data/collections/*.yaml
+# names of all collections
+yq '.name' data/collections/*.yaml
 
-# Find records with specific status
-yq eval 'select(.status == "собран")' data/records/*.yaml
+# collected records of one collection
+yq 'select(.status_id == "collected") | .id' data/records/memorial2021/*.yaml
 
-# Count files in a collection
-yq eval '.files.total_count' data/collections/memorial2021.yaml
+# all records of a domain
+yq 'select(.domain == "memo.ru") | .id' data/records/*/*.yaml
 ```
 
-**Using Python:**
+**Python:**
 ```python
-import yaml
 from pathlib import Path
+import yaml
 
-# Load a collection
-with open('data/collections/memorial2021.yaml') as f:
-    collection = yaml.safe_load(f)
-
-# List all records
-records_dir = Path('data/records')
-for record_file in records_dir.glob('*.yaml'):
-    with open(record_file) as f:
-        record = yaml.safe_load(f)
-        print(record['name'])
+records = [yaml.safe_load(p.read_text(encoding='utf-8')) for p in Path('data/records').glob('*/*.yaml')]
+collected = [r['id'] for r in records if r.get('status_id') == 'collected']
 ```
-
-## Migration Notes
-
-- Original JSON files in `data/airtable/` and `data/filelists/` are preserved as source data
-- Normalized intermediate data is stored in `data/normalized/`
-- The YAML database is generated from normalized data
-- Old structure can be deprecated after migration is verified
-
-## Benefits
-
-1. **Human-readable**: YAML is easy to read and edit manually
-2. **Version control friendly**: One file per entity enables better git diffs
-3. **Scalable**: Large file lists can be split into separate files
-4. **Queryable**: Can use tools like `yq` or Python to query
-5. **Maintainable**: Clear separation of concerns (collections, records, files, metadata)
-6. **Multi-format export**: Built-in support for exporting to JSONL, Parquet, and DuckDB formats for different use cases

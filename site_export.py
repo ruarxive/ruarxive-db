@@ -4,6 +4,7 @@ Build the export consumed by the project website (ruarxive.org).
 
 Sources are the storage file lists in data/filelists/:
 - files_YYYYMMDD_HHMMSS.jsonl.zst — SFTP snapshots made by scripts/collect_files.py;
+- cdn_YYYYMMDD_HHMMSS.jsonl.zst — crawls of the public listing made by scripts/collect_cdn.py;
 - allarchives_YYYYMMDD.csv.zst — copies of the registry https://cdn.ruarxive.org/public/allarchives.csv.
 
 For every top-level storage folder the newest listing that contains it is used, so a partial
@@ -40,6 +41,7 @@ STORAGE_PREFIX = '/pool2/archive/public/'
 REGISTRY_COLUMNS = ['id', 'collection', 'domain', 'filename', 'filesize', 'date_modified', 'public_url']
 
 SNAPSHOT_RE = re.compile(r'^files_(\d{4})(\d{2})(\d{2})_\d{6}\.jsonl\.zst$')
+CDN_RE = re.compile(r'^cdn_(\d{4})(\d{2})(\d{2})_\d{6}\.jsonl\.zst$')
 REGISTRY_RE = re.compile(r'^allarchives_(\d{4})(\d{2})(\d{2})\.csv\.zst$')
 # Crawl folders are named <domain>-<YYYY-MM-DD>-<8 hex>, e.g. pfrf.ru-2017-05-13-7795cadf
 CRAWL_DIR_SUFFIX = re.compile(r'-\d{4}-\d{2}-\d{2}-[0-9a-f]{8}$')
@@ -114,6 +116,26 @@ def load_snapshot(path: Path, listing_date: str) -> Dict:
     }
 
 
+def load_cdn(path: Path, listing_date: str) -> Dict:
+    rows = []
+    for line in read_zst_text(path):
+        if not line.strip():
+            continue
+        item = json.loads(line)
+        rel = item['path']
+        c = classify_path(rel)
+        rows.append(row(c['top'], c['collection'], c['domain'], rel.rsplit('/', 1)[-1], item['size'], item['modified'], rel))
+    return {
+        'kind': 'cdn',
+        'file': path.name,
+        # data/filelists/ is not committed; the crawl reflects the public listing itself.
+        'url': PUBLIC_PREFIX,
+        'date': listing_date,
+        'rows': rows,
+        'skippedRows': 0,
+    }
+
+
 def load_registry(path: Path, listing_date: str) -> Dict:
     reader = csv.reader(read_zst_text(path))
     header = next(reader)
@@ -149,7 +171,7 @@ def load_registry(path: Path, listing_date: str) -> Dict:
 def load_listings(filelists_dir: Path) -> List[Dict]:
     listings = []
     for path in sorted(filelists_dir.iterdir()):
-        for pattern, loader in ((SNAPSHOT_RE, load_snapshot), (REGISTRY_RE, load_registry)):
+        for pattern, loader in ((SNAPSHOT_RE, load_snapshot), (CDN_RE, load_cdn), (REGISTRY_RE, load_registry)):
             m = pattern.match(path.name)
             if m:
                 listing_date = '-'.join(m.groups())
@@ -194,9 +216,8 @@ def format_key(filename: str) -> str:
     return OTHER_FORMAT[0]
 
 
-def build(project_root: Path, output_dir: Path) -> None:
-    listings = load_listings(project_root / 'data' / 'filelists')
-
+def select_rows(listings: List[Dict]) -> List[Dict]:
+    """Rows of every top-level folder from the newest listing that has it; sets 'dirs' and 'used' on listings."""
     claimed = set()
     rows: List[Dict] = []
     for listing in listings:
@@ -205,6 +226,13 @@ def build(project_root: Path, output_dir: Path) -> None:
         claimed |= tops
         listing['used'] = [r for r in listing['rows'] if r['top'] in listing['dirs']]
         rows.extend(listing['used'])
+    return rows
+
+
+def build(project_root: Path, output_dir: Path) -> None:
+    listings = load_listings(project_root / 'data' / 'filelists')
+    rows = select_rows(listings)
+    claimed = {top for listing in listings for top in listing['dirs']}
 
     years: Dict[str, Dict] = defaultdict(lambda: {'bytes': 0, 'files': 0})
     formats: Dict[str, int] = defaultdict(int)

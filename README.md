@@ -4,22 +4,21 @@ Public database of the archived files in Ruarxive.
 
 ## Overview
 
-This repository contains a unified YAML database structure that merges metadata from Airtable (collections, plans, status) with file metadata from SFTP storage. The database is organized as individual YAML files for better version control and maintainability.
+This repository is the catalog of the Ruarxive archive: collections and archived resources as YAML files, merged from the former Airtable base and the storage file lists. It also builds the datasets (JSONL, Parquet, DuckDB) and the statistics shown on [ruarxive.org](https://ruarxive.org).
 
 ## Structure
 
 ```
 data/
-├── airtable/          # Source Airtable JSON exports
-├── filelists/         # Source file metadata (compressed)
-├── normalized/         # Intermediate normalized JSON data
-├── collections/       # Collection YAML files (one per collection)
-├── records/           # Record YAML files organized by collection
-│   ├── memorial2021/  # Records for memorial2021 collection
-│   ├── media2022/     # Records for media2022 collection
-│   └── ...            # Other collection subdirectories
-├── files/              # File list YAML files (one per record with files)
-└── metadata/          # Metadata lookup tables (status, sources, etc.)
+├── collections/       # Collection YAML files: <slug>.yaml
+├── records/           # Record YAML files: <collection>/<id>.yaml
+├── metadata/          # Lookup tables (status, sources, reasons, formats, resource types)
+├── reference/         # dirlist.txt: top-level storage folders with web and data archives
+├── datasets/          # Built datasets and the website export (site/)
+└── filelists/         # Storage file lists (not committed)
+scripts/               # Maintenance, validation and file list collectors
+dev/migrations/        # One-off import and migration scripts (already applied)
+tests/                 # Unit tests
 ```
 
 ## Quick Start
@@ -27,7 +26,8 @@ data/
 ### Prerequisites
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt       # validation, datasets, website export
+pip install -r requirements-dev.txt   # also the file list collectors and migrations
 ```
 
 ### Editing the Database
@@ -45,7 +45,10 @@ The database was originally generated from Airtable and then migrated to slug-ba
 
 ```bash
 python3 scripts/validate_yaml.py
+python3 -m unittest discover -s tests
 ```
+
+Both run in CI (`.github/workflows/validate.yml`) on pull requests and pushes that change the data or the code, followed by a test build of the datasets.
 
 ### Build Datasets
 
@@ -89,8 +92,11 @@ See [docs/YAML_DATABASE.md](docs/YAML_DATABASE.md) for detailed documentation on
 - `scripts/validate_yaml.py` - Validate YAML database structure
 - `scripts/update_collections_from_records.py` - Rebuild record lists and counts in collection files
 - `scripts/update_record_collections.py` - Sync collection names into record files
+- `scripts/collect_cdn.py` - Collect file metadata from the public listing https://cdn.ruarxive.org/public/ into `data/filelists/`
 - `scripts/collect_files.py` - Collect file metadata from the SFTP storage into `data/filelists/`
 - `scripts/collect_files_local.py` - The same, run directly on the storage server
+
+`collect_cdn.py` needs no credentials. The listing rounds sizes, so exact sizes are reused from earlier file lists when a file is unchanged and requested with `HEAD` otherwise. Digitised document libraries (`neb`, `istmat`, `minfin` and other PDF/DjVu collections) and technical folders are skipped; see `EXCLUDED_DIRS` in the script.
 
 `collect_files.py` reads the connection settings from the environment: `SFTP_HOST`, `SFTP_PORT` (default 22), `SFTP_USERNAME` and either `SFTP_PASSWORD` or `SFTP_KEY_FILE`. It writes uncompressed `files_YYYYMMDD_HHMMSS.jsonl`; compress it with `zstd` before running `site_export.py`, which reads `*.jsonl.zst`.
 
@@ -100,8 +106,8 @@ See [docs/YAML_DATABASE.md](docs/YAML_DATABASE.md) for detailed documentation on
 
 ## Data Sources
 
-- **Airtable**: Metadata about collections, archive plans, status, sources, etc.
-- **SFTP Storage**: File metadata from archived storage directories
+- **Airtable** (until the migration to YAML): metadata about collections, archive plans, status, sources, etc.
+- **Storage**: file metadata of the archive storage, from the public listing, SFTP snapshots and the `allarchives.csv` registry
 
 ## License
 

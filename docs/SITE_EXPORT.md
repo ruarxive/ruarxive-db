@@ -19,8 +19,11 @@ Both files are committed, so the website can fetch them from `https://raw.github
 
 The export reads every storage file list in `data/filelists/` (the folder is not committed):
 
+- `cdn_YYYYMMDD_HHMMSS.jsonl.zst` — crawls of the public listing [cdn.ruarxive.org/public/](https://cdn.ruarxive.org/public/) made by `scripts/collect_cdn.py` (`path` relative to the listing, `size` in bytes, `modified` in UTC);
 - `files_YYYYMMDD_HHMMSS.jsonl.zst` — SFTP snapshots made by `scripts/collect_files.py`;
 - `allarchives_YYYYMMDD.csv.zst` — copies of the registry [allarchives.csv](https://cdn.ruarxive.org/public/allarchives.csv).
+
+The crawl skips digitised document libraries (PDF/DjVu scans such as `neb`, `istmat`, `minfin`) and technical folders, so they are not counted.
 
 For every top-level storage folder the **newest listing that contains it** is used. A partial snapshot therefore replaces only the folders it covers; other folders keep their figures from older listings. Folders listed in `data/reference/dirlist.txt` but absent from every listing are reported in `unknownDirs`: their volume is unknown and not counted.
 
@@ -42,7 +45,7 @@ Registry rows keep their own `collection` and `domain`; an empty `domain` is der
 
 ## Updating
 
-1. Put a new listing into `data/filelists/` — a fresh SFTP snapshot or a new copy of `allarchives.csv` named `allarchives_YYYYMMDD.csv.zst`.
+1. Put a new listing into `data/filelists/`: run `python3 scripts/collect_cdn.py` (no credentials needed), or add a fresh SFTP snapshot or a copy of `allarchives.csv` named `allarchives_YYYYMMDD.csv.zst`.
 2. Run `python3 site_export.py` and check the log: which folders were taken from which listing, and which have no listing.
 3. Commit and push `data/datasets/site/` to `main`.
 
@@ -91,7 +94,7 @@ Breaking changes increase `schemaVersion`; the website refuses unknown versions.
 }
 ```
 
-- `sources` — listings that contributed at least one folder, newest first. `kind` is `snapshot` or `registry`; `url` is the public location of the listing (the repository for snapshots, since `data/filelists/` is not committed); `dirs` are the top-level folders taken from this listing; `skippedRows` are malformed rows ignored.
+- `sources` — listings that contributed at least one folder, newest first. `kind` is `cdn`, `snapshot` or `registry`; `url` is the public location of the listing (the public storage listing for `cdn`, the repository for snapshots, since `data/filelists/` is not committed); `dirs` are the top-level folders taken from this listing; `skippedRows` are malformed rows ignored.
 - `catalog.uncatalogued` — collections present in storage but missing from `data/collections/`.
 - `totals.domains` — number of distinct resources (domains or other resource names from paths).
 - `byYear` — by the file modification date in storage, which is not always the capture date.
