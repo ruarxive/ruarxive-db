@@ -49,8 +49,8 @@ FORMAT_GROUPS = [
     ('warc', 'WARC', re.compile(r'\.warc(\.gz|\.zst)?$')),
     ('db', 'Базы данных', re.compile(r'\.(db|sqlite|sqlite3|duckdb|parquet)(\.gz|\.xz|\.7z)?$')),
     ('index', 'Индексы CDX', re.compile(r'\.(cdx|cdxj|idx)(\.gz)?$')),
-    ('packed', 'Архивы (7z, xz, zip и др.)', re.compile(r'\.(7z|zip|xz|gz|tgz|tar|bz2|lzo|srep|zst|rar)$')),
     ('log', 'Логи сбора', re.compile(r'\.log(\.gz)?$')),
+    ('packed', 'Архивы (7z, xz, zip и др.)', re.compile(r'\.(7z|zip|xz|gz|tgz|tar|bz2|lzo|srep|zst|rar)$')),
 ]
 OTHER_FORMAT = ('other', 'Прочее')
 

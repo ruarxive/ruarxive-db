@@ -27,28 +27,26 @@ try:
     HAS_ZSTD = True
 except ImportError:
     HAS_ZSTD = False
-    print("Warning: zstandard not available. JSONL compression will be disabled.")
 
 try:
     import polars as pl
     HAS_POLARS = True
 except ImportError:
     HAS_POLARS = False
+
+HAS_PANDAS = False
+if not HAS_POLARS:
     try:
         import pandas as pd
         HAS_PANDAS = True
     except ImportError:
-        HAS_PANDAS = False
-        print("Error: polars or pandas is required. Install with: pip install polars")
-        sys.exit(1)
+        pass
 
 try:
     import duckdb
     HAS_DUCKDB = True
 except ImportError:
     HAS_DUCKDB = False
-    print("Error: duckdb is required. Install with: pip install duckdb")
-    sys.exit(1)
 
 # Configure logging
 logging.basicConfig(
@@ -397,6 +395,17 @@ def export_duckdb(collections: List[Dict], records: List[Dict],
 
 def build_datasets(project_root: Path, output_dir: Path) -> None:
     """Main build function."""
+    missing = []
+    if not (HAS_POLARS or HAS_PANDAS):
+        missing.append('polars')
+    if not HAS_DUCKDB:
+        missing.append('duckdb')
+    if missing:
+        logger.error(f"Missing packages: {', '.join(missing)}. Install with: pip install -r requirements.txt")
+        sys.exit(1)
+    if not HAS_ZSTD:
+        logger.warning("zstandard not available. JSONL compression will be disabled.")
+
     logger.info("=" * 60)
     logger.info("Building datasets from collections and records")
     logger.info("=" * 60)
@@ -425,9 +434,10 @@ def build_datasets(project_root: Path, output_dir: Path) -> None:
     
     # Export JSONL
     logger.info("\nStep 3: Exporting JSONL...")
-    export_jsonl(normalized_collections, output_dir / 'collections.jsonl.zst', compress=True)
-    export_jsonl(normalized_records, output_dir / 'records.jsonl.zst', compress=True)
-    export_jsonl(resources, output_dir / 'resources.jsonl.zst', compress=True)
+    jsonl_suffix = '.jsonl.zst' if HAS_ZSTD else '.jsonl'
+    export_jsonl(normalized_collections, output_dir / f'collections{jsonl_suffix}', compress=True)
+    export_jsonl(normalized_records, output_dir / f'records{jsonl_suffix}', compress=True)
+    export_jsonl(resources, output_dir / f'resources{jsonl_suffix}', compress=True)
     
     # Export Parquet
     logger.info("\nStep 4: Exporting Parquet...")
