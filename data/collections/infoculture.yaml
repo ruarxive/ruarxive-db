@@ -3,7 +3,7 @@ slug: infoculture
 name: Инфокультура
 num_records: 6
 records:
-- id: domains-txt
+- id: domains-txt-20180221
   name: domains.txt (2018-02-21)
   url: https://domains.txt
   created: '2018-02-21T14:33:51'

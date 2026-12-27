@@ -98,7 +98,7 @@ records:
   url: https://customs.ru
   created: '2017-04-30'
   domain: customs.ru
-- id: data-gov-ru
+- id: data-gov-ru-20170221
   name: data.gov.ru (2017-02-21)
   url: https://data.gov.ru
   created: '2017-02-21T15:43:13'
@@ -263,7 +263,7 @@ records:
   url: https://fmbaros.ru
   created: '2017-04-30'
   domain: fmbaros.ru
-- id: forum-arbitr-ru
+- id: forum-arbitr-ru-20131220
   name: forum.arbitr.ru (2013-12-20)
   url: https://forum.arbitr.ru
   created: '2013-12-20T11:11:43'
@@ -348,7 +348,7 @@ records:
   url: https://fsvts.gov.ru
   created: '2017-04-30'
   domain: fsvts.gov.ru
-- id: gak-gov-ru
+- id: gak-gov-ru-20151207
   name: gak.gov.ru (2015-12-07)
   url: https://gak.gov.ru
   created: '2015-12-07T08:43:18'
@@ -478,12 +478,12 @@ records:
   url: https://levichev.msk.ru
   created: '2013-09-20T08:02:25'
   domain: levichev.msk.ru
-- id: mak-ru
+- id: mak-ru-20150108
   name: mak.ru (2015-01-08)
   url: https://mak.ru
   created: '2015-01-08T01:31:25'
   domain: mak.ru
-- id: may9-ru
+- id: may9-ru-20150518
   name: may9.ru (2015-05-18)
   url: https://may9.ru
   created: '2015-05-18T18:02:11'
@@ -703,7 +703,7 @@ records:
   url: https://ombudsmanrf.org
   created: '2017-05-11'
   domain: ombudsmanrf.org
-- id: opendatasummit-ru
+- id: opendatasummit-ru-20151220
   name: opendatasummit.ru (2015-12-20)
   url: https://opendatasummit.ru
   created: '2015-12-20T18:05:41'

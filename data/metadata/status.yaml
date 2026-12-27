@@ -1,0 +1,13 @@
+items:
+- id: planned
+  name: запланирован
+- id: not-collected
+  name: не собран
+- id: impossible
+  name: невозможно собрать
+- id: awaiting-storage
+  name: ожидает загрузки в хранилище
+- id: collecting
+  name: собирается
+- id: collected
+  name: собран

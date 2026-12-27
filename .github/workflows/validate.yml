@@ -1,0 +1,63 @@
+name: Validate and build
+
+# Validates the YAML database and checks that the datasets build. The built datasets are attached
+# to the run as an artifact; data/datasets/ in the repository is still updated by hand
+# (python3 builder.py build).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/collections/**'
+      - 'data/records/**'
+      - 'data/metadata/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'builder.py'
+      - 'site_export.py'
+      - 'requirements.txt'
+      - 'requirements-dev.txt'
+      - '.github/workflows/validate.yml'
+  pull_request:
+    paths:
+      - 'data/collections/**'
+      - 'data/records/**'
+      - 'data/metadata/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'builder.py'
+      - 'site_export.py'
+      - 'requirements.txt'
+      - 'requirements-dev.txt'
+      - '.github/workflows/validate.yml'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    name: Validate and build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests
+
+      - name: Validate YAML database
+        run: python3 scripts/validate_yaml.py
+
+      - name: Build datasets
+        run: python3 builder.py build --output-dir build/datasets
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: datasets
+          path: build/datasets
+          retention-days: 30

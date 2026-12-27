@@ -1,0 +1,15 @@
+items:
+- id: garage-museum
+  name: Garage Museum
+- id: sygma
+  name: Syg.ma
+- id: ivan-zasursky
+  name: Иван Засурский
+- id: infokultura
+  name: Инфокультура
+- id: international-memorial
+  name: Международный мемориал
+- id: rosnano
+  name: Роснано
+- id: community
+  name: Сообщество

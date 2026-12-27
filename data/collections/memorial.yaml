@@ -68,7 +68,7 @@ records:
   url: https://hts.memo.ru
   created: '2017-06-15'
   domain: hts.memo.ru
-- id: kavkaz-memo-ru
+- id: kavkaz-memo-ru-20161126
   name: kavkaz.memo.ru (2016-11-26)
   url: https://kavkaz.memo.ru
   created: '2016-11-26T02:02:50'
@@ -113,7 +113,7 @@ records:
   url: https://memo-projects.livejournal.com
   created: '2014-08-04T08:59:08'
   domain: memo-projects.livejournal.com
-- id: memo-ru
+- id: memo-ru-20140809
   name: memo.ru (2014-08-09)
   url: https://memo.ru
   created: '2014-08-09T01:45:33'

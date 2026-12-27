@@ -1,0 +1,230 @@
+items:
+- id: author-site-request
+  name: Авторский сайт художницв и фотографа Юлии Абзальтдиновой. Внешний запрос.
+- id: author-closure
+  name: Анонс закрытия сайта автором
+- id: site-closure-1
+  name: Анонс закрытия сайта с 1 апреля 2022 г.
+- id: site-closure-1-1
+  name: Анонс закрытия сайта с 16 марта 2022 г.
+- id: telegram-deletion
+  name: Анонс удаления телеграм канала редакцией
+- id: archive-request
+  name: Архив интеллектуальных мероприятий москвы 10-х годов. Внешний запрос
+- id: platform-unsafe
+  name: Блокировка / небезопасность платформы
+- id: roskomnadzor-blocking-1
+  name: Блокировка Роскомнадзора
+- id: roskomnadzor-blocking-1-1
+  name: Блокировка Роскомнадзором в апреле 2022 г.
+- id: publication-blocking
+  name: Блокировка издания в России
+- id: vazhnaya-hudozhestvennaya-initsiativa-sankt
+  name: Важная художественная инициатива в Санкт-Петербурге
+- id: vazhnyy-arhiv-sovremennoy-hudozhestvennoy
+  name: Важный архив современной художественной жизни в Сибири.
+- id: vazhnyy-sayt-rossiyskih-demokraticheskih
+  name: Важный сайт российских демократических левых середины 10-х годов
+- id: vazhnyy-sibirskiy-detsentralizovannyy-partisipativnyy
+  name: Важный сибирский децентрализованный партисипативный фестиваль современного
+    искусства о выходе за пределы традиционной эстетики и интернациональная платформа
+    для художников.
+- id: vidnoe-mikromedia-russkoyazychnyh-poeticheskih
+  name: Видное микромедиа о русскоязычных поэтических практиках. Кроме стихов также
+    публикуются эссе
+- id: virtualnoe-prostranstvo
+  name: Виртуальное пространство
+- id: foreign-agent-designation
+  name: Внесение организации в реестр иностранных агентов
+- id: vnesenie-organizatsii-vladeltsa-kanala
+  name: Внесение организации владельца канала в список нежелательных организаций в
+    РФ
+- id: vnesenie-redaktorov-zhurnalistov-proekta
+  name: Внесение редакторов и журналистов проекта в реестр инагентов
+- id: temporary-unavailable
+  name: Временная недоступность проекта из за конфликта редакции и собственника в
+    ноябре 2022 г.
+- id: temporary-closure
+  name: Временное закрытие сайта в начале марта 2022 года
+- id: high-blocking-risk-1
+  name: Высокая вероятность блокировки в России и иных мер после предупреждения Роскомнадзора
+    в начале марта 2022 года
+- id: high-blocking-risk-1-1
+  name: Высокая вероятность блокировки в России и иных мер после предупреждения Роскомнадзора
+    в начале марта 2022 года.
+- id: instagram-ban
+  name: Запрет Instagram в России после признания Meta экстремистской организацией
+- id: katalog-obektov-kulturnogo-naslediya
+  name: Каталог объектов культурного наследия Екатеринбурга.
+- id: klyuchevoe-izdanie-rossiyskoy-sovremennoy
+  name: Ключевое издание о российской современной культуре и искусстве 10-х годов
+- id: klyuchevoy-sayt-nachala-rossiyskom
+  name: Ключевой сайт начала 20-х о российском кино и культуре с феминистких и деколониальных
+    позиций.
+- id: krupneyshiy-arhiv-moskovskogo-kontseptualizma
+  name: 'Крупнейший архив московского концептуализма: документации'
+- id: likvidatsiya-organizatsii-posle-otzyva
+  name: Ликвидация организации после отзыва лицензии на вещание у радиостанции
+- id: lichnaya-stranitsa-iriny-kulik
+  name: Личная страница Ирины Кулик - российский художественный критик
+- id: lou-fay-internet-art
+  name: Лоу-фай интернет арт - художественные фотографии действительности
+- id: not-updated-3
+  name: На начало апреля 2022 года сайт не обновлялся более 2-х лет
+- id: project-unavailable
+  name: Недоступность проекта в июле 2022 г.
+- id: nezavisimaya-gruppa-kinematografistov
+  name: Независимая группа кинематографистов
+- id: external-request-14
+  name: Независимый клуб документального кино. Внешний запрос.
+- id: obschestvennyy-monitoring-obektov-kuturnogo
+  name: Общественный мониторинг объектов куьтурного наследия Екатеринбурга.
+- id: odna-vystavok
+  name: Одна из выставок
+- id: exhibition-request
+  name: Онлайн-выставка Ники Сандлер. Внешний запрос
+- id: onlayn-izdanie-kulture
+  name: Онлайн-издание о культуре
+- id: external-request-14-1
+  name: Паблик о современном авторском кино. Внешний запрос.
+- id: external-request-14-2
+  name: Паблик с портретами улиц и пейзажами людей. Внешний запрос.
+- id: platforma
+  name: Платформа
+- id: potentsialnaya-veroyatnost-blokirovki-ili
+  name: Потенциальная вероятность блокировки или исчезновения сайта
+- id: pre-bankruptcy
+  name: Предбанкротное состояние организации
+- id: proekt-byl-zakryt-eschyo
+  name: Проект был закрыт ещё в 2016 году
+- id: proekt-posvyaschenyy-issledovaniyu-proektirovaniya
+  name: Проект посвященый исследованию проектирования и строительства архитектуры
+    Свердловска
+- id: sayt-klyuchevoy-nezavisimyh-rossiyskih
+  name: Сайт ключевой из независимых российских литературных премий.
+- id: not-updated-3-1
+  name: Сайт не обновлялся несколько лет
+- id: not-updated-3-2
+  name: Сайт не обновлялся с 2018 года. Есть вероятность исчезновения
+- id: not-updated-3-3
+  name: Сайт не обновлялся с 2019 года (несколько лет)
+- id: external-request-14-3
+  name: Сайт о молодой русскоязычной поэзии. Внешний запрос.
+- id: site-stopped
+  name: Сайт остановил работу
+- id: sayt-proekta-tehnologicheskom-iskusstve
+  name: Сайт проекта о технологическом искусстве
+- id: external-request-14-4
+  name: Сайт-портфолио Татьяны Луданик - художницы и графического дизайнера. Внешний
+    запрос.
+- id: sayt-portfolio-klyuchego-rossiyskogo
+  name: Сайт-портфолио ключего российского художника 10-х годов.
+- id: external-request-14-5
+  name: Сайт-портфолио российской художницы Анастасии Кузьминой. Внешний запрос
+- id: external-request-14-6
+  name: Сайт-портфолио художницы Sui Yumzhana. Внешний запрос.
+- id: external-request-14-7
+  name: Сайт-портфолио художницы Екатерины Васильевой. Внешний запрос.
+- id: sayt-portfolio-hudozhnitsy-elizavety
+  name: Сайт-портфолио художницы Елизаветы Залиевой. Внейшний запрос.
+- id: sayt-portfolio-hudozhnitsy-niki
+  name: Сайт-портфолио художницы Ники Сандлер
+- id: closure-rumors
+  name: Слухи о потенциальном закрытии проекта в ноябре 2022 г.
+- id: owner-death
+  name: Смерть единственного владельца ресурса https://t.me/ruarxivechat/1891
+- id: archive-preservation
+  name: Сохранение архивов результатов опросов общественного мнения
+- id: content-preservation
+  name: Сохранение контента
+- id: cultural-heritage
+  name: Сохранение культурного наследия
+- id: digital-art-preservation
+  name: Сохранение цифрового искусства
+- id: prosecutor-liquidation
+  name: Требование Генпрокуратуры РФ ликвидировать Международный Мемориал
+- id: site-destruction
+  name: Уничтожение/ закрытие сайта
+- id: fond-prekratil-svoyo-suschestvovanie
+  name: Фонд прекратил своё существование из-за войны и кризиса
+- id: external-request-14-8
+  name: Художественные скриншоты российских улиц с google maps. Внешний запрос
+- id: tsentr-kultury-reformiruemaya-institutsiya
+  name: Центр культуры и реформируемая институция
+- id: tsentr-obedinyaet-issledovaniya-sovremennyh
+  name: Центр объединяет исследования современных художников и ученых в области социологии
+- id: elektronnyy-arhiv-tsentra-andreya
+  name: Электронный архив Центра Андрея Белого - отсканированные
+- id: takzhe-vystavke-muzeyu-kak
+  name: а также к выставке и музею как особым медиа.
+- id: avtor-statey-posvyaschennyh-sovremennomu
+  name: автор статей посвященных современному искусству
+- id: external-request-14-9
+  name: антропологии и других гуманитарных наук. Внешний запрос.
+- id: arhiv-let-raboty-tsem
+  name: архив 5 лет работы ЦЭМ - центра инновативных проектов
+- id: activity-suspension-risk
+  name: вероятна приостановка или прекращение деятельности
+- id: high-closure-risk
+  name: высокая вероятность закрытия
+- id: high-liquidation-risk
+  name: высокая вероятность ликвидации организации издателя
+- id: high-restriction-risk
+  name: высокая вероятность последующих ограничений доступа к сайту
+- id: vyhodivshih-samizdate-gody
+  name: выходивших в самиздате в 70-80-е годы
+- id: est-risk
+  name: и есть риск
+- id: iskusstvoved
+  name: и искусствовед
+- id: iskusstve
+  name: искусстве
+- id: kino-sovremennoy-muzyke
+  name: кино и современной музыке.
+- id: external-request-14-10
+  name: которая работает с фотографией и текстом. Внешний запрос
+- id: kritika
+  name: критика
+- id: external-request-14-11
+  name: кураторов и выставок современного искусства. Внешний запрос
+- id: literaturoved
+  name: литературовед
+- id: napravlennaya-obedinenie-vseh-rabotayuschih
+  name: направленная на объединение всех  работающих с телесностью исследователь_ниц
+    и художни_ц со зритель_ницами и друг другом.
+- id: obraschennyh-eksperimentam-formoy-hudozhestvennyh
+  name: обращенных к экспериментам с формой художественных институций
+- id: obedinivshihsya-dlya-sozdaniya-dokumentalnyh
+  name: объединившихся для создания документальных фильмов и транс-медиа проектов
+    в социальном секторе. Внешний запрос.
+- id: opublikovannyh-platforma-dlya-tsifrovoy
+  name: опубликованных на платформа для цифровой репрезентации художников
+- id: otfotografirovannye-nomera-zhurnalov
+  name: отфотографированные номера журналов
+- id: povsednevnosti-filosofii
+  name: повседневности и философии
+- id: posvyaschennoe-pereizobreteniyu-vostoka
+  name: посвященное переизобретению Востока.
+- id: external-request-14-12
+  name: посвященное проведению онлайн-выставок в России. Внешний запрос.
+- id: postroennoe-kak-gorizontalnaya-samoorganizatsiya
+  name: построенное как горизонтальная самоорганизация и подпольный самиздат.
+- id: external-request-14-13
+  name: прошедшем в 2020 году в Центральном музее почвоведения им. В.В. Докучаева.
+    Внешний запрос.
+- id: rabotayuschaya-hudozhestvennoy-stsenoy-sibiri
+  name: работающая с художественной сценой Сибири
+- id: external-request-14-14
+  name: распространенного в vk в середине 10-х годов. Внешний запрос
+- id: 2019-goda
+  name: с 2019 года.
+- id: snyatye-smartfon-primer-nizovogo
+  name: снятые на смартфон. Пример низового исскуства
+- id: sovmeschayuschaya-sebe-cherty-diskussionnoy
+  name: совмещающая в себе черты дискуссионной площадки и инклюзивной творческой лаборатории.
+- id: stati-dialogi-vokrug-filosofii
+  name: статьи и диалоги вокруг философии поэтического письма и его трансформаций.
+- id: chto-vse-materialy-mogut
+  name: что все материалы могут пропасть в ближайшем будущем.
+- id: ekologii-science-art
+  name: экологии и science-art

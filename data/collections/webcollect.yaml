@@ -178,7 +178,7 @@ records:
   url: https://lib.adm.gov.ru.7z
   created: '2012-10-22T09:46:45'
   domain: lib.adm.gov.ru.7z
-- id: mak-ru
+- id: mak-ru-20130916
   name: mak.ru.7z (2013-09-16)
   url: https://mak.ru.7z
   created: '2013-09-16T21:23:03'
@@ -188,7 +188,7 @@ records:
   url: https://maps.minregion.ru.7z
   created: '2012-10-22T09:46:47'
   domain: maps.minregion.ru.7z
-- id: may9-ru
+- id: may9-ru-20121022
   name: may9.ru.7z (2012-10-22)
   url: https://may9.ru.7z
   created: '2012-10-22T09:47:00'
@@ -203,7 +203,7 @@ records:
   url: https://medvedev2008.ru.7z
   created: '2013-08-28T00:06:30'
   domain: medvedev2008.ru.7z
-- id: memo-ru
+- id: memo-ru-20101105
   name: memo.ru.7z (2010-11-05)
   url: https://memo.ru.7z
   created: '2010-11-05T15:01:53'
@@ -243,7 +243,7 @@ records:
   url: https://nano.extech.ru.7z
   created: '2012-10-22T09:47:20'
   domain: nano.extech.ru.7z
-- id: navalny-ru
+- id: navalny-ru-20130914
   name: navalny.ru.7z (2013-09-14)
   url: https://navalny.ru.7z
   created: '2013-09-14T14:11:27'
