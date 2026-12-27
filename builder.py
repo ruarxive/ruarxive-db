@@ -293,8 +293,8 @@ def export_parquet(data: List[Dict], output_path: Path) -> None:
     start_time = time.time()
     
     if HAS_POLARS:
-        # Use Polars
-        df = pl.DataFrame(data)
+        # Use Polars. Optional fields may first appear late, so infer the schema from all rows.
+        df = pl.DataFrame(data, infer_schema_length=None)
         df.write_parquet(output_path, compression='zstd')
     elif HAS_PANDAS:
         # Use pandas
@@ -337,7 +337,7 @@ def export_duckdb(collections: List[Dict], records: List[Dict],
         else:
             # Fallback: use DataFrame directly
             if HAS_POLARS:
-                collections_df = pl.DataFrame(collections)
+                collections_df = pl.DataFrame(collections, infer_schema_length=None)
                 # Register as a view
                 conn.register('collections_df', collections_df)
                 conn.execute("CREATE TABLE collections AS SELECT * FROM collections_df")
@@ -353,7 +353,7 @@ def export_duckdb(collections: List[Dict], records: List[Dict],
             conn.execute(f"CREATE TABLE records AS SELECT * FROM read_parquet('{parquet_path}')")
         else:
             if HAS_POLARS:
-                records_df = pl.DataFrame(records)
+                records_df = pl.DataFrame(records, infer_schema_length=None)
                 conn.register('records_df', records_df)
                 conn.execute("CREATE TABLE records AS SELECT * FROM records_df")
             elif HAS_PANDAS:
@@ -368,7 +368,7 @@ def export_duckdb(collections: List[Dict], records: List[Dict],
             conn.execute(f"CREATE TABLE resources AS SELECT * FROM read_parquet('{parquet_path}')")
         else:
             if HAS_POLARS:
-                resources_df = pl.DataFrame(resources)
+                resources_df = pl.DataFrame(resources, infer_schema_length=None)
                 conn.register('resources_df', resources_df)
                 conn.execute("CREATE TABLE resources AS SELECT * FROM resources_df")
             elif HAS_PANDAS:
