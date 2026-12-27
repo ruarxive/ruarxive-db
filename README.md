@@ -98,7 +98,7 @@ See [docs/YAML_DATABASE.md](docs/YAML_DATABASE.md) for detailed documentation on
 
 `collect_cdn.py` needs no credentials. The listing rounds sizes, so exact sizes are reused from earlier file lists when a file is unchanged and requested with `HEAD` otherwise. Digitised document libraries (`neb`, `istmat`, `minfin` and other PDF/DjVu collections) and technical folders are skipped; see `EXCLUDED_DIRS` in the script. If the server answers with its bot protection page, the script exits with code 1 and writes no list; use the SFTP collector or run `collect_files_local.py` on the server instead.
 
-`collect_files.py` reads the connection settings from the environment: `SFTP_HOST`, `SFTP_PORT` (default 22), `SFTP_USERNAME` and either `SFTP_PASSWORD` or `SFTP_KEY_FILE`. It writes uncompressed `files_YYYYMMDD_HHMMSS.jsonl`; compress it with `zstd` before running `site_export.py`, which reads `*.jsonl.zst`.
+`collect_files.py` reads the connection settings from the environment: `SFTP_HOST`, `SFTP_PORT` (default 22), `SFTP_USERNAME` and either `SFTP_PASSWORD` or `SFTP_KEY_FILE`. Use `--dirs webcollect2024 webcollect2025` to collect only some top-level folders. If the connection is lost, it stops with exit code 1 and writes only the folders completed before that. It writes uncompressed `files_YYYYMMDD_HHMMSS.jsonl`; compress it with `zstd` before running `site_export.py`, which reads `*.jsonl.zst`.
 
 ### Historical Scripts
 
