@@ -14,6 +14,10 @@ The storage server generates listings on the fly and very large folders time out
 timeouts are not retried, and the crawl stops when the server stops answering; the folders
 completed so far are still written.
 
+When the server redirects a request outside the public prefix (its bot protection sends clients to
+/challenge), the crawl stops with exit code 1 and writes nothing: the challenge page would otherwise
+pass for an empty folder, and its length for the size of a file.
+
 Requires: requests, zstandard.
 """
 
@@ -64,8 +68,14 @@ _local = threading.local()
 _cancelled = threading.Event()
 
 
-class ServerUnavailable(Exception):
-    pass
+class AccessBlocked(Exception):
+    """The server redirected a request outside BASE_URL, e.g. to its bot protection page."""
+
+
+def check_not_redirected(response: requests.Response) -> None:
+    if not response.url.startswith(BASE_URL):
+        requested = response.history[0].url if response.history else response.url
+        raise AccessBlocked(f'{requested} redirected to {response.url}')
 
 
 def session() -> requests.Session:
@@ -81,6 +91,7 @@ def request(method: str, url: str, retries: int = 3, timeout: int = 90) -> reque
             raise RuntimeError('cancelled')
         try:
             response = session().request(method, url, timeout=timeout)
+            check_not_redirected(response)
             if response.status_code == 200:
                 return response
             error = f'HTTP {response.status_code}'
@@ -112,7 +123,9 @@ def run_all(pool: ThreadPoolExecutor, fn, items: List) -> List:
 
 def server_available() -> bool:
     try:
-        return session().get(BASE_URL, timeout=60).status_code == 200
+        response = session().get(BASE_URL, timeout=60)
+        check_not_redirected(response)
+        return response.status_code == 200
     except requests.RequestException:
         return False
 
@@ -130,6 +143,9 @@ def autoindex_size(size: int) -> str:
 def list_dir(rel_url: str) -> Tuple[List[str], List[Dict]]:
     """Subfolders (URL-encoded, relative to BASE_URL) and files of one folder."""
     html = request('GET', BASE_URL + rel_url).text
+    if '<a href="../">' not in html:
+        # nginx serves index.html of a folder instead of its listing.
+        logger.warning(f'{BASE_URL + rel_url}: not a folder listing, its files are not collected')
     dirs, files = [], []
     for href, stamp, size in ENTRY.findall(html):
         if href == '../' or '/' in href.rstrip('/') or href.startswith(('?', '#')):
@@ -205,7 +221,14 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser.add_argument('--workers', type=int, default=4, help='Parallel requests (default: 4)')
     parser.add_argument('--output-dir', default='data/filelists', help='Output directory (default: data/filelists)')
     args = parser.parse_args(argv)
+    try:
+        return collect(args)
+    except AccessBlocked as e:
+        logger.error(f'Access blocked, no file list written: {e}')
+        return 1
 
+
+def collect(args: argparse.Namespace) -> int:
     filelists_dir = PROJECT_ROOT / 'data' / 'filelists'
     output_dir = PROJECT_ROOT / args.output_dir
     started = datetime.now()
@@ -236,6 +259,10 @@ def main(argv: Optional[List[str]] = None) -> int:
             all_rows.extend(rows)
             size = sum(r['size'] for r in rows)
             logger.info(f'{top}: {len(rows)} files, {size / 1e12:.3f} TB ({dict(sources)})')
+
+    if not all_rows:
+        logger.error('No files collected, no file list written')
+        return 1
 
     output_dir.mkdir(parents=True, exist_ok=True)
     output_path = output_dir / f"cdn_{started.strftime('%Y%m%d_%H%M%S')}.jsonl.zst"

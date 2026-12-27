@@ -16,6 +16,7 @@ on:
       - 'builder.py'
       - 'site_export.py'
       - 'requirements.txt'
+      - 'requirements-dev.txt'
       - '.github/workflows/validate.yml'
   pull_request:
     paths:
@@ -27,6 +28,7 @@ on:
       - 'builder.py'
       - 'site_export.py'
       - 'requirements.txt'
+      - 'requirements-dev.txt'
       - '.github/workflows/validate.yml'
   workflow_dispatch:
 
@@ -43,7 +45,7 @@ jobs:
           cache: pip
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install -r requirements-dev.txt
 
       - name: Unit tests
         run: python3 -m unittest discover -s tests
