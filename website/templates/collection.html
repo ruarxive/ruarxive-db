@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% import 'macros.html' as m with context %}
+{% set data = collection.data %}
+{% block title %}{{ collection.name }}{% endblock %}
+{% block description %}{{ data.description or ('Коллекция «' ~ collection.name ~ '» в базе архивов Ruarxive: ' ~ plural(collection.records|length, 'запись', 'записи', 'записей') ~ ', ' ~ collection.size|size ~ '.') }}{% endblock %}
+{% block head %}<link rel="alternate" type="application/json" href="{{ link('/api/v1/collections/' ~ collection.slug ~ '.json') }}">{% endblock %}
+{% block main %}
+{{ m.crumbs([('/', 'Поиск'), ('/collections/', 'Коллекции')]) }}
+<h1>{{ collection.name }}</h1>
+{% if data.description %}<p class="lead">{{ data.description }}</p>{% endif %}
+<dl class="facts">
+  {% if collection.years %}<div><dt>Годы</dt><dd>{{ collection.years }}</dd></div>{% endif %}
+  <div><dt>Записей</dt><dd>{{ collection.records|length|number }}</dd></div>
+  <div><dt>Файлов</dt><dd>{% if collection.files %}{{ collection.files|number }}, объём {{ collection.size|size }}{% else %}нет{% endif %}</dd></div>
+  {% if data.reason %}<div><dt>Причина сбора</dt><dd>{{ data.reason }}{% if data.reason_url %} (<a href="{{ data.reason_url }}" rel="nofollow noopener">источник</a>){% endif %}</dd></div>{% endif %}
+</dl>
+{% if collection.records %}
+<h2>Записи</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>Запись</th><th>Сайт</th><th>Дата съёмки</th><th>Статус</th><th class="num">Объём</th></tr></thead>
+  <tbody>
+  {% for r in collection.records %}
+  <tr>
+    <td><a href="{{ link('/records/' ~ r.id ~ '/') }}">{{ r.name }}</a></td>
+    <td>{% if r.site %}<a href="{{ link('/sites/' ~ sites[r.site].slug ~ '/') }}">{{ r.site }}</a>{% endif %}</td>
+    <td class="date">{{ r.captured|date }}</td>
+    <td>{{ m.status(r) }}</td>
+    <td class="num">{% if r.files %}{{ r.size|size }}{% endif %}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endif %}
+{% if collection.loose %}
+<h2>Файлы без записей</h2>
+<p>Эти файлы лежат в папках коллекции, но записей о них ещё нет.</p>
+{{ m.loose_table(collection.loose) }}
+{% endif %}
+{% endblock %}

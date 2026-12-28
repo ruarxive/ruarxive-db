@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% import 'macros.html' as m with context %}
+{% block title %}{{ site.name }}{% endblock %}
+{% block description %}Архивные копии {{ site.name }} в базе Ruarxive{% if site.years %}: {{ site.years }}{% endif %}, {{ site.size|size }}.{% endblock %}
+{% block main %}
+{{ m.crumbs([('/', 'Поиск')]) }}
+<h1>{{ site.name }}</h1>
+<p class="lead">{% if site.records %}{{ plural(site.records|length, 'запись', 'записи', 'записей') }} в каталоге{% else %}Записи в каталоге ещё нет, файлы есть{% endif %}. Объём {{ site.size|size }}{% if site.years %}, {{ site.years }}{% endif %}.</p>
+{% if site.records %}
+<h2>Записи</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>Запись</th><th>Коллекция</th><th>Дата съёмки</th><th>Статус</th><th class="num">Объём</th></tr></thead>
+  <tbody>
+  {% for r in site.records %}
+  <tr>
+    <td><a href="{{ link('/records/' ~ r.id ~ '/') }}">{{ r.name }}</a></td>
+    <td><a href="{{ link('/collections/' ~ r.collection ~ '/') }}">{{ collection_names[r.collection] }}</a></td>
+    <td class="date">{{ r.captured|date }}</td>
+    <td>{{ m.status(r) }}</td>
+    <td class="num">{% if r.files %}{{ r.size|size }}{% endif %}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endif %}
+{% for part in loose %}
+<h2>Файлы без записи: {% if part.catalogued %}<a href="{{ link('/collections/' ~ part.collection ~ '/') }}">{{ collection_names[part.collection] }}</a>{% else %}папка <code>{{ part.collection }}</code>{% endif %}</h2>
+{% set more %}в <a href="{{ link('/data/') }}">полном списке файлов</a>{% endset %}
+{{ m.file_list(part.files, max_files, more) }}
+{% endfor %}
+{% if loose %}<p><a href="{{ link('/help/') }}">Как скачать и открыть файлы</a></p>{% endif %}
+{% endblock %}

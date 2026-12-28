@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% import 'macros.html' as m with context %}
+{% block title %}Коллекции{% endblock %}
+{% block main %}
+<h1>Коллекции</h1>
+<p>Коллекция объединяет архивы одной темы, организации или одного сбора.</p>
+<div class="scroll">
+<table>
+  <thead><tr><th>Коллекция</th><th>Годы</th><th class="num">Записей</th><th class="num">Объём</th></tr></thead>
+  <tbody>
+  {% for c in website.collections %}
+  <tr>
+    <td><a href="{{ link('/collections/' ~ c.slug ~ '/') }}">{{ c.name }}</a></td>
+    <td class="date">{{ c.years }}</td>
+    <td class="num">{{ c.records|length|number }}</td>
+    <td class="num">{% if c.files %}{{ c.size|size }}{% else %}файлов нет{% endif %}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% if website.folders %}
+<h2 id="folders">Папки без описания</h2>
+<p>Эти файлы лежат в хранилище, но в каталог ещё не внесены. Поиск их находит.</p>
+{% for f in website.folders %}
+<details>
+  <summary><code>{{ f.name }}</code> {{ plural(f.files, 'файл', 'файла', 'файлов') }}, {{ f.size|size }}</summary>
+  {{ m.loose_table(f.sites) }}
+</details>
+{% endfor %}
+{% endif %}
+{% endblock %}

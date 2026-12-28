@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+{% import 'macros.html' as m with context %}
+{% block title %}Помощь{% endblock %}
+{% block main %}
+<h1>Как пользоваться архивом</h1>
+<ul class="toc">
+  <li><a href="#find">Найти</a></li><li><a href="#download">Скачать</a></li><li><a href="#check">Проверить</a></li><li><a href="#open">Открыть</a></li><li><a href="#maruvan">Импортировать в maruvan</a></li><li><a href="#cite">Сослаться</a></li>
+</ul>
+
+<h2 id="find">Найти</h2>
+<p>Введите в <a href="{{ link('/') }}">поиск</a> адрес сайта, его часть, название или организацию. Можно вставить ссылку на страницу: поиск возьмёт из неё сайт.</p>
+<p>Поиск показывает, какие сайты сохранены целиком или частично. Есть ли в архиве конкретная страница, видно только из самого файла.</p>
+
+<h2 id="download">Скачать</h2>
+<p>Файлы лежат в двух местах:</p>
+<ul>
+  <li><strong>cdn.ruarxive.org</strong>, основное хранилище. Сначала сервер проверяет браузер, поэтому скачивайте в браузере. Программы вроде curl и wget проверку не проходят.</li>
+  <li><strong>Backblaze</strong>, копия части файлов. Ссылки начинаются с <code>{{ b2_prefix }}</code> и работают в любых программах.</li>
+</ul>
+<p>Докачать прерванный файл с Backblaze:</p>
+<pre><code>curl -L -C - -O &lt;ссылка&gt;</code></pre>
+
+<h2 id="check">Проверить</h2>
+<p>Сравните размер файла с указанным на странице записи. Контрольных сумм в каталоге пока нет, но целостность сжатого файла можно проверить так:</p>
+<pre><code>gzip -t example.warc.gz
+xz -t example.warc.xz
+7z t example.7z</code></pre>
+<p>Если команда не сообщила об ошибке, файл цел.</p>
+
+<h2 id="open">Открыть</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>Файл</th><th>Что это</th><th>Чем открыть</th></tr></thead>
+  <tbody>
+  <tr><td><code>.warc.gz</code>, <code>.warc</code></td><td>Веб-архив</td><td>До 2 ГБ — <a href="https://replayweb.page/">replayweb.page</a> в браузере, больше — <a href="https://ruarxive.org/kb/users/large-warc">pywb и другие программы</a></td></tr>
+  <tr><td><code>.warc.xz</code></td><td>Веб-архив, сжатый xz</td><td>Сначала распакуйте: <code>xz -dk example.warc.xz</code></td></tr>
+  <tr><td><code>.7z</code>, <code>.zip</code></td><td>Папка с файлами, часто зеркало сайта</td><td>Распакуйте и откройте <code>index.html</code>, если он есть</td></tr>
+  <tr><td><code>.cdx</code></td><td>Список страниц веб-архива</td><td><a href="https://ruarxive.org/kb/users/cdx-howto">Поиск по CDX</a></td></tr>
+  <tr><td><code>.db</code></td><td>База краулера</td><td>Любая программа для SQLite</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Подробные инструкции есть в базе знаний: <a href="https://ruarxive.org/kb/users/open-warc">как открыть WARC</a>, <a href="https://ruarxive.org/kb/users/inspect-warc">как достать из него страницы</a>, <a href="https://ruarxive.org/kb/users/search-inside-warc">как искать в тексте</a>.</p>
+
+<h2 id="maruvan">Импортировать в maruvan</h2>
+<p><a href="https://github.com/maruvan/maruvan">Maruvan</a> сохраняет сайты, каналы и файлы в собственное хранилище с контрольными суммами. Установка:</p>
+<pre><code>uv tool install maruvan</code></pre>
+<p><strong>Файл из Backblaze</strong> импортируется двумя командами. Готовые команды есть на странице каждой записи с такой копией.</p>
+<pre><code>maruvan project new &lt;ссылка на Backblaze&gt; -o project.yaml
+maruvan run project.yaml</code></pre>
+<p>Maruvan сохранит WARC как файл. Просматривать его как сайт программа пока не умеет: импорт WARC ещё не готов.</p>
+<p><strong>Файл с cdn.ruarxive.org</strong> maruvan скачать не может, потому что сервер проверяет браузер. Скачайте файл в браузере и храните его рядом. Команда <code>maruvan import</code> для него не подходит: она принимает только пакеты, созданные самим maruvan.</p>
+
+<h2 id="cite">Сослаться</h2>
+<p>Адрес страницы записи постоянный. Укажите название, адрес сайта, дату съёмки и адрес записи. Образцы — в базе знаний: <a href="https://ruarxive.org/kb/users/citation">как цитировать архив</a>.</p>
+{% endblock %}

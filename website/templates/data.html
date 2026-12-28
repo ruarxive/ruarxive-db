@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% import 'macros.html' as m with context %}
+{% block title %}Данные{% endblock %}
+{% block main %}
+<h1>Данные</h1>
+<p>Каталог можно скачать целиком или читать по частям через JSON. Исходные файлы YAML — в <a href="{{ repo_url }}">репозитории ruarxive-db</a>.</p>
+<h2>Наборы данных</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>Файл</th><th>Содержание</th><th class="num">Размер</th></tr></thead>
+  <tbody>
+  {% for d in downloads %}
+  <tr><td><a href="{{ link('/data/' ~ d.name) }}">{{ d.name }}</a></td><td>{{ d.title }}</td><td class="num">{{ d['size']|size }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+<p>Файлы <code>.zst</code> сжаты Zstandard. Поля описаны в документах <a href="{{ repo_url }}/blob/main/docs/YAML_DATABASE.md">YAML_DATABASE.md</a> и <a href="{{ repo_url }}/blob/main/docs/SITE_EXPORT.md">SITE_EXPORT.md</a>.</p>
+<p>Пример: найти в DuckDB самые большие веб-архивы, не скачивая весь список вручную.</p>
+<pre><code>SELECT path, size, collection, record
+FROM read_json('{{ base_url }}/data/files.jsonl.zst')
+WHERE kind = 'warc'
+ORDER BY size DESC
+LIMIT 10;</code></pre>
+<h2>JSON</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>Адрес</th><th>Содержание</th></tr></thead>
+  <tbody>
+  <tr><td><a href="{{ link('/api/v1/collections.json') }}">/api/v1/collections.json</a></td><td>Все коллекции</td></tr>
+  <tr><td><a href="{{ link('/api/v1/collections/' ~ collection.slug ~ '.json') }}">/api/v1/collections/&lt;коллекция&gt;.json</a></td><td>Коллекция и её записи</td></tr>
+  <tr><td><a href="{{ link('/api/v1/records/' ~ example.id ~ '.json') }}">/api/v1/records/&lt;запись&gt;.json</a></td><td>Запись и все её файлы</td></tr>
+  <tr><td><a href="{{ link('/api/v1/resources.json') }}">/api/v1/resources.json</a></td><td>Сайты и их основные файлы, включая файлы без записей</td></tr>
+  <tr><td><a href="{{ link('/api/v1/summary.json') }}">/api/v1/summary.json</a></td><td>Статистика архива</td></tr>
+  </tbody>
+</table>
+</div>
+{% endblock %}

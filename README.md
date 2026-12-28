@@ -79,6 +79,15 @@ This writes from the storage file lists in `data/filelists/`:
 
 See [docs/SITE_EXPORT.md](docs/SITE_EXPORT.md) for sources, merge rules and the schema.
 
+### Build the Website of the Database
+
+```bash
+python3 website/build.py
+python3 -m http.server 8000 --directory build/website
+```
+
+This builds the static website for `db.ruarxive.org`: a search, pages of collections, records and sites, the datasets and a JSON API. See [docs/WEBSITE.md](docs/WEBSITE.md) for the addresses and publishing.
+
 ## Documentation
 
 See [docs/YAML_DATABASE.md](docs/YAML_DATABASE.md) for detailed documentation on:
@@ -93,6 +102,7 @@ See [docs/YAML_DATABASE.md](docs/YAML_DATABASE.md) for detailed documentation on
 
 - `builder.py` - Build datasets in multiple formats (JSONL, Parquet, DuckDB) from YAML database
 - `site_export.py` - Build the website export (`data/datasets/site/`); `site_export_v2.py` is its part with links to files
+- `website/build.py` - Build the static website of the database
 - `scripts/validate_yaml.py` - Validate YAML database structure
 - `scripts/update_collections_from_records.py` - Rebuild record lists, counts and storage folders in collection files
 - `scripts/update_record_collections.py` - Sync collection names into record files

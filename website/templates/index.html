@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% import 'macros.html' as m with context %}
+{% block title %}Поиск{% endblock %}
+{% block main %}
+<h1>Есть ли сайт в архиве?</h1>
+{{ m.search_form(autofocus=true) }}
+<div id="results" aria-live="polite" data-base="{{ link('') }}"></div>
+<noscript><p class="note">Поиск работает со включённым JavaScript. Без него откройте <a href="{{ link('/collections/') }}">список коллекций</a>.</p></noscript>
+<div id="overview">
+<dl class="numbers">
+  <div><dt>Сайтов и наборов</dt><dd>{{ website.sites|length|number }}</dd></div>
+  <div><dt>Записей каталога</dt><dd>{{ website.records|length|number }}</dd></div>
+  <div><dt>Файлов</dt><dd>{{ website.files|length|number }}</dd></div>
+  <div><dt>Объём</dt><dd>{{ size|size }}</dd></div>
+</dl>
+<h2>Самые большие коллекции</h2>
+<ul class="cards">
+  {% for c in largest %}
+  <li>
+    <a href="{{ link('/collections/' ~ c.slug ~ '/') }}">{{ c.name }}</a>
+    <span>{{ plural(c.records|length, 'запись', 'записи', 'записей') }}, {{ c.size|size }}{% if c.years %}, {{ c.years }}{% endif %}</span>
+  </li>
+  {% endfor %}
+</ul>
+<p><a href="{{ link('/collections/') }}">Все коллекции: {{ website.collections|length }}</a></p>
+</div>
+{% endblock %}
+{% block scripts %}<script type="module" src="{{ link('/static/search.js') }}"></script>{% endblock %}
