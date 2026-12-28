@@ -26,6 +26,18 @@ class ClassifyPathTest(unittest.TestCase):
             {'top': 'webcollect2017', 'collection': 'pfr', 'domain': 'pfrf.ru'},
         )
 
+    def test_resource_dirs(self):
+        for path, domain in (
+            ('webcollect2024/bigenc/wa/bigenc.ru/bigenc.ru.warc.gz', 'bigenc.ru'),
+            ('webcollect2024/bigenc/filedumps/bigenc/storage/files.zip', 'bigenc.ru'),
+            ('webcollect2024/bigenc/filedumps/old.bigenc/storage/files.zip', 'old.bigenc.ru'),
+        ):
+            with self.subTest(path=path):
+                self.assertEqual(
+                    site_export.classify_path(path),
+                    {'top': 'webcollect2024', 'collection': 'bigenc', 'domain': domain},
+                )
+
 
 class FormatKeyTest(unittest.TestCase):
     def test_groups(self):

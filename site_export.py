@@ -46,6 +46,12 @@ REGISTRY_RE = re.compile(r'^allarchives_(\d{4})(\d{2})(\d{2})\.csv\.zst$')
 # Crawl folders are named <domain>-<YYYY-MM-DD>-<8 hex>, e.g. pfrf.ru-2017-05-13-7795cadf
 CRAWL_DIR_SUFFIX = re.compile(r'-\d{4}-\d{2}-\d{2}-[0-9a-f]{8}$')
 ISO_DATE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
+# Folders where the resource is not the third path segment: folder -> resource.
+RESOURCE_DIRS = {
+    'webcollect2024/bigenc/wa/bigenc.ru/': 'bigenc.ru',
+    'webcollect2024/bigenc/filedumps/bigenc/': 'bigenc.ru',
+    'webcollect2024/bigenc/filedumps/old.bigenc/': 'old.bigenc.ru',
+}
 
 FORMAT_GROUPS = [
     ('warc', 'WARC', re.compile(r'\.warc(\.gz|\.zst)?$')),
@@ -75,6 +81,9 @@ def classify_path(rel: str) -> Dict[str, str]:
         return {'top': top, 'collection': top, 'domain': strip_ext(file)}
     if len(parts) == 3:
         return {'top': top, 'collection': parts[1], 'domain': strip_ext(file)}
+    for folder, resource in RESOURCE_DIRS.items():
+        if rel.startswith(folder):
+            return {'top': top, 'collection': parts[1], 'domain': resource}
     return {'top': top, 'collection': parts[1], 'domain': CRAWL_DIR_SUFFIX.sub('', parts[2])}
 
 

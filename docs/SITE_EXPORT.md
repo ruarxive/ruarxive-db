@@ -41,6 +41,8 @@ Snapshots contain only paths, so the collection and resource are derived from th
 | `<top>/<a>/<file>` | `<a>` | file name without the last extension |
 | `<top>/<a>/<b>/...` | `<a>` | `<b>` without a crawl suffix `-YYYY-MM-DD-<8 hex>` |
 
+When `<b>` is not a resource (e.g. `webcollect2024/bigenc/filedumps/old.bigenc/`), add the folder and its resource to `RESOURCE_DIRS` in `site_export.py`; otherwise the website search does not find it.
+
 Registry rows keep their own `collection` and `domain`; an empty `domain` is derived from the path the same way (for `dataportals/<portal>/<date>/` the collection code, which is the portal domain, is used).
 
 ## Updating

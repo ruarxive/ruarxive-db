@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-12",
+  "generatedAt": "2026-12-28",
   "sources": [
+    {
+      "kind": "snapshot",
+      "file": "files_20261228_123229.jsonl.zst",
+      "url": "https://github.com/ruarxive/ruarxive-db",
+      "date": "2026-12-28",
+      "dirs": [
+        "armenia2024",
+        "mirrors2010",
+        "webcollect2024",
+        "webcollect2025"
+      ],
+      "files": 2726,
+      "bytes": 596400808983,
+      "skippedRows": 0
+    },
     {
       "kind": "snapshot",
       "file": "files_20251213_174144.jsonl.zst",
@@ -43,23 +58,19 @@
     }
   ],
   "unknownDirs": [
-    "apibackuper",
-    "armenia2024",
-    "mirrors2010",
-    "webcollect2024",
-    "webcollect2025"
+    "apibackuper"
   ],
   "catalog": {
     "url": "https://github.com/ruarxive/ruarxive-db",
     "collections": 89,
     "records": 2641,
-    "uncatalogued": 107
+    "uncatalogued": 117
   },
   "totals": {
-    "bytes": 13940464714244,
-    "files": 88598,
-    "domains": 3322,
-    "collections": 182
+    "bytes": 14536865523227,
+    "files": 91324,
+    "domains": 3453,
+    "collections": 192
   },
   "byYear": [
     {
@@ -74,8 +85,8 @@
     },
     {
       "year": "2010",
-      "bytes": 1544340452,
-      "files": 9
+      "bytes": 1589370457,
+      "files": 10
     },
     {
       "year": "2011",
@@ -139,18 +150,18 @@
     },
     {
       "year": "2023",
-      "bytes": 2324503585417,
-      "files": 327
+      "bytes": 2383907679415,
+      "files": 396
     },
     {
       "year": "2024",
-      "bytes": 620517662,
-      "files": 5
+      "bytes": 159540939252,
+      "files": 195
     },
     {
       "year": "2025",
-      "bytes": 7812383757,
-      "files": 7
+      "bytes": 385843647147,
+      "files": 2473
     }
   ],
   "collections": [
@@ -165,9 +176,9 @@
     {
       "name": "deathwatch",
       "title": "Мониторинг закрытия сайтов",
-      "bytes": 1741027442934,
-      "files": 31,
-      "domains": 5,
+      "bytes": 1749621558878,
+      "files": 71,
+      "domains": 9,
       "dir": ""
     },
     {
@@ -241,6 +252,14 @@
       "files": 98,
       "domains": 23,
       "dir": "webcollect2022/media2022/"
+    },
+    {
+      "name": "rosstat",
+      "title": null,
+      "bytes": 339885530129,
+      "files": 2015,
+      "domains": 86,
+      "dir": "webcollect2025/rosstat/"
     },
     {
       "name": "devint2020",
@@ -347,6 +366,22 @@
       "dir": "webcollect2017/customs/"
     },
     {
+      "name": "bigenc",
+      "title": null,
+      "bytes": 106915913227,
+      "files": 17,
+      "domains": 2,
+      "dir": "webcollect2024/bigenc/"
+    },
+    {
+      "name": "webarchive",
+      "title": null,
+      "bytes": 90078585575,
+      "files": 163,
+      "domains": 35,
+      "dir": ""
+    },
+    {
       "name": "science",
       "title": "Наука",
       "bytes": 87945653764,
@@ -379,6 +414,14 @@
       "dir": "webcollect/fskn/"
     },
     {
+      "name": "media",
+      "title": "Онлайн СМИ",
+      "bytes": 80719053230,
+      "files": 154,
+      "domains": 12,
+      "dir": ""
+    },
+    {
       "name": "fedmineconom",
       "title": "Министерство экономического развития РФ",
       "bytes": 77930394603,
@@ -409,14 +452,6 @@
       "files": 210,
       "domains": 65,
       "dir": "webcollect2021/memorial2021/"
-    },
-    {
-      "name": "media",
-      "title": "Онлайн СМИ",
-      "bytes": 57404111253,
-      "files": 125,
-      "domains": 10,
-      "dir": ""
     },
     {
       "name": "lawenf",
@@ -457,14 +492,6 @@
       "files": 90,
       "domains": 5,
       "dir": "webcollect2019/gov2019/"
-    },
-    {
-      "name": "webarchive",
-      "title": null,
-      "bytes": 39540131426,
-      "files": 139,
-      "domains": 31,
-      "dir": "nkr/webarchive/"
     },
     {
       "name": "gasu.gov.ru",
@@ -569,6 +596,14 @@
       "files": 36,
       "domains": 10,
       "dir": "webcollect/bannedrus/"
+    },
+    {
+      "name": "usaid",
+      "title": null,
+      "bytes": 29219832076,
+      "files": 4,
+      "domains": 1,
+      "dir": "webcollect2025/usaid/dhsprogram.com/"
     },
     {
       "name": "events",
@@ -699,6 +734,14 @@
       "dir": "OGDHub/youtube/"
     },
     {
+      "name": "gov2024",
+      "title": null,
+      "bytes": 12758545417,
+      "files": 424,
+      "domains": 8,
+      "dir": "webcollect2024/gov2024/"
+    },
+    {
       "name": "data.mos.ru",
       "title": null,
       "bytes": 12017191329,
@@ -771,12 +814,28 @@
       "dir": "webcollect2019/opengov2019/"
     },
     {
+      "name": "armenia",
+      "title": null,
+      "bytes": 7669123652,
+      "files": 54,
+      "domains": 2,
+      "dir": "webcollect2025/armenia/"
+    },
+    {
       "name": "sovfed",
       "title": "Совет Федерации",
       "bytes": 7632705535,
       "files": 445,
       "domains": 24,
       "dir": "webcollect2017/sovfed/"
+    },
+    {
+      "name": "opendata",
+      "title": null,
+      "bytes": 7304712014,
+      "files": 34,
+      "domains": 8,
+      "dir": "webcollect2024/opendata/"
     },
     {
       "name": "opengov",
@@ -827,6 +886,14 @@
       "dir": "webcollect2019/mosgorizbirkom/"
     },
     {
+      "name": "bakunin",
+      "title": null,
+      "bytes": 5741398489,
+      "files": 22,
+      "domains": 5,
+      "dir": "webcollect2024/bakunin/"
+    },
+    {
       "name": "artefact",
       "title": null,
       "bytes": 5561906716,
@@ -865,6 +932,14 @@
       "files": 8,
       "domains": 2,
       "dir": "webcollect2022/reggov/"
+    },
+    {
+      "name": "nuzhnapomosh",
+      "title": null,
+      "bytes": 4308095895,
+      "files": 60,
+      "domains": 15,
+      "dir": "webcollect2024/nuzhnapomosh/"
     },
     {
       "name": "spbgov",
@@ -1307,6 +1382,14 @@
       "dir": "dataportals/opendata.ulgov.ru/2022-04-14/"
     },
     {
+      "name": "armeps",
+      "title": null,
+      "bytes": 105116009,
+      "files": 2,
+      "domains": 2,
+      "dir": "armenia2024/armeps/"
+    },
+    {
       "name": "opendata.krd.ru",
       "title": null,
       "bytes": 97234656,
@@ -1377,6 +1460,14 @@
       "files": 4,
       "domains": 1,
       "dir": "dataportals/opendata.novo-sibirsk.ru/2022-04-16/"
+    },
+    {
+      "name": "mirrors2010",
+      "title": null,
+      "bytes": 45030005,
+      "files": 1,
+      "domains": 1,
+      "dir": "mirrors2010/"
     },
     {
       "name": "niron.inion.ru",
@@ -1615,32 +1706,32 @@
     {
       "key": "warc",
       "label": "WARC",
-      "bytes": 10615361474541
+      "bytes": 11181205668151
     },
     {
       "key": "db",
       "label": "Базы данных",
-      "bytes": 913115006777
+      "bytes": 926012380985
     },
     {
       "key": "index",
       "label": "Индексы CDX",
-      "bytes": 45701732874
+      "bytes": 46552229626
     },
     {
       "key": "log",
       "label": "Логи сбора",
-      "bytes": 310023103879
+      "bytes": 316770077624
     },
     {
       "key": "packed",
       "label": "Архивы (7z, xz, zip и др.)",
-      "bytes": 1790730169011
+      "bytes": 1799661743283
     },
     {
       "key": "other",
       "label": "Прочее",
-      "bytes": 265533227162
+      "bytes": 266663423558
     }
   ]
 }
