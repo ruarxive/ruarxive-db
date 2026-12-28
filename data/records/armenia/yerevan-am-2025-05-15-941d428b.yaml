@@ -1,0 +1,64 @@
+id: yerevan-am-2025-05-15-941d428b
+name: yerevan.am (2025-05-15)
+url: https://yerevan.am
+domain: yerevan.am
+created: '2025-05-15'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: armenia
+  slug: armenia
+  name: Армения
+resources:
+- name: warcindex.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/armenia/yerevan.am-2025-05-15-941d428b/warcindex.db
+  size: 1060864
+  modified: '2025-05-19T17:45:09'
+  type: ''
+  extension: .db
+- name: yerevan.am-2025-05-15-941d428b.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2025/armenia/yerevan.am-2025-05-15-941d428b/yerevan.am-2025-05-15-941d428b.cdx
+  size: 27890
+  modified: '2025-05-15T11:16:55'
+  type: CDX
+  extension: .cdx
+- name: data.mdb
+  url: https://cdn.ruarxive.org/public/webcollect2025/armenia/yerevan.am-2025-05-15-941d428b/dupes_db/data.mdb
+  size: 57344
+  modified: '2025-05-15T11:14:50'
+  type: ''
+  extension: .mdb
+- name: yerevan.am-2025-05-15-941d428b-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/armenia/yerevan.am-2025-05-15-941d428b/yerevan.am-2025-05-15-941d428b-00000.warc.gz
+  size: 9757856
+  modified: '2025-05-15T11:22:20'
+  type: WARC
+  extension: .warc.gz
+- name: yerevan.am-2025-05-15-941d428b-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/armenia/yerevan.am-2025-05-15-941d428b/yerevan.am-2025-05-15-941d428b-meta.warc.gz
+  size: 7312
+  modified: '2025-05-15T11:27:31'
+  type: WARC
+  extension: .warc.gz
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/armenia/yerevan.am-2025-05-15-941d428b/wpull.db
+  size: 4096
+  modified: '2025-05-15T11:12:12'
+  type: wpull database
+  extension: .db
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2025/armenia/yerevan.am-2025-05-15-941d428b/wpull.db-shm
+  size: 32768
+  modified: '2025-05-15T11:27:31'
+  type: ''
+  extension: .db-shm
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2025/armenia/yerevan.am-2025-05-15-941d428b/wpull.db-wal
+  size: 3996432
+  modified: '2025-05-15T11:27:31'
+  type: ''
+  extension: .db-wal

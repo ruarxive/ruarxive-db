@@ -1,0 +1,58 @@
+id: 68-rosstat-gov-ru-2025-05-20-eeb73d58
+name: 68.rosstat.gov.ru (2025-05-20)
+url: https://68.rosstat.gov.ru
+domain: 68.rosstat.gov.ru
+created: '2025-05-20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: rosstat
+  slug: rosstat
+  name: Росстат
+resources:
+- name: 68.rosstat.gov.ru-2025-05-20-eeb73d58-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/68.rosstat.gov.ru-2025-05-20-eeb73d58/68.rosstat.gov.ru-2025-05-20-eeb73d58-meta.warc.gz
+  size: 363145
+  modified: '2025-05-20T12:42:22'
+  type: WARC
+  extension: .warc.gz
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/68.rosstat.gov.ru-2025-05-20-eeb73d58/wpull.db
+  size: 51548160
+  modified: '2025-05-20T12:41:33'
+  type: wpull database
+  extension: .db
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/68.rosstat.gov.ru-2025-05-20-eeb73d58/wpull.db-shm
+  size: 32768
+  modified: '2025-05-20T12:42:20'
+  type: ''
+  extension: .db-shm
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/68.rosstat.gov.ru-2025-05-20-eeb73d58/wpull.db-wal
+  size: 4284832
+  modified: '2025-05-20T12:42:22'
+  type: ''
+  extension: .db-wal
+- name: 68.rosstat.gov.ru-2025-05-20-eeb73d58-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/68.rosstat.gov.ru-2025-05-20-eeb73d58/68.rosstat.gov.ru-2025-05-20-eeb73d58-00000.warc.gz
+  size: 2839274029
+  modified: '2025-05-20T12:42:22'
+  type: WARC
+  extension: .warc.gz
+- name: 68.rosstat.gov.ru-2025-05-20-eeb73d58.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/68.rosstat.gov.ru-2025-05-20-eeb73d58/68.rosstat.gov.ru-2025-05-20-eeb73d58.cdx
+  size: 3207864
+  modified: '2025-05-20T12:42:22'
+  type: CDX
+  extension: .cdx
+- name: data.mdb
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/68.rosstat.gov.ru-2025-05-20-eeb73d58/dupes_db/data.mdb
+  size: 1413120
+  modified: '2025-05-20T12:42:22'
+  type: ''
+  extension: .mdb

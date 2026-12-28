@@ -1,0 +1,64 @@
+id: 26-rosstat-gov-ru-2025-05-15-4d0b95d0
+name: 26.rosstat.gov.ru (2025-05-15)
+url: https://26.rosstat.gov.ru
+domain: 26.rosstat.gov.ru
+created: '2025-05-15'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: rosstat
+  slug: rosstat
+  name: Росстат
+resources:
+- name: 26.rosstat.gov.ru-2025-05-15-4d0b95d0.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/26.rosstat.gov.ru-2025-05-15-4d0b95d0/26.rosstat.gov.ru-2025-05-15-4d0b95d0.cdx
+  size: 7230142
+  modified: '2025-05-15T14:37:28'
+  type: CDX
+  extension: .cdx
+- name: data.mdb
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/26.rosstat.gov.ru-2025-05-15-4d0b95d0/dupes_db/data.mdb
+  size: 4104192
+  modified: '2025-05-15T14:37:28'
+  type: ''
+  extension: .mdb
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/26.rosstat.gov.ru-2025-05-15-4d0b95d0/wpull.db
+  size: 90808320
+  modified: '2025-05-15T14:36:44'
+  type: wpull database
+  extension: .db
+- name: 26.rosstat.gov.ru-2025-05-15-4d0b95d0-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/26.rosstat.gov.ru-2025-05-15-4d0b95d0/26.rosstat.gov.ru-2025-05-15-4d0b95d0-meta.warc.gz
+  size: 668025
+  modified: '2025-05-15T14:37:28'
+  type: WARC
+  extension: .warc.gz
+- name: 26.rosstat.gov.ru-2025-05-15-4d0b95d0-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/26.rosstat.gov.ru-2025-05-15-4d0b95d0/26.rosstat.gov.ru-2025-05-15-4d0b95d0-00000.warc.gz
+  size: 5374023575
+  modified: '2025-05-15T14:09:15'
+  type: WARC
+  extension: .warc.gz
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/26.rosstat.gov.ru-2025-05-15-4d0b95d0/wpull.db-shm
+  size: 32768
+  modified: '2025-05-15T14:37:19'
+  type: ''
+  extension: .db-shm
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/26.rosstat.gov.ru-2025-05-15-4d0b95d0/wpull.db-wal
+  size: 4906952
+  modified: '2025-05-15T14:37:28'
+  type: ''
+  extension: .db-wal
+- name: 26.rosstat.gov.ru-2025-05-15-4d0b95d0-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/26.rosstat.gov.ru-2025-05-15-4d0b95d0/26.rosstat.gov.ru-2025-05-15-4d0b95d0-00001.warc.gz
+  size: 1755355458
+  modified: '2025-05-15T14:37:28'
+  type: WARC
+  extension: .warc.gz

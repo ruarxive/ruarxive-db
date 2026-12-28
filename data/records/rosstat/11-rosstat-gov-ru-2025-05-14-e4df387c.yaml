@@ -1,0 +1,58 @@
+id: 11-rosstat-gov-ru-2025-05-14-e4df387c
+name: 11.rosstat.gov.ru (2025-05-14)
+url: https://11.rosstat.gov.ru
+domain: 11.rosstat.gov.ru
+created: '2025-05-14'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: rosstat
+  slug: rosstat
+  name: Росстат
+resources:
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/11.rosstat.gov.ru-2025-05-14-e4df387c/wpull.db-shm
+  size: 32768
+  modified: '2025-05-14T20:09:49'
+  type: ''
+  extension: .db-shm
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/11.rosstat.gov.ru-2025-05-14-e4df387c/wpull.db-wal
+  size: 4350752
+  modified: '2025-05-14T20:09:49'
+  type: ''
+  extension: .db-wal
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/11.rosstat.gov.ru-2025-05-14-e4df387c/wpull.db
+  size: 544784384
+  modified: '2025-05-14T19:35:13'
+  type: wpull database
+  extension: .db
+- name: data.mdb
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/11.rosstat.gov.ru-2025-05-14-e4df387c/dupes_db/data.mdb
+  size: 6422528
+  modified: '2025-05-14T20:08:31'
+  type: ''
+  extension: .mdb
+- name: 11.rosstat.gov.ru-2025-05-14-e4df387c.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/11.rosstat.gov.ru-2025-05-14-e4df387c/11.rosstat.gov.ru-2025-05-14-e4df387c.cdx
+  size: 14440662
+  modified: '2025-05-14T20:08:51'
+  type: CDX
+  extension: .cdx
+- name: 11.rosstat.gov.ru-2025-05-14-e4df387c-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/11.rosstat.gov.ru-2025-05-14-e4df387c/11.rosstat.gov.ru-2025-05-14-e4df387c-00000.warc.gz
+  size: 4890661473
+  modified: '2025-05-14T20:08:51'
+  type: WARC
+  extension: .warc.gz
+- name: 11.rosstat.gov.ru-2025-05-14-e4df387c-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/11.rosstat.gov.ru-2025-05-14-e4df387c/11.rosstat.gov.ru-2025-05-14-e4df387c-meta.warc.gz
+  size: 1752841
+  modified: '2025-05-14T20:09:49'
+  type: WARC
+  extension: .warc.gz

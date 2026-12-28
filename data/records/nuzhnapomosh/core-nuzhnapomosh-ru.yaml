@@ -1,0 +1,40 @@
+id: core-nuzhnapomosh-ru
+name: core.nuzhnapomosh.ru (2024-08-09)
+url: https://core.nuzhnapomosh.ru
+domain: core.nuzhnapomosh.ru
+created: '2024-08-09T12:56:19'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nuzhnapomosh
+  slug: nuzhnapomosh
+  name: Нужна помощь
+resources:
+- name: core.nuzhnapomosh.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/core.nuzhnapomosh.ru/core.nuzhnapomosh.ru.log
+  size: 4057731
+  modified: '2024-08-09T12:56:19'
+  type: wpull log
+  extension: .log
+- name: core.nuzhnapomosh.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/core.nuzhnapomosh.ru/core.nuzhnapomosh.ru.warc.gz
+  size: 13066949
+  modified: '2024-08-09T12:56:19'
+  type: WARC
+  extension: .warc.gz
+- name: core.nuzhnapomosh.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/core.nuzhnapomosh.ru/core.nuzhnapomosh.ru.cdx
+  size: 338858
+  modified: '2024-08-09T12:56:19'
+  type: CDX
+  extension: .cdx
+- name: sitearchive-core.nuzhnapomosh.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/core.nuzhnapomosh.ru/sitearchive-core.nuzhnapomosh.ru.db
+  size: 491520
+  modified: '2024-08-09T12:56:20'
+  type: wpull database
+  extension: .db

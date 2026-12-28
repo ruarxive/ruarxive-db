@@ -1,0 +1,58 @@
+id: 22-rosstat-gov-ru-2025-05-15-ccfebbe9
+name: 22.rosstat.gov.ru (2025-05-15)
+url: https://22.rosstat.gov.ru
+domain: 22.rosstat.gov.ru
+created: '2025-05-15'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: rosstat
+  slug: rosstat
+  name: Росстат
+resources:
+- name: 22.rosstat.gov.ru-2025-05-15-ccfebbe9-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/22.rosstat.gov.ru-2025-05-15-ccfebbe9/22.rosstat.gov.ru-2025-05-15-ccfebbe9-00000.warc.gz
+  size: 4776992707
+  modified: '2025-05-15T10:32:45'
+  type: WARC
+  extension: .warc.gz
+- name: 22.rosstat.gov.ru-2025-05-15-ccfebbe9.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/22.rosstat.gov.ru-2025-05-15-ccfebbe9/22.rosstat.gov.ru-2025-05-15-ccfebbe9.cdx
+  size: 5231755
+  modified: '2025-05-15T10:32:45'
+  type: CDX
+  extension: .cdx
+- name: 22.rosstat.gov.ru-2025-05-15-ccfebbe9-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/22.rosstat.gov.ru-2025-05-15-ccfebbe9/22.rosstat.gov.ru-2025-05-15-ccfebbe9-meta.warc.gz
+  size: 576305
+  modified: '2025-05-15T10:32:45'
+  type: WARC
+  extension: .warc.gz
+- name: data.mdb
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/22.rosstat.gov.ru-2025-05-15-ccfebbe9/dupes_db/data.mdb
+  size: 2723840
+  modified: '2025-05-15T10:31:19'
+  type: ''
+  extension: .mdb
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/22.rosstat.gov.ru-2025-05-15-ccfebbe9/wpull.db
+  size: 134012928
+  modified: '2025-05-15T10:30:25'
+  type: wpull database
+  extension: .db
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/22.rosstat.gov.ru-2025-05-15-ccfebbe9/wpull.db-shm
+  size: 32768
+  modified: '2025-05-15T10:32:45'
+  type: ''
+  extension: .db-shm
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/22.rosstat.gov.ru-2025-05-15-ccfebbe9/wpull.db-wal
+  size: 4317792
+  modified: '2025-05-15T10:32:45'
+  type: ''
+  extension: .db-wal

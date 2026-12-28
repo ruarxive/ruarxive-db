@@ -1,0 +1,40 @@
+id: ai-gov-ru
+name: ai.gov.ru (2023-12-13)
+url: https://ai.gov.ru
+domain: ai.gov.ru
+created: '2023-12-13T12:10:28'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2024
+  slug: gov2024
+  name: Государственные сайты 2024
+resources:
+- name: ai.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/ai.gov.ru/ai.gov.ru.log
+  size: 28067500
+  modified: '2023-12-13T12:10:28'
+  type: wpull log
+  extension: .log
+- name: ai.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/ai.gov.ru/ai.gov.ru.warc.gz
+  size: 87048177
+  modified: '2023-12-13T12:10:28'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-ai.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/ai.gov.ru/sitearchive-ai.gov.ru.db
+  size: 1150976
+  modified: '2023-12-13T12:10:28'
+  type: wpull database
+  extension: .db
+- name: ai.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/ai.gov.ru/ai.gov.ru.cdx
+  size: 2744806
+  modified: '2023-12-13T12:10:23'
+  type: CDX
+  extension: .cdx

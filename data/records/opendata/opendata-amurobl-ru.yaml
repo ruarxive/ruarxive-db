@@ -1,0 +1,40 @@
+id: opendata-amurobl-ru
+name: opendata.amurobl.ru (2024-03-28)
+url: https://opendata.amurobl.ru
+domain: opendata.amurobl.ru
+created: '2024-03-28T08:11:49'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: opendata
+  slug: opendata
+  name: Порталы открытых данных 2024
+resources:
+- name: opendata.amurobl.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.amurobl.ru/opendata.amurobl.ru.cdx
+  size: 2203
+  modified: '2024-03-28T08:10:58'
+  type: CDX
+  extension: .cdx
+- name: sitearchive-opendata.amurobl.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.amurobl.ru/sitearchive-opendata.amurobl.ru.db
+  size: 81920
+  modified: '2024-03-28T08:11:49'
+  type: wpull database
+  extension: .db
+- name: opendata.amurobl.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.amurobl.ru/opendata.amurobl.ru.log
+  size: 113123
+  modified: '2024-03-28T08:11:49'
+  type: wpull log
+  extension: .log
+- name: opendata.amurobl.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.amurobl.ru/opendata.amurobl.ru.warc.gz
+  size: 106174
+  modified: '2024-03-28T08:11:49'
+  type: WARC
+  extension: .warc.gz

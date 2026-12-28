@@ -1,0 +1,40 @@
+id: extremescan-eu
+name: www.extremescan.eu (2024-12-19)
+url: https://www.extremescan.eu
+domain: extremescan.eu
+created: '2024-12-19T09:47:34'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: deathwatch
+  slug: deathwatch
+  name: Мониторинг закрытия сайтов
+resources:
+- name: sitearchive-www.extremescan.eu.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.extremescan.eu/sitearchive-www.extremescan.eu.db
+  size: 2846720
+  modified: '2024-12-19T09:47:35'
+  type: wpull database
+  extension: .db
+- name: www.extremescan.eu.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.extremescan.eu/www.extremescan.eu.cdx
+  size: 741782
+  modified: '2024-12-19T09:47:34'
+  type: CDX
+  extension: .cdx
+- name: www.extremescan.eu.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.extremescan.eu/www.extremescan.eu.warc.gz
+  size: 349682465
+  modified: '2024-12-19T09:47:34'
+  type: WARC
+  extension: .warc.gz
+- name: www.extremescan.eu.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.extremescan.eu/www.extremescan.eu.log
+  size: 10131385
+  modified: '2024-12-19T09:47:34'
+  type: wpull log
+  extension: .log

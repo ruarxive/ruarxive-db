@@ -1,0 +1,58 @@
+id: 37-rosstat-gov-ru-2025-05-16-73b1f464
+name: 37.rosstat.gov.ru (2025-05-16)
+url: https://37.rosstat.gov.ru
+domain: 37.rosstat.gov.ru
+created: '2025-05-16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: rosstat
+  slug: rosstat
+  name: Росстат
+resources:
+- name: 37.rosstat.gov.ru-2025-05-16-73b1f464-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/37.rosstat.gov.ru-2025-05-16-73b1f464/37.rosstat.gov.ru-2025-05-16-73b1f464-00000.warc.gz
+  size: 4397287931
+  modified: '2025-05-16T17:27:47'
+  type: WARC
+  extension: .warc.gz
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/37.rosstat.gov.ru-2025-05-16-73b1f464/wpull.db
+  size: 38428672
+  modified: '2025-05-16T17:25:06'
+  type: wpull database
+  extension: .db
+- name: data.mdb
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/37.rosstat.gov.ru-2025-05-16-73b1f464/dupes_db/data.mdb
+  size: 831488
+  modified: '2025-05-16T17:27:47'
+  type: ''
+  extension: .mdb
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/37.rosstat.gov.ru-2025-05-16-73b1f464/wpull.db-wal
+  size: 4276592
+  modified: '2025-05-16T17:27:47'
+  type: ''
+  extension: .db-wal
+- name: 37.rosstat.gov.ru-2025-05-16-73b1f464-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/37.rosstat.gov.ru-2025-05-16-73b1f464/37.rosstat.gov.ru-2025-05-16-73b1f464-meta.warc.gz
+  size: 205026
+  modified: '2025-05-16T17:27:47'
+  type: WARC
+  extension: .warc.gz
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/37.rosstat.gov.ru-2025-05-16-73b1f464/wpull.db-shm
+  size: 32768
+  modified: '2025-05-16T17:27:46'
+  type: ''
+  extension: .db-shm
+- name: 37.rosstat.gov.ru-2025-05-16-73b1f464.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/37.rosstat.gov.ru-2025-05-16-73b1f464/37.rosstat.gov.ru-2025-05-16-73b1f464.cdx
+  size: 1704031
+  modified: '2025-05-16T17:27:47'
+  type: CDX
+  extension: .cdx

@@ -1,0 +1,40 @@
+id: opendata48-ru
+name: opendata48.ru (2024-03-28)
+url: https://opendata48.ru
+domain: opendata48.ru
+created: '2024-03-28T08:12:36'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: opendata
+  slug: opendata
+  name: Порталы открытых данных 2024
+resources:
+- name: opendata48.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata48.ru/opendata48.ru.log
+  size: 3482249
+  modified: '2024-03-28T08:12:36'
+  type: wpull log
+  extension: .log
+- name: opendata48.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata48.ru/opendata48.ru.warc.gz
+  size: 13812391
+  modified: '2024-03-28T08:12:36'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-opendata48.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata48.ru/sitearchive-opendata48.ru.db
+  size: 409600
+  modified: '2024-03-28T08:12:36'
+  type: wpull database
+  extension: .db
+- name: opendata48.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata48.ru/opendata48.ru.cdx
+  size: 299303
+  modified: '2024-03-28T08:12:35'
+  type: CDX
+  extension: .cdx

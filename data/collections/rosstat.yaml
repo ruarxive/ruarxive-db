@@ -1,0 +1,489 @@
+id: rosstat
+slug: rosstat
+name: Росстат
+description: Сайты Росстата и его территориальных органов
+reason: Планируемый вывод ЕМИСС из эксплуатации
+reason_url: https://t.me/ruarxive/159
+num_records: 68
+records:
+- id: 10-rosstat-gov-ru-2025-05-14-92eb2f02
+  name: 10.rosstat.gov.ru (2025-05-14)
+  url: https://10.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-14'
+  domain: 10.rosstat.gov.ru
+- id: 11-rosstat-gov-ru-2025-05-14-e4df387c
+  name: 11.rosstat.gov.ru (2025-05-14)
+  url: https://11.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-14'
+  domain: 11.rosstat.gov.ru
+- id: 12-rosstat-gov-ru-2025-05-14-4240663c
+  name: 12.rosstat.gov.ru (2025-05-14)
+  url: https://12.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-14'
+  domain: 12.rosstat.gov.ru
+- id: 13-rosstat-gov-ru-2025-05-14-b8373320
+  name: 13.rosstat.gov.ru (2025-05-14)
+  url: https://13.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-14'
+  domain: 13.rosstat.gov.ru
+- id: 14-rosstat-gov-ru-2025-05-15-dbfec1ba
+  name: 14.rosstat.gov.ru (2025-05-15)
+  url: https://14.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 14.rosstat.gov.ru
+- id: 16-rosstat-gov-ru-2025-05-15-5cd6a8e6
+  name: 16.rosstat.gov.ru (2025-05-15)
+  url: https://16.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 16.rosstat.gov.ru
+- id: 18-rosstat-gov-ru-2025-05-15-ae478341
+  name: 18.rosstat.gov.ru (2025-05-15)
+  url: https://18.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 18.rosstat.gov.ru
+- id: 21-rosstat-gov-ru-2025-05-15-609d0b6f
+  name: 21.rosstat.gov.ru (2025-05-15)
+  url: https://21.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 21.rosstat.gov.ru
+- id: 22-rosstat-gov-ru-2025-05-15-ccfebbe9
+  name: 22.rosstat.gov.ru (2025-05-15)
+  url: https://22.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 22.rosstat.gov.ru
+- id: 23-rosstat-gov-ru-2025-05-15-d18e711b
+  name: 23.rosstat.gov.ru (2025-05-15)
+  url: https://23.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 23.rosstat.gov.ru
+- id: 24-rosstat-gov-ru-2025-05-15-cf625001
+  name: 24.rosstat.gov.ru (2025-05-15)
+  url: https://24.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 24.rosstat.gov.ru
+- id: 25-rosstat-gov-ru-2025-05-15-4ad01390
+  name: 25.rosstat.gov.ru (2025-05-15)
+  url: https://25.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 25.rosstat.gov.ru
+- id: 26-rosstat-gov-ru-2025-05-15-4d0b95d0
+  name: 26.rosstat.gov.ru (2025-05-15)
+  url: https://26.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 26.rosstat.gov.ru
+- id: 27-rosstat-gov-ru-2025-05-15-d6eee366
+  name: 27.rosstat.gov.ru (2025-05-15)
+  url: https://27.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 27.rosstat.gov.ru
+- id: 28-rosstat-gov-ru-2025-05-15-628bd692
+  name: 28.rosstat.gov.ru (2025-05-15)
+  url: https://28.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 28.rosstat.gov.ru
+- id: 29-rosstat-gov-ru-2025-05-15-7383c270
+  name: 29.rosstat.gov.ru (2025-05-15)
+  url: https://29.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 29.rosstat.gov.ru
+- id: 30-rosstat-gov-ru-2025-05-15-ca42e812
+  name: 30.rosstat.gov.ru (2025-05-15)
+  url: https://30.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 30.rosstat.gov.ru
+- id: 31-rosstat-gov-ru-2025-05-15-135e844c
+  name: 31.rosstat.gov.ru (2025-05-15)
+  url: https://31.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 31.rosstat.gov.ru
+- id: 32-rosstat-gov-ru-2025-05-15-aba052f2
+  name: 32.rosstat.gov.ru (2025-05-15)
+  url: https://32.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 32.rosstat.gov.ru
+- id: 33-rosstat-gov-ru-2025-05-15-708ec989
+  name: 33.rosstat.gov.ru (2025-05-15)
+  url: https://33.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: 33.rosstat.gov.ru
+- id: 34-rosstat-gov-ru-2025-05-16-3a909542
+  name: 34.rosstat.gov.ru (2025-05-16)
+  url: https://34.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-16'
+  domain: 34.rosstat.gov.ru
+- id: 35-rosstat-gov-ru-2025-05-16-d4f5d585
+  name: 35.rosstat.gov.ru (2025-05-16)
+  url: https://35.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-16'
+  domain: 35.rosstat.gov.ru
+- id: 36-rosstat-gov-ru-2025-05-16-8b598075
+  name: 36.rosstat.gov.ru (2025-05-16)
+  url: https://36.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-16'
+  domain: 36.rosstat.gov.ru
+- id: 37-rosstat-gov-ru-2025-05-16-73b1f464
+  name: 37.rosstat.gov.ru (2025-05-16)
+  url: https://37.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-16'
+  domain: 37.rosstat.gov.ru
+- id: 38-rosstat-gov-ru-2025-05-19-d5a5669d
+  name: 38.rosstat.gov.ru (2025-05-19)
+  url: https://38.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 38.rosstat.gov.ru
+- id: 39-rosstat-gov-ru-2025-05-19-8895e13a
+  name: 39.rosstat.gov.ru (2025-05-19)
+  url: https://39.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 39.rosstat.gov.ru
+- id: 40-rosstat-gov-ru-2025-05-19-84dec8f9
+  name: 40.rosstat.gov.ru (2025-05-19)
+  url: https://40.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 40.rosstat.gov.ru
+- id: 41-rosstat-gov-ru-2025-05-19-234b7769
+  name: 41.rosstat.gov.ru (2025-05-19)
+  url: https://41.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 41.rosstat.gov.ru
+- id: 42-rosstat-gov-ru-2025-05-19-ed75cc2c
+  name: 42.rosstat.gov.ru (2025-05-19)
+  url: https://42.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 42.rosstat.gov.ru
+- id: 43-rosstat-gov-ru-2025-05-19-150a988e
+  name: 43.rosstat.gov.ru (2025-05-19)
+  url: https://43.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 43.rosstat.gov.ru
+- id: 44-rosstat-gov-ru-2025-05-19-70dbf493
+  name: 44.rosstat.gov.ru (2025-05-19)
+  url: https://44.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 44.rosstat.gov.ru
+- id: 46-rosstat-gov-ru-2025-05-19-b41dc65b
+  name: 46.rosstat.gov.ru (2025-05-19)
+  url: https://46.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 46.rosstat.gov.ru
+- id: 48-rosstat-gov-ru-2025-05-19-eacc17f9
+  name: 48.rosstat.gov.ru (2025-05-19)
+  url: https://48.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 48.rosstat.gov.ru
+- id: 51-rosstat-gov-ru-2025-05-19-7d673f43
+  name: 51.rosstat.gov.ru (2025-05-19)
+  url: https://51.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 51.rosstat.gov.ru
+- id: 52-rosstat-gov-ru-2025-05-19-cc1cefca
+  name: 52.rosstat.gov.ru (2025-05-19)
+  url: https://52.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 52.rosstat.gov.ru
+- id: 53-rosstat-gov-ru-2025-05-19-c7ce01aa
+  name: 53.rosstat.gov.ru (2025-05-19)
+  url: https://53.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 53.rosstat.gov.ru
+- id: 54-rosstat-gov-ru-2025-05-19-a870723c
+  name: 54.rosstat.gov.ru (2025-05-19)
+  url: https://54.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 54.rosstat.gov.ru
+- id: 55-rosstat-gov-ru-2025-05-19-edf55899
+  name: 55.rosstat.gov.ru (2025-05-19)
+  url: https://55.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 55.rosstat.gov.ru
+- id: 56-rosstat-gov-ru-2025-05-19-04f51cd5
+  name: 56.rosstat.gov.ru (2025-05-19)
+  url: https://56.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 56.rosstat.gov.ru
+- id: 57-rosstat-gov-ru-2025-05-19-35730589
+  name: 57.rosstat.gov.ru (2025-05-19)
+  url: https://57.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 57.rosstat.gov.ru
+- id: 58-rosstat-gov-ru-2025-05-19-ead6e74a
+  name: 58.rosstat.gov.ru (2025-05-19)
+  url: https://58.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 58.rosstat.gov.ru
+- id: 59-rosstat-gov-ru-2025-05-19-fa8e6c00
+  name: 59.rosstat.gov.ru (2025-05-19)
+  url: https://59.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-19'
+  domain: 59.rosstat.gov.ru
+- id: 60-rosstat-gov-ru-2025-05-20-2ac6584f
+  name: 60.rosstat.gov.ru (2025-05-20)
+  url: https://60.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 60.rosstat.gov.ru
+- id: 61-rosstat-gov-ru-2025-05-14-6214ac5b
+  name: 61.rosstat.gov.ru (2025-05-14)
+  url: https://61.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-14'
+  domain: 61.rosstat.gov.ru
+- id: 62-rosstat-gov-ru-2025-05-20-e5072a04
+  name: 62.rosstat.gov.ru (2025-05-20)
+  url: https://62.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 62.rosstat.gov.ru
+- id: 63-rosstat-gov-ru-2025-05-20-7a15b727
+  name: 63.rosstat.gov.ru (2025-05-20)
+  url: https://63.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 63.rosstat.gov.ru
+- id: 64-rosstat-gov-ru-2025-05-20-516db18d
+  name: 64.rosstat.gov.ru (2025-05-20)
+  url: https://64.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 64.rosstat.gov.ru
+- id: 65-rosstat-gov-ru-2025-05-20-251b6dd0
+  name: 65.rosstat.gov.ru (2025-05-20)
+  url: https://65.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 65.rosstat.gov.ru
+- id: 66-rosstat-gov-ru-2025-05-20-8789f814
+  name: 66.rosstat.gov.ru (2025-05-20)
+  url: https://66.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 66.rosstat.gov.ru
+- id: 67-rosstat-gov-ru-2025-05-20-7b61e8c4
+  name: 67.rosstat.gov.ru (2025-05-20)
+  url: https://67.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 67.rosstat.gov.ru
+- id: 68-rosstat-gov-ru-2025-05-20-eeb73d58
+  name: 68.rosstat.gov.ru (2025-05-20)
+  url: https://68.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 68.rosstat.gov.ru
+- id: 69-rosstat-gov-ru-2025-05-20-28fdf089
+  name: 69.rosstat.gov.ru (2025-05-20)
+  url: https://69.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 69.rosstat.gov.ru
+- id: 70-rosstat-gov-ru-2025-05-20-84b856c8
+  name: 70.rosstat.gov.ru (2025-05-20)
+  url: https://70.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 70.rosstat.gov.ru
+- id: 71-rosstat-gov-ru-2025-05-20-0d6bdc1f
+  name: 71.rosstat.gov.ru (2025-05-20)
+  url: https://71.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 71.rosstat.gov.ru
+- id: 72-rosstat-gov-ru-2025-05-20-fa4c0a61
+  name: 72.rosstat.gov.ru (2025-05-20)
+  url: https://72.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 72.rosstat.gov.ru
+- id: 73-rosstat-gov-ru-2025-05-20-b4599105
+  name: 73.rosstat.gov.ru (2025-05-20)
+  url: https://73.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 73.rosstat.gov.ru
+- id: 74-rosstat-gov-ru-2025-05-20-31701c16
+  name: 74.rosstat.gov.ru (2025-05-20)
+  url: https://74.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 74.rosstat.gov.ru
+- id: 75-rosstat-gov-ru-2025-05-20-5f7c8cb4
+  name: 75.rosstat.gov.ru (2025-05-20)
+  url: https://75.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 75.rosstat.gov.ru
+- id: 76-rosstat-gov-ru-2025-05-20-49806db7
+  name: 76.rosstat.gov.ru (2025-05-20)
+  url: https://76.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 76.rosstat.gov.ru
+- id: 77-rosstat-gov-ru-2025-05-20-ab1951ed
+  name: 77.rosstat.gov.ru (2025-05-20)
+  url: https://77.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 77.rosstat.gov.ru
+- id: 78-rosstat-gov-ru-2025-05-20-e8211912
+  name: 78.rosstat.gov.ru (2025-05-20)
+  url: https://78.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 78.rosstat.gov.ru
+- id: 80-rosstat-gov-ru-2025-05-20-0dbbb7b5
+  name: 80.rosstat.gov.ru (2025-05-20)
+  url: https://80.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 80.rosstat.gov.ru
+- id: 81-rosstat-gov-ru-2025-05-20-ee0536b9
+  name: 81.rosstat.gov.ru (2025-05-20)
+  url: https://81.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 81.rosstat.gov.ru
+- id: 82-rosstat-gov-ru-2025-05-20-3ca6977e
+  name: 82.rosstat.gov.ru (2025-05-20)
+  url: https://82.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 82.rosstat.gov.ru
+- id: 84-rosstat-gov-ru-2025-05-20-ffef29d3
+  name: 84.rosstat.gov.ru (2025-05-20)
+  url: https://84.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 84.rosstat.gov.ru
+- id: 85-rosstat-gov-ru-2025-05-20-729357d9
+  name: 85.rosstat.gov.ru (2025-05-20)
+  url: https://85.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: 85.rosstat.gov.ru
+- id: rosstat-gov-ru-2025-05-20-e261e0f4
+  name: rosstat.gov.ru (2025-05-20)
+  url: https://rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: rosstat.gov.ru
+- id: rosstat-gov-ru-2025-05-20-fb7f90af
+  name: www.rosstat.gov.ru (2025-05-20)
+  url: https://www.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2025-05-20'
+  domain: rosstat.gov.ru
+files:
+  total_count: 2015
+  total_size: 339885530129
+  directories:
+  - webcollect2025

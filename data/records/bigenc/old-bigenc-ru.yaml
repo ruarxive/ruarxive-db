@@ -1,0 +1,44 @@
+id: old-bigenc-ru
+name: old.bigenc.ru (2024-06-15)
+url: https://old.bigenc.ru
+domain: old.bigenc.ru
+created: '2024-06-15'
+status: собран
+status_id: collected
+format: zip
+format_id: zip
+collection:
+  id: bigenc
+  slug: bigenc
+  name: Большая российская энциклопедия
+resources:
+- name: filegetter.cfg
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/filedumps/old.bigenc/filegetter.cfg
+  size: 330
+  modified: '2024-06-17T07:24:24'
+  type: ''
+  extension: .cfg
+- name: allfiles.csv
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/filedumps/old.bigenc/storage/allfiles.csv
+  size: 3906777
+  modified: '2024-06-17T07:24:30'
+  type: ''
+  extension: .csv
+- name: processed.csv
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/filedumps/old.bigenc/storage/processed.csv
+  size: 9458424
+  modified: '2024-06-17T22:35:14'
+  type: ''
+  extension: .csv
+- name: files.zip
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/filedumps/old.bigenc/storage/files.zip
+  size: 1465984182
+  modified: '2024-06-17T22:35:15'
+  type: ''
+  extension: .zip
+- name: sitemap-links-old.bigenc.ru-2024-06-15-140602.txt
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/filedumps/old.bigenc/sitemap-links-old.bigenc.ru-2024-06-15-140602.txt
+  size: 3824549
+  modified: '2024-06-17T07:24:13'
+  type: ''
+  extension: .txt

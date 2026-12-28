@@ -1,0 +1,40 @@
+id: openregion-gov-murman-ru
+name: openregion.gov-murman.ru (2024-03-28)
+url: https://openregion.gov-murman.ru
+domain: openregion.gov-murman.ru
+created: '2024-03-28T11:36:16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: opendata
+  slug: opendata
+  name: Порталы открытых данных 2024
+resources:
+- name: openregion.gov-murman.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/openregion.gov-murman.ru/openregion.gov-murman.ru.cdx
+  size: 4993364
+  modified: '2024-03-28T11:36:16'
+  type: CDX
+  extension: .cdx
+- name: sitearchive-openregion.gov-murman.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/openregion.gov-murman.ru/sitearchive-openregion.gov-murman.ru.db
+  size: 9482240
+  modified: '2024-03-28T11:36:17'
+  type: wpull database
+  extension: .db
+- name: openregion.gov-murman.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/openregion.gov-murman.ru/openregion.gov-murman.ru.warc.gz
+  size: 6402620618
+  modified: '2024-03-28T11:36:16'
+  type: WARC
+  extension: .warc.gz
+- name: openregion.gov-murman.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/openregion.gov-murman.ru/openregion.gov-murman.ru.log
+  size: 79361309
+  modified: '2024-03-28T11:36:17'
+  type: wpull log
+  extension: .log

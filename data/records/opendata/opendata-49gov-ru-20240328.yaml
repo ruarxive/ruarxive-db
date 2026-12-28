@@ -1,0 +1,52 @@
+id: opendata-49gov-ru-20240328
+name: opendata.49gov.ru (2024-03-28)
+url: https://opendata.49gov.ru
+domain: opendata.49gov.ru
+created: '2024-03-28T11:36:20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: opendata
+  slug: opendata
+  name: Порталы открытых данных 2024
+resources:
+- name: sitearchive-opendata.49gov.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.49gov.ru/sitearchive-opendata.49gov.ru.db-shm
+  size: 32768
+  modified: '2024-03-28T11:36:15'
+  type: ''
+  extension: .db-shm
+- name: sitearchive-opendata.49gov.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.49gov.ru/sitearchive-opendata.49gov.ru.db-wal
+  size: 7197672
+  modified: '2024-03-28T11:36:20'
+  type: ''
+  extension: .db-wal
+- name: sitearchive-opendata.49gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.49gov.ru/sitearchive-opendata.49gov.ru.db
+  size: 13971456
+  modified: '2024-03-28T11:36:15'
+  type: wpull database
+  extension: .db
+- name: opendata.49gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.49gov.ru/opendata.49gov.ru.log
+  size: 37217426
+  modified: '2024-03-28T11:36:20'
+  type: wpull log
+  extension: .log
+- name: opendata.49gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.49gov.ru/opendata.49gov.ru.warc.gz
+  size: 452518848
+  modified: '2024-03-28T11:36:20'
+  type: WARC
+  extension: .warc.gz
+- name: opendata.49gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.49gov.ru/opendata.49gov.ru.cdx
+  size: 1214358
+  modified: '2024-03-28T11:36:20'
+  type: CDX
+  extension: .cdx

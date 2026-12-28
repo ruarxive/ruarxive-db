@@ -1,0 +1,93 @@
+id: olegmoroz-ru-2024-05-21-7757df8d
+name: www.olegmoroz.ru (2024-05-21)
+url: https://www.olegmoroz.ru
+domain: olegmoroz.ru
+created: '2024-05-21'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: deathwatch
+  slug: deathwatch
+  name: Мониторинг закрытия сайтов
+resources:
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.olegmoroz.ru-2024-05-21-7757df8d/wpull.db-wal
+  size: 4132392
+  modified: '2024-05-21T21:42:31'
+  type: ''
+  extension: .db-wal
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.olegmoroz.ru-2024-05-21-7757df8d/wpull.db-shm
+  size: 32768
+  modified: '2024-05-21T21:42:30'
+  type: ''
+  extension: .db-shm
+- name: www.olegmoroz.ru-2024-05-21-7757df8d.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.olegmoroz.ru-2024-05-21-7757df8d/www.olegmoroz.ru-2024-05-21-7757df8d.cdx
+  size: 421231
+  modified: '2024-05-21T21:42:31'
+  type: CDX
+  extension: .cdx
+- name: data.mdb
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.olegmoroz.ru-2024-05-21-7757df8d/dupes_db/data.mdb
+  size: 245760
+  modified: '2024-05-21T21:42:31'
+  type: ''
+  extension: .mdb
+- name: tmp-wpull-warcsesreq-9a1v0kfa.tmp
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.olegmoroz.ru-2024-05-21-7757df8d/temp/tmp-wpull-warcsesreq-9a1v0kfa.tmp
+  size: 342
+  modified: '2024-05-21T21:34:13'
+  type: ''
+  extension: .tmp
+- name: tmp-wpull-warc-k8wdb93d.log.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.olegmoroz.ru-2024-05-21-7757df8d/temp/tmp-wpull-warc-k8wdb93d.log.gz
+  size: 98826
+  modified: '2024-05-21T21:42:31'
+  type: wpull log
+  extension: .gz
+- name: tmp-wpull-warcsesrsp-_bo2x195.tmp
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.olegmoroz.ru-2024-05-21-7757df8d/temp/tmp-wpull-warcsesrsp-_bo2x195.tmp
+  size: 111350
+  modified: '2024-05-21T21:34:17'
+  type: ''
+  extension: .tmp
+- name: tmp-wpull-warcsesrsp-3bjrbubt.tmp
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.olegmoroz.ru-2024-05-21-7757df8d/temp/tmp-wpull-warcsesrsp-3bjrbubt.tmp
+  size: 0
+  modified: '2024-05-21T21:42:31'
+  type: ''
+  extension: .tmp
+- name: tmp-wpull-resp_cb-v6d2edr8.tmp
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.olegmoroz.ru-2024-05-21-7757df8d/temp/tmp-wpull-resp_cb-v6d2edr8.tmp
+  size: 110592
+  modified: '2024-05-21T21:34:17'
+  type: ''
+  extension: .tmp
+- name: tmp-wpull-warcsesreq-qfrge9xh.tmp
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.olegmoroz.ru-2024-05-21-7757df8d/temp/tmp-wpull-warcsesreq-qfrge9xh.tmp
+  size: 683
+  modified: '2024-05-21T21:42:31'
+  type: ''
+  extension: .tmp
+- name: stop
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.olegmoroz.ru-2024-05-21-7757df8d/stop
+  size: 0
+  modified: '2024-05-21T21:56:31'
+  type: ''
+- name: www.olegmoroz.ru-2024-05-21-7757df8d-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.olegmoroz.ru-2024-05-21-7757df8d/www.olegmoroz.ru-2024-05-21-7757df8d-00000.warc.gz
+  size: 69213323
+  modified: '2024-05-21T21:42:31'
+  type: WARC
+  extension: .warc.gz
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/www.olegmoroz.ru-2024-05-21-7757df8d/wpull.db
+  size: 602112
+  modified: '2024-05-21T21:33:28'
+  type: wpull database
+  extension: .db

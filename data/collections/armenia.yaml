@@ -1,0 +1,24 @@
+id: armenia
+slug: armenia
+name: Армения
+num_records: 2
+records:
+- id: armstat-am-2025-05-14-776a7ead
+  name: armstat.am (2025-05-14)
+  url: https://armstat.am
+  status: собран
+  status_id: collected
+  created: '2025-05-14'
+  domain: armstat.am
+- id: yerevan-am-2025-05-15-941d428b
+  name: yerevan.am (2025-05-15)
+  url: https://yerevan.am
+  status: собран
+  status_id: collected
+  created: '2025-05-15'
+  domain: yerevan.am
+files:
+  total_count: 54
+  total_size: 7669123652
+  directories:
+  - webcollect2025

@@ -1,0 +1,40 @@
+id: russia-ru
+name: russia.ru (2023-12-13)
+url: https://russia.ru
+domain: russia.ru
+created: '2023-12-13T10:30:30'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2024
+  slug: gov2024
+  name: Государственные сайты 2024
+resources:
+- name: russia.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/russia.ru/russia.ru.cdx
+  size: 921
+  modified: '2023-12-13T10:30:30'
+  type: CDX
+  extension: .cdx
+- name: sitearchive-russia.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/russia.ru/sitearchive-russia.ru.db
+  size: 69632
+  modified: '2023-12-13T10:30:30'
+  type: wpull database
+  extension: .db
+- name: russia.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/russia.ru/russia.ru.log
+  size: 55179
+  modified: '2023-12-13T10:30:30'
+  type: wpull log
+  extension: .log
+- name: russia.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/russia.ru/russia.ru.warc.gz
+  size: 33792
+  modified: '2023-12-13T10:30:30'
+  type: WARC
+  extension: .warc.gz

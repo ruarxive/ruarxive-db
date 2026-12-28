@@ -1,0 +1,64 @@
+id: 39-rosstat-gov-ru-2025-05-19-8895e13a
+name: 39.rosstat.gov.ru (2025-05-19)
+url: https://39.rosstat.gov.ru
+domain: 39.rosstat.gov.ru
+created: '2025-05-19'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: rosstat
+  slug: rosstat
+  name: Росстат
+resources:
+- name: 39.rosstat.gov.ru-2025-05-19-8895e13a-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/39.rosstat.gov.ru-2025-05-19-8895e13a/39.rosstat.gov.ru-2025-05-19-8895e13a-00001.warc.gz
+  size: 2854116928
+  modified: '2025-05-19T11:43:56'
+  type: WARC
+  extension: .warc.gz
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/39.rosstat.gov.ru-2025-05-19-8895e13a/wpull.db
+  size: 190332928
+  modified: '2025-05-19T11:42:34'
+  type: wpull database
+  extension: .db
+- name: 39.rosstat.gov.ru-2025-05-19-8895e13a-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/39.rosstat.gov.ru-2025-05-19-8895e13a/39.rosstat.gov.ru-2025-05-19-8895e13a-00000.warc.gz
+  size: 5441511115
+  modified: '2025-05-19T11:17:52'
+  type: WARC
+  extension: .warc.gz
+- name: data.mdb
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/39.rosstat.gov.ru-2025-05-19-8895e13a/dupes_db/data.mdb
+  size: 1912832
+  modified: '2025-05-19T11:43:05'
+  type: ''
+  extension: .mdb
+- name: 39.rosstat.gov.ru-2025-05-19-8895e13a-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/39.rosstat.gov.ru-2025-05-19-8895e13a/39.rosstat.gov.ru-2025-05-19-8895e13a-meta.warc.gz
+  size: 374733
+  modified: '2025-05-19T11:43:56'
+  type: WARC
+  extension: .warc.gz
+- name: 39.rosstat.gov.ru-2025-05-19-8895e13a.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/39.rosstat.gov.ru-2025-05-19-8895e13a/39.rosstat.gov.ru-2025-05-19-8895e13a.cdx
+  size: 2966876
+  modified: '2025-05-19T11:43:56'
+  type: CDX
+  extension: .cdx
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/39.rosstat.gov.ru-2025-05-19-8895e13a/wpull.db-wal
+  size: 4293072
+  modified: '2025-05-19T11:43:56'
+  type: ''
+  extension: .db-wal
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/39.rosstat.gov.ru-2025-05-19-8895e13a/wpull.db-shm
+  size: 32768
+  modified: '2025-05-19T11:43:56'
+  type: ''
+  extension: .db-shm

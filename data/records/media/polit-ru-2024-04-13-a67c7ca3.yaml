@@ -1,0 +1,78 @@
+id: polit-ru-2024-04-13-a67c7ca3
+name: polit.ru (2024-04-13)
+url: https://polit.ru
+domain: polit.ru
+created: '2024-04-13'
+status: собран
+status_id: collected
+reason: Блокировка Роскомнадзора
+reason_id: roskomnadzor-blocking-1
+reason_url: https://t.me/ruarxive/125
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: media
+  slug: media
+  name: Онлайн СМИ
+resources:
+- name: polit.ru-2024-04-13-a67c7ca3.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/polit.ru-2024-04-13-a67c7ca3/polit.ru-2024-04-13-a67c7ca3.cdx
+  size: 18534773
+  modified: '2024-04-14T15:52:14'
+  type: CDX
+  extension: .cdx
+- name: data.mdb
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/polit.ru-2024-04-13-a67c7ca3/dupes_db/data.mdb
+  size: 12767232
+  modified: '2024-04-14T15:52:14'
+  type: ''
+  extension: .mdb
+- name: polit.ru-2024-04-13-a67c7ca3-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/polit.ru-2024-04-13-a67c7ca3/polit.ru-2024-04-13-a67c7ca3-00000.warc.gz
+  size: 1208936557
+  modified: '2024-04-14T15:52:14'
+  type: WARC
+  extension: .warc.gz
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/polit.ru-2024-04-13-a67c7ca3/wpull.db-shm
+  size: 32768
+  modified: '2024-04-14T19:53:59'
+  type: ''
+  extension: .db-shm
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/polit.ru-2024-04-13-a67c7ca3/wpull.db-wal
+  size: 7131752
+  modified: '2024-04-14T19:54:20'
+  type: ''
+  extension: .db-wal
+- name: stop
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/polit.ru-2024-04-13-a67c7ca3/stop
+  size: 0
+  modified: '2024-04-14T19:54:28'
+  type: ''
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/polit.ru-2024-04-13-a67c7ca3/wpull.db
+  size: 146313216
+  modified: '2024-04-14T15:52:14'
+  type: wpull database
+  extension: .db
+- name: tmp-wpull-warcsesrsp-ia_8casi.tmp
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/polit.ru-2024-04-13-a67c7ca3/temp/tmp-wpull-warcsesrsp-ia_8casi.tmp
+  size: 0
+  modified: '2024-04-14T01:39:54'
+  type: ''
+  extension: .tmp
+- name: tmp-wpull-warcsesreq-15ujb6ka.tmp
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/polit.ru-2024-04-13-a67c7ca3/temp/tmp-wpull-warcsesreq-15ujb6ka.tmp
+  size: 357
+  modified: '2024-04-14T01:39:54'
+  type: ''
+  extension: .tmp
+- name: tmp-wpull-warc-gfar1b6b.log.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/polit.ru-2024-04-13-a67c7ca3/temp/tmp-wpull-warc-gfar1b6b.log.gz
+  size: 6568304
+  modified: '2024-04-14T19:54:39'
+  type: wpull log
+  extension: .gz

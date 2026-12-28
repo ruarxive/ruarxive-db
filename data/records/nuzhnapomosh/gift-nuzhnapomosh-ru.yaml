@@ -1,0 +1,40 @@
+id: gift-nuzhnapomosh-ru
+name: gift.nuzhnapomosh.ru (2024-08-09)
+url: https://gift.nuzhnapomosh.ru
+domain: gift.nuzhnapomosh.ru
+created: '2024-08-09T12:40:21'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nuzhnapomosh
+  slug: nuzhnapomosh
+  name: Нужна помощь
+resources:
+- name: sitearchive-gift.nuzhnapomosh.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/gift.nuzhnapomosh.ru/sitearchive-gift.nuzhnapomosh.ru.db
+  size: 118784
+  modified: '2024-08-09T12:40:21'
+  type: wpull database
+  extension: .db
+- name: gift.nuzhnapomosh.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/gift.nuzhnapomosh.ru/gift.nuzhnapomosh.ru.log
+  size: 304229
+  modified: '2024-08-09T12:40:21'
+  type: wpull log
+  extension: .log
+- name: gift.nuzhnapomosh.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/gift.nuzhnapomosh.ru/gift.nuzhnapomosh.ru.warc.gz
+  size: 614632
+  modified: '2024-08-09T12:40:21'
+  type: WARC
+  extension: .warc.gz
+- name: gift.nuzhnapomosh.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/gift.nuzhnapomosh.ru/gift.nuzhnapomosh.ru.cdx
+  size: 17012
+  modified: '2024-08-09T12:40:17'
+  type: CDX
+  extension: .cdx

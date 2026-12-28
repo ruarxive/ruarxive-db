@@ -1,0 +1,40 @@
+id: dhsprogram-com
+name: dhsprogram.com (2025-02-12)
+url: https://dhsprogram.com
+domain: dhsprogram.com
+created: '2025-02-12T13:58:51'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: usaid
+  slug: usaid
+  name: USAID
+resources:
+- name: dhsprogram.com.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/usaid/dhsprogram.com/dhsprogram.com.warc.gz
+  size: 28635820766
+  modified: '2025-02-12T13:58:51'
+  type: WARC
+  extension: .warc.gz
+- name: dhsprogram.com.log
+  url: https://cdn.ruarxive.org/public/webcollect2025/usaid/dhsprogram.com/dhsprogram.com.log
+  size: 456877772
+  modified: '2025-02-12T13:58:51'
+  type: wpull log
+  extension: .log
+- name: sitearchive-dhsprogram.com.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/usaid/dhsprogram.com/sitearchive-dhsprogram.com.db
+  size: 85102592
+  modified: '2025-02-12T13:58:51'
+  type: wpull database
+  extension: .db
+- name: dhsprogram.com.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2025/usaid/dhsprogram.com/dhsprogram.com.cdx
+  size: 42030946
+  modified: '2025-02-12T13:58:51'
+  type: CDX
+  extension: .cdx

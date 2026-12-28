@@ -2,8 +2,22 @@ id: deathwatch
 slug: deathwatch
 name: Мониторинг закрытия сайтов
 created: '2022-11-14T14:56:08.000Z'
-num_records: 1
+num_records: 5
 records:
+- id: chesspro-ru
+  name: chesspro.ru (2024-03-01)
+  url: https://chesspro.ru
+  status: собран
+  status_id: collected
+  created: '2024-03-01T10:01:33'
+  domain: chesspro.ru
+- id: extremescan-eu
+  name: www.extremescan.eu (2024-12-19)
+  url: https://www.extremescan.eu
+  status: собран
+  status_id: collected
+  created: '2024-12-19T09:47:34'
+  domain: extremescan.eu
 - id: frs-noosphere-ru
   name: ФРС (Федеральная резервная система) проекта Ноосфера
   url: https://frs.noosphere.ru
@@ -11,3 +25,17 @@ records:
   status_id: collected
   created: '2022-11-14T14:55:40.000Z'
   domain: frs.noosphere.ru
+- id: monocle-ru
+  name: monocle.ru (2023-10-17)
+  url: https://monocle.ru
+  status: собран
+  status_id: collected
+  created: '2023-10-17T15:27:37'
+  domain: monocle.ru
+- id: olegmoroz-ru-2024-05-21-7757df8d
+  name: www.olegmoroz.ru (2024-05-21)
+  url: https://www.olegmoroz.ru
+  status: собран
+  status_id: collected
+  created: '2024-05-21'
+  domain: olegmoroz.ru

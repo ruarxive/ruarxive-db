@@ -1,0 +1,40 @@
+id: 2020-nuzhnapomosh-ru
+name: 2020.nuzhnapomosh.ru (2024-08-10)
+url: https://2020.nuzhnapomosh.ru
+domain: 2020.nuzhnapomosh.ru
+created: '2024-08-10T06:54:58'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nuzhnapomosh
+  slug: nuzhnapomosh
+  name: Нужна помощь
+resources:
+- name: 2020.nuzhnapomosh.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/2020.nuzhnapomosh.ru/2020.nuzhnapomosh.ru.cdx
+  size: 166589
+  modified: '2024-08-10T06:54:54'
+  type: CDX
+  extension: .cdx
+- name: sitearchive-2020.nuzhnapomosh.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/2020.nuzhnapomosh.ru/sitearchive-2020.nuzhnapomosh.ru.db
+  size: 1282048
+  modified: '2024-08-10T06:54:58'
+  type: wpull database
+  extension: .db
+- name: 2020.nuzhnapomosh.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/2020.nuzhnapomosh.ru/2020.nuzhnapomosh.ru.log
+  size: 4223434
+  modified: '2024-08-10T06:54:58'
+  type: wpull log
+  extension: .log
+- name: 2020.nuzhnapomosh.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/2020.nuzhnapomosh.ru/2020.nuzhnapomosh.ru.warc.gz
+  size: 375785669
+  modified: '2024-08-10T06:54:58'
+  type: WARC
+  extension: .warc.gz

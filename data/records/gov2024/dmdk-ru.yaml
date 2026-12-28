@@ -1,0 +1,40 @@
+id: dmdk-ru
+name: dmdk.ru (2023-12-16)
+url: https://dmdk.ru
+domain: dmdk.ru
+created: '2023-12-16T15:52:54'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2024
+  slug: gov2024
+  name: Государственные сайты 2024
+resources:
+- name: dmdk.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/dmdk.ru/dmdk.ru.warc.gz
+  size: 749150683
+  modified: '2023-12-16T15:52:54'
+  type: WARC
+  extension: .warc.gz
+- name: dmdk.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/dmdk.ru/dmdk.ru.log
+  size: 33040754
+  modified: '2023-12-16T15:52:54'
+  type: wpull log
+  extension: .log
+- name: dmdk.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/dmdk.ru/dmdk.ru.cdx
+  size: 2175044
+  modified: '2023-12-16T15:52:54'
+  type: CDX
+  extension: .cdx
+- name: sitearchive-dmdk.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/dmdk.ru/sitearchive-dmdk.ru.db
+  size: 15544320
+  modified: '2023-12-16T15:52:56'
+  type: wpull database
+  extension: .db
