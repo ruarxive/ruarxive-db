@@ -1,0 +1,46 @@
+id: rosminzdrav-ru-2019-04-08-6eb6d312
+name: rosminzdrav.ru (2019-04-08)
+url: https://rosminzdrav.ru
+domain: rosminzdrav.ru
+created: '2019-04-08'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2019
+  slug: gov2019
+  name: Государственные сайты, 2019
+resources:
+- name: rosminzdrav.ru-2019-04-08-6eb6d312-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2019/gov2019/rosminzdrav.ru-2019-04-08-6eb6d312/rosminzdrav.ru-2019-04-08-6eb6d312-00000.warc.gz
+  size: 53516205
+  modified: '2020-01-16T12:33:11'
+  type: WARC
+  extension: .warc.gz
+- name: rosminzdrav.ru-2019-04-08-6eb6d312-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2019/gov2019/rosminzdrav.ru-2019-04-08-6eb6d312/rosminzdrav.ru-2019-04-08-6eb6d312-meta.warc.gz
+  size: 31186
+  modified: '2020-01-16T12:33:09'
+  type: WARC
+  extension: .warc.gz
+- name: rosminzdrav.ru-2019-04-08-6eb6d312.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2019/gov2019/rosminzdrav.ru-2019-04-08-6eb6d312/rosminzdrav.ru-2019-04-08-6eb6d312.cdx
+  size: 162505
+  modified: '2020-01-16T12:32:45'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2019/gov2019/rosminzdrav.ru-2019-04-08-6eb6d312/wpull.db
+  size: 235520
+  modified: '2020-01-16T12:33:12'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2019/gov2019/rosminzdrav.ru-2019-04-08-6eb6d312/wpull.log
+  size: 244568
+  modified: '2020-01-16T12:33:09'
+  type: wpull log
+  extension: .log

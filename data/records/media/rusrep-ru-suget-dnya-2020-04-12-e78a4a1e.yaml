@@ -1,0 +1,58 @@
+id: rusrep-ru-suget-dnya-2020-04-12-e78a4a1e
+name: rusrep.ru/suget_dnya (2020-04-12)
+url: https://rusrep.ru/suget_dnya
+domain: rusrep.ru
+created: '2020-04-12'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: media
+  slug: media
+  name: Онлайн СМИ
+resources:
+- name: rusrep.ru-suget_dnya-2020-04-12-e78a4a1e-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/media/rusrep.ru-suget_dnya-2020-04-12-e78a4a1e/rusrep.ru-suget_dnya-2020-04-12-e78a4a1e-00000.warc.gz
+  size: 4294705152
+  modified: '2020-04-13T13:31:34'
+  type: WARC
+  extension: .warc.gz
+- name: rusrep.ru-suget_dnya-2020-04-12-e78a4a1e-00000.warc.gz~001
+  url: https://cdn.ruarxive.org/public/webcollect2020/media/rusrep.ru-suget_dnya-2020-04-12-e78a4a1e/rusrep.ru-suget_dnya-2020-04-12-e78a4a1e-00000.warc.gz~001
+  size: 3106007961
+  modified: '2020-04-13T13:31:34'
+  type: ''
+  extension: .gz~001
+- name: rusrep.ru-suget_dnya-2020-04-12-e78a4a1e.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/media/rusrep.ru-suget_dnya-2020-04-12-e78a4a1e/rusrep.ru-suget_dnya-2020-04-12-e78a4a1e.cdx
+  size: 11516007
+  modified: '2020-04-13T13:31:34'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/media/rusrep.ru-suget_dnya-2020-04-12-e78a4a1e/wpull.db
+  size: 54751232
+  modified: '2020-04-13T13:25:30'
+  type: wpull database
+  extension: .db
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2020/media/rusrep.ru-suget_dnya-2020-04-12-e78a4a1e/wpull.db-shm
+  size: 32768
+  modified: '2020-04-13T02:13:34'
+  type: service
+  extension: .db-shm
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2020/media/rusrep.ru-suget_dnya-2020-04-12-e78a4a1e/wpull.db-wal
+  size: 7535512
+  modified: '2020-04-13T13:31:34'
+  type: service
+  extension: .db-wal
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/media/rusrep.ru-suget_dnya-2020-04-12-e78a4a1e/wpull.log
+  size: 15844162
+  modified: '2020-04-13T13:31:34'
+  type: wpull log
+  extension: .log

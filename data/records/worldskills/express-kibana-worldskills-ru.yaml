@@ -1,0 +1,38 @@
+id: express-kibana-worldskills-ru
+name: express.kibana.worldskills.ru (2022-11-10)
+url: https://express.kibana.worldskills.ru
+domain: express.kibana.worldskills.ru
+created: '2022-11-10T13:48:26'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: express.kibana.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/express.kibana.worldskills.ru/express.kibana.worldskills.ru.cdx
+  size: 587
+  modified: '2022-11-10T13:48:26'
+  type: CDX
+  extension: .cdx
+- name: express.kibana.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/express.kibana.worldskills.ru/express.kibana.worldskills.ru.log
+  size: 19192
+  modified: '2022-11-10T13:48:26'
+  type: wpull log
+  extension: .log
+- name: express.kibana.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/express.kibana.worldskills.ru/express.kibana.worldskills.ru.warc.gz
+  size: 6183
+  modified: '2022-11-10T13:48:26'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-express.kibana.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/express.kibana.worldskills.ru/sitearchive-express.kibana.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T13:48:27'
+  type: wpull database
+  extension: .db

@@ -1,0 +1,22 @@
+id: may9-ru
+name: may9.ru (2020-03-15)
+url: https://may9.ru
+domain: may9.ru
+created: '2020-03-15T07:46:17'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: may9.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/may9.ru/may9.ru.warc.gz
+  size: 208606782
+  modified: '2020-03-15T07:46:17'
+  type: WARC
+  extension: .warc.gz

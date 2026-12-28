@@ -95,8 +95,6 @@ records:
 - id: old-gumovfo-mosreg-ru-warc-gz
   name: old.gumovfo.mosreg.ru.warc.gz (2017-05-06)
   url: https://old.gumovfo.mosreg.ru.warc.gz
-  status: собран
-  status_id: collected
   created: '2017-05-06T10:07:11'
   domain: old.gumovfo.mosreg.ru.warc.gz
 - id: old-gurb-mosreg-ru-7z
@@ -163,8 +161,6 @@ records:
 - id: old-kds-mosreg-ru-warc-gz
   name: old.kds.mosreg.ru.warc.gz (2017-05-06)
   url: https://old.kds.mosreg.ru.warc.gz
-  status: собран
-  status_id: collected
   created: '2017-05-06T10:07:59'
   domain: old.kds.mosreg.ru.warc.gz
 - id: old-klh-mosreg-ru-7z

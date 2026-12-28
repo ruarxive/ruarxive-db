@@ -1,0 +1,40 @@
+id: mmu-am
+name: mmu.am (2023-09-23)
+url: https://mmu.am
+domain: mmu.am
+created: '2023-09-23T19:06:31'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: mmu.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/mmu.am/mmu.am.cdx
+  size: 20951675
+  modified: '2023-09-23T19:06:31'
+  type: CDX
+  extension: .cdx
+- name: mmu.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/mmu.am/mmu.am.log
+  size: 166963392
+  modified: '2023-09-23T19:06:32'
+  type: wpull log
+  extension: .log
+- name: mmu.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/mmu.am/mmu.am.warc.gz
+  size: 1617189474
+  modified: '2023-09-23T19:06:31'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-mmu.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/mmu.am/sitearchive-mmu.am.db
+  size: 174321664
+  modified: '2023-09-23T19:06:32'
+  type: wpull database
+  extension: .db

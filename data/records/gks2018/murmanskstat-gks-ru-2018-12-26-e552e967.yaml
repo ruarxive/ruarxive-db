@@ -1,0 +1,46 @@
+id: murmanskstat-gks-ru-2018-12-26-e552e967
+name: murmanskstat.gks.ru (2018-12-26)
+url: https://murmanskstat.gks.ru
+domain: murmanskstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: murmanskstat.gks.ru-2018-12-26-e552e967-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/murmanskstat.gks.ru-2018-12-26-e552e967/murmanskstat.gks.ru-2018-12-26-e552e967-00000.warc.gz
+  size: 1309105001
+  modified: '2020-01-17T17:01:33'
+  type: WARC
+  extension: .warc.gz
+- name: murmanskstat.gks.ru-2018-12-26-e552e967-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/murmanskstat.gks.ru-2018-12-26-e552e967/murmanskstat.gks.ru-2018-12-26-e552e967-meta.warc.gz
+  size: 705992
+  modified: '2020-01-17T16:59:53'
+  type: WARC
+  extension: .warc.gz
+- name: murmanskstat.gks.ru-2018-12-26-e552e967.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/murmanskstat.gks.ru-2018-12-26-e552e967/murmanskstat.gks.ru-2018-12-26-e552e967.cdx
+  size: 5557339
+  modified: '2020-01-17T17:01:35'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/murmanskstat.gks.ru-2018-12-26-e552e967/wpull.db
+  size: 7868416
+  modified: '2020-01-17T17:01:34'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/murmanskstat.gks.ru-2018-12-26-e552e967/wpull.log
+  size: 8438030
+  modified: '2020-01-17T17:00:04'
+  type: wpull log
+  extension: .log

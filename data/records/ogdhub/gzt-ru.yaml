@@ -1,0 +1,18 @@
+id: gzt-ru
+name: 'gzt.ru: архив gztru'
+url: https://gzt.ru
+domain: gzt.ru
+created: '2017-07-18T22:07:32'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: gztru.zip
+  url: https://cdn.ruarxive.org/public/OGDHub/gzt.ru/gztru.zip
+  size: 977616440
+  modified: '2017-07-18T22:07:32'
+  type: ''
+  extension: .zip

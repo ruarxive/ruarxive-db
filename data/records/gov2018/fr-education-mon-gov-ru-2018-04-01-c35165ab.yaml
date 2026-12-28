@@ -1,0 +1,46 @@
+id: fr-education-mon-gov-ru-2018-04-01-c35165ab
+name: fr.education.mon.gov.ru (2018-04-01)
+url: https://fr.education.mon.gov.ru
+domain: fr.education.mon.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: fr.education.mon.gov.ru-2018-04-01-c35165ab-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/fr.education.mon.gov.ru-2018-04-01-c35165ab/fr.education.mon.gov.ru-2018-04-01-c35165ab-00000.warc.gz
+  size: 9480173
+  modified: '2018-04-01T23:24:05'
+  type: WARC
+  extension: .warc.gz
+- name: fr.education.mon.gov.ru-2018-04-01-c35165ab-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/fr.education.mon.gov.ru-2018-04-01-c35165ab/fr.education.mon.gov.ru-2018-04-01-c35165ab-meta.warc.gz
+  size: 15988
+  modified: '2018-04-01T23:24:06'
+  type: WARC
+  extension: .warc.gz
+- name: fr.education.mon.gov.ru-2018-04-01-c35165ab.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/fr.education.mon.gov.ru-2018-04-01-c35165ab/fr.education.mon.gov.ru-2018-04-01-c35165ab.cdx
+  size: 129156
+  modified: '2018-04-01T23:24:05'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/fr.education.mon.gov.ru-2018-04-01-c35165ab/wpull.db
+  size: 130048
+  modified: '2018-04-01T23:24:05'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/fr.education.mon.gov.ru-2018-04-01-c35165ab/wpull.log
+  size: 177732
+  modified: '2018-04-01T23:24:06'
+  type: wpull log
+  extension: .log

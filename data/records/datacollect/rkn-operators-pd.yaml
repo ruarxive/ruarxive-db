@@ -1,0 +1,16 @@
+id: rkn-operators-pd
+name: 'Роскомнадзор: реестр операторов персональных данных (rknoperpd)'
+created: '2021-07-10T20:56:01'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: rknoperpd_final.json.gz
+  url: https://cdn.ruarxive.org/public/datacollect/crafter/rknoperpd_final.json.gz
+  size: 388770696
+  modified: '2021-07-10T20:56:01'
+  type: ''
+  extension: .gz

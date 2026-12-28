@@ -1,0 +1,40 @@
+id: softskills-worldskills-ru
+name: softskills.worldskills.ru (2022-11-10)
+url: https://softskills.worldskills.ru
+domain: softskills.worldskills.ru
+created: '2022-11-10T13:48:29'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: sitearchive-softskills.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/softskills.worldskills.ru/sitearchive-softskills.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T13:48:29'
+  type: wpull database
+  extension: .db
+- name: softskills.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/softskills.worldskills.ru/softskills.worldskills.ru.cdx
+  size: 1478
+  modified: '2022-11-10T13:48:29'
+  type: CDX
+  extension: .cdx
+- name: softskills.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/softskills.worldskills.ru/softskills.worldskills.ru.log
+  size: 28064
+  modified: '2022-11-10T13:48:29'
+  type: wpull log
+  extension: .log
+- name: softskills.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/softskills.worldskills.ru/softskills.worldskills.ru.warc.gz
+  size: 87995
+  modified: '2022-11-10T13:48:29'
+  type: WARC
+  extension: .warc.gz

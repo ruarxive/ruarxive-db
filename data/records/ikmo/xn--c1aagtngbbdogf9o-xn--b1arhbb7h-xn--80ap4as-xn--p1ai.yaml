@@ -1,0 +1,52 @@
+id: xn--c1aagtngbbdogf9o-xn--b1arhbb7h-xn--80ap4as-xn--p1ai
+name: гпясногорское.оловян.чита.рф (2023-04-19)
+url: https://xn--c1aagtngbbdogf9o.xn--b1arhbb7h.xn--80ap4as.xn--p1ai
+domain: xn--c1aagtngbbdogf9o.xn--b1arhbb7h.xn--80ap4as.xn--p1ai
+created: '2023-04-19T20:03:36'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: sitearchive-xn--c1aagtngbbdogf9o.xn--b1arhbb7h.xn--80ap4as.xn--p1ai.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/гпясногорское.оловян.чита.рф/sitearchive-xn--c1aagtngbbdogf9o.xn--b1arhbb7h.xn--80ap4as.xn--p1ai.db
+  size: 9633792
+  modified: '2023-04-19T20:01:54'
+  type: wpull database
+  extension: .db
+- name: xn--80adbabq8agokbdcde1b.xn--80acbll4bfjr.xn--80ap4as.xn--p1ai.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/гпясногорское.оловян.чита.рф/xn--80adbabq8agokbdcde1b.xn--80acbll4bfjr.xn--80ap4as.xn--p1ai.cdx
+  size: 265477
+  modified: '2023-04-19T20:01:54'
+  type: CDX
+  extension: .cdx
+- name: xn--80adbabq8agokbdcde1b.xn--80acbll4bfjr.xn--80ap4as.xn--p1ai.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/гпясногорское.оловян.чита.рф/xn--80adbabq8agokbdcde1b.xn--80acbll4bfjr.xn--80ap4as.xn--p1ai.warc.gz
+  size: 182008053
+  modified: '2023-04-19T20:03:36'
+  type: WARC
+  extension: .warc.gz
+- name: xn--c1aagtngbbdogf9o.xn--b1arhbb7h.xn--80ap4as.xn--p1ai.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/гпясногорское.оловян.чита.рф/xn--c1aagtngbbdogf9o.xn--b1arhbb7h.xn--80ap4as.xn--p1ai.cdx
+  size: 8539248
+  modified: '2023-04-19T20:01:54'
+  type: CDX
+  extension: .cdx
+- name: xn--c1aagtngbbdogf9o.xn--b1arhbb7h.xn--80ap4as.xn--p1ai.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/гпясногорское.оловян.чита.рф/xn--c1aagtngbbdogf9o.xn--b1arhbb7h.xn--80ap4as.xn--p1ai.log
+  size: 144351996
+  modified: '2023-04-19T20:03:41'
+  type: wpull log
+  extension: .log
+- name: xn--c1aagtngbbdogf9o.xn--b1arhbb7h.xn--80ap4as.xn--p1ai.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/гпясногорское.оловян.чита.рф/xn--c1aagtngbbdogf9o.xn--b1arhbb7h.xn--80ap4as.xn--p1ai.warc.gz
+  size: 2948709011
+  modified: '2023-04-19T20:03:30'
+  type: WARC
+  extension: .warc.gz

@@ -1,0 +1,38 @@
+id: hackathon-worldskills-ru-20221110
+name: hackathon.worldskills.ru (2022-11-10)
+url: https://hackathon.worldskills.ru
+domain: hackathon.worldskills.ru
+created: '2022-11-10T12:21:44'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: hackathon.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/hackathon.worldskills.ru/hackathon.worldskills.ru.cdx
+  size: 558
+  modified: '2022-11-10T12:21:43'
+  type: CDX
+  extension: .cdx
+- name: hackathon.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/hackathon.worldskills.ru/hackathon.worldskills.ru.log
+  size: 17757
+  modified: '2022-11-10T12:21:44'
+  type: wpull log
+  extension: .log
+- name: hackathon.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/hackathon.worldskills.ru/hackathon.worldskills.ru.warc.gz
+  size: 7019
+  modified: '2022-11-10T12:21:44'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-hackathon.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/hackathon.worldskills.ru/sitearchive-hackathon.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T12:21:45'
+  type: wpull database
+  extension: .db

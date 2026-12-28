@@ -1,0 +1,92 @@
+id: wikicollect
+slug: wikicollect
+name: Дампы вики-сайтов, 2015–2017
+description: Дампы вики-сайтов в формате WikiTeam
+storage_paths:
+- wikicollect/
+num_records: 12
+records:
+- id: help-vetrf-ru-wikidump-20170513
+  name: 'help.vetrf.ru: дамп вики (2017-05-13)'
+  url: https://help.vetrf.ru
+  status: собран
+  status_id: collected
+  created: '2017-05-13'
+  domain: help.vetrf.ru
+- id: hr2-memo-ru-wikidump-20170331
+  name: 'hr2.memo.ru: дамп вики (2017-03-31)'
+  url: https://hr2.memo.ru
+  status: собран
+  status_id: collected
+  created: '2017-03-31'
+  domain: hr2.memo.ru
+- id: nkvd-memo-ru-wikidump-20170331
+  name: 'nkvd.memo.ru: дамп вики (2017-03-31)'
+  url: https://nkvd.memo.ru
+  status: собран
+  status_id: collected
+  created: '2017-03-31'
+  domain: nkvd.memo.ru
+- id: ru-bmstu-wiki-wikidump-20170601
+  name: 'ru.bmstu.wiki: дамп вики (2017-06-01)'
+  url: https://ru.bmstu.wiki
+  status: собран
+  status_id: collected
+  created: '2017-06-01'
+  domain: ru.bmstu.wiki
+- id: ru-openlist-wiki-wikidump-20170601
+  name: 'ru.openlist.wiki: дамп вики (2017-06-01)'
+  url: https://ru.openlist.wiki
+  status: собран
+  status_id: collected
+  created: '2017-06-01'
+  domain: ru.openlist.wiki
+- id: ruxpert-ru-wikidump-20150117
+  name: 'ruxpert.ru: дамп вики (2015-01-17)'
+  url: https://ruxpert.ru
+  status: собран
+  status_id: collected
+  created: '2015-01-17'
+  domain: ruxpert.ru
+- id: traditio-ru-org-wikidump-20150118
+  name: 'traditio-ru.org: дамп вики (2015-01-18)'
+  url: https://traditio-ru.org
+  status: собран
+  status_id: collected
+  created: '2015-01-18'
+  domain: traditio-ru.org
+- id: wiki-ac-forum-ru-wikidump-20151206
+  name: 'wiki.ac-forum.ru: дамп вики (2015-12-06)'
+  url: https://wiki.ac-forum.ru
+  status: собран
+  status_id: collected
+  created: '2015-12-06'
+  domain: wiki.ac-forum.ru
+- id: wiki-ac-forum-ru-wikidump-20170310
+  name: 'wiki.ac-forum.ru: дамп вики (2017-03-10)'
+  url: https://wiki.ac-forum.ru
+  status: собран
+  status_id: collected
+  created: '2017-03-10'
+  domain: wiki.ac-forum.ru
+- id: wiki-gis-lab-ru-wikidump-20170331
+  name: 'wiki.gis-lab.ru: дамп вики (2017-03-31)'
+  url: https://wiki.gis-lab.ru
+  status: собран
+  status_id: collected
+  created: '2017-03-31'
+  domain: wiki.gis-lab.ru
+- id: wikilaser-ru-wikidump-20170601
+  name: 'wikilaser.ru: дамп вики (2017-06-01)'
+  url: https://wikilaser.ru
+  status: собран
+  status_id: collected
+  created: '2017-06-01'
+  domain: wikilaser.ru
+- id: wikireality-ru-wikidump-20150118
+  name: 'wikireality.ru: дамп вики (2015-01-18)'
+  url: https://wikireality.ru
+  status: собран
+  status_id: collected
+  created: '2015-01-18'
+  domain: wikireality.ru

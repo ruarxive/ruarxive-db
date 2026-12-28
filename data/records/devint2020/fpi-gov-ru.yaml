@@ -1,0 +1,40 @@
+id: fpi-gov-ru
+name: fpi.gov.ru (2020-12-04)
+url: https://fpi.gov.ru
+domain: fpi.gov.ru
+created: '2020-12-04T22:03:28'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: fpi.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/fpi.gov.ru/fpi.gov.ru.cdx
+  size: 1926325
+  modified: '2020-12-04T22:02:44'
+  type: CDX
+  extension: .cdx
+- name: fpi.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/fpi.gov.ru/fpi.gov.ru.db
+  size: 2592768
+  modified: '2020-12-04T22:03:28'
+  type: ''
+  extension: .db
+- name: fpi.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/fpi.gov.ru/fpi.gov.ru.log
+  size: 3311151
+  modified: '2020-12-04T22:03:28'
+  type: wpull log
+  extension: .log
+- name: fpi.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/fpi.gov.ru/fpi.gov.ru.warc.gz
+  size: 5997330585
+  modified: '2020-12-04T22:03:28'
+  type: WARC
+  extension: .warc.gz

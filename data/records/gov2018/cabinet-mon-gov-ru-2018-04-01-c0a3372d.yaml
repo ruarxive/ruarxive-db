@@ -1,0 +1,46 @@
+id: cabinet-mon-gov-ru-2018-04-01-c0a3372d
+name: cabinet.mon.gov.ru (2018-04-01)
+url: https://cabinet.mon.gov.ru
+domain: cabinet.mon.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: cabinet.mon.gov.ru-2018-04-01-c0a3372d-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/cabinet.mon.gov.ru-2018-04-01-c0a3372d/cabinet.mon.gov.ru-2018-04-01-c0a3372d-00000.warc.gz
+  size: 3215147
+  modified: '2018-04-01T23:19:21'
+  type: WARC
+  extension: .warc.gz
+- name: cabinet.mon.gov.ru-2018-04-01-c0a3372d-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/cabinet.mon.gov.ru-2018-04-01-c0a3372d/cabinet.mon.gov.ru-2018-04-01-c0a3372d-meta.warc.gz
+  size: 13614
+  modified: '2018-04-01T23:19:22'
+  type: WARC
+  extension: .warc.gz
+- name: cabinet.mon.gov.ru-2018-04-01-c0a3372d.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/cabinet.mon.gov.ru-2018-04-01-c0a3372d/cabinet.mon.gov.ru-2018-04-01-c0a3372d.cdx
+  size: 77289
+  modified: '2018-04-01T23:19:21'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/cabinet.mon.gov.ru-2018-04-01-c0a3372d/wpull.db
+  size: 76800
+  modified: '2018-04-01T23:19:22'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/cabinet.mon.gov.ru-2018-04-01-c0a3372d/wpull.log
+  size: 109969
+  modified: '2018-04-01T23:19:22'
+  type: wpull log
+  extension: .log

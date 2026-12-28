@@ -1,0 +1,46 @@
+id: www-msko-gks-ru-2018-12-26-c8aecc10
+name: www.msko.gks.ru (2018-12-26)
+url: https://www.msko.gks.ru
+domain: msko.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.msko.gks.ru-2018-12-26-c8aecc10/wpull.db
+  size: 2463744
+  modified: '2020-01-17T18:20:20'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.msko.gks.ru-2018-12-26-c8aecc10/wpull.log
+  size: 2177691
+  modified: '2020-01-17T18:20:19'
+  type: wpull log
+  extension: .log
+- name: www.msko.gks.ru-2018-12-26-c8aecc10-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.msko.gks.ru-2018-12-26-c8aecc10/www.msko.gks.ru-2018-12-26-c8aecc10-00000.warc.gz
+  size: 719737172
+  modified: '2020-01-17T18:20:41'
+  type: WARC
+  extension: .warc.gz
+- name: www.msko.gks.ru-2018-12-26-c8aecc10-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.msko.gks.ru-2018-12-26-c8aecc10/www.msko.gks.ru-2018-12-26-c8aecc10-meta.warc.gz
+  size: 191846
+  modified: '2020-01-17T18:20:42'
+  type: WARC
+  extension: .warc.gz
+- name: www.msko.gks.ru-2018-12-26-c8aecc10.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.msko.gks.ru-2018-12-26-c8aecc10/www.msko.gks.ru-2018-12-26-c8aecc10.cdx
+  size: 1381724
+  modified: '2020-01-17T18:20:42'
+  type: CDX
+  extension: .cdx

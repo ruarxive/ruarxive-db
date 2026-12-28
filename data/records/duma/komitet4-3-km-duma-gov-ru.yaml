@@ -1,0 +1,40 @@
+id: komitet4-3-km-duma-gov-ru
+name: komitet4-3.km.duma.gov.ru (2022-04-09)
+url: https://komitet4-3.km.duma.gov.ru
+domain: komitet4-3.km.duma.gov.ru
+created: '2022-04-09T14:13:11'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: duma
+  slug: duma
+  name: Государственная Дума
+resources:
+- name: komitet4-3.km.duma.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet4-3.km.duma.gov.ru/komitet4-3.km.duma.gov.ru.cdx
+  size: 55610
+  modified: '2022-04-09T14:13:10'
+  type: CDX
+  extension: .cdx
+- name: komitet4-3.km.duma.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet4-3.km.duma.gov.ru/komitet4-3.km.duma.gov.ru.log
+  size: 667563
+  modified: '2022-04-09T14:13:11'
+  type: wpull log
+  extension: .log
+- name: komitet4-3.km.duma.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet4-3.km.duma.gov.ru/komitet4-3.km.duma.gov.ru.warc.gz
+  size: 53416206
+  modified: '2022-04-09T14:13:11'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-komitet4-3.km.duma.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet4-3.km.duma.gov.ru/sitearchive-komitet4-3.km.duma.gov.ru.db
+  size: 118784
+  modified: '2022-04-09T14:13:11'
+  type: wpull database
+  extension: .db

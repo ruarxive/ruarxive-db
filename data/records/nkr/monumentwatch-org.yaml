@@ -1,0 +1,58 @@
+id: monumentwatch-org
+name: monumentwatch.org (2023-09-23)
+url: https://monumentwatch.org
+domain: monumentwatch.org
+created: '2023-09-23T00:42:47'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: monumentwatch.org.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/monumentwatch.org/monumentwatch.org.cdx
+  size: 1315848
+  modified: '2023-09-23T00:42:47'
+  type: CDX
+  extension: .cdx
+- name: monumentwatch.org.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/monumentwatch.org/monumentwatch.org.log
+  size: 14069611
+  modified: '2023-09-23T00:42:49'
+  type: wpull log
+  extension: .log
+- name: monumentwatch.org.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/monumentwatch.org/monumentwatch.org.warc.gz
+  size: 1562618656
+  modified: '2023-09-23T00:42:47'
+  type: WARC
+  extension: .warc.gz
+- name: monumentwatch.org.warc.gz-wpullinc
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/monumentwatch.org/monumentwatch.org.warc.gz-wpullinc
+  size: 42
+  modified: '2023-09-23T00:42:49'
+  type: service
+  extension: .gz-wpullinc
+- name: sitearchive-monumentwatch.org.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/monumentwatch.org/sitearchive-monumentwatch.org.db
+  size: 27275264
+  modified: '2023-09-23T00:42:44'
+  type: wpull database
+  extension: .db
+- name: sitearchive-monumentwatch.org.db-shm
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/monumentwatch.org/sitearchive-monumentwatch.org.db-shm
+  size: 32768
+  modified: '2023-09-23T00:42:47'
+  type: service
+  extension: .db-shm
+- name: sitearchive-monumentwatch.org.db-wal
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/monumentwatch.org/sitearchive-monumentwatch.org.db-wal
+  size: 4453752
+  modified: '2023-09-23T00:42:47'
+  type: service
+  extension: .db-wal

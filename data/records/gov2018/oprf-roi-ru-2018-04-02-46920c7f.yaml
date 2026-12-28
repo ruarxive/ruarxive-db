@@ -1,0 +1,46 @@
+id: oprf-roi-ru-2018-04-02-46920c7f
+name: oprf.roi.ru (2018-04-02)
+url: https://oprf.roi.ru
+domain: oprf.roi.ru
+created: '2018-04-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: oprf.roi.ru-2018-04-02-46920c7f-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/oprf.roi.ru-2018-04-02-46920c7f/oprf.roi.ru-2018-04-02-46920c7f-00000.warc.gz
+  size: 168126
+  modified: '2018-04-02T11:18:27'
+  type: WARC
+  extension: .warc.gz
+- name: oprf.roi.ru-2018-04-02-46920c7f-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/oprf.roi.ru-2018-04-02-46920c7f/oprf.roi.ru-2018-04-02-46920c7f-meta.warc.gz
+  size: 3705
+  modified: '2018-04-02T11:18:28'
+  type: WARC
+  extension: .warc.gz
+- name: oprf.roi.ru-2018-04-02-46920c7f.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/oprf.roi.ru-2018-04-02-46920c7f/oprf.roi.ru-2018-04-02-46920c7f.cdx
+  size: 4198
+  modified: '2018-04-02T11:18:27'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/oprf.roi.ru-2018-04-02-46920c7f/wpull.db
+  size: 10240
+  modified: '2018-04-02T11:18:27'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/oprf.roi.ru-2018-04-02-46920c7f/wpull.log
+  size: 7466
+  modified: '2018-04-02T11:18:28'
+  type: wpull log
+  extension: .log

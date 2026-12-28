@@ -386,8 +386,6 @@ records:
 - id: 48-rospotrebnadzor-ru-2017-05-11-cf0f154f
   name: 48.rospotrebnadzor.ru (2017-05-11)
   url: https://48.rospotrebnadzor.ru
-  status: собран
-  status_id: collected
   created: '2017-05-11'
   domain: 48.rospotrebnadzor.ru
 - id: 49-rospotrebnadzor-ru-2017-05-11-2fd86a61
@@ -631,15 +629,11 @@ records:
 - id: 80-rospotrebnadzor-ru-2017-05-14-91fd7fb0
   name: 80.rospotrebnadzor.ru (2017-05-14)
   url: https://80.rospotrebnadzor.ru
-  status: собран
-  status_id: collected
   created: '2017-05-14'
   domain: 80.rospotrebnadzor.ru
 - id: 81-rospotrebnadzor-ru-2017-05-14-1ac89354
   name: 81.rospotrebnadzor.ru (2017-05-14)
   url: https://81.rospotrebnadzor.ru
-  status: собран
-  status_id: collected
   created: '2017-05-14'
   domain: 81.rospotrebnadzor.ru
 - id: 82-rospotrebnadzor-ru-2017-05-14-9c01d4b4
@@ -1170,8 +1164,6 @@ records:
 - id: upngt-rospotrebnadzor-ru-2017-05-14-5489b482
   name: upngt.rospotrebnadzor.ru (2017-05-14)
   url: https://upngt.rospotrebnadzor.ru
-  status: собран
-  status_id: collected
   created: '2017-05-14'
   domain: upngt.rospotrebnadzor.ru
 - id: vnipchi-rospotrebnadzor-ru-2017-05-14-d084eb1c

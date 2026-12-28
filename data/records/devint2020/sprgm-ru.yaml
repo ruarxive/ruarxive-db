@@ -1,0 +1,40 @@
+id: sprgm-ru
+name: sprgm.ru (2020-12-02)
+url: https://sprgm.ru
+domain: sprgm.ru
+created: '2020-12-02T16:59:21'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: sprgm.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/sprgm.ru/sprgm.ru.cdx
+  size: 974943
+  modified: '2020-12-02T16:59:21'
+  type: CDX
+  extension: .cdx
+- name: sprgm.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/sprgm.ru/sprgm.ru.db
+  size: 1327104
+  modified: '2020-12-02T16:59:21'
+  type: ''
+  extension: .db
+- name: sprgm.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/sprgm.ru/sprgm.ru.log
+  size: 1692047
+  modified: '2020-12-02T16:59:21'
+  type: wpull log
+  extension: .log
+- name: sprgm.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/sprgm.ru/sprgm.ru.warc.gz
+  size: 700909241
+  modified: '2020-12-02T16:59:21'
+  type: WARC
+  extension: .warc.gz

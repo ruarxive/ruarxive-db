@@ -1,0 +1,18 @@
+id: fedstat-ru-20130805
+name: 'ЕМИСС (fedstat.ru): дамп показателей'
+url: https://fedstat.ru
+domain: fedstat.ru
+created: '2013-08-05'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: data.7z
+  url: https://cdn.ruarxive.org/public/datacollect/fedstat.ru/dump_20130805/data.7z
+  size: 134840930
+  modified: '2013-08-06T14:16:37'
+  type: ''
+  extension: .7z

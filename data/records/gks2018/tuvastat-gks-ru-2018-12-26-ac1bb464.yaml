@@ -1,0 +1,44 @@
+id: tuvastat-gks-ru-2018-12-26-ac1bb464
+name: tuvastat.gks.ru (2018-12-26)
+url: https://tuvastat.gks.ru
+domain: tuvastat.gks.ru
+created: '2018-12-26'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: tuvastat.gks.ru-2018-12-26-ac1bb464-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tuvastat.gks.ru-2018-12-26-ac1bb464/tuvastat.gks.ru-2018-12-26-ac1bb464-00000.warc.gz
+  size: 6652
+  modified: '2020-01-17T18:06:18'
+  type: WARC
+  extension: .warc.gz
+- name: tuvastat.gks.ru-2018-12-26-ac1bb464-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tuvastat.gks.ru-2018-12-26-ac1bb464/tuvastat.gks.ru-2018-12-26-ac1bb464-meta.warc.gz
+  size: 3011
+  modified: '2020-01-17T18:06:19'
+  type: WARC
+  extension: .warc.gz
+- name: tuvastat.gks.ru-2018-12-26-ac1bb464.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tuvastat.gks.ru-2018-12-26-ac1bb464/tuvastat.gks.ru-2018-12-26-ac1bb464.cdx
+  size: 582
+  modified: '2020-01-17T18:06:20'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tuvastat.gks.ru-2018-12-26-ac1bb464/wpull.db
+  size: 10240
+  modified: '2020-01-17T18:06:19'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tuvastat.gks.ru-2018-12-26-ac1bb464/wpull.log
+  size: 1334
+  modified: '2020-01-17T18:06:18'
+  type: wpull log
+  extension: .log

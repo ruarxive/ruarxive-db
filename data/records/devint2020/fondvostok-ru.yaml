@@ -1,0 +1,40 @@
+id: fondvostok-ru
+name: fondvostok.ru (2020-12-03)
+url: https://fondvostok.ru
+domain: fondvostok.ru
+created: '2020-12-03T16:40:03'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: fondvostok.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/fondvostok.ru/fondvostok.ru.cdx
+  size: 7236502
+  modified: '2020-12-03T16:40:03'
+  type: CDX
+  extension: .cdx
+- name: fondvostok.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/fondvostok.ru/fondvostok.ru.db
+  size: 13123584
+  modified: '2020-12-03T19:41:33'
+  type: ''
+  extension: .db
+- name: fondvostok.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/fondvostok.ru/fondvostok.ru.log
+  size: 14535786
+  modified: '2020-12-03T19:41:32'
+  type: wpull log
+  extension: .log
+- name: fondvostok.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/fondvostok.ru/fondvostok.ru.warc.gz
+  size: 10836064827
+  modified: '2020-12-03T16:40:03'
+  type: WARC
+  extension: .warc.gz

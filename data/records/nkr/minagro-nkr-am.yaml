@@ -1,0 +1,40 @@
+id: minagro-nkr-am
+name: minagro.nkr.am (2023-09-23)
+url: https://minagro.nkr.am
+domain: minagro.nkr.am
+created: '2023-09-23T19:06:14'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: minagro.nkr.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/minagro.nkr.am/minagro.nkr.am.cdx
+  size: 7790517
+  modified: '2023-09-23T19:06:14'
+  type: CDX
+  extension: .cdx
+- name: minagro.nkr.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/minagro.nkr.am/minagro.nkr.am.log
+  size: 68099684
+  modified: '2023-09-23T19:14:20'
+  type: wpull log
+  extension: .log
+- name: minagro.nkr.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/minagro.nkr.am/minagro.nkr.am.warc.gz
+  size: 2023005128
+  modified: '2023-09-23T19:06:14'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-minagro.nkr.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/minagro.nkr.am/sitearchive-minagro.nkr.am.db
+  size: 32550912
+  modified: '2023-09-23T19:14:20'
+  type: wpull database
+  extension: .db

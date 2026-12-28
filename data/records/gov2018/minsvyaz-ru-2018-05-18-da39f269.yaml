@@ -1,0 +1,100 @@
+id: minsvyaz-ru-2018-05-18-da39f269
+name: minsvyaz.ru (2018-05-18)
+url: https://minsvyaz.ru
+domain: minsvyaz.ru
+created: '2018-05-18'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: minsvyaz.ru-2018-05-18-da39f269-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/minsvyaz.ru-2018-05-18-da39f269-00000.warc.gz
+  size: 5369606641
+  modified: '2020-01-17T20:06:28'
+  type: WARC
+  extension: .warc.gz
+- name: minsvyaz.ru-2018-05-18-da39f269-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/minsvyaz.ru-2018-05-18-da39f269-00001.warc.gz
+  size: 5369451816
+  modified: '2020-01-17T19:43:46'
+  type: WARC
+  extension: .warc.gz
+- name: minsvyaz.ru-2018-05-18-da39f269-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/minsvyaz.ru-2018-05-18-da39f269-00002.warc.gz
+  size: 5369062634
+  modified: '2020-01-17T19:55:06'
+  type: WARC
+  extension: .warc.gz
+- name: minsvyaz.ru-2018-05-18-da39f269-00003.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/minsvyaz.ru-2018-05-18-da39f269-00003.warc.gz
+  size: 5368919880
+  modified: '2020-01-17T19:36:16'
+  type: WARC
+  extension: .warc.gz
+- name: minsvyaz.ru-2018-05-18-da39f269-00004.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/minsvyaz.ru-2018-05-18-da39f269-00004.warc.gz
+  size: 5368748121
+  modified: '2020-01-17T19:59:12'
+  type: WARC
+  extension: .warc.gz
+- name: minsvyaz.ru-2018-05-18-da39f269-00005.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/minsvyaz.ru-2018-05-18-da39f269-00005.warc.gz
+  size: 5519705828
+  modified: '2020-01-17T19:47:29'
+  type: WARC
+  extension: .warc.gz
+- name: minsvyaz.ru-2018-05-18-da39f269-00006.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/minsvyaz.ru-2018-05-18-da39f269-00006.warc.gz
+  size: 5389307840
+  modified: '2020-01-17T19:51:45'
+  type: WARC
+  extension: .warc.gz
+- name: minsvyaz.ru-2018-05-18-da39f269-00007.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/minsvyaz.ru-2018-05-18-da39f269-00007.warc.gz
+  size: 5369057150
+  modified: '2020-01-17T20:03:09'
+  type: WARC
+  extension: .warc.gz
+- name: minsvyaz.ru-2018-05-18-da39f269-00008.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/minsvyaz.ru-2018-05-18-da39f269-00008.warc.gz
+  size: 5376792046
+  modified: '2020-01-17T19:40:24'
+  type: WARC
+  extension: .warc.gz
+- name: minsvyaz.ru-2018-05-18-da39f269-00009.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/minsvyaz.ru-2018-05-18-da39f269-00009.warc.gz
+  size: 4364326459
+  modified: '2020-01-17T19:33:28'
+  type: WARC
+  extension: .warc.gz
+- name: minsvyaz.ru-2018-05-18-da39f269-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/minsvyaz.ru-2018-05-18-da39f269-meta.warc.gz
+  size: 5148059
+  modified: '2020-01-17T19:36:19'
+  type: WARC
+  extension: .warc.gz
+- name: minsvyaz.ru-2018-05-18-da39f269.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/minsvyaz.ru-2018-05-18-da39f269.cdx
+  size: 40393939
+  modified: '2020-01-17T19:36:19'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/wpull.db
+  size: 40745984
+  modified: '2020-01-17T19:36:31'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minsvyaz.ru-2018-05-18-da39f269/wpull.log
+  size: 58007221
+  modified: '2020-01-17T19:33:31'
+  type: wpull log
+  extension: .log

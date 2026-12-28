@@ -1,0 +1,40 @@
+id: minfin-nkr-am
+name: minfin-nkr.am (2023-09-22)
+url: https://minfin-nkr.am
+domain: minfin-nkr.am
+created: '2023-09-22T16:40:53'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: minfin-nkr.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/minfin-nkr.am/minfin-nkr.am.cdx
+  size: 794973
+  modified: '2023-09-22T16:40:53'
+  type: CDX
+  extension: .cdx
+- name: minfin-nkr.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/minfin-nkr.am/minfin-nkr.am.log
+  size: 9630081
+  modified: '2023-09-22T16:40:53'
+  type: wpull log
+  extension: .log
+- name: minfin-nkr.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/minfin-nkr.am/minfin-nkr.am.warc.gz
+  size: 274126307
+  modified: '2023-09-22T16:40:53'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-minfin-nkr.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/minfin-nkr.am/sitearchive-minfin-nkr.am.db
+  size: 958464
+  modified: '2023-09-22T16:40:53'
+  type: wpull database
+  extension: .db

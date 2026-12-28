@@ -1,0 +1,40 @@
+id: animals-rscf-ru
+name: animals.rscf.ru (2020-12-04)
+url: https://animals.rscf.ru
+domain: animals.rscf.ru
+created: '2020-12-04T20:19:07'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: animals.rscf.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/animals.rscf.ru/animals.rscf.ru.cdx
+  size: 9751
+  modified: '2020-12-04T20:19:07'
+  type: CDX
+  extension: .cdx
+- name: animals.rscf.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/animals.rscf.ru/animals.rscf.ru.db
+  size: 53248
+  modified: '2020-12-04T20:19:07'
+  type: ''
+  extension: .db
+- name: animals.rscf.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/animals.rscf.ru/animals.rscf.ru.log
+  size: 15803
+  modified: '2020-12-04T20:19:07'
+  type: wpull log
+  extension: .log
+- name: animals.rscf.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/animals.rscf.ru/animals.rscf.ru.warc.gz
+  size: 3330593
+  modified: '2020-12-04T20:19:07'
+  type: WARC
+  extension: .warc.gz

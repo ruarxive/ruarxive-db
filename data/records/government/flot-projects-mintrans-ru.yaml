@@ -1,0 +1,34 @@
+id: flot-projects-mintrans-ru
+name: flot.projects.mintrans.ru (2022-02-19)
+url: https://flot.projects.mintrans.ru
+domain: flot.projects.mintrans.ru
+created: '2022-02-19T17:45:05'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: flot.projects.mintrans.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/flot.projects.mintrans.ru/flot.projects.mintrans.ru.log
+  size: 15496
+  modified: '2022-02-19T17:45:05'
+  type: wpull log
+  extension: .log
+- name: flot.projects.mintrans.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/flot.projects.mintrans.ru/flot.projects.mintrans.ru.warc.gz
+  size: 9819457
+  modified: '2022-02-19T17:45:05'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-flot.projects.mintrans.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/flot.projects.mintrans.ru/sitearchive-flot.projects.mintrans.ru.db
+  size: 69632
+  modified: '2022-02-19T17:45:05'
+  type: wpull database
+  extension: .db

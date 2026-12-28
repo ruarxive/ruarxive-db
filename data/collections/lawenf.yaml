@@ -3,7 +3,7 @@ slug: lawenf
 name: Правоохранительные органы
 storage_paths:
 - webcollect/lawenf/
-num_records: 23
+num_records: 24
 records:
 - id: 112-ru
   name: 112.ru (2014-01-21)
@@ -166,6 +166,13 @@ records:
   status_id: collected
   created: '2016-05-03T13:38:12'
   domain: ws1.vvmvd.ru
+- id: youth-fskn-gov-ru
+  name: youth.fskn.gov.ru (2016-05-04)
+  url: https://youth.fskn.gov.ru
+  status: собран
+  status_id: collected
+  created: '2016-05-04T17:47:52'
+  domain: youth.fskn.gov.ru
 files:
   total_count: 115
   total_size: 55825718958

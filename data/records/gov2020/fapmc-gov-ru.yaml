@@ -1,0 +1,40 @@
+id: fapmc-gov-ru
+name: fapmc.gov.ru (2020-11-20)
+url: https://fapmc.gov.ru
+domain: fapmc.gov.ru
+created: '2020-11-20T23:58:06'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: fapmc.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/fapmc.gov.ru/fapmc.gov.ru.db
+  size: 49766400
+  modified: '2020-11-20T23:58:06'
+  type: ''
+  extension: .db
+- name: fapmc.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/fapmc.gov.ru/fapmc.gov.ru.log
+  size: 60069549
+  modified: '2020-11-20T23:58:04'
+  type: wpull log
+  extension: .log
+- name: fapmc.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/fapmc.gov.ru/fapmc.gov.ru.warc.gz
+  size: 11370379642
+  modified: '2020-11-20T23:58:06'
+  type: WARC
+  extension: .warc.gz
+- name: metadata.jsonl
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/fapmc.gov.ru/metadata.jsonl
+  size: 23189
+  modified: '2020-11-21T08:04:27'
+  type: ''
+  extension: .jsonl

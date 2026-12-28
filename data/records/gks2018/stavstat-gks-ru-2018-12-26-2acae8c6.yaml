@@ -1,0 +1,46 @@
+id: stavstat-gks-ru-2018-12-26-2acae8c6
+name: stavstat.gks.ru (2018-12-26)
+url: https://stavstat.gks.ru
+domain: stavstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: stavstat.gks.ru-2018-12-26-2acae8c6-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/stavstat.gks.ru-2018-12-26-2acae8c6/stavstat.gks.ru-2018-12-26-2acae8c6-00000.warc.gz
+  size: 3704903990
+  modified: '2020-01-17T17:29:48'
+  type: WARC
+  extension: .warc.gz
+- name: stavstat.gks.ru-2018-12-26-2acae8c6-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/stavstat.gks.ru-2018-12-26-2acae8c6/stavstat.gks.ru-2018-12-26-2acae8c6-meta.warc.gz
+  size: 1160321
+  modified: '2020-01-17T17:29:50'
+  type: WARC
+  extension: .warc.gz
+- name: stavstat.gks.ru-2018-12-26-2acae8c6.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/stavstat.gks.ru-2018-12-26-2acae8c6/stavstat.gks.ru-2018-12-26-2acae8c6.cdx
+  size: 8293194
+  modified: '2020-01-17T17:27:58'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/stavstat.gks.ru-2018-12-26-2acae8c6/wpull.db
+  size: 14778368
+  modified: '2020-01-17T17:27:59'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/stavstat.gks.ru-2018-12-26-2acae8c6/wpull.log
+  size: 12850696
+  modified: '2020-01-17T17:27:57'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,40 @@
+id: wsservices-ru
+name: wsservices.ru (2022-11-13)
+url: https://wsservices.ru
+domain: wsservices.ru
+created: '2022-11-13T23:53:19'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: sitearchive-wsservices.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/wsservices.ru/sitearchive-wsservices.ru.db
+  size: 266240
+  modified: '2022-11-13T23:53:19'
+  type: wpull database
+  extension: .db
+- name: wsservices.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/wsservices.ru/wsservices.ru.cdx
+  size: 23554
+  modified: '2022-11-13T23:53:13'
+  type: CDX
+  extension: .cdx
+- name: wsservices.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/wsservices.ru/wsservices.ru.log
+  size: 730565
+  modified: '2022-11-13T23:53:19'
+  type: wpull log
+  extension: .log
+- name: wsservices.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/wsservices.ru/wsservices.ru.warc.gz
+  size: 1411477
+  modified: '2022-11-13T23:53:19'
+  type: WARC
+  extension: .warc.gz

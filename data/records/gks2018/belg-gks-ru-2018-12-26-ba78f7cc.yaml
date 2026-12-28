@@ -1,0 +1,46 @@
+id: belg-gks-ru-2018-12-26-ba78f7cc
+name: belg.gks.ru (2018-12-26)
+url: https://belg.gks.ru
+domain: belg.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: belg.gks.ru-2018-12-26-ba78f7cc-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/belg.gks.ru-2018-12-26-ba78f7cc/belg.gks.ru-2018-12-26-ba78f7cc-00000.warc.gz
+  size: 2413730132
+  modified: '2020-01-17T18:28:46'
+  type: WARC
+  extension: .warc.gz
+- name: belg.gks.ru-2018-12-26-ba78f7cc-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/belg.gks.ru-2018-12-26-ba78f7cc/belg.gks.ru-2018-12-26-ba78f7cc-meta.warc.gz
+  size: 867560
+  modified: '2020-01-17T18:27:20'
+  type: WARC
+  extension: .warc.gz
+- name: belg.gks.ru-2018-12-26-ba78f7cc.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/belg.gks.ru-2018-12-26-ba78f7cc/belg.gks.ru-2018-12-26-ba78f7cc.cdx
+  size: 6401010
+  modified: '2020-01-17T18:27:21'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/belg.gks.ru-2018-12-26-ba78f7cc/wpull.db
+  size: 9750528
+  modified: '2020-01-17T18:27:20'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/belg.gks.ru-2018-12-26-ba78f7cc/wpull.log
+  size: 9798527
+  modified: '2020-01-17T18:27:08'
+  type: wpull log
+  extension: .log

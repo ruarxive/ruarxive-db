@@ -1,0 +1,48 @@
+id: arhiv-vologda-ru
+name: arhiv-vologda.ru (2022-12-01)
+url: https://arhiv-vologda.ru
+domain: arhiv-vologda.ru
+created: '2022-12-01T20:05:44'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: arhiv-vologda.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/arhiv-vologda.ru/arhiv-vologda.ru.cdx
+  size: 112450
+  modified: '2022-12-01T20:05:44'
+  type: CDX
+  extension: .cdx
+  mirrors:
+  - https://cdn.ruarxive.org/public/webcollect2022/reggov/arhiv-vologda.ru/arhiv-vologda.ru.cdx
+- name: arhiv-vologda.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/arhiv-vologda.ru/arhiv-vologda.ru.log
+  size: 1496567
+  modified: '2022-12-01T20:05:44'
+  type: wpull log
+  extension: .log
+  mirrors:
+  - https://cdn.ruarxive.org/public/webcollect2022/reggov/arhiv-vologda.ru/arhiv-vologda.ru.log
+- name: arhiv-vologda.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/arhiv-vologda.ru/arhiv-vologda.ru.warc.gz
+  size: 287706850
+  modified: '2022-12-01T20:05:44'
+  type: WARC
+  extension: .warc.gz
+  mirrors:
+  - https://cdn.ruarxive.org/public/webcollect2022/reggov/arhiv-vologda.ru/arhiv-vologda.ru.warc.gz
+- name: sitearchive-arhiv-vologda.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/arhiv-vologda.ru/sitearchive-arhiv-vologda.ru.db
+  size: 208896
+  modified: '2022-12-01T20:05:44'
+  type: wpull database
+  extension: .db
+  mirrors:
+  - https://cdn.ruarxive.org/public/webcollect2022/reggov/arhiv-vologda.ru/sitearchive-arhiv-vologda.ru.db

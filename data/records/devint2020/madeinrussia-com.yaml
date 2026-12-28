@@ -1,0 +1,40 @@
+id: madeinrussia-com
+name: madeinrussia.com (2020-12-03)
+url: https://madeinrussia.com
+domain: madeinrussia.com
+created: '2020-12-03T05:05:25'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: madeinrussia.com.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/madeinrussia.com/madeinrussia.com.cdx
+  size: 30553956
+  modified: '2020-12-03T05:05:19'
+  type: CDX
+  extension: .cdx
+- name: madeinrussia.com.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/madeinrussia.com/madeinrussia.com.db
+  size: 38510592
+  modified: '2020-12-03T05:05:25'
+  type: ''
+  extension: .db
+- name: madeinrussia.com.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/madeinrussia.com/madeinrussia.com.log
+  size: 51143704
+  modified: '2020-12-03T05:05:20'
+  type: wpull log
+  extension: .log
+- name: madeinrussia.com.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/madeinrussia.com/madeinrussia.com.warc.gz
+  size: 22393903126
+  modified: '2020-12-03T05:05:25'
+  type: WARC
+  extension: .warc.gz

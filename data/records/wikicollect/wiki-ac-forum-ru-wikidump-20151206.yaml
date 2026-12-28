@@ -1,0 +1,18 @@
+id: wiki-ac-forum-ru-wikidump-20151206
+name: 'wiki.ac-forum.ru: дамп вики (2015-12-06)'
+url: https://wiki.ac-forum.ru
+domain: wiki.ac-forum.ru
+created: '2015-12-06'
+status: собран
+status_id: collected
+collection:
+  id: wikicollect
+  slug: wikicollect
+  name: Дампы вики-сайтов, 2015–2017
+resources:
+- name: wikiac_forumru-20151206-wikidump.7z
+  url: https://cdn.ruarxive.org/public/wikicollect/wikiac_forumru-20151206-wikidump.7z
+  size: 792051
+  modified: '2017-04-06T06:55:49'
+  type: ''
+  extension: .7z

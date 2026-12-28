@@ -1,0 +1,40 @@
+id: artsakhwriters-com
+name: artsakhwriters.com (2023-09-23)
+url: https://artsakhwriters.com
+domain: artsakhwriters.com
+created: '2023-09-23T00:34:59'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: artsakhwriters.com.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhwriters.com/artsakhwriters.com.cdx
+  size: 927519
+  modified: '2023-09-23T00:34:53'
+  type: CDX
+  extension: .cdx
+- name: artsakhwriters.com.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhwriters.com/artsakhwriters.com.log
+  size: 11058233
+  modified: '2023-09-23T00:34:58'
+  type: wpull log
+  extension: .log
+- name: artsakhwriters.com.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhwriters.com/artsakhwriters.com.warc.gz
+  size: 76708199
+  modified: '2023-09-23T00:34:59'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-artsakhwriters.com.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhwriters.com/sitearchive-artsakhwriters.com.db
+  size: 1458176
+  modified: '2023-09-23T00:34:59'
+  type: wpull database
+  extension: .db

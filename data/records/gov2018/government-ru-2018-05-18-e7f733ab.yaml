@@ -1,0 +1,130 @@
+id: government-ru-2018-05-18-e7f733ab
+name: government.ru (2018-05-18)
+url: https://government.ru
+domain: government.ru
+created: '2018-05-18'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: government.ru-2018-05-18-e7f733ab-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00000.warc.gz
+  size: 5378660980
+  modified: '2018-05-19T00:34:24'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00004.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00004.warc.gz
+  size: 5513063656
+  modified: '2018-05-20T03:08:35'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00005.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00005.warc.gz
+  size: 5467710398
+  modified: '2018-05-20T11:12:38'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00006.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00006.warc.gz
+  size: 5428767466
+  modified: '2018-05-20T18:44:59'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00007.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00007.warc.gz
+  size: 5384267051
+  modified: '2018-05-20T21:12:57'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00008.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00008.warc.gz
+  size: 5497530826
+  modified: '2018-05-21T00:06:59'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00010.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00010.warc.gz
+  size: 427409408
+  modified: '2020-01-16T23:17:43'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00011.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00011.warc.gz
+  size: 5432533351
+  modified: '2018-05-21T05:12:03'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00013.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00013.warc.gz
+  size: 5571615277
+  modified: '2018-05-21T07:59:50'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00014.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00014.warc.gz
+  size: 5496108881
+  modified: '2020-01-16T23:08:04'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00015.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00015.warc.gz
+  size: 5379504695
+  modified: '2018-05-21T09:50:26'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00017.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00017.warc.gz
+  size: 5370447802
+  modified: '2018-05-21T11:29:03'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00018.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00018.warc.gz
+  size: 5815813362
+  modified: '2020-01-16T23:15:22'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00019.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00019.warc.gz
+  size: 5385520096
+  modified: '2018-05-21T14:21:25'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-00021.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-00021.warc.gz
+  size: 5403487015
+  modified: '2020-01-16T23:20:56'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab-meta.warc.gz
+  size: 4478331
+  modified: '2018-05-22T20:15:18'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2018-05-18-e7f733ab.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/government.ru-2018-05-18-e7f733ab.cdx
+  size: 35268685
+  modified: '2018-05-22T20:15:15'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/wpull.db
+  size: 34257920
+  modified: '2018-05-22T20:15:15'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/government.ru-2018-05-18-e7f733ab/wpull.log
+  size: 49170745
+  modified: '2018-05-22T20:15:15'
+  type: wpull log
+  extension: .log

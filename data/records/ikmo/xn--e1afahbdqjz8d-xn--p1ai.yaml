@@ -1,0 +1,40 @@
+id: xn--e1afahbdqjz8d-xn--p1ai
+name: шилкинское.рф (2023-04-19)
+url: https://xn--e1afahbdqjz8d.xn--p1ai
+domain: xn--e1afahbdqjz8d.xn--p1ai
+created: '2023-04-19T20:08:06'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: sitearchive-xn--e1afahbdqjz8d.xn--p1ai.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/шилкинское.рф/sitearchive-xn--e1afahbdqjz8d.xn--p1ai.db
+  size: 11251712
+  modified: '2023-04-19T20:03:48'
+  type: wpull database
+  extension: .db
+- name: xn--e1afahbdqjz8d.xn--p1ai.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/шилкинское.рф/xn--e1afahbdqjz8d.xn--p1ai.cdx
+  size: 9551842
+  modified: '2023-04-19T20:08:07'
+  type: CDX
+  extension: .cdx
+- name: xn--e1afahbdqjz8d.xn--p1ai.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/шилкинское.рф/xn--e1afahbdqjz8d.xn--p1ai.log
+  size: 164169281
+  modified: '2023-04-19T20:03:48'
+  type: wpull log
+  extension: .log
+- name: xn--e1afahbdqjz8d.xn--p1ai.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/шилкинское.рф/xn--e1afahbdqjz8d.xn--p1ai.warc.gz
+  size: 7584711196
+  modified: '2023-04-19T20:08:06'
+  type: WARC
+  extension: .warc.gz

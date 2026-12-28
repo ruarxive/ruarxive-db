@@ -1,0 +1,46 @@
+id: opendata-open-gov-ru-2018-04-01-8e079faf
+name: opendata.open.gov.ru (2018-04-01)
+url: https://opendata.open.gov.ru
+domain: opendata.open.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: opendata.open.gov.ru-2018-04-01-8e079faf-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/opendata.open.gov.ru-2018-04-01-8e079faf/opendata.open.gov.ru-2018-04-01-8e079faf-00000.warc.gz
+  size: 1043180682
+  modified: '2018-04-02T00:33:31'
+  type: WARC
+  extension: .warc.gz
+- name: opendata.open.gov.ru-2018-04-01-8e079faf-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/opendata.open.gov.ru-2018-04-01-8e079faf/opendata.open.gov.ru-2018-04-01-8e079faf-meta.warc.gz
+  size: 167670
+  modified: '2018-04-02T00:33:31'
+  type: WARC
+  extension: .warc.gz
+- name: opendata.open.gov.ru-2018-04-01-8e079faf.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/opendata.open.gov.ru-2018-04-01-8e079faf/opendata.open.gov.ru-2018-04-01-8e079faf.cdx
+  size: 1194018
+  modified: '2018-04-02T00:33:31'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/opendata.open.gov.ru-2018-04-01-8e079faf/wpull.db
+  size: 1293312
+  modified: '2018-04-02T00:33:31'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/opendata.open.gov.ru-2018-04-01-8e079faf/wpull.log
+  size: 1766668
+  modified: '2018-04-02T00:33:31'
+  type: wpull log
+  extension: .log

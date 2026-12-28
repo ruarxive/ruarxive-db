@@ -1,0 +1,46 @@
+id: otkr-gks-ru-2018-12-26-7a200fa9
+name: otkr.gks.ru (2018-12-26)
+url: https://otkr.gks.ru
+domain: otkr.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: otkr.gks.ru-2018-12-26-7a200fa9-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/otkr.gks.ru-2018-12-26-7a200fa9/otkr.gks.ru-2018-12-26-7a200fa9-00000.warc.gz
+  size: 2016848
+  modified: '2020-01-17T16:57:48'
+  type: WARC
+  extension: .warc.gz
+- name: otkr.gks.ru-2018-12-26-7a200fa9-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/otkr.gks.ru-2018-12-26-7a200fa9/otkr.gks.ru-2018-12-26-7a200fa9-meta.warc.gz
+  size: 12044
+  modified: '2020-01-17T16:58:30'
+  type: WARC
+  extension: .warc.gz
+- name: otkr.gks.ru-2018-12-26-7a200fa9.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/otkr.gks.ru-2018-12-26-7a200fa9/otkr.gks.ru-2018-12-26-7a200fa9.cdx
+  size: 61488
+  modified: '2020-01-17T16:57:49'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/otkr.gks.ru-2018-12-26-7a200fa9/wpull.db
+  size: 75776
+  modified: '2020-01-17T16:58:37'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/otkr.gks.ru-2018-12-26-7a200fa9/wpull.log
+  size: 93227
+  modified: '2020-01-17T16:57:48'
+  type: wpull log
+  extension: .log

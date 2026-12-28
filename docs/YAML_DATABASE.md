@@ -115,11 +115,13 @@ Source, reason and resource type are filled for the records curated in Airtable 
 
 - `name`: file name
 - `url`: download URL of the file, normally `https://cdn.ruarxive.org/public/...` (main storage)
-- `mirrors`: addresses of copies of the same file, e.g. in Backblaze B2 (optional). A copy is never a resource of its own
+- `mirrors`: addresses of copies of the same file, in Backblaze B2 or in another folder of the main storage (optional). A copy is never a resource of its own
 - `type`: kind of file — `WARC`, `CDX`, `wpull database`, `wpull log`, `httrack archive`, `storage`, `service` (temporary and control files of the crawler, of no use to readers), `folder`, or empty when unknown
 - `size`: size in bytes (optional)
 - `modified`: modification time in storage (optional)
 - `extension`: e.g. `.warc.gz` (optional)
+
+A record of a data set may list only its main archives: the other files of the same folder are assigned to it automatically (see [SITE_EXPORT.md](SITE_EXPORT.md)).
 
 Link files, not folders. `type: folder` with a `url` that ends with `/` is allowed only while the files in the folder are unknown; the validator reports it as a warning.
 

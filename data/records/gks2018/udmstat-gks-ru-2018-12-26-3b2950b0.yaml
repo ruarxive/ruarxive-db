@@ -1,0 +1,46 @@
+id: udmstat-gks-ru-2018-12-26-3b2950b0
+name: udmstat.gks.ru (2018-12-26)
+url: https://udmstat.gks.ru
+domain: udmstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: udmstat.gks.ru-2018-12-26-3b2950b0-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/udmstat.gks.ru-2018-12-26-3b2950b0/udmstat.gks.ru-2018-12-26-3b2950b0-00000.warc.gz
+  size: 894626094
+  modified: '2020-01-17T18:30:23'
+  type: WARC
+  extension: .warc.gz
+- name: udmstat.gks.ru-2018-12-26-3b2950b0-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/udmstat.gks.ru-2018-12-26-3b2950b0/udmstat.gks.ru-2018-12-26-3b2950b0-meta.warc.gz
+  size: 467185
+  modified: '2020-01-17T18:29:57'
+  type: WARC
+  extension: .warc.gz
+- name: udmstat.gks.ru-2018-12-26-3b2950b0.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/udmstat.gks.ru-2018-12-26-3b2950b0/udmstat.gks.ru-2018-12-26-3b2950b0.cdx
+  size: 3404186
+  modified: '2020-01-17T18:29:57'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/udmstat.gks.ru-2018-12-26-3b2950b0/wpull.db
+  size: 5103616
+  modified: '2020-01-17T18:29:56'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/udmstat.gks.ru-2018-12-26-3b2950b0/wpull.log
+  size: 5187549
+  modified: '2020-01-17T18:29:43'
+  type: wpull log
+  extension: .log

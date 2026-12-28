@@ -1,0 +1,46 @@
+id: sledcom-ru-2018-04-02-472484f9
+name: sledcom.ru (2018-04-02)
+url: https://www.sledcom.ru
+domain: sledcom.ru
+created: '2018-04-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.sledcom.ru-2018-04-02-472484f9/wpull.db
+  size: 56320
+  modified: '2018-04-02T13:02:45'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.sledcom.ru-2018-04-02-472484f9/wpull.log
+  size: 62598
+  modified: '2018-04-02T13:02:46'
+  type: wpull log
+  extension: .log
+- name: www.sledcom.ru-2018-04-02-472484f9-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.sledcom.ru-2018-04-02-472484f9/www.sledcom.ru-2018-04-02-472484f9-00000.warc.gz
+  size: 91101417
+  modified: '2018-04-02T13:02:45'
+  type: WARC
+  extension: .warc.gz
+- name: www.sledcom.ru-2018-04-02-472484f9-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.sledcom.ru-2018-04-02-472484f9/www.sledcom.ru-2018-04-02-472484f9-meta.warc.gz
+  size: 8918
+  modified: '2018-04-02T13:02:46'
+  type: WARC
+  extension: .warc.gz
+- name: www.sledcom.ru-2018-04-02-472484f9.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.sledcom.ru-2018-04-02-472484f9/www.sledcom.ru-2018-04-02-472484f9.cdx
+  size: 43172
+  modified: '2018-04-02T13:02:45'
+  type: CDX
+  extension: .cdx

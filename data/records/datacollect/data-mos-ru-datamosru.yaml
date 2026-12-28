@@ -1,0 +1,48 @@
+id: data-mos-ru-datamosru
+name: 'Открытые данные Москвы: выгрузка'
+url: https://data.mos.ru
+domain: data.mos.ru
+created: '2021-07-01T17:11:03'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: datamosru_current.json
+  url: https://cdn.ruarxive.org/public/datacollect/data.mos.ru/datamosru_current.json
+  size: 363420
+  modified: '2021-07-01T16:17:20'
+  type: ''
+  extension: .json
+- name: datamosru_data.zip
+  url: https://cdn.ruarxive.org/public/datacollect/data.mos.ru/datamosru_data.zip
+  size: 2746594956
+  modified: '2021-07-01T17:11:03'
+  type: ''
+  extension: .zip
+- name: datamosru_dataehd.zip
+  url: https://cdn.ruarxive.org/public/datacollect/data.mos.ru/datamosru_dataehd.zip
+  size: 3270662125
+  modified: '2021-07-01T06:51:21'
+  type: ''
+  extension: .zip
+- name: datamosru_exp.zip
+  url: https://cdn.ruarxive.org/public/datacollect/data.mos.ru/datamosru_exp.zip
+  size: 389030
+  modified: '2021-07-01T06:47:13'
+  type: ''
+  extension: .zip
+- name: datamosru_rawmeta.zip
+  url: https://cdn.ruarxive.org/public/datacollect/data.mos.ru/datamosru_rawmeta.zip
+  size: 1998831
+  modified: '2021-07-01T06:46:44'
+  type: ''
+  extension: .zip
+- name: datamosru_rawpages.zip
+  url: https://cdn.ruarxive.org/public/datacollect/data.mos.ru/datamosru_rawpages.zip
+  size: 26562534
+  modified: '2021-07-01T06:47:03'
+  type: ''
+  extension: .zip

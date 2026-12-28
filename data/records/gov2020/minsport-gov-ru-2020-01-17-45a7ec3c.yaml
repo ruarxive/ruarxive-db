@@ -1,0 +1,64 @@
+id: minsport-gov-ru-2020-01-17-45a7ec3c
+name: minsport.gov.ru (2020-01-17)
+url: https://minsport.gov.ru
+domain: minsport.gov.ru
+created: '2020-01-17'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: minsport.gov.ru-2020-01-17-45a7ec3c-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minsport.gov.ru-2020-01-17-45a7ec3c/minsport.gov.ru-2020-01-17-45a7ec3c-00000.warc.gz
+  size: 5369364863
+  modified: '2020-01-18T06:33:16'
+  type: WARC
+  extension: .warc.gz
+- name: minsport.gov.ru-2020-01-17-45a7ec3c-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minsport.gov.ru-2020-01-17-45a7ec3c/minsport.gov.ru-2020-01-17-45a7ec3c-00001.warc.gz
+  size: 5369496777
+  modified: '2020-01-18T16:08:27'
+  type: WARC
+  extension: .warc.gz
+- name: minsport.gov.ru-2020-01-17-45a7ec3c-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minsport.gov.ru-2020-01-17-45a7ec3c/minsport.gov.ru-2020-01-17-45a7ec3c-00002.warc.gz
+  size: 5369311900
+  modified: '2020-01-19T09:29:31'
+  type: WARC
+  extension: .warc.gz
+- name: minsport.gov.ru-2020-01-17-45a7ec3c-00003.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minsport.gov.ru-2020-01-17-45a7ec3c/minsport.gov.ru-2020-01-17-45a7ec3c-00003.warc.gz
+  size: 5368724460
+  modified: '2020-01-21T16:49:01'
+  type: WARC
+  extension: .warc.gz
+- name: minsport.gov.ru-2020-01-17-45a7ec3c-00004.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minsport.gov.ru-2020-01-17-45a7ec3c/minsport.gov.ru-2020-01-17-45a7ec3c-00004.warc.gz
+  size: 1470368293
+  modified: '2020-01-22T02:04:14'
+  type: WARC
+  extension: .warc.gz
+- name: minsport.gov.ru-2020-01-17-45a7ec3c.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minsport.gov.ru-2020-01-17-45a7ec3c/minsport.gov.ru-2020-01-17-45a7ec3c.cdx
+  size: 35965485
+  modified: '2020-01-22T02:04:14'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minsport.gov.ru-2020-01-17-45a7ec3c/wpull.db
+  size: 52976640
+  modified: '2020-01-22T02:04:14'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minsport.gov.ru-2020-01-17-45a7ec3c/wpull.log
+  size: 58539125
+  modified: '2020-01-22T02:04:14'
+  type: wpull log
+  extension: .log

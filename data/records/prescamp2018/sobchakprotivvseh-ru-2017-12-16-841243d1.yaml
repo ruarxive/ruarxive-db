@@ -1,0 +1,46 @@
+id: sobchakprotivvseh-ru-2017-12-16-841243d1
+name: sobchakprotivvseh.ru (2017-12-16)
+url: https://sobchakprotivvseh.ru
+domain: sobchakprotivvseh.ru
+created: '2017-12-16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: prescamp2018
+  slug: prescamp2018
+  name: 'Выборы президента России: сайты кандидатов, 2017–2018'
+resources:
+- name: sobchakprotivvseh.ru-2017-12-16-841243d1-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/sobchakprotivvseh.ru-2017-12-16-841243d1/sobchakprotivvseh.ru-2017-12-16-841243d1-00000.warc.gz
+  size: 252272915
+  modified: '2017-12-16T12:06:06'
+  type: WARC
+  extension: .warc.gz
+- name: sobchakprotivvseh.ru-2017-12-16-841243d1-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/sobchakprotivvseh.ru-2017-12-16-841243d1/sobchakprotivvseh.ru-2017-12-16-841243d1-meta.warc.gz
+  size: 198327
+  modified: '2017-12-16T12:06:07'
+  type: WARC
+  extension: .warc.gz
+- name: sobchakprotivvseh.ru-2017-12-16-841243d1.cdx
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/sobchakprotivvseh.ru-2017-12-16-841243d1/sobchakprotivvseh.ru-2017-12-16-841243d1.cdx
+  size: 1388187
+  modified: '2017-12-16T12:06:06'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/sobchakprotivvseh.ru-2017-12-16-841243d1/wpull.db
+  size: 1371136
+  modified: '2017-12-16T12:06:07'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/sobchakprotivvseh.ru-2017-12-16-841243d1/wpull.log
+  size: 1958816
+  modified: '2017-12-16T12:06:07'
+  type: wpull log
+  extension: .log

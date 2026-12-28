@@ -101,9 +101,11 @@ records:
   created: '2022-03-29T15:43:19.000Z'
 - id: greza-space
   name: Греза
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  url: https://greza.space
+  status: собран
+  status_id: collected
   created: '2022-03-29T15:43:19.000Z'
+  domain: greza.space
 - id: groundingwith-space
   name: Проект «Заземление»
   status: собран
@@ -119,9 +121,11 @@ records:
   domain: julia-abz.com
 - id: kkbbd-com
   name: кимкибабадук
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  url: https://kkbbd.com
+  status: собран
+  status_id: collected
   created: '2022-03-29T15:43:19.000Z'
+  domain: kkbbd.com
 - id: ludanik-com
   name: Татьяна Луданик
   url: https://www.ludanik.com
@@ -206,9 +210,11 @@ records:
   domain: surealia.com
 - id: taruts-events
   name: Алексей Таруц
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  url: https://taruts.events
+  status: собран
+  status_id: collected
   created: '2022-03-29T15:43:03.000Z'
+  domain: taruts.events
 - id: vk-com-1
   name: Сhacun son cinema
   status: не собран

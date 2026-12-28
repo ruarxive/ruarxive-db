@@ -1,0 +1,46 @@
+id: kostroma-gks-ru-2018-12-26-7940dd38
+name: kostroma.gks.ru (2018-12-26)
+url: https://kostroma.gks.ru
+domain: kostroma.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: kostroma.gks.ru-2018-12-26-7940dd38-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kostroma.gks.ru-2018-12-26-7940dd38/kostroma.gks.ru-2018-12-26-7940dd38-00000.warc.gz
+  size: 2217166154
+  modified: '2020-01-17T18:24:06'
+  type: WARC
+  extension: .warc.gz
+- name: kostroma.gks.ru-2018-12-26-7940dd38-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kostroma.gks.ru-2018-12-26-7940dd38/kostroma.gks.ru-2018-12-26-7940dd38-meta.warc.gz
+  size: 361687
+  modified: '2020-01-17T18:22:51'
+  type: WARC
+  extension: .warc.gz
+- name: kostroma.gks.ru-2018-12-26-7940dd38.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kostroma.gks.ru-2018-12-26-7940dd38/kostroma.gks.ru-2018-12-26-7940dd38.cdx
+  size: 2643794
+  modified: '2020-01-17T18:22:45'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kostroma.gks.ru-2018-12-26-7940dd38/wpull.db
+  size: 4293632
+  modified: '2020-01-17T18:22:50'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kostroma.gks.ru-2018-12-26-7940dd38/wpull.log
+  size: 4065081
+  modified: '2020-01-17T18:22:48'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,40 @@
+id: msindex-ru
+name: msindex.ru (2020-12-14)
+url: https://msindex.ru
+domain: msindex.ru
+created: '2020-12-14T15:59:01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: kgi
+  slug: kgi
+  name: Комитет гражданских инициатив, 2020
+resources:
+- name: msindex.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/msindex.ru/msindex.ru.cdx
+  size: 204978
+  modified: '2020-12-14T15:58:59'
+  type: CDX
+  extension: .cdx
+- name: msindex.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/msindex.ru/msindex.ru.db
+  size: 389120
+  modified: '2020-12-14T15:59:01'
+  type: ''
+  extension: .db
+- name: msindex.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/msindex.ru/msindex.ru.log
+  size: 342376
+  modified: '2020-12-14T15:59:01'
+  type: wpull log
+  extension: .log
+- name: msindex.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/msindex.ru/msindex.ru.warc.gz
+  size: 57616324
+  modified: '2020-12-14T15:59:01'
+  type: WARC
+  extension: .warc.gz

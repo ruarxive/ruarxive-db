@@ -1,0 +1,46 @@
+id: pskovstat-gks-ru-2018-12-26-10c4df13
+name: pskovstat.gks.ru (2018-12-26)
+url: https://pskovstat.gks.ru
+domain: pskovstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: pskovstat.gks.ru-2018-12-26-10c4df13-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/pskovstat.gks.ru-2018-12-26-10c4df13/pskovstat.gks.ru-2018-12-26-10c4df13-00000.warc.gz
+  size: 949549400
+  modified: '2020-01-17T17:40:14'
+  type: WARC
+  extension: .warc.gz
+- name: pskovstat.gks.ru-2018-12-26-10c4df13-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/pskovstat.gks.ru-2018-12-26-10c4df13/pskovstat.gks.ru-2018-12-26-10c4df13-meta.warc.gz
+  size: 531171
+  modified: '2020-01-17T17:39:41'
+  type: WARC
+  extension: .warc.gz
+- name: pskovstat.gks.ru-2018-12-26-10c4df13.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/pskovstat.gks.ru-2018-12-26-10c4df13/pskovstat.gks.ru-2018-12-26-10c4df13.cdx
+  size: 4119814
+  modified: '2020-01-17T17:40:15'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/pskovstat.gks.ru-2018-12-26-10c4df13/wpull.db
+  size: 6234112
+  modified: '2020-01-17T17:39:40'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/pskovstat.gks.ru-2018-12-26-10c4df13/wpull.log
+  size: 6272290
+  modified: '2020-01-17T17:39:38'
+  type: wpull log
+  extension: .log

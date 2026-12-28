@@ -1,0 +1,34 @@
+id: xn--80afcdbalict6afooklqi5o-xn--p1ai
+name: президентскиегранты.рф (2021-08-16)
+url: https://xn--80afcdbalict6afooklqi5o.xn--p1ai
+domain: xn--80afcdbalict6afooklqi5o.xn--p1ai
+created: '2021-08-16T12:13:55'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2021
+  slug: gov2021
+  name: Государственные сайты, 2021
+resources:
+- name: sitearchive-xn--80afcdbalict6afooklqi5o.xn--p1ai.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/xn--80afcdbalict6afooklqi5o.xn--p1ai/sitearchive-xn--80afcdbalict6afooklqi5o.xn--p1ai.db
+  size: 6000640
+  modified: '2021-08-16T12:13:56'
+  type: wpull database
+  extension: .db
+- name: xn--80afcdbalict6afooklqi5o.xn--p1ai.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/xn--80afcdbalict6afooklqi5o.xn--p1ai/xn--80afcdbalict6afooklqi5o.xn--p1ai.log
+  size: 2976596
+  modified: '2021-08-16T12:13:55'
+  type: wpull log
+  extension: .log
+- name: xn--80afcdbalict6afooklqi5o.xn--p1ai.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/xn--80afcdbalict6afooklqi5o.xn--p1ai/xn--80afcdbalict6afooklqi5o.xn--p1ai.warc.gz
+  size: 464241259
+  modified: '2021-08-16T12:13:55'
+  type: WARC
+  extension: .warc.gz

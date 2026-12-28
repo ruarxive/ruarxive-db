@@ -1,0 +1,40 @@
+id: dikson-taimyr-ru
+name: dikson-taimyr.ru (2023-04-19)
+url: https://dikson-taimyr.ru
+domain: dikson-taimyr.ru
+created: '2023-04-19T20:20:45'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: dikson-taimyr.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/dikson-taimyr.ru/dikson-taimyr.ru.cdx
+  size: 36169
+  modified: '2023-04-19T20:20:45'
+  type: CDX
+  extension: .cdx
+- name: dikson-taimyr.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/dikson-taimyr.ru/dikson-taimyr.ru.log
+  size: 666351
+  modified: '2023-04-19T20:20:46'
+  type: wpull log
+  extension: .log
+- name: dikson-taimyr.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/dikson-taimyr.ru/dikson-taimyr.ru.warc.gz
+  size: 4382264
+  modified: '2023-04-19T20:20:45'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-dikson-taimyr.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/dikson-taimyr.ru/sitearchive-dikson-taimyr.ru.db
+  size: 77824
+  modified: '2023-04-19T20:20:46'
+  type: wpull database
+  extension: .db

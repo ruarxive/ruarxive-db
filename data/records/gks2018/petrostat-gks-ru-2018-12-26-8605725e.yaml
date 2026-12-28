@@ -1,0 +1,46 @@
+id: petrostat-gks-ru-2018-12-26-8605725e
+name: petrostat.gks.ru (2018-12-26)
+url: https://petrostat.gks.ru
+domain: petrostat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: petrostat.gks.ru-2018-12-26-8605725e-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/petrostat.gks.ru-2018-12-26-8605725e/petrostat.gks.ru-2018-12-26-8605725e-00000.warc.gz
+  size: 1612216875
+  modified: '2020-01-17T15:58:27'
+  type: WARC
+  extension: .warc.gz
+- name: petrostat.gks.ru-2018-12-26-8605725e-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/petrostat.gks.ru-2018-12-26-8605725e/petrostat.gks.ru-2018-12-26-8605725e-meta.warc.gz
+  size: 600072
+  modified: '2020-01-17T15:35:47'
+  type: WARC
+  extension: .warc.gz
+- name: petrostat.gks.ru-2018-12-26-8605725e.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/petrostat.gks.ru-2018-12-26-8605725e/petrostat.gks.ru-2018-12-26-8605725e.cdx
+  size: 4706262
+  modified: '2020-01-17T15:58:36'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/petrostat.gks.ru-2018-12-26-8605725e/wpull.db
+  size: 7265280
+  modified: '2020-01-17T15:58:28'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/petrostat.gks.ru-2018-12-26-8605725e/wpull.log
+  size: 7194390
+  modified: '2020-01-17T15:35:46'
+  type: wpull log
+  extension: .log

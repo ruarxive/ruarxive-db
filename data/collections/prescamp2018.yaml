@@ -1,0 +1,254 @@
+id: prescamp2018
+slug: prescamp2018
+name: 'Выборы президента России: сайты кандидатов, 2017–2018'
+description: 'Сайты кандидатов и их штабов, собранные три раза: в декабре 2017, в
+  январе и в феврале 2018 года'
+storage_paths:
+- webtimedcoll/prescamp2018/
+num_records: 35
+records:
+- id: 2018-navalny-com-2017-12-16-fe435341
+  name: 2018.navalny.com (2017-12-16)
+  url: https://2018.navalny.com
+  status: собран
+  status_id: collected
+  created: '2017-12-16'
+  domain: 2018.navalny.com
+- id: 2018-navalny-com-2018-01-16-c00cabf3
+  name: 2018.navalny.com (2018-01-16)
+  url: https://2018.navalny.com
+  status: собран
+  status_id: collected
+  created: '2018-01-16'
+  domain: 2018.navalny.com
+- id: 2018-navalny-com-2018-02-02-cd69c47c
+  name: 2018.navalny.com (2018-02-02)
+  url: https://2018.navalny.com
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: 2018.navalny.com
+- id: 2018-yavlinsky-ru-2017-12-16-f4bb93cf
+  name: 2018.yavlinsky.ru (2017-12-16)
+  url: https://2018.yavlinsky.ru
+  status: собран
+  status_id: collected
+  created: '2017-12-16'
+  domain: 2018.yavlinsky.ru
+- id: 2018-yavlinsky-ru-2018-01-16-cacc28b0
+  name: 2018.yavlinsky.ru (2018-01-16)
+  url: https://2018.yavlinsky.ru
+  status: собран
+  status_id: collected
+  created: '2018-01-16'
+  domain: 2018.yavlinsky.ru
+- id: 2018-yavlinsky-ru-2018-02-02-304f9eda
+  name: 2018.yavlinsky.ru (2018-02-02)
+  url: https://2018.yavlinsky.ru
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: 2018.yavlinsky.ru
+- id: alina2018-ru-2017-12-16-6332e6d6
+  name: alina2018.ru (2017-12-16)
+  url: https://alina2018.ru
+  status: собран
+  status_id: collected
+  created: '2017-12-16'
+  domain: alina2018.ru
+- id: alina2018-ru-2018-01-16-b41714f1
+  name: alina2018.ru (2018-01-16)
+  url: https://alina2018.ru
+  status: собран
+  status_id: collected
+  created: '2018-01-16'
+  domain: alina2018.ru
+- id: alina2018-ru-2018-02-02-98ac76f8
+  name: alina2018.ru (2018-02-02)
+  url: https://alina2018.ru
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: alina2018.ru
+- id: baburin2018-ru-2018-02-02-d24b8710
+  name: baburin2018.ru (2018-02-02)
+  url: https://baburin2018.ru
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: baburin2018.ru
+- id: gordonzabab-ru-2017-12-16-1b3a8d31
+  name: gordonzabab.ru (2017-12-16)
+  url: https://gordonzabab.ru
+  status: собран
+  status_id: collected
+  created: '2017-12-16'
+  domain: gordonzabab.ru
+- id: gordonzabab-ru-2018-01-16-7bd022a0
+  name: gordonzabab.ru (2018-01-16)
+  url: https://gordonzabab.ru
+  status: собран
+  status_id: collected
+  created: '2018-01-16'
+  domain: gordonzabab.ru
+- id: gordonzabab-ru-2018-02-02-8ec2e3b4
+  name: gordonzabab.ru (2018-02-02)
+  url: https://gordonzabab.ru
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: gordonzabab.ru
+- id: grudininkprf-ru-2018-02-02-2fccb06e
+  name: grudininkprf.ru (2018-02-02)
+  url: https://grudininkprf.ru
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: grudininkprf.ru
+- id: makarov2018-com-2017-12-16-d81cc619
+  name: makarov2018.com (2017-12-16)
+  url: https://makarov2018.com
+  status: собран
+  status_id: collected
+  created: '2017-12-16'
+  domain: makarov2018.com
+- id: makarov2018-com-2018-01-16-35bb5f13
+  name: makarov2018.com (2018-01-16)
+  url: https://makarov2018.com
+  status: собран
+  status_id: collected
+  created: '2018-01-16'
+  domain: makarov2018.com
+- id: makarov2018-com-2018-02-02-ff86bfc9
+  name: makarov2018.com (2018-02-02)
+  url: https://makarov2018.com
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: makarov2018.com
+- id: michailov-info-2017-12-16-ca0547b6
+  name: michailov.info (2017-12-16)
+  url: https://michailov.info
+  status: собран
+  status_id: collected
+  created: '2017-12-16'
+  domain: michailov.info
+- id: michailov-info-2018-01-16-7db81fbf
+  name: michailov.info (2018-01-16)
+  url: https://michailov.info
+  status: собран
+  status_id: collected
+  created: '2018-01-16'
+  domain: michailov.info
+- id: michailov-info-2018-02-02-fd02e093
+  name: michailov.info (2018-02-02)
+  url: https://michailov.info
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: michailov.info
+- id: monpartya-ru-2018-02-02-30cf21c0
+  name: monpartya.ru (2018-02-02)
+  url: https://www.monpartya.ru
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: monpartya.ru
+- id: polonium-com-2018-02-02-47d52d18
+  name: polonium.com (2018-02-02)
+  url: https://www.polonium.com
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: polonium.com
+- id: putin2018-ru-2018-01-16-e7806887
+  name: putin2018.ru (2018-01-16)
+  url: https://putin2018.ru
+  status: собран
+  status_id: collected
+  created: '2018-01-16'
+  domain: putin2018.ru
+- id: putin2018-ru-2018-02-02-74728583
+  name: putin2018.ru (2018-02-02)
+  url: https://putin2018.ru
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: putin2018.ru
+- id: smirnov2018-ru-2017-12-16-7afd3733
+  name: smirnov2018.ru (2017-12-16)
+  url: https://smirnov2018.ru
+  status: собран
+  status_id: collected
+  created: '2017-12-16'
+  domain: smirnov2018.ru
+- id: smirnov2018-ru-2018-01-16-c4f1ec59
+  name: smirnov2018.ru (2018-01-16)
+  url: https://smirnov2018.ru
+  status: собран
+  status_id: collected
+  created: '2018-01-16'
+  domain: smirnov2018.ru
+- id: smirnov2018-ru-2018-02-02-28b577f7
+  name: smirnov2018.ru (2018-02-02)
+  url: https://smirnov2018.ru
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: smirnov2018.ru
+- id: sobchakprotivvseh-ru-2017-12-16-841243d1
+  name: sobchakprotivvseh.ru (2017-12-16)
+  url: https://sobchakprotivvseh.ru
+  status: собран
+  status_id: collected
+  created: '2017-12-16'
+  domain: sobchakprotivvseh.ru
+- id: sobchakprotivvseh-ru-2018-01-16-63eee449
+  name: sobchakprotivvseh.ru (2018-01-16)
+  url: https://sobchakprotivvseh.ru
+  status: собран
+  status_id: collected
+  created: '2018-01-16'
+  domain: sobchakprotivvseh.ru
+- id: sobchakprotivvseh-ru-2018-02-02-6d3508e1
+  name: sobchakprotivvseh.ru (2018-02-02)
+  url: https://sobchakprotivvseh.ru
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: sobchakprotivvseh.ru
+- id: ustin-win-2017-12-16-9ad0b1b3
+  name: ustin.win (2017-12-16)
+  url: https://ustin.win
+  status: собран
+  status_id: collected
+  created: '2017-12-16'
+  domain: ustin.win
+- id: ustin-win-2018-01-16-15c1fcfe
+  name: ustin.win (2018-01-16)
+  url: https://ustin.win
+  status: собран
+  status_id: collected
+  created: '2018-01-16'
+  domain: ustin.win
+- id: ustin-win-2018-02-02-71bd7b0b
+  name: ustin.win (2018-02-02)
+  url: https://ustin.win
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: ustin.win
+- id: xn--80aejjauldhp8evc-xn--p1ai-2018-02-02-718fc3c0
+  name: иринаволынец.рф (2018-02-02)
+  url: https://xn--80aejjauldhp8evc.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: xn--80aejjauldhp8evc.xn--p1ai
+- id: zaagurbash-ru-2018-02-02-8a3542ce
+  name: zaagurbash.ru (2018-02-02)
+  url: https://zaagurbash.ru
+  status: собран
+  status_id: collected
+  created: '2018-02-02'
+  domain: zaagurbash.ru

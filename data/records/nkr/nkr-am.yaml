@@ -1,0 +1,52 @@
+id: nkr-am
+name: nkr.am (2023-09-23)
+url: https://www.nkr.am
+domain: nkr.am
+created: '2023-09-23T16:09:25'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: sitearchive-www.nkr.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.nkr.am/sitearchive-www.nkr.am.db
+  size: 17068032
+  modified: '2023-09-23T16:05:16'
+  type: wpull database
+  extension: .db
+- name: sitearchive-www.nkr.am.db-shm
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.nkr.am/sitearchive-www.nkr.am.db-shm
+  size: 32768
+  modified: '2023-09-23T16:09:22'
+  type: service
+  extension: .db-shm
+- name: sitearchive-www.nkr.am.db-wal
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.nkr.am/sitearchive-www.nkr.am.db-wal
+  size: 4181832
+  modified: '2023-09-23T16:09:25'
+  type: service
+  extension: .db-wal
+- name: www.nkr.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.nkr.am/www.nkr.am.cdx
+  size: 7515331
+  modified: '2023-09-23T16:09:23'
+  type: CDX
+  extension: .cdx
+- name: www.nkr.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.nkr.am/www.nkr.am.log
+  size: 97463985
+  modified: '2023-09-23T19:14:30'
+  type: wpull log
+  extension: .log
+- name: www.nkr.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.nkr.am/www.nkr.am.warc.gz
+  size: 484037455
+  modified: '2023-09-23T16:09:25'
+  type: WARC
+  extension: .warc.gz

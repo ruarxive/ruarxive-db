@@ -38,5 +38,3 @@ resources:
   extension: .mdb
 url: https://81.rospotrebnadzor.ru
 created: '2017-05-14'
-status: собран
-status_id: collected

@@ -1,0 +1,34 @@
+id: norma-sport
+name: norma.sport (2022-02-18)
+url: https://norma.sport
+domain: norma.sport
+created: '2022-02-18T14:12:53'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: norma.sport.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/norma.sport/norma.sport.log
+  size: 2099298
+  modified: '2022-02-18T14:12:52'
+  type: wpull log
+  extension: .log
+- name: norma.sport.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/norma.sport/norma.sport.warc.gz
+  size: 1193285857
+  modified: '2022-02-18T14:12:53'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-norma.sport.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/norma.sport/sitearchive-norma.sport.db
+  size: 1482752
+  modified: '2022-02-18T14:12:53'
+  type: wpull database
+  extension: .db

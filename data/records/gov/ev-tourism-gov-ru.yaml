@@ -1,0 +1,40 @@
+id: ev-tourism-gov-ru
+name: ev.tourism.gov.ru (2023-03-29)
+url: https://ev.tourism.gov.ru
+domain: ev.tourism.gov.ru
+created: '2023-03-29T15:31:53'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov
+  slug: gov
+  name: Государственные сайты
+resources:
+- name: ev.tourism.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/ev.tourism.gov.ru/ev.tourism.gov.ru.cdx
+  size: 11032
+  modified: '2023-03-29T15:31:54'
+  type: CDX
+  extension: .cdx
+- name: ev.tourism.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/ev.tourism.gov.ru/ev.tourism.gov.ru.log
+  size: 188835
+  modified: '2023-03-29T15:31:55'
+  type: wpull log
+  extension: .log
+- name: ev.tourism.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/ev.tourism.gov.ru/ev.tourism.gov.ru.warc.gz
+  size: 45915605
+  modified: '2023-03-29T15:31:53'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-ev.tourism.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/ev.tourism.gov.ru/sitearchive-ev.tourism.gov.ru.db
+  size: 49152
+  modified: '2023-03-29T15:31:54'
+  type: wpull database
+  extension: .db

@@ -1,0 +1,40 @@
+id: grc-rfbr-ru
+name: grc.rfbr.ru (2020-12-04)
+url: https://grc.rfbr.ru
+domain: grc.rfbr.ru
+created: '2020-12-04T20:22:01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: grc.rfbr.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/grc.rfbr.ru/grc.rfbr.ru.cdx
+  size: 21843
+  modified: '2020-12-04T20:22:01'
+  type: CDX
+  extension: .cdx
+- name: grc.rfbr.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/grc.rfbr.ru/grc.rfbr.ru.db
+  size: 86016
+  modified: '2020-12-04T20:22:01'
+  type: ''
+  extension: .db
+- name: grc.rfbr.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/grc.rfbr.ru/grc.rfbr.ru.log
+  size: 34125
+  modified: '2020-12-04T20:22:01'
+  type: wpull log
+  extension: .log
+- name: grc.rfbr.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/grc.rfbr.ru/grc.rfbr.ru.warc.gz
+  size: 8474592
+  modified: '2020-12-04T20:22:01'
+  type: WARC
+  extension: .warc.gz

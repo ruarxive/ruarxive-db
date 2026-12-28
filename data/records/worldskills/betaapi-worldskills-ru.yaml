@@ -1,0 +1,38 @@
+id: betaapi-worldskills-ru
+name: betaapi.worldskills.ru (2022-11-10)
+url: https://betaapi.worldskills.ru
+domain: betaapi.worldskills.ru
+created: '2022-11-10T13:48:28'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: betaapi.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/betaapi.worldskills.ru/betaapi.worldskills.ru.cdx
+  size: 1070
+  modified: '2022-11-10T13:48:27'
+  type: CDX
+  extension: .cdx
+- name: betaapi.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/betaapi.worldskills.ru/betaapi.worldskills.ru.log
+  size: 23095
+  modified: '2022-11-10T13:48:28'
+  type: wpull log
+  extension: .log
+- name: betaapi.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/betaapi.worldskills.ru/betaapi.worldskills.ru.warc.gz
+  size: 9169
+  modified: '2022-11-10T13:48:28'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-betaapi.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/betaapi.worldskills.ru/sitearchive-betaapi.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T13:48:28'
+  type: wpull database
+  extension: .db

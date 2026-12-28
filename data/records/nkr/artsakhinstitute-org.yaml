@@ -1,0 +1,40 @@
+id: artsakhinstitute-org
+name: artsakhinstitute.org (2023-09-24)
+url: https://artsakhinstitute.org
+domain: artsakhinstitute.org
+created: '2023-09-24T09:43:04'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: artsakhinstitute.org.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhinstitute.org/artsakhinstitute.org.cdx
+  size: 144650
+  modified: '2023-09-24T09:43:04'
+  type: CDX
+  extension: .cdx
+- name: artsakhinstitute.org.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhinstitute.org/artsakhinstitute.org.log
+  size: 1547938
+  modified: '2023-09-24T09:43:04'
+  type: wpull log
+  extension: .log
+- name: artsakhinstitute.org.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhinstitute.org/artsakhinstitute.org.warc.gz
+  size: 16691086
+  modified: '2023-09-24T09:43:04'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-artsakhinstitute.org.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhinstitute.org/sitearchive-artsakhinstitute.org.db
+  size: 253952
+  modified: '2023-09-24T09:43:04'
+  type: wpull database
+  extension: .db

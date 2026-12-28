@@ -1,0 +1,46 @@
+id: special-government-ru-2018-03-26-8f1070ac
+name: special.government.ru (2018-03-26)
+url: https://special.government.ru
+domain: special.government.ru
+created: '2018-03-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: special.government.ru-2018-03-26-8f1070ac-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/special.government.ru-2018-03-26-8f1070ac/special.government.ru-2018-03-26-8f1070ac-00000.warc.gz
+  size: 2247550
+  modified: '2018-03-26T17:36:41'
+  type: WARC
+  extension: .warc.gz
+- name: special.government.ru-2018-03-26-8f1070ac-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/special.government.ru-2018-03-26-8f1070ac/special.government.ru-2018-03-26-8f1070ac-meta.warc.gz
+  size: 8058
+  modified: '2018-03-26T17:36:42'
+  type: WARC
+  extension: .warc.gz
+- name: special.government.ru-2018-03-26-8f1070ac.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/special.government.ru-2018-03-26-8f1070ac/special.government.ru-2018-03-26-8f1070ac.cdx
+  size: 34229
+  modified: '2018-03-26T17:36:41'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/special.government.ru-2018-03-26-8f1070ac/wpull.db
+  size: 41984
+  modified: '2018-03-26T17:36:42'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/special.government.ru-2018-03-26-8f1070ac/wpull.log
+  size: 46586
+  modified: '2018-03-26T17:36:42'
+  type: wpull log
+  extension: .log

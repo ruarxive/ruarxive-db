@@ -1,0 +1,36 @@
+id: gibdd-ru-autocodes
+name: 'ГИБДД: автомобильные коды регионов'
+url: https://gibdd.ru
+domain: gibdd.ru
+created: '2013-08-17T15:33:32'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: gibdd_ru_AutoCodes.csv
+  url: https://cdn.ruarxive.org/public/OGDHub/gibdd.ru/AutoCodes/gibdd_ru_AutoCodes.csv
+  size: 7277
+  modified: '2013-08-17T15:33:32'
+  type: ''
+  extension: .csv
+- name: gibdd_ru_AutoCodes.tsv
+  url: https://cdn.ruarxive.org/public/OGDHub/gibdd.ru/AutoCodes/gibdd_ru_AutoCodes.tsv
+  size: 7277
+  modified: '2013-08-17T14:33:31'
+  type: ''
+  extension: .tsv
+- name: gibdd_ru_AutoCodes.xml
+  url: https://cdn.ruarxive.org/public/OGDHub/gibdd.ru/AutoCodes/gibdd_ru_AutoCodes.xml
+  size: 22942
+  modified: '2013-08-17T14:33:31'
+  type: ''
+  extension: .xml
+- name: opendata.xml
+  url: https://cdn.ruarxive.org/public/OGDHub/gibdd.ru/AutoCodes/opendata.xml
+  size: 4114
+  modified: '2013-08-17T14:33:30'
+  type: ''
+  extension: .xml

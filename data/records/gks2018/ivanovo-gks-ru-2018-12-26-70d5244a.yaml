@@ -1,0 +1,46 @@
+id: ivanovo-gks-ru-2018-12-26-70d5244a
+name: ivanovo.gks.ru (2018-12-26)
+url: https://ivanovo.gks.ru
+domain: ivanovo.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: ivanovo.gks.ru-2018-12-26-70d5244a-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/ivanovo.gks.ru-2018-12-26-70d5244a/ivanovo.gks.ru-2018-12-26-70d5244a-00000.warc.gz
+  size: 1614925087
+  modified: '2020-01-17T18:04:26'
+  type: WARC
+  extension: .warc.gz
+- name: ivanovo.gks.ru-2018-12-26-70d5244a-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/ivanovo.gks.ru-2018-12-26-70d5244a/ivanovo.gks.ru-2018-12-26-70d5244a-meta.warc.gz
+  size: 507089
+  modified: '2020-01-17T18:02:41'
+  type: WARC
+  extension: .warc.gz
+- name: ivanovo.gks.ru-2018-12-26-70d5244a.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/ivanovo.gks.ru-2018-12-26-70d5244a/ivanovo.gks.ru-2018-12-26-70d5244a.cdx
+  size: 3758510
+  modified: '2020-01-17T18:02:42'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/ivanovo.gks.ru-2018-12-26-70d5244a/wpull.db
+  size: 5046272
+  modified: '2020-01-17T18:02:57'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/ivanovo.gks.ru-2018-12-26-70d5244a/wpull.log
+  size: 5582022
+  modified: '2020-01-17T18:02:42'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,46 @@
+id: kamstat-gks-ru-2018-12-26-7c5e1b69
+name: kamstat.gks.ru (2018-12-26)
+url: https://kamstat.gks.ru
+domain: kamstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: kamstat.gks.ru-2018-12-26-7c5e1b69-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kamstat.gks.ru-2018-12-26-7c5e1b69/kamstat.gks.ru-2018-12-26-7c5e1b69-00000.warc.gz
+  size: 984217799
+  modified: '2020-01-17T17:37:25'
+  type: WARC
+  extension: .warc.gz
+- name: kamstat.gks.ru-2018-12-26-7c5e1b69-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kamstat.gks.ru-2018-12-26-7c5e1b69/kamstat.gks.ru-2018-12-26-7c5e1b69-meta.warc.gz
+  size: 486018
+  modified: '2020-01-17T17:36:00'
+  type: WARC
+  extension: .warc.gz
+- name: kamstat.gks.ru-2018-12-26-7c5e1b69.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kamstat.gks.ru-2018-12-26-7c5e1b69/kamstat.gks.ru-2018-12-26-7c5e1b69.cdx
+  size: 3627040
+  modified: '2020-01-17T17:36:53'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kamstat.gks.ru-2018-12-26-7c5e1b69/wpull.db
+  size: 6959104
+  modified: '2020-01-17T17:36:53'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kamstat.gks.ru-2018-12-26-7c5e1b69/wpull.log
+  size: 5802816
+  modified: '2020-01-17T17:36:00'
+  type: wpull log
+  extension: .log

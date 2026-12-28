@@ -1,0 +1,40 @@
+id: ved-gov-ru
+name: ved.gov.ru (2020-11-30)
+url: https://ved.gov.ru
+domain: ved.gov.ru
+created: '2020-11-30T10:20:37'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: ved.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/ved.gov.ru/ved.gov.ru.cdx
+  size: 5389952
+  modified: '2020-11-30T09:44:25'
+  type: CDX
+  extension: .cdx
+- name: ved.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/ved.gov.ru/ved.gov.ru.db
+  size: 10297344
+  modified: '2020-11-30T12:45:57'
+  type: ''
+  extension: .db
+- name: ved.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/ved.gov.ru/ved.gov.ru.log
+  size: 9069809
+  modified: '2020-11-30T12:45:57'
+  type: wpull log
+  extension: .log
+- name: ved.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/ved.gov.ru/ved.gov.ru.warc.gz
+  size: 630130795
+  modified: '2020-11-30T10:20:37'
+  type: WARC
+  extension: .warc.gz

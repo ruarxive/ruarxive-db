@@ -1,0 +1,40 @@
+id: sbelan-ru-20220330
+name: sbelan.ru (2022-03-30)
+url: https://sbelan.ru
+domain: sbelan.ru
+created: '2022-03-30T19:04:33'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: researchers2022
+  slug: researchers2022
+  name: Исследователи и ученые
+resources:
+- name: sbelan.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/researchers2022/sbelan.ru/sbelan.ru.cdx
+  size: 1029433
+  modified: '2022-03-30T19:04:33'
+  type: CDX
+  extension: .cdx
+- name: sbelan.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/researchers2022/sbelan.ru/sbelan.ru.log
+  size: 11007011
+  modified: '2022-03-30T19:04:33'
+  type: wpull log
+  extension: .log
+- name: sbelan.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/researchers2022/sbelan.ru/sbelan.ru.warc.gz
+  size: 110209935
+  modified: '2022-03-30T19:04:33'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-sbelan.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/researchers2022/sbelan.ru/sitearchive-sbelan.ru.db
+  size: 1380352
+  modified: '2022-03-30T19:04:33'
+  type: wpull database
+  extension: .db

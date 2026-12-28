@@ -198,8 +198,6 @@ records:
 - id: memoru-irk-ru-2017-06-06-c392b81c
   name: memoru.irk.ru (2017-06-06)
   url: https://memoru.irk.ru
-  status: собран
-  status_id: collected
   created: '2017-06-06'
   domain: memoru.irk.ru
 - id: memory-irk-ru

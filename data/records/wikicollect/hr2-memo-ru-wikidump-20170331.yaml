@@ -1,0 +1,18 @@
+id: hr2-memo-ru-wikidump-20170331
+name: 'hr2.memo.ru: дамп вики (2017-03-31)'
+url: https://hr2.memo.ru
+domain: hr2.memo.ru
+created: '2017-03-31'
+status: собран
+status_id: collected
+collection:
+  id: wikicollect
+  slug: wikicollect
+  name: Дампы вики-сайтов, 2015–2017
+resources:
+- name: hr2memoru_w-20170331-wikidump.7z
+  url: https://cdn.ruarxive.org/public/wikicollect/hr2memoru_w-20170331-wikidump.7z
+  size: 2911614
+  modified: '2017-04-06T06:56:47'
+  type: ''
+  extension: .7z

@@ -1,0 +1,40 @@
+id: opendata-russiatourism-ru
+name: opendata.russiatourism.ru (2023-03-29)
+url: https://opendata.russiatourism.ru
+domain: opendata.russiatourism.ru
+created: '2023-03-29T15:37:25'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov
+  slug: gov
+  name: Государственные сайты
+resources:
+- name: opendata.russiatourism.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/opendata.russiatourism.ru/opendata.russiatourism.ru.cdx
+  size: 2935403
+  modified: '2023-03-29T15:38:43'
+  type: CDX
+  extension: .cdx
+- name: opendata.russiatourism.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/opendata.russiatourism.ru/opendata.russiatourism.ru.log
+  size: 50063752
+  modified: '2023-03-29T15:38:38'
+  type: wpull log
+  extension: .log
+- name: opendata.russiatourism.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/opendata.russiatourism.ru/opendata.russiatourism.ru.warc.gz
+  size: 207666543
+  modified: '2023-03-29T15:37:25'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-opendata.russiatourism.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/opendata.russiatourism.ru/sitearchive-opendata.russiatourism.ru.db
+  size: 2658304
+  modified: '2023-03-29T15:32:06'
+  type: wpull database
+  extension: .db

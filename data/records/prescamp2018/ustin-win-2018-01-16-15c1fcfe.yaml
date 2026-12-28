@@ -1,0 +1,46 @@
+id: ustin-win-2018-01-16-15c1fcfe
+name: ustin.win (2018-01-16)
+url: https://ustin.win
+domain: ustin.win
+created: '2018-01-16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: prescamp2018
+  slug: prescamp2018
+  name: 'Выборы президента России: сайты кандидатов, 2017–2018'
+resources:
+- name: ustin.win-2018-01-16-15c1fcfe-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/ustin.win-2018-01-16-15c1fcfe/ustin.win-2018-01-16-15c1fcfe-00000.warc.gz
+  size: 9016165
+  modified: '2018-01-16T12:01:09'
+  type: WARC
+  extension: .warc.gz
+- name: ustin.win-2018-01-16-15c1fcfe-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/ustin.win-2018-01-16-15c1fcfe/ustin.win-2018-01-16-15c1fcfe-meta.warc.gz
+  size: 15022
+  modified: '2018-01-16T12:01:09'
+  type: WARC
+  extension: .warc.gz
+- name: ustin.win-2018-01-16-15c1fcfe.cdx
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/ustin.win-2018-01-16-15c1fcfe/ustin.win-2018-01-16-15c1fcfe.cdx
+  size: 90008
+  modified: '2018-01-16T12:01:09'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/ustin.win-2018-01-16-15c1fcfe/wpull.db
+  size: 106496
+  modified: '2018-01-16T12:01:09'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/ustin.win-2018-01-16-15c1fcfe/wpull.log
+  size: 129052
+  modified: '2018-01-16T12:01:09'
+  type: wpull log
+  extension: .log

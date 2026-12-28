@@ -1,0 +1,40 @@
+id: 2019-civil-forum-ru
+name: 2019.civil-forum.ru (2020-12-14)
+url: https://2019.civil-forum.ru
+domain: 2019.civil-forum.ru
+created: '2020-12-14T16:03:31'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: kgi
+  slug: kgi
+  name: Комитет гражданских инициатив, 2020
+resources:
+- name: 2019.civil-forum.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/2019.civil-forum.ru/2019.civil-forum.ru.cdx
+  size: 264688
+  modified: '2020-12-14T16:03:28'
+  type: CDX
+  extension: .cdx
+- name: 2019.civil-forum.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/2019.civil-forum.ru/2019.civil-forum.ru.db
+  size: 454656
+  modified: '2020-12-14T16:03:31'
+  type: ''
+  extension: .db
+- name: 2019.civil-forum.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/2019.civil-forum.ru/2019.civil-forum.ru.log
+  size: 456045
+  modified: '2020-12-14T16:03:31'
+  type: wpull log
+  extension: .log
+- name: 2019.civil-forum.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/2019.civil-forum.ru/2019.civil-forum.ru.warc.gz
+  size: 24410389
+  modified: '2020-12-14T16:03:31'
+  type: WARC
+  extension: .warc.gz

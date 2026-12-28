@@ -1,0 +1,76 @@
+id: minstroyrf-ru-2020-01-20-c66f5d53
+name: minstroyrf.ru (2020-01-20)
+url: https://www.minstroyrf.ru
+domain: minstroyrf.ru
+created: '2020-01-20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minstroyrf.ru-2020-01-20-c66f5d53/wpull.db
+  size: 33836032
+  modified: '2020-01-21T20:12:12'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minstroyrf.ru-2020-01-20-c66f5d53/wpull.log
+  size: 52490458
+  modified: '2020-01-21T20:12:12'
+  type: wpull log
+  extension: .log
+- name: www.minstroyrf.ru-2020-01-20-c66f5d53-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minstroyrf.ru-2020-01-20-c66f5d53/www.minstroyrf.ru-2020-01-20-c66f5d53-00000.warc.gz
+  size: 5380819105
+  modified: '2020-01-20T15:45:36'
+  type: WARC
+  extension: .warc.gz
+- name: www.minstroyrf.ru-2020-01-20-c66f5d53-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minstroyrf.ru-2020-01-20-c66f5d53/www.minstroyrf.ru-2020-01-20-c66f5d53-00001.warc.gz
+  size: 5371177913
+  modified: '2020-01-20T17:14:58'
+  type: WARC
+  extension: .warc.gz
+- name: www.minstroyrf.ru-2020-01-20-c66f5d53-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minstroyrf.ru-2020-01-20-c66f5d53/www.minstroyrf.ru-2020-01-20-c66f5d53-00002.warc.gz
+  size: 5368739148
+  modified: '2020-01-20T20:13:10'
+  type: WARC
+  extension: .warc.gz
+- name: www.minstroyrf.ru-2020-01-20-c66f5d53-00003.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minstroyrf.ru-2020-01-20-c66f5d53/www.minstroyrf.ru-2020-01-20-c66f5d53-00003.warc.gz
+  size: 5370138055
+  modified: '2020-01-21T07:57:17'
+  type: WARC
+  extension: .warc.gz
+- name: www.minstroyrf.ru-2020-01-20-c66f5d53-00004.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minstroyrf.ru-2020-01-20-c66f5d53/www.minstroyrf.ru-2020-01-20-c66f5d53-00004.warc.gz
+  size: 5369203268
+  modified: '2020-01-21T13:01:05'
+  type: WARC
+  extension: .warc.gz
+- name: www.minstroyrf.ru-2020-01-20-c66f5d53-00005.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minstroyrf.ru-2020-01-20-c66f5d53/www.minstroyrf.ru-2020-01-20-c66f5d53-00005.warc.gz
+  size: 4149073256
+  modified: '2020-01-21T20:12:11'
+  type: WARC
+  extension: .warc.gz
+- name: www.minstroyrf.ru-2020-01-20-c66f5d53-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minstroyrf.ru-2020-01-20-c66f5d53/www.minstroyrf.ru-2020-01-20-c66f5d53-meta.warc.gz
+  size: 3259382
+  modified: '2020-01-21T20:12:14'
+  type: WARC
+  extension: .warc.gz
+- name: www.minstroyrf.ru-2020-01-20-c66f5d53.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minstroyrf.ru-2020-01-20-c66f5d53/www.minstroyrf.ru-2020-01-20-c66f5d53.cdx
+  size: 26995934
+  modified: '2020-01-21T20:12:11'
+  type: CDX
+  extension: .cdx

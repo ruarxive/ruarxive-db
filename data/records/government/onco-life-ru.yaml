@@ -1,0 +1,34 @@
+id: onco-life-ru
+name: onco-life.ru (2022-02-18)
+url: https://onco-life.ru
+domain: onco-life.ru
+created: '2022-02-18T09:32:36'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: onco-life.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/onco-life.ru/onco-life.ru.log
+  size: 833416
+  modified: '2022-02-18T09:32:35'
+  type: wpull log
+  extension: .log
+- name: onco-life.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/onco-life.ru/onco-life.ru.warc.gz
+  size: 431100969
+  modified: '2022-02-18T09:32:36'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-onco-life.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/onco-life.ru/sitearchive-onco-life.ru.db
+  size: 823296
+  modified: '2022-02-18T09:32:36'
+  type: wpull database
+  extension: .db

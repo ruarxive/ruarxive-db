@@ -2,9 +2,23 @@ id: armenia
 slug: armenia
 name: Армения
 storage_paths:
+- armenia2024/armeps/
+- armenia2024/webarchive/
 - webcollect2025/armenia/
-num_records: 2
+num_records: 7
 records:
+- id: armavir-mtad-am
+  name: armavir.mtad.am (2023-11-27)
+  url: https://armavir.mtad.am
+  status: собран
+  status_id: collected
+  created: '2023-11-27T10:38:38'
+  domain: armavir.mtad.am
+- id: armeps
+  name: 'ARMEPS: выгрузка'
+  status: собран
+  status_id: collected
+  created: '2024-03-14T15:22:46'
 - id: armstat-am-2025-05-14-776a7ead
   name: armstat.am (2025-05-14)
   url: https://armstat.am
@@ -12,6 +26,25 @@ records:
   status_id: collected
   created: '2025-05-14'
   domain: armstat.am
+- id: armstat-am
+  name: armstat.am (2023-12-02)
+  url: https://armstat.am
+  status: собран
+  status_id: collected
+  created: '2023-12-02T07:23:09'
+  domain: armstat.am
+- id: cba-am
+  name: cba.am (2023-11-30)
+  url: https://cba.am
+  created: '2023-11-30T08:16:32'
+  domain: cba.am
+- id: src-am
+  name: src.am (2023-11-26)
+  url: https://www.src.am
+  status: собран
+  status_id: collected
+  created: '2023-11-26T17:27:40'
+  domain: src.am
 - id: yerevan-am-2025-05-15-941d428b
   name: yerevan.am (2025-05-15)
   url: https://yerevan.am

@@ -1,0 +1,40 @@
+id: roszdravnadzor-gov-ru
+name: roszdravnadzor.gov.ru (2021-08-21)
+url: https://roszdravnadzor.gov.ru
+domain: roszdravnadzor.gov.ru
+created: '2021-08-21T20:02:37'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2021
+  slug: gov2021
+  name: Государственные сайты, 2021
+resources:
+- name: roszdravnadzor.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/roszdravnadzor.gov.ru/roszdravnadzor.gov.ru.log
+  size: 1064852
+  modified: '2021-08-21T20:02:36'
+  type: wpull log
+  extension: .log
+- name: roszdravnadzor.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/roszdravnadzor.gov.ru/roszdravnadzor.gov.ru.warc.gz
+  size: 43594361520
+  modified: '2021-08-21T20:02:37'
+  type: WARC
+  extension: .warc.gz
+- name: roszdravnadzor_metadata.jsonl
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/roszdravnadzor.gov.ru/roszdravnadzor_metadata.jsonl
+  size: 14702367
+  modified: '2021-08-21T23:13:20'
+  type: ''
+  extension: .jsonl
+- name: sitearchive-roszdravnadzor.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/roszdravnadzor.gov.ru/sitearchive-roszdravnadzor.gov.ru.db
+  size: 109395968
+  modified: '2021-08-21T20:02:37'
+  type: wpull database
+  extension: .db

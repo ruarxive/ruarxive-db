@@ -1,0 +1,48 @@
+id: stat-customs-ru-20171011
+name: Таможенная статистика внешней торговли (stat.customs.ru)
+url: https://stat.customs.ru
+domain: stat.customs.ru
+created: '2017-10-11'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: README.txt
+  url: https://cdn.ruarxive.org/public/datacollect/stat.customs.ru/README.txt
+  size: 444
+  modified: '2017-10-11T02:24:53'
+  type: ''
+  extension: .txt
+- name: TCBT.csv.bz2
+  url: https://cdn.ruarxive.org/public/datacollect/stat.customs.ru/TCBT.csv.bz2
+  size: 161450442
+  modified: '2017-10-11T06:56:16'
+  type: ''
+  extension: .bz2
+- name: TCBT.dbf.bz2
+  url: https://cdn.ruarxive.org/public/datacollect/stat.customs.ru/TCBT.dbf.bz2
+  size: 46200022
+  modified: '2017-10-10T05:55:27'
+  type: ''
+  extension: .bz2
+- name: TCBT_20171011.tar.bz2
+  url: https://cdn.ruarxive.org/public/datacollect/stat.customs.ru/TCBT_20171011.tar.bz2
+  size: 193112511
+  modified: '2017-10-11T02:22:29'
+  type: ''
+  extension: .bz2
+- name: TCBT_2_monthly.csv.7z
+  url: https://cdn.ruarxive.org/public/datacollect/stat.customs.ru/TCBT_2_monthly.csv.7z
+  size: 39035469
+  modified: '2017-10-12T14:15:57'
+  type: ''
+  extension: .7z
+- name: TCBT_4_monthly.csv.7z
+  url: https://cdn.ruarxive.org/public/datacollect/stat.customs.ru/TCBT_4_monthly.csv.7z
+  size: 104989054
+  modified: '2017-10-12T20:37:07'
+  type: ''
+  extension: .7z

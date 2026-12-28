@@ -1,0 +1,40 @@
+id: xn--b1abdfomtbffdns6q-xn--e1alwb7b-xn--80ap4as-xn--p1ai
+name: гпдровянинское.улеты.чита.рф (2023-04-19)
+url: https://xn--b1abdfomtbffdns6q.xn--e1alwb7b.xn--80ap4as.xn--p1ai
+domain: xn--b1abdfomtbffdns6q.xn--e1alwb7b.xn--80ap4as.xn--p1ai
+created: '2023-04-19T20:08:18'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: sitearchive-xn--b1abdfomtbffdns6q.xn--e1alwb7b.xn--80ap4as.xn--p1ai.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/гпдровянинское.улеты.чита.рф/sitearchive-xn--b1abdfomtbffdns6q.xn--e1alwb7b.xn--80ap4as.xn--p1ai.db
+  size: 368640
+  modified: '2023-04-19T20:08:07'
+  type: wpull database
+  extension: .db
+- name: xn--b1abdfomtbffdns6q.xn--e1alwb7b.xn--80ap4as.xn--p1ai.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/гпдровянинское.улеты.чита.рф/xn--b1abdfomtbffdns6q.xn--e1alwb7b.xn--80ap4as.xn--p1ai.cdx
+  size: 289090
+  modified: '2023-04-19T20:08:18'
+  type: CDX
+  extension: .cdx
+- name: xn--b1abdfomtbffdns6q.xn--e1alwb7b.xn--80ap4as.xn--p1ai.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/гпдровянинское.улеты.чита.рф/xn--b1abdfomtbffdns6q.xn--e1alwb7b.xn--80ap4as.xn--p1ai.log
+  size: 4772375
+  modified: '2023-04-19T20:08:07'
+  type: wpull log
+  extension: .log
+- name: xn--b1abdfomtbffdns6q.xn--e1alwb7b.xn--80ap4as.xn--p1ai.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/гпдровянинское.улеты.чита.рф/xn--b1abdfomtbffdns6q.xn--e1alwb7b.xn--80ap4as.xn--p1ai.warc.gz
+  size: 301761337
+  modified: '2023-04-19T20:08:18'
+  type: WARC
+  extension: .warc.gz

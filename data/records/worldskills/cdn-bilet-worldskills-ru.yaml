@@ -1,0 +1,38 @@
+id: cdn-bilet-worldskills-ru
+name: cdn.bilet.worldskills.ru (2022-11-10)
+url: https://cdn.bilet.worldskills.ru
+domain: cdn.bilet.worldskills.ru
+created: '2022-11-10T12:22:05'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: cdn.bilet.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/cdn.bilet.worldskills.ru/cdn.bilet.worldskills.ru.cdx
+  size: 204
+  modified: '2022-11-10T12:21:45'
+  type: CDX
+  extension: .cdx
+- name: cdn.bilet.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/cdn.bilet.worldskills.ru/cdn.bilet.worldskills.ru.log
+  size: 29816
+  modified: '2022-11-10T12:22:04'
+  type: wpull log
+  extension: .log
+- name: cdn.bilet.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/cdn.bilet.worldskills.ru/cdn.bilet.worldskills.ru.warc.gz
+  size: 6691
+  modified: '2022-11-10T12:22:05'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-cdn.bilet.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/cdn.bilet.worldskills.ru/sitearchive-cdn.bilet.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T12:22:05'
+  type: wpull database
+  extension: .db

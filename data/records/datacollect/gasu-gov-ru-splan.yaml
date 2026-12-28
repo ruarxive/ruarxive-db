@@ -1,0 +1,90 @@
+id: gasu-gov-ru-splan
+name: 'ГАС «Управление»: выгрузки splan'
+url: https://gasu.gov.ru
+domain: gasu.gov.ru
+created: '2020-12-18T02:20:24'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: cache_20170325.zip
+  url: https://cdn.ruarxive.org/public/datacollect/gasu.gov.ru/cache_20170325.zip
+  size: 15450327
+  modified: '2017-08-12T12:58:53'
+  type: ''
+  extension: .zip
+- name: cache_20170813.zip
+  url: https://cdn.ruarxive.org/public/datacollect/gasu.gov.ru/cache_20170813.zip
+  size: 52182574
+  modified: '2017-08-13T10:41:20'
+  type: ''
+  extension: .zip
+- name: dump_20170818.7z
+  url: https://cdn.ruarxive.org/public/datacollect/gasu.gov.ru/dump_20170818.7z
+  size: 53686961
+  modified: '2017-08-18T17:26:47'
+  type: ''
+  extension: .7z
+- name: splan_20170324.zip
+  url: https://cdn.ruarxive.org/public/datacollect/gasu.gov.ru/splan_20170324.zip
+  size: 9179580
+  modified: '2017-08-12T15:59:02'
+  type: ''
+  extension: .zip
+- name: splan_20170813.zip
+  url: https://cdn.ruarxive.org/public/datacollect/gasu.gov.ru/splan_20170813.zip
+  size: 49414098
+  modified: '2017-08-13T10:48:04'
+  type: ''
+  extension: .zip
+- name: splan_files.7z.008
+  url: https://cdn.ruarxive.org/public/datacollect/gasu.gov.ru/splanexport/splan_files.7z.008
+  size: 5368709120
+  modified: '2017-08-26T12:50:22'
+  type: ''
+  extension: '.008'
+- name: splan_files.7z.012
+  url: https://cdn.ruarxive.org/public/datacollect/gasu.gov.ru/splanexport/splan_files.7z.012
+  size: 5368709120
+  modified: '2017-08-26T14:10:54'
+  type: ''
+  extension: '.012'
+- name: splan_files.7z.013
+  url: https://cdn.ruarxive.org/public/datacollect/gasu.gov.ru/splanexport/splan_files.7z.013
+  size: 5368709120
+  modified: '2017-08-26T14:30:32'
+  type: ''
+  extension: '.013'
+- name: splan_files.7z.023
+  url: https://cdn.ruarxive.org/public/datacollect/gasu.gov.ru/splanexport/splan_files.7z.023
+  size: 5368709120
+  modified: '2017-08-26T17:48:23'
+  type: ''
+  extension: '.023'
+- name: splan_files.7z.024
+  url: https://cdn.ruarxive.org/public/datacollect/gasu.gov.ru/splanexport/splan_files.7z.024
+  size: 5368709120
+  modified: '2017-08-26T18:07:11'
+  type: ''
+  extension: '.024'
+- name: splan_files.7z.034
+  url: https://cdn.ruarxive.org/public/datacollect/gasu.gov.ru/splanexport/splan_files.7z.034
+  size: 5368709120
+  modified: '2017-08-26T21:36:34'
+  type: ''
+  extension: '.034'
+- name: splan_files.7z.037
+  url: https://cdn.ruarxive.org/public/datacollect/gasu.gov.ru/splanexport/splan_files.7z.037
+  size: 608190000
+  modified: '2020-12-18T02:20:24'
+  type: ''
+  extension: '.037'
+- name: splan_files.7z.042
+  url: https://cdn.ruarxive.org/public/datacollect/gasu.gov.ru/splanexport/splan_files.7z.042
+  size: 5245656186
+  modified: '2017-08-27T00:16:37'
+  type: ''
+  extension: '.042'

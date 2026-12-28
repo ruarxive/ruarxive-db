@@ -1,0 +1,22 @@
+id: letters-kremlin-ru-20200315
+name: letters.kremlin.ru (2020-03-15)
+url: https://letters.kremlin.ru
+domain: letters.kremlin.ru
+created: '2020-03-15T07:43:36'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: letters.kremlim.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/letters.kremlin.ru/letters.kremlim.ru.warc.gz
+  size: 595012
+  modified: '2020-03-15T07:43:36'
+  type: WARC
+  extension: .warc.gz

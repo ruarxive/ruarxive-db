@@ -1008,8 +1008,6 @@ records:
 - id: kpsb-ru
   name: kpsb.ru (2014-05-15)
   url: https://kpsb.ru
-  status: собран
-  status_id: collected
   created: '2014-05-15T15:15:55'
   domain: kpsb.ru
 - id: krasplat-ru

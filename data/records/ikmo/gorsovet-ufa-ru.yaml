@@ -1,0 +1,40 @@
+id: gorsovet-ufa-ru
+name: gorsovet-ufa.ru (2023-03-14)
+url: https://gorsovet-ufa.ru
+domain: gorsovet-ufa.ru
+created: '2023-03-14T17:17:22'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: gorsovet-ufa.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/gorsovet-ufa.ru/gorsovet-ufa.ru.cdx
+  size: 25951160
+  modified: '2023-03-14T17:17:23'
+  type: CDX
+  extension: .cdx
+- name: gorsovet-ufa.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/gorsovet-ufa.ru/gorsovet-ufa.ru.log
+  size: 291131406
+  modified: '2023-03-14T17:17:25'
+  type: wpull log
+  extension: .log
+- name: gorsovet-ufa.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/gorsovet-ufa.ru/gorsovet-ufa.ru.warc.gz
+  size: 19588947095
+  modified: '2023-03-14T17:17:22'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-gorsovet-ufa.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/gorsovet-ufa.ru/sitearchive-gorsovet-ufa.ru.db
+  size: 39116800
+  modified: '2023-03-14T17:15:28'
+  type: wpull database
+  extension: .db

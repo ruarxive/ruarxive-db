@@ -1,0 +1,46 @@
+id: chelstat-gks-ru-2018-12-26-80252ce4
+name: chelstat.gks.ru (2018-12-26)
+url: https://chelstat.gks.ru
+domain: chelstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: chelstat.gks.ru-2018-12-26-80252ce4-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/chelstat.gks.ru-2018-12-26-80252ce4/chelstat.gks.ru-2018-12-26-80252ce4-00000.warc.gz
+  size: 2563284183
+  modified: '2020-01-17T16:40:25'
+  type: WARC
+  extension: .warc.gz
+- name: chelstat.gks.ru-2018-12-26-80252ce4-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/chelstat.gks.ru-2018-12-26-80252ce4/chelstat.gks.ru-2018-12-26-80252ce4-meta.warc.gz
+  size: 503618
+  modified: '2020-01-17T16:38:01'
+  type: WARC
+  extension: .warc.gz
+- name: chelstat.gks.ru-2018-12-26-80252ce4.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/chelstat.gks.ru-2018-12-26-80252ce4/chelstat.gks.ru-2018-12-26-80252ce4.cdx
+  size: 3681712
+  modified: '2020-01-17T16:38:00'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/chelstat.gks.ru-2018-12-26-80252ce4/wpull.db
+  size: 6648832
+  modified: '2020-01-17T16:40:37'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/chelstat.gks.ru-2018-12-26-80252ce4/wpull.log
+  size: 5716420
+  modified: '2020-01-17T16:38:01'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,40 @@
+id: brics-rfbr-ru
+name: brics.rfbr.ru (2020-12-04)
+url: https://brics.rfbr.ru
+domain: brics.rfbr.ru
+created: '2020-12-04T20:24:08'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: brics.rfbr.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/brics.rfbr.ru/brics.rfbr.ru.cdx
+  size: 55743
+  modified: '2020-12-04T20:24:07'
+  type: CDX
+  extension: .cdx
+- name: brics.rfbr.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/brics.rfbr.ru/brics.rfbr.ru.db
+  size: 106496
+  modified: '2020-12-04T20:24:08'
+  type: ''
+  extension: .db
+- name: brics.rfbr.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/brics.rfbr.ru/brics.rfbr.ru.log
+  size: 90550
+  modified: '2020-12-04T20:24:08'
+  type: wpull log
+  extension: .log
+- name: brics.rfbr.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/brics.rfbr.ru/brics.rfbr.ru.warc.gz
+  size: 6914367
+  modified: '2020-12-04T20:24:08'
+  type: WARC
+  extension: .warc.gz

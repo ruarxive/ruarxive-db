@@ -1,0 +1,70 @@
+id: so-ups-ru
+name: so-ups.ru (2022-06-30)
+url: https://so-ups.ru
+domain: so-ups.ru
+created: '2022-06-30T00:40:43'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: goventerprises
+  slug: goventerprises
+  name: Государственные предприятия
+resources:
+- name: sitearchive-so-ups.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/energy/so-ups.ru/sitearchive-so-ups.ru.db
+  size: 15056896
+  modified: '2022-06-30T00:40:48'
+  type: wpull database
+  extension: .db
+- name: so-ups.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/energy/so-ups.ru/so-ups.ru.cdx
+  size: 14419437
+  modified: '2022-06-30T00:40:43'
+  type: CDX
+  extension: .cdx
+- name: so-ups.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/energy/so-ups.ru/so-ups.ru.log
+  size: 160692515
+  modified: '2022-06-30T00:40:48'
+  type: wpull log
+  extension: .log
+- name: so-ups.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/energy/so-ups.ru/so-ups.ru.warc.gz
+  size: 6703093104
+  modified: '2022-06-30T00:40:43'
+  type: WARC
+  extension: .warc.gz
+- name: tmp-wpull-warc-08wgohig.log.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/energy/so-ups.ru/tmp-wpull-warc-08wgohig.log.gz
+  size: 95428
+  modified: '2022-06-30T16:53:21'
+  type: ''
+  extension: .gz
+- name: tmp-wpull-warc-9o1j5ks2.log.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/energy/so-ups.ru/tmp-wpull-warc-9o1j5ks2.log.gz
+  size: 528597
+  modified: '2022-06-30T14:05:12'
+  type: ''
+  extension: .gz
+- name: tmp-wpull-warc-a2yms3z0.log.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/energy/so-ups.ru/tmp-wpull-warc-a2yms3z0.log.gz
+  size: 320
+  modified: '2022-06-30T14:05:16'
+  type: ''
+  extension: .gz
+- name: tmp-wpull-warc-g0sbhy78.log.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/energy/so-ups.ru/tmp-wpull-warc-g0sbhy78.log.gz
+  size: 205042
+  modified: '2022-06-30T16:39:04'
+  type: ''
+  extension: .gz
+- name: tmp-wpull-warc-rw5za6ah.log.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/energy/so-ups.ru/tmp-wpull-warc-rw5za6ah.log.gz
+  size: 333591
+  modified: '2022-06-30T12:23:29'
+  type: ''
+  extension: .gz

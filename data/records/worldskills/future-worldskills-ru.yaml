@@ -1,0 +1,40 @@
+id: future-worldskills-ru
+name: future.worldskills.ru (2022-11-10)
+url: https://future.worldskills.ru
+domain: future.worldskills.ru
+created: '2022-11-10T12:28:30'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: future.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/future.worldskills.ru/future.worldskills.ru.cdx
+  size: 89429
+  modified: '2022-11-10T12:28:30'
+  type: CDX
+  extension: .cdx
+- name: future.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/future.worldskills.ru/future.worldskills.ru.log
+  size: 1023720
+  modified: '2022-11-10T12:28:30'
+  type: wpull log
+  extension: .log
+- name: future.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/future.worldskills.ru/future.worldskills.ru.warc.gz
+  size: 190472699
+  modified: '2022-11-10T12:28:30'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-future.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/future.worldskills.ru/sitearchive-future.worldskills.ru.db
+  size: 192512
+  modified: '2022-11-10T12:28:31'
+  type: wpull database
+  extension: .db

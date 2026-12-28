@@ -1,0 +1,46 @@
+id: 37-sledcom-ru-2018-04-02-8999415c
+name: 37.sledcom.ru (2018-04-02)
+url: https://37.sledcom.ru
+domain: 37.sledcom.ru
+created: '2018-04-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: 37.sledcom.ru-2018-04-02-8999415c-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/37.sledcom.ru-2018-04-02-8999415c/37.sledcom.ru-2018-04-02-8999415c-00000.warc.gz
+  size: 2732238
+  modified: '2018-04-02T13:01:26'
+  type: WARC
+  extension: .warc.gz
+- name: 37.sledcom.ru-2018-04-02-8999415c-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/37.sledcom.ru-2018-04-02-8999415c/37.sledcom.ru-2018-04-02-8999415c-meta.warc.gz
+  size: 6609
+  modified: '2018-04-02T13:01:27'
+  type: WARC
+  extension: .warc.gz
+- name: 37.sledcom.ru-2018-04-02-8999415c.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/37.sledcom.ru-2018-04-02-8999415c/37.sledcom.ru-2018-04-02-8999415c.cdx
+  size: 22904
+  modified: '2018-04-02T13:01:26'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/37.sledcom.ru-2018-04-02-8999415c/wpull.db
+  size: 33792
+  modified: '2018-04-02T13:01:26'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/37.sledcom.ru-2018-04-02-8999415c/wpull.log
+  size: 35556
+  modified: '2018-04-02T13:01:27'
+  type: wpull log
+  extension: .log

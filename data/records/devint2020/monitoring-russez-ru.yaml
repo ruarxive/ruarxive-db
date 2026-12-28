@@ -1,0 +1,40 @@
+id: monitoring-russez-ru
+name: monitoring.russez.ru (2020-12-04)
+url: https://monitoring.russez.ru
+domain: monitoring.russez.ru
+created: '2020-12-04T20:23:59'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: monitoring.russez.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/monitoring.russez.ru/monitoring.russez.ru.cdx
+  size: 54441
+  modified: '2020-12-04T20:23:54'
+  type: CDX
+  extension: .cdx
+- name: monitoring.russez.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/monitoring.russez.ru/monitoring.russez.ru.db
+  size: 102400
+  modified: '2020-12-04T20:24:00'
+  type: ''
+  extension: .db
+- name: monitoring.russez.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/monitoring.russez.ru/monitoring.russez.ru.log
+  size: 87481
+  modified: '2020-12-04T20:23:59'
+  type: wpull log
+  extension: .log
+- name: monitoring.russez.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/monitoring.russez.ru/monitoring.russez.ru.warc.gz
+  size: 1666237
+  modified: '2020-12-04T20:23:59'
+  type: WARC
+  extension: .warc.gz

@@ -1,0 +1,38 @@
+id: duma-perm-ru
+name: duma.perm.ru (2023-04-19)
+url: https://duma.perm.ru
+domain: duma.perm.ru
+created: '2023-04-19T20:20:12'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: duma.perm.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/duma.perm.ru/duma.perm.ru.cdx
+  size: 183
+  modified: '2023-04-19T20:20:12'
+  type: CDX
+  extension: .cdx
+- name: duma.perm.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/duma.perm.ru/duma.perm.ru.log
+  size: 14523
+  modified: '2023-04-19T20:20:12'
+  type: wpull log
+  extension: .log
+- name: duma.perm.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/duma.perm.ru/duma.perm.ru.warc.gz
+  size: 5880
+  modified: '2023-04-19T20:20:12'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-duma.perm.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/duma.perm.ru/sitearchive-duma.perm.ru.db
+  size: 32768
+  modified: '2023-04-19T20:20:12'
+  type: wpull database
+  extension: .db

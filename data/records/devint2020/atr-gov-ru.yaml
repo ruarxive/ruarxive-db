@@ -1,0 +1,46 @@
+id: atr-gov-ru
+name: atr.gov.ru (2020-12-03)
+url: https://atr.gov.ru
+domain: atr.gov.ru
+created: '2020-12-03T16:38:18'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: atr.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/atr.gov.ru/atr.gov.ru.cdx
+  size: 1402065
+  modified: '2020-12-03T16:38:18'
+  type: CDX
+  extension: .cdx
+- name: atr.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/atr.gov.ru/atr.gov.ru.db
+  size: 33112064
+  modified: '2020-12-03T16:38:20'
+  type: ''
+  extension: .db
+- name: atr.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/atr.gov.ru/atr.gov.ru.log
+  size: 2347574
+  modified: '2020-12-03T16:38:20'
+  type: wpull log
+  extension: .log
+- name: atr.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/atr.gov.ru/atr.gov.ru.warc.gz
+  size: 568658780
+  modified: '2020-12-03T16:38:18'
+  type: WARC
+  extension: .warc.gz
+- name: warc-extractor.py
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/atr.gov.ru/warc-extractor.py
+  size: 26748
+  modified: '2020-12-02T12:43:05'
+  type: ''
+  extension: .py

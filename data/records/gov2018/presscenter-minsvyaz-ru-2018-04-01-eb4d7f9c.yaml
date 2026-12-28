@@ -1,0 +1,44 @@
+id: presscenter-minsvyaz-ru-2018-04-01-eb4d7f9c
+name: presscenter.minsvyaz.ru (2018-04-01)
+url: https://presscenter.minsvyaz.ru
+domain: presscenter.minsvyaz.ru
+created: '2018-04-01'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: presscenter.minsvyaz.ru-2018-04-01-eb4d7f9c-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/presscenter.minsvyaz.ru-2018-04-01-eb4d7f9c/presscenter.minsvyaz.ru-2018-04-01-eb4d7f9c-00000.warc.gz
+  size: 6119
+  modified: '2018-04-01T22:42:07'
+  type: WARC
+  extension: .warc.gz
+- name: presscenter.minsvyaz.ru-2018-04-01-eb4d7f9c-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/presscenter.minsvyaz.ru-2018-04-01-eb4d7f9c/presscenter.minsvyaz.ru-2018-04-01-eb4d7f9c-meta.warc.gz
+  size: 2949
+  modified: '2018-04-01T22:42:08'
+  type: WARC
+  extension: .warc.gz
+- name: presscenter.minsvyaz.ru-2018-04-01-eb4d7f9c.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/presscenter.minsvyaz.ru-2018-04-01-eb4d7f9c/presscenter.minsvyaz.ru-2018-04-01-eb4d7f9c.cdx
+  size: 629
+  modified: '2018-04-01T22:42:07'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/presscenter.minsvyaz.ru-2018-04-01-eb4d7f9c/wpull.db
+  size: 10240
+  modified: '2018-04-01T22:42:07'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/presscenter.minsvyaz.ru-2018-04-01-eb4d7f9c/wpull.log
+  size: 1267
+  modified: '2018-04-01T22:42:08'
+  type: wpull log
+  extension: .log

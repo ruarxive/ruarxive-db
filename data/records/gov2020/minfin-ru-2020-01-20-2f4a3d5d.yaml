@@ -1,0 +1,76 @@
+id: minfin-ru-2020-01-20-2f4a3d5d
+name: minfin.ru (2020-01-20)
+url: https://www.minfin.ru
+domain: minfin.ru
+created: '2020-01-20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minfin.ru-2020-01-20-2f4a3d5d/wpull.db
+  size: 43859968
+  modified: '2020-01-22T02:04:10'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minfin.ru-2020-01-20-2f4a3d5d/wpull.log
+  size: 47616757
+  modified: '2020-01-22T02:04:11'
+  type: wpull log
+  extension: .log
+- name: www.minfin.ru-2020-01-20-2f4a3d5d-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minfin.ru-2020-01-20-2f4a3d5d/www.minfin.ru-2020-01-20-2f4a3d5d-00000.warc.gz
+  size: 5376452141
+  modified: '2020-01-20T20:06:25'
+  type: WARC
+  extension: .warc.gz
+- name: www.minfin.ru-2020-01-20-2f4a3d5d-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minfin.ru-2020-01-20-2f4a3d5d/www.minfin.ru-2020-01-20-2f4a3d5d-00001.warc.gz
+  size: 5370657746
+  modified: '2020-01-21T00:55:49'
+  type: WARC
+  extension: .warc.gz
+- name: www.minfin.ru-2020-01-20-2f4a3d5d-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minfin.ru-2020-01-20-2f4a3d5d/www.minfin.ru-2020-01-20-2f4a3d5d-00002.warc.gz
+  size: 5734892507
+  modified: '2020-01-21T02:27:58'
+  type: WARC
+  extension: .warc.gz
+- name: www.minfin.ru-2020-01-20-2f4a3d5d-00003.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minfin.ru-2020-01-20-2f4a3d5d/www.minfin.ru-2020-01-20-2f4a3d5d-00003.warc.gz
+  size: 5493849465
+  modified: '2020-01-21T02:49:01'
+  type: WARC
+  extension: .warc.gz
+- name: www.minfin.ru-2020-01-20-2f4a3d5d-00004.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minfin.ru-2020-01-20-2f4a3d5d/www.minfin.ru-2020-01-20-2f4a3d5d-00004.warc.gz
+  size: 5374523531
+  modified: '2020-01-21T03:38:17'
+  type: WARC
+  extension: .warc.gz
+- name: www.minfin.ru-2020-01-20-2f4a3d5d-00005.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minfin.ru-2020-01-20-2f4a3d5d/www.minfin.ru-2020-01-20-2f4a3d5d-00005.warc.gz
+  size: 6010265326
+  modified: '2020-01-21T06:07:04'
+  type: WARC
+  extension: .warc.gz
+- name: www.minfin.ru-2020-01-20-2f4a3d5d-00006.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minfin.ru-2020-01-20-2f4a3d5d/www.minfin.ru-2020-01-20-2f4a3d5d-00006.warc.gz
+  size: 4578393318
+  modified: '2020-01-22T02:04:11'
+  type: WARC
+  extension: .warc.gz
+- name: www.minfin.ru-2020-01-20-2f4a3d5d.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minfin.ru-2020-01-20-2f4a3d5d/www.minfin.ru-2020-01-20-2f4a3d5d.cdx
+  size: 30215100
+  modified: '2020-01-22T02:04:10'
+  type: CDX
+  extension: .cdx

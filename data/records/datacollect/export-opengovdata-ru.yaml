@@ -1,0 +1,18 @@
+id: export-opengovdata-ru
+name: 'export.opengovdata.ru: копия сайта с наборами данных'
+url: https://export.opengovdata.ru
+domain: export.opengovdata.ru
+created: '2017-04-29T18:25:46'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: export.opengovdata.ru.7z
+  url: https://cdn.ruarxive.org/public/datacollect/export.opengovdata.ru/export.opengovdata.ru.7z
+  size: 429556596
+  modified: '2017-04-29T18:25:46'
+  type: ''
+  extension: .7z

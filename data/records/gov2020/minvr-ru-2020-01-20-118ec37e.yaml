@@ -1,0 +1,82 @@
+id: minvr-ru-2020-01-20-118ec37e
+name: minvr.ru (2020-01-20)
+url: https://minvr.ru
+domain: minvr.ru
+created: '2020-01-20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: minvr.ru-2020-01-20-118ec37e-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minvr.ru-2020-01-20-118ec37e/minvr.ru-2020-01-20-118ec37e-00000.warc.gz
+  size: 5617643318
+  modified: '2020-01-21T00:30:59'
+  type: WARC
+  extension: .warc.gz
+- name: minvr.ru-2020-01-20-118ec37e-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minvr.ru-2020-01-20-118ec37e/minvr.ru-2020-01-20-118ec37e-00001.warc.gz
+  size: 5370166917
+  modified: '2020-01-21T04:42:39'
+  type: WARC
+  extension: .warc.gz
+- name: minvr.ru-2020-01-20-118ec37e-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minvr.ru-2020-01-20-118ec37e/minvr.ru-2020-01-20-118ec37e-00002.warc.gz
+  size: 5369352004
+  modified: '2020-01-21T08:20:42'
+  type: WARC
+  extension: .warc.gz
+- name: minvr.ru-2020-01-20-118ec37e-00003.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minvr.ru-2020-01-20-118ec37e/minvr.ru-2020-01-20-118ec37e-00003.warc.gz
+  size: 5371540797
+  modified: '2020-01-21T11:37:35'
+  type: WARC
+  extension: .warc.gz
+- name: minvr.ru-2020-01-20-118ec37e-00004.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minvr.ru-2020-01-20-118ec37e/minvr.ru-2020-01-20-118ec37e-00004.warc.gz
+  size: 5565985153
+  modified: '2020-01-21T13:21:09'
+  type: WARC
+  extension: .warc.gz
+- name: minvr.ru-2020-01-20-118ec37e-00005.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minvr.ru-2020-01-20-118ec37e/minvr.ru-2020-01-20-118ec37e-00005.warc.gz
+  size: 5373882403
+  modified: '2020-01-21T16:52:47'
+  type: WARC
+  extension: .warc.gz
+- name: minvr.ru-2020-01-20-118ec37e-00006.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minvr.ru-2020-01-20-118ec37e/minvr.ru-2020-01-20-118ec37e-00006.warc.gz
+  size: 5368716114
+  modified: '2020-01-21T21:56:06'
+  type: WARC
+  extension: .warc.gz
+- name: minvr.ru-2020-01-20-118ec37e-00007.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minvr.ru-2020-01-20-118ec37e/minvr.ru-2020-01-20-118ec37e-00007.warc.gz
+  size: 317119833
+  modified: '2020-01-22T02:04:14'
+  type: WARC
+  extension: .warc.gz
+- name: minvr.ru-2020-01-20-118ec37e.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minvr.ru-2020-01-20-118ec37e/minvr.ru-2020-01-20-118ec37e.cdx
+  size: 25766620
+  modified: '2020-01-22T02:04:14'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minvr.ru-2020-01-20-118ec37e/wpull.db
+  size: 39326720
+  modified: '2020-01-22T02:04:14'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minvr.ru-2020-01-20-118ec37e/wpull.log
+  size: 42186992
+  modified: '2020-01-22T02:04:14'
+  type: wpull log
+  extension: .log

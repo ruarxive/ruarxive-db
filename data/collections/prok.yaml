@@ -3,7 +3,8 @@ slug: prok
 name: Прокуратура РФ
 storage_paths:
 - webcollect2017/prok/
-num_records: 120
+- webcollect2020/prok/
+num_records: 121
 records:
 - id: adygproc-ru-2017-04-03-9722fcd9
   name: adygproc.ru (2017-04-03)
@@ -122,6 +123,13 @@ records:
   status_id: collected
   created: '2017-05-15'
   domain: genproc.gov.ru
+- id: genproc-gov-ru-20201230
+  name: genproc.gov.ru (2020-12-30)
+  url: https://www.genproc.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-30T01:47:46'
+  domain: genproc.gov.ru
 - id: genprok-szfo-ru-2017-06-20-c41af89e
   name: genprok-szfo.ru (2017-06-20)
   url: https://genprok-szfo.ru
@@ -146,8 +154,6 @@ records:
 - id: gprfdfo-ru-2017-06-19-36b8d2fa
   name: gprfdfo.ru (2017-06-19)
   url: https://gprfdfo.ru
-  status: собран
-  status_id: collected
   created: '2017-06-19'
   domain: gprfdfo.ru
 - id: gvp-gov-ru-2017-04-04-114e29f3
@@ -818,8 +824,6 @@ records:
 - id: xn--80aa2apegcbrhd-xn--80aaaac8algcbgbck3fl0q-xn--p1ai-2017-04-03-ed77cc88
   name: xn--80aa2apegcbrhd.xn--80aaaac8algcbgbck3fl0q.xn--p1ai (2017-04-03)
   url: https://xn--80aa2apegcbrhd.xn--80aaaac8algcbgbck3fl0q.xn--p1ai
-  status: собран
-  status_id: collected
   created: '2017-04-03'
   domain: xn--80aa2apegcbrhd.xn--80aaaac8algcbgbck3fl0q.xn--p1ai
 - id: yarprok-ru-2017-04-04-493c4ef7

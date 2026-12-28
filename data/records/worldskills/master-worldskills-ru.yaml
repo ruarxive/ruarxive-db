@@ -1,0 +1,40 @@
+id: master-worldskills-ru
+name: master.worldskills.ru (2022-11-10)
+url: https://master.worldskills.ru
+domain: master.worldskills.ru
+created: '2022-11-10T16:56:53'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: master.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/master.worldskills.ru/master.worldskills.ru.cdx
+  size: 25242
+  modified: '2022-11-10T16:56:53'
+  type: CDX
+  extension: .cdx
+- name: master.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/master.worldskills.ru/master.worldskills.ru.log
+  size: 287936
+  modified: '2022-11-10T16:56:53'
+  type: wpull log
+  extension: .log
+- name: master.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/master.worldskills.ru/master.worldskills.ru.warc.gz
+  size: 1562554
+  modified: '2022-11-10T16:56:53'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-master.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/master.worldskills.ru/sitearchive-master.worldskills.ru.db
+  size: 77824
+  modified: '2022-11-10T16:56:53'
+  type: wpull database
+  extension: .db

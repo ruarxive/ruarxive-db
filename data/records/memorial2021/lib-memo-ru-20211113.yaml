@@ -1,0 +1,34 @@
+id: lib-memo-ru-20211113
+name: lib.memo.ru (2021-11-13)
+url: https://lib.memo.ru
+domain: lib.memo.ru
+created: '2021-11-13T22:56:22'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: memorial2021
+  slug: memorial2021
+  name: «Мемориал», 2021
+resources:
+- name: lib.memo.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/lib.memo.ru/lib.memo.ru.log
+  size: 698375
+  modified: '2021-11-13T22:56:37'
+  type: wpull log
+  extension: .log
+- name: lib.memo.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/lib.memo.ru/lib.memo.ru.warc.gz
+  size: 6521258389
+  modified: '2021-11-13T22:56:22'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-lib.memo.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/lib.memo.ru/sitearchive-lib.memo.ru.db
+  size: 27025408
+  modified: '2021-11-13T22:56:37'
+  type: wpull database
+  extension: .db

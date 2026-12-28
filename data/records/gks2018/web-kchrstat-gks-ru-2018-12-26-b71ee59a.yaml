@@ -1,0 +1,44 @@
+id: web-kchrstat-gks-ru-2018-12-26-b71ee59a
+name: web.kchrstat.gks.ru (2018-12-26)
+url: https://web.kchrstat.gks.ru
+domain: web.kchrstat.gks.ru
+created: '2018-12-26'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: web.kchrstat.gks.ru-2018-12-26-b71ee59a-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/web.kchrstat.gks.ru-2018-12-26-b71ee59a/web.kchrstat.gks.ru-2018-12-26-b71ee59a-00000.warc.gz
+  size: 8881
+  modified: '2020-01-17T17:07:14'
+  type: WARC
+  extension: .warc.gz
+- name: web.kchrstat.gks.ru-2018-12-26-b71ee59a-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/web.kchrstat.gks.ru-2018-12-26-b71ee59a/web.kchrstat.gks.ru-2018-12-26-b71ee59a-meta.warc.gz
+  size: 2899
+  modified: '2020-01-17T17:07:13'
+  type: WARC
+  extension: .warc.gz
+- name: web.kchrstat.gks.ru-2018-12-26-b71ee59a.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/web.kchrstat.gks.ru-2018-12-26-b71ee59a/web.kchrstat.gks.ru-2018-12-26-b71ee59a.cdx
+  size: 608
+  modified: '2020-01-17T17:07:15'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/web.kchrstat.gks.ru-2018-12-26-b71ee59a/wpull.db
+  size: 10240
+  modified: '2020-01-17T17:07:14'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/web.kchrstat.gks.ru-2018-12-26-b71ee59a/wpull.log
+  size: 1184
+  modified: '2020-01-17T17:07:13'
+  type: wpull log
+  extension: .log

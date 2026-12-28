@@ -1,0 +1,46 @@
+id: apkrcforum-gks-ru-2018-12-26-36f41b0f
+name: apkrcforum.gks.ru (2018-12-26)
+url: https://apkrcforum.gks.ru
+domain: apkrcforum.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: apkrcforum.gks.ru-2018-12-26-36f41b0f-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/apkrcforum.gks.ru-2018-12-26-36f41b0f/apkrcforum.gks.ru-2018-12-26-36f41b0f-00000.warc.gz
+  size: 193630
+  modified: '2020-01-17T16:32:37'
+  type: WARC
+  extension: .warc.gz
+- name: apkrcforum.gks.ru-2018-12-26-36f41b0f-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/apkrcforum.gks.ru-2018-12-26-36f41b0f/apkrcforum.gks.ru-2018-12-26-36f41b0f-meta.warc.gz
+  size: 2939
+  modified: '2020-01-17T16:32:41'
+  type: WARC
+  extension: .warc.gz
+- name: apkrcforum.gks.ru-2018-12-26-36f41b0f.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/apkrcforum.gks.ru-2018-12-26-36f41b0f/apkrcforum.gks.ru-2018-12-26-36f41b0f.cdx
+  size: 792
+  modified: '2020-01-17T16:32:39'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/apkrcforum.gks.ru-2018-12-26-36f41b0f/wpull.db
+  size: 10240
+  modified: '2020-01-17T16:32:39'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/apkrcforum.gks.ru-2018-12-26-36f41b0f/wpull.log
+  size: 1413
+  modified: '2020-01-17T16:32:38'
+  type: wpull log
+  extension: .log

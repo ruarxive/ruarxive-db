@@ -1,0 +1,226 @@
+id: nkr
+slug: nkr
+name: Нагорный Карабах (Арцах), 2023
+description: Сайты органов власти, СМИ и организаций Нагорного Карабаха, собранные
+  22–25 сентября 2023 года
+storage_paths:
+- nkr/webarchive/
+num_records: 31
+records:
+- id: aegmm-org
+  name: aegmm.org (2023-09-24)
+  url: https://aegmm.org
+  status: собран
+  status_id: collected
+  created: '2023-09-24T21:46:20'
+  domain: aegmm.org
+- id: artsakhdiocese-am
+  name: artsakhdiocese.am (2023-09-24)
+  url: https://artsakhdiocese.am
+  status: собран
+  status_id: collected
+  created: '2023-09-24T20:58:55'
+  domain: artsakhdiocese.am
+- id: artsakhinstitute-org
+  name: artsakhinstitute.org (2023-09-24)
+  url: https://artsakhinstitute.org
+  status: собран
+  status_id: collected
+  created: '2023-09-24T09:43:04'
+  domain: artsakhinstitute.org
+- id: artsakhlib-am
+  name: artsakhlib.am (2023-09-23)
+  url: https://artsakhlib.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T09:47:17'
+  domain: artsakhlib.am
+- id: artsakhombuds-am
+  name: artsakhombuds.am (2023-09-22)
+  url: https://artsakhombuds.am
+  status: собран
+  status_id: collected
+  created: '2023-09-22T15:00:15'
+  domain: artsakhombuds.am
+- id: artsakhpress-am
+  name: artsakhpress.am (2023-09-23)
+  url: https://artsakhpress.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T21:20:19'
+  domain: artsakhpress.am
+- id: artsakhradio-am
+  name: artsakhradio.am (2023-09-23)
+  url: https://artsakhradio.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T21:23:30'
+  domain: artsakhradio.am
+- id: artsakhtert-com
+  name: artsakhtert.com (2023-09-22)
+  url: https://www.artsakhtert.com
+  status: собран
+  status_id: collected
+  created: '2023-09-22T18:39:05'
+  domain: artsakhtert.com
+- id: artsakhwriters-com
+  name: artsakhwriters.com (2023-09-23)
+  url: https://artsakhwriters.com
+  status: собран
+  status_id: collected
+  created: '2023-09-23T00:34:59'
+  domain: artsakhwriters.com
+- id: csc-nk-am
+  name: csc.nk.am (2023-09-23)
+  url: https://www.csc.nk.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T10:52:45'
+  domain: csc.nk.am
+- id: edu-nk-am
+  name: edu.nk.am (2023-09-23)
+  url: https://edu.nk.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T12:49:15'
+  domain: edu.nk.am
+- id: gandzasar-ru
+  name: gandzasar.ru (2023-09-24)
+  url: https://www.gandzasar.ru
+  status: собран
+  status_id: collected
+  created: '2023-09-24T09:30:21'
+  domain: gandzasar.ru
+- id: gov-nkr-am
+  name: gov.nkr.am (2023-09-22)
+  url: https://gov.nkr.am
+  status: собран
+  status_id: collected
+  created: '2023-09-22T16:14:23'
+  domain: gov.nkr.am
+- id: grigornarekatsi-am
+  name: grigornarekatsi.am (2023-09-23)
+  url: https://www.grigornarekatsi.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T09:46:27'
+  domain: grigornarekatsi.am
+- id: minagro-nkr-am
+  name: minagro.nkr.am (2023-09-23)
+  url: https://minagro.nkr.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T19:06:14'
+  domain: minagro.nkr.am
+- id: minfin-nkr-am
+  name: minfin-nkr.am (2023-09-22)
+  url: https://minfin-nkr.am
+  status: собран
+  status_id: collected
+  created: '2023-09-22T16:40:53'
+  domain: minfin-nkr.am
+- id: minjustnkr-am
+  name: minjustnkr.am (2023-09-25)
+  url: https://minjustnkr.am
+  status: собран
+  status_id: collected
+  created: '2023-09-25T19:29:28'
+  domain: minjustnkr.am
+- id: mmu-am
+  name: mmu.am (2023-09-23)
+  url: https://mmu.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T19:06:31'
+  domain: mmu.am
+- id: mnp-nkr-am
+  name: mnp.nkr.am (2023-09-25)
+  url: https://mnp.nkr.am
+  status: собран
+  status_id: collected
+  created: '2023-09-25T19:18:50'
+  domain: mnp.nkr.am
+- id: mohnkr-am
+  name: mohnkr.am (2023-09-23)
+  url: https://mohnkr.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T12:58:08'
+  domain: mohnkr.am
+- id: monuments-nk-am
+  name: monuments.nk.am (2023-09-23)
+  url: https://monuments.nk.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T10:56:51'
+  domain: monuments.nk.am
+- id: monumentwatch-org
+  name: monumentwatch.org (2023-09-23)
+  url: https://monumentwatch.org
+  status: собран
+  status_id: collected
+  created: '2023-09-23T00:42:47'
+  domain: monumentwatch.org
+- id: mss-nkr-am
+  name: mss.nkr.am (2023-09-24)
+  url: https://mss.nkr.am
+  status: собран
+  status_id: collected
+  created: '2023-09-24T04:37:09'
+  domain: mss.nkr.am
+- id: nankr-am
+  name: nankr.am (2023-09-23)
+  url: https://www.nankr.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T08:35:16'
+  domain: nankr.am
+- id: nkr-am
+  name: nkr.am (2023-09-23)
+  url: https://www.nkr.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T16:09:25'
+  domain: nkr.am
+- id: nkrmil-am
+  name: nkrmil.am (2023-09-23)
+  url: https://nkrmil.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T12:57:26'
+  domain: nkrmil.am
+- id: police-nk-am
+  name: police.nk.am (2023-09-25)
+  url: https://police.nk.am
+  status: собран
+  status_id: collected
+  created: '2023-09-25T22:00:58'
+  domain: police.nk.am
+- id: scientificartsakh-com
+  name: scientificartsakh.com (2023-09-24)
+  url: https://scientificartsakh.com
+  status: собран
+  status_id: collected
+  created: '2023-09-24T09:42:16'
+  domain: scientificartsakh.com
+- id: secco-nk-am
+  name: secco.nk.am (2023-09-22)
+  url: https://secco.nk.am
+  status: собран
+  status_id: collected
+  created: '2023-09-22T16:45:46'
+  domain: secco.nk.am
+- id: supervision-nk-am
+  name: supervision.nk.am (2023-09-23)
+  url: https://www.supervision.nk.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T10:55:00'
+  domain: supervision.nk.am
+- id: tax-nk-am
+  name: tax.nk.am (2023-09-23)
+  url: https://www.tax.nk.am
+  status: собран
+  status_id: collected
+  created: '2023-09-23T09:31:09'
+  domain: tax.nk.am

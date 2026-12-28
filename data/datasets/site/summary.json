@@ -72,9 +72,9 @@
   "unknownDirs": [],
   "catalog": {
     "url": "https://github.com/ruarxive/ruarxive-db",
-    "collections": 97,
-    "records": 2754,
-    "uncatalogued": 74
+    "collections": 115,
+    "records": 3546,
+    "uncatalogued": 3
   },
   "totals": {
     "bytes": 14503336380727,
@@ -201,7 +201,7 @@
     },
     {
       "name": "gov2020",
-      "title": null,
+      "title": "Государственные сайты, 2020",
       "bytes": 821846805184,
       "files": 554,
       "domains": 33,
@@ -209,7 +209,7 @@
     },
     {
       "name": "gov2018",
-      "title": null,
+      "title": "Государственные сайты, 2018",
       "bytes": 795626698150,
       "files": 5167,
       "domains": 253,
@@ -225,7 +225,7 @@
     },
     {
       "name": "ikmo",
-      "title": null,
+      "title": "Избирательные комиссии муниципальных образований, 2023",
       "bytes": 581849475042,
       "files": 113,
       "domains": 19,
@@ -273,7 +273,7 @@
     },
     {
       "name": "devint2020",
-      "title": null,
+      "title": "Институты развития, 2020",
       "bytes": 257377351622,
       "files": 211,
       "domains": 46,
@@ -289,7 +289,7 @@
     },
     {
       "name": "gov2021",
-      "title": null,
+      "title": "Государственные сайты, 2021",
       "bytes": 233797429015,
       "files": 90,
       "domains": 23,
@@ -305,7 +305,7 @@
     },
     {
       "name": "government",
-      "title": null,
+      "title": "Государственные сайты, 2022",
       "bytes": 188085126859,
       "files": 228,
       "domains": 53,
@@ -321,7 +321,7 @@
     },
     {
       "name": "gks2018",
-      "title": null,
+      "title": "Росстат и его территориальные органы, 2018",
       "bytes": 178594483643,
       "files": 2305,
       "domains": 119,
@@ -497,7 +497,7 @@
     },
     {
       "name": "gov2019",
-      "title": null,
+      "title": "Государственные сайты, 2019",
       "bytes": 41114761494,
       "files": 90,
       "domains": 5,
@@ -585,7 +585,7 @@
     },
     {
       "name": "worldskills",
-      "title": null,
+      "title": "WorldSkills Россия, 2022",
       "bytes": 30414020561,
       "files": 567,
       "domains": 135,
@@ -681,7 +681,7 @@
     },
     {
       "name": "kgi",
-      "title": null,
+      "title": "Комитет гражданских инициатив, 2020",
       "bytes": 19021996232,
       "files": 40,
       "domains": 7,
@@ -777,7 +777,7 @@
     },
     {
       "name": "muni",
-      "title": null,
+      "title": "Муниципальные сайты, 2018",
       "bytes": 8614753610,
       "files": 18,
       "domains": 1,
@@ -801,7 +801,7 @@
     },
     {
       "name": "opengov2019",
-      "title": null,
+      "title": "Открытое правительство, 2019",
       "bytes": 7793864373,
       "files": 39,
       "domains": 2,
@@ -1089,7 +1089,7 @@
     },
     {
       "name": "wikicollect",
-      "title": null,
+      "title": "Дампы вики-сайтов, 2015–2017",
       "bytes": 1366713100,
       "files": 14,
       "domains": 14,

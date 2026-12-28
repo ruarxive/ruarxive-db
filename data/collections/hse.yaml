@@ -8,21 +8,15 @@ records:
 - id: python-math-hse-info-8080-github-ischurov-2018-03-13-45456b74
   name: python.math-hse.info-8080-github-ischurov (2018-03-13)
   url: http://python.math-hse.info:8080/github/ischurov
-  status: собран
-  status_id: collected
   created: '2018-03-13'
   domain: python.math-hse.info
 - id: python-math-hse-info-8080-github-ischurov-2018-03-13-4d3300e2
   name: python.math-hse.info-8080-github-ischurov (2018-03-13)
   url: http://python.math-hse.info:8080/github/ischurov
-  status: собран
-  status_id: collected
   created: '2018-03-13'
   domain: python.math-hse.info
 - id: python-math-hse-info-8080-github-ischurov-2018-03-13-fe9f5328
   name: python.math-hse.info-8080-github-ischurov (2018-03-13)
   url: http://python.math-hse.info:8080/github/ischurov
-  status: собран
-  status_id: collected
   created: '2018-03-13'
   domain: python.math-hse.info

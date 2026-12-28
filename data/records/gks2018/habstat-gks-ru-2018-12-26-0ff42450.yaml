@@ -1,0 +1,46 @@
+id: habstat-gks-ru-2018-12-26-0ff42450
+name: habstat.gks.ru (2018-12-26)
+url: https://habstat.gks.ru
+domain: habstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: habstat.gks.ru-2018-12-26-0ff42450-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/habstat.gks.ru-2018-12-26-0ff42450/habstat.gks.ru-2018-12-26-0ff42450-00000.warc.gz
+  size: 2418603373
+  modified: '2020-01-17T17:39:33'
+  type: WARC
+  extension: .warc.gz
+- name: habstat.gks.ru-2018-12-26-0ff42450-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/habstat.gks.ru-2018-12-26-0ff42450/habstat.gks.ru-2018-12-26-0ff42450-meta.warc.gz
+  size: 1098959
+  modified: '2020-01-17T17:37:30'
+  type: WARC
+  extension: .warc.gz
+- name: habstat.gks.ru-2018-12-26-0ff42450.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/habstat.gks.ru-2018-12-26-0ff42450/habstat.gks.ru-2018-12-26-0ff42450.cdx
+  size: 9319357
+  modified: '2020-01-17T17:37:29'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/habstat.gks.ru-2018-12-26-0ff42450/wpull.db
+  size: 21415936
+  modified: '2020-01-17T17:37:31'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/habstat.gks.ru-2018-12-26-0ff42450/wpull.log
+  size: 15189264
+  modified: '2020-01-17T17:37:28'
+  type: wpull log
+  extension: .log

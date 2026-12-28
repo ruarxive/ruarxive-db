@@ -1,0 +1,52 @@
+id: gasu-gov-ru-20230303
+name: gasu.gov.ru (2023-03-03)
+url: https://gasu.gov.ru
+domain: gasu.gov.ru
+created: '2023-03-03T00:02:29'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov
+  slug: gov
+  name: Государственные сайты
+resources:
+- name: gasu.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/gasu.gov.ru/gasu.gov.ru.cdx
+  size: 102122
+  modified: '2023-03-03T00:02:27'
+  type: CDX
+  extension: .cdx
+- name: gasu.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/gasu.gov.ru/gasu.gov.ru.log
+  size: 1924480
+  modified: '2023-03-03T00:07:06'
+  type: wpull log
+  extension: .log
+- name: gasu.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/gasu.gov.ru/gasu.gov.ru.warc.gz
+  size: 16151000
+  modified: '2023-03-03T00:02:29'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-gasu.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/gasu.gov.ru/sitearchive-gasu.gov.ru.db
+  size: 28012544
+  modified: '2023-03-03T00:02:16'
+  type: wpull database
+  extension: .db
+- name: sitearchive-gasu.gov.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/gasu.gov.ru/sitearchive-gasu.gov.ru.db-shm
+  size: 32768
+  modified: '2023-03-03T00:02:36'
+  type: service
+  extension: .db-shm
+- name: sitearchive-gasu.gov.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/gasu.gov.ru/sitearchive-gasu.gov.ru.db-wal
+  size: 15915592
+  modified: '2023-03-03T00:02:29'
+  type: service
+  extension: .db-wal

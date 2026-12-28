@@ -116,8 +116,6 @@ records:
 - id: mathlib-ru-2017-06-28-1bf664a9
   name: mathlib.ru (2017-06-28)
   url: https://mathlib.ru
-  status: собран
-  status_id: collected
   created: '2017-06-28'
   domain: mathlib.ru
 - id: mathnet-ru-2017-06-28-e08aec3d

@@ -1,0 +1,34 @@
+id: ncmu-ru
+name: ncmu.ru (2022-02-20)
+url: https://ncmu.ru
+domain: ncmu.ru
+created: '2022-02-20T04:23:00'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: ncmu.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ncmu.ru/ncmu.ru.log
+  size: 573662
+  modified: '2022-02-20T04:23:00'
+  type: wpull log
+  extension: .log
+- name: ncmu.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ncmu.ru/ncmu.ru.warc.gz
+  size: 270261145
+  modified: '2022-02-20T04:23:00'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-ncmu.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ncmu.ru/sitearchive-ncmu.ru.db
+  size: 630784
+  modified: '2022-02-20T04:23:01'
+  type: wpull database
+  extension: .db

@@ -1,0 +1,46 @@
+id: gosinvest-open-gov-ru-2018-05-17-56a1ff8c
+name: gosinvest.open.gov.ru (2018-05-17)
+url: https://gosinvest.open.gov.ru
+domain: gosinvest.open.gov.ru
+created: '2018-05-17'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: gosinvest.open.gov.ru-2018-05-17-56a1ff8c-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/gosinvest.open.gov.ru-2018-05-17-56a1ff8c/gosinvest.open.gov.ru-2018-05-17-56a1ff8c-00000.warc.gz
+  size: 2159569537
+  modified: '2018-05-17T20:52:21'
+  type: WARC
+  extension: .warc.gz
+- name: gosinvest.open.gov.ru-2018-05-17-56a1ff8c-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/gosinvest.open.gov.ru-2018-05-17-56a1ff8c/gosinvest.open.gov.ru-2018-05-17-56a1ff8c-meta.warc.gz
+  size: 321642
+  modified: '2018-05-17T20:52:22'
+  type: WARC
+  extension: .warc.gz
+- name: gosinvest.open.gov.ru-2018-05-17-56a1ff8c.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/gosinvest.open.gov.ru-2018-05-17-56a1ff8c/gosinvest.open.gov.ru-2018-05-17-56a1ff8c.cdx
+  size: 2411115
+  modified: '2018-05-17T20:52:21'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/gosinvest.open.gov.ru-2018-05-17-56a1ff8c/wpull.db
+  size: 2631680
+  modified: '2018-05-17T20:52:21'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/gosinvest.open.gov.ru-2018-05-17-56a1ff8c/wpull.log
+  size: 3570503
+  modified: '2018-05-17T20:52:22'
+  type: wpull log
+  extension: .log

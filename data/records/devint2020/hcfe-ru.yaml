@@ -1,0 +1,40 @@
+id: hcfe-ru
+name: hcfe.ru (2020-12-03)
+url: https://hcfe.ru
+domain: hcfe.ru
+created: '2020-12-03T21:08:45'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: hcfe.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/hcfe.ru/hcfe.ru.cdx
+  size: 17795889
+  modified: '2020-12-03T21:08:45'
+  type: CDX
+  extension: .cdx
+- name: hcfe.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/hcfe.ru/hcfe.ru.db
+  size: 22781952
+  modified: '2020-12-03T21:19:41'
+  type: ''
+  extension: .db
+- name: hcfe.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/hcfe.ru/hcfe.ru.log
+  size: 30936973
+  modified: '2020-12-03T21:19:41'
+  type: wpull log
+  extension: .log
+- name: hcfe.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/hcfe.ru/hcfe.ru.warc.gz
+  size: 5963953789
+  modified: '2020-12-03T21:08:45'
+  type: WARC
+  extension: .warc.gz

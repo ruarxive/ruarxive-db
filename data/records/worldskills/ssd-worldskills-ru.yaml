@@ -1,0 +1,40 @@
+id: ssd-worldskills-ru
+name: ssd.worldskills.ru (2022-11-10)
+url: https://ssd.worldskills.ru
+domain: ssd.worldskills.ru
+created: '2022-11-10T16:55:10'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: sitearchive-ssd.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/ssd.worldskills.ru/sitearchive-ssd.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T16:55:10'
+  type: wpull database
+  extension: .db
+- name: ssd.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/ssd.worldskills.ru/ssd.worldskills.ru.cdx
+  size: 2402
+  modified: '2022-11-10T16:55:10'
+  type: CDX
+  extension: .cdx
+- name: ssd.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/ssd.worldskills.ru/ssd.worldskills.ru.log
+  size: 44577
+  modified: '2022-11-10T16:55:10'
+  type: wpull log
+  extension: .log
+- name: ssd.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/ssd.worldskills.ru/ssd.worldskills.ru.warc.gz
+  size: 198727
+  modified: '2022-11-10T16:55:10'
+  type: WARC
+  extension: .warc.gz

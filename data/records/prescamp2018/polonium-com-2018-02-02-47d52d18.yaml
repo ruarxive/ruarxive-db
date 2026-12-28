@@ -1,0 +1,46 @@
+id: polonium-com-2018-02-02-47d52d18
+name: polonium.com (2018-02-02)
+url: https://www.polonium.com
+domain: polonium.com
+created: '2018-02-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: prescamp2018
+  slug: prescamp2018
+  name: 'Выборы президента России: сайты кандидатов, 2017–2018'
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/www.polonium.com-2018-02-02-47d52d18/wpull.db
+  size: 174080
+  modified: '2018-02-03T00:25:13'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/www.polonium.com-2018-02-02-47d52d18/wpull.log
+  size: 222992
+  modified: '2018-02-03T00:25:13'
+  type: wpull log
+  extension: .log
+- name: www.polonium.com-2018-02-02-47d52d18-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/www.polonium.com-2018-02-02-47d52d18/www.polonium.com-2018-02-02-47d52d18-00000.warc.gz
+  size: 112486832
+  modified: '2018-02-03T00:25:13'
+  type: WARC
+  extension: .warc.gz
+- name: www.polonium.com-2018-02-02-47d52d18-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/www.polonium.com-2018-02-02-47d52d18/www.polonium.com-2018-02-02-47d52d18-meta.warc.gz
+  size: 23770
+  modified: '2018-02-03T00:25:13'
+  type: WARC
+  extension: .warc.gz
+- name: www.polonium.com-2018-02-02-47d52d18.cdx
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/www.polonium.com-2018-02-02-47d52d18/www.polonium.com-2018-02-02-47d52d18.cdx
+  size: 153971
+  modified: '2018-02-03T00:25:13'
+  type: CDX
+  extension: .cdx

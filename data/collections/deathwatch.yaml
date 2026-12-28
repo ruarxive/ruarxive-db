@@ -4,8 +4,9 @@ name: Мониторинг закрытия сайтов
 created: '2022-11-14T14:56:08.000Z'
 storage_paths:
 - webcollect2022/deathwatch/
+- webcollect2023/deathwatch/
 - webcollect2024/deathwatch/
-num_records: 5
+num_records: 7
 records:
 - id: chesspro-ru
   name: chesspro.ru (2024-03-01)
@@ -28,6 +29,13 @@ records:
   status_id: collected
   created: '2022-11-14T14:55:40.000Z'
   domain: frs.noosphere.ru
+- id: lexico-com
+  name: lexico.com (2022-08-30)
+  url: https://lexico.com
+  status: собран
+  status_id: collected
+  created: '2022-08-30T14:11:03'
+  domain: lexico.com
 - id: monocle-ru
   name: monocle.ru (2023-10-17)
   url: https://monocle.ru
@@ -42,3 +50,10 @@ records:
   status_id: collected
   created: '2024-05-21'
   domain: olegmoroz.ru
+- id: sova-center-ru
+  name: sova-center.ru (2023-09-02)
+  url: https://sova-center.ru
+  status: собран
+  status_id: collected
+  created: '2023-09-02T01:52:33'
+  domain: sova-center.ru

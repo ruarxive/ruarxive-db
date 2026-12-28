@@ -1,0 +1,34 @@
+id: covid-economy-gov-ru
+name: covid.economy.gov.ru (2022-02-20)
+url: https://covid.economy.gov.ru
+domain: covid.economy.gov.ru
+created: '2022-02-20T09:37:16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: covid.economy.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/covid.economy.gov.ru/covid.economy.gov.ru.log
+  size: 18309
+  modified: '2022-02-20T09:37:16'
+  type: wpull log
+  extension: .log
+- name: covid.economy.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/covid.economy.gov.ru/covid.economy.gov.ru.warc.gz
+  size: 1103342
+  modified: '2022-02-20T09:37:16'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-covid.economy.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/covid.economy.gov.ru/sitearchive-covid.economy.gov.ru.db
+  size: 69632
+  modified: '2022-02-20T09:37:16'
+  type: wpull database
+  extension: .db

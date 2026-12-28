@@ -1,0 +1,46 @@
+id: covid19faq-ru-2020-12-11-dfc07e74
+name: covid19faq.ru (2020-12-11)
+url: https://covid19faq.ru
+domain: covid19faq.ru
+created: '2020-12-11'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: infoculture
+  slug: infoculture
+  name: Инфокультура
+resources:
+- name: covid19faq.ru-2020-12-11-dfc07e74-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/infoculture/covid19faq.ru-2020-12-11-dfc07e74/covid19faq.ru-2020-12-11-dfc07e74-00000.warc.gz
+  size: 4782258
+  modified: '2020-12-11T14:41:10'
+  type: WARC
+  extension: .warc.gz
+- name: covid19faq.ru-2020-12-11-dfc07e74-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/infoculture/covid19faq.ru-2020-12-11-dfc07e74/covid19faq.ru-2020-12-11-dfc07e74-meta.warc.gz
+  size: 14013
+  modified: '2020-12-11T14:41:10'
+  type: WARC
+  extension: .warc.gz
+- name: covid19faq.ru-2020-12-11-dfc07e74.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/infoculture/covid19faq.ru-2020-12-11-dfc07e74/covid19faq.ru-2020-12-11-dfc07e74.cdx
+  size: 78785
+  modified: '2020-12-11T14:41:10'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/infoculture/covid19faq.ru-2020-12-11-dfc07e74/wpull.db
+  size: 163840
+  modified: '2020-12-11T14:41:10'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/infoculture/covid19faq.ru-2020-12-11-dfc07e74/wpull.log
+  size: 118167
+  modified: '2020-12-11T14:41:10'
+  type: wpull log
+  extension: .log

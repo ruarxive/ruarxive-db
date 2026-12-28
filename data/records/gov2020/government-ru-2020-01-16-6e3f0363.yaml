@@ -1,0 +1,106 @@
+id: government-ru-2020-01-16-6e3f0363
+name: government.ru (2020-01-16)
+url: https://government.ru
+domain: government.ru
+created: '2020-01-16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: government.ru-2020-01-16-6e3f0363-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/government.ru-2020-01-16-6e3f0363-00000.warc.gz
+  size: 5421150059
+  modified: '2020-01-17T00:45:49'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2020-01-16-6e3f0363-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/government.ru-2020-01-16-6e3f0363-00001.warc.gz
+  size: 5730541097
+  modified: '2020-01-18T05:19:58'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2020-01-16-6e3f0363-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/government.ru-2020-01-16-6e3f0363-00002.warc.gz
+  size: 5494688512
+  modified: '2020-01-18T07:20:42'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2020-01-16-6e3f0363-00003.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/government.ru-2020-01-16-6e3f0363-00003.warc.gz
+  size: 5551374214
+  modified: '2020-01-18T11:59:11'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2020-01-16-6e3f0363-00004.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/government.ru-2020-01-16-6e3f0363-00004.warc.gz
+  size: 6131385346
+  modified: '2020-01-19T13:06:15'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2020-01-16-6e3f0363-00005.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/government.ru-2020-01-16-6e3f0363-00005.warc.gz
+  size: 5471781418
+  modified: '2020-01-20T09:36:25'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2020-01-16-6e3f0363-00006.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/government.ru-2020-01-16-6e3f0363-00006.warc.gz
+  size: 6051264238
+  modified: '2020-01-20T23:20:45'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2020-01-16-6e3f0363-00007.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/government.ru-2020-01-16-6e3f0363-00007.warc.gz
+  size: 5405587945
+  modified: '2020-01-21T08:27:52'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2020-01-16-6e3f0363-00008.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/government.ru-2020-01-16-6e3f0363-00008.warc.gz
+  size: 5404045122
+  modified: '2020-01-21T14:47:44'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2020-01-16-6e3f0363-00009.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/government.ru-2020-01-16-6e3f0363-00009.warc.gz
+  size: 5456715975
+  modified: '2020-01-21T19:39:07'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2020-01-16-6e3f0363-00010.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/government.ru-2020-01-16-6e3f0363-00010.warc.gz
+  size: 5437790802
+  modified: '2020-01-22T00:16:15'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2020-01-16-6e3f0363-00011.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/government.ru-2020-01-16-6e3f0363-00011.warc.gz
+  size: 3112451706
+  modified: '2020-01-22T02:04:14'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru-2020-01-16-6e3f0363.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/government.ru-2020-01-16-6e3f0363.cdx
+  size: 28059724
+  modified: '2020-01-22T02:04:14'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/wpull.db
+  size: 28029952
+  modified: '2020-01-22T02:04:14'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/government.ru-2020-01-16-6e3f0363/wpull.log
+  size: 39170473
+  modified: '2020-01-22T02:04:14'
+  type: wpull log
+  extension: .log

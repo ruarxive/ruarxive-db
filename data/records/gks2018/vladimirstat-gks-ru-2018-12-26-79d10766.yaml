@@ -1,0 +1,46 @@
+id: vladimirstat-gks-ru-2018-12-26-79d10766
+name: vladimirstat.gks.ru (2018-12-26)
+url: https://vladimirstat.gks.ru
+domain: vladimirstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: vladimirstat.gks.ru-2018-12-26-79d10766-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/vladimirstat.gks.ru-2018-12-26-79d10766/vladimirstat.gks.ru-2018-12-26-79d10766-00000.warc.gz
+  size: 4810545163
+  modified: '2020-01-17T16:28:24'
+  type: WARC
+  extension: .warc.gz
+- name: vladimirstat.gks.ru-2018-12-26-79d10766-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/vladimirstat.gks.ru-2018-12-26-79d10766/vladimirstat.gks.ru-2018-12-26-79d10766-meta.warc.gz
+  size: 629782
+  modified: '2020-01-17T16:25:39'
+  type: WARC
+  extension: .warc.gz
+- name: vladimirstat.gks.ru-2018-12-26-79d10766.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/vladimirstat.gks.ru-2018-12-26-79d10766/vladimirstat.gks.ru-2018-12-26-79d10766.cdx
+  size: 4945159
+  modified: '2020-01-17T16:28:25'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/vladimirstat.gks.ru-2018-12-26-79d10766/wpull.db
+  size: 9235456
+  modified: '2020-01-17T16:25:02'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/vladimirstat.gks.ru-2018-12-26-79d10766/wpull.log
+  size: 7691140
+  modified: '2020-01-17T16:23:48'
+  type: wpull log
+  extension: .log

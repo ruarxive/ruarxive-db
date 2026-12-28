@@ -1,0 +1,52 @@
+id: office-worldskills-ru
+name: office.worldskills.ru (2022-11-11)
+url: https://office.worldskills.ru
+domain: office.worldskills.ru
+created: '2022-11-11T10:28:57'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: office.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/office.worldskills.ru/office.worldskills.ru.cdx
+  size: 2546873
+  modified: '2022-11-11T10:11:30'
+  type: CDX
+  extension: .cdx
+- name: office.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/office.worldskills.ru/office.worldskills.ru.log
+  size: 26993289
+  modified: '2022-11-11T09:56:19'
+  type: wpull log
+  extension: .log
+- name: office.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/office.worldskills.ru/office.worldskills.ru.warc.gz
+  size: 4032427880
+  modified: '2022-11-11T10:28:57'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-office.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/office.worldskills.ru/sitearchive-office.worldskills.ru.db
+  size: 30466048
+  modified: '2022-11-11T10:02:36'
+  type: wpull database
+  extension: .db
+- name: sitearchive-office.worldskills.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/office.worldskills.ru/sitearchive-office.worldskills.ru.db-shm
+  size: 32768
+  modified: '2022-11-11T10:28:55'
+  type: service
+  extension: .db-shm
+- name: sitearchive-office.worldskills.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/office.worldskills.ru/sitearchive-office.worldskills.ru.db-wal
+  size: 4190072
+  modified: '2022-11-11T10:02:36'
+  type: service
+  extension: .db-wal

@@ -1,0 +1,64 @@
+id: admkodinsk-ru
+name: admkodinsk.ru (2023-04-19)
+url: https://admkodinsk.ru
+domain: admkodinsk.ru
+created: '2023-04-19T20:17:54'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: admkodinsk.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admkodinsk.ru/admkodinsk.ru.cdx
+  size: 921990
+  modified: '2023-04-19T20:17:55'
+  type: CDX
+  extension: .cdx
+- name: admkodinsk.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admkodinsk.ru/admkodinsk.ru.log
+  size: 16886964
+  modified: '2023-04-19T20:17:43'
+  type: wpull log
+  extension: .log
+- name: admkodinsk.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admkodinsk.ru/admkodinsk.ru.warc.gz
+  size: 124354745
+  modified: '2023-04-19T20:17:54'
+  type: WARC
+  extension: .warc.gz
+- name: glava-goroda-kodinska.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admkodinsk.ru/glava-goroda-kodinska.cdx
+  size: 1541991
+  modified: '2023-04-19T20:17:42'
+  type: CDX
+  extension: .cdx
+- name: glava-goroda-kodinska.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admkodinsk.ru/glava-goroda-kodinska.log
+  size: 27872720
+  modified: '2023-04-19T20:17:55'
+  type: wpull log
+  extension: .log
+- name: glava-goroda-kodinska.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admkodinsk.ru/glava-goroda-kodinska.warc.gz
+  size: 172526526
+  modified: '2023-04-19T20:17:50'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-admkodinsk.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admkodinsk.ru/sitearchive-admkodinsk.ru.db
+  size: 1183744
+  modified: '2023-04-19T20:17:42'
+  type: wpull database
+  extension: .db
+- name: sitearchive-glava-goroda-kodinska.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admkodinsk.ru/sitearchive-glava-goroda-kodinska.db
+  size: 1888256
+  modified: '2023-04-19T20:17:54'
+  type: wpull database
+  extension: .db

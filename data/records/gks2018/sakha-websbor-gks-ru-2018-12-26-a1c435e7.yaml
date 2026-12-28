@@ -1,0 +1,46 @@
+id: sakha-websbor-gks-ru-2018-12-26-a1c435e7
+name: sakha-websbor.gks.ru (2018-12-26)
+url: https://sakha-websbor.gks.ru
+domain: sakha-websbor.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: sakha-websbor.gks.ru-2018-12-26-a1c435e7-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/sakha-websbor.gks.ru-2018-12-26-a1c435e7/sakha-websbor.gks.ru-2018-12-26-a1c435e7-00000.warc.gz
+  size: 10322
+  modified: '2020-01-17T18:18:43'
+  type: WARC
+  extension: .warc.gz
+- name: sakha-websbor.gks.ru-2018-12-26-a1c435e7-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/sakha-websbor.gks.ru-2018-12-26-a1c435e7/sakha-websbor.gks.ru-2018-12-26-a1c435e7-meta.warc.gz
+  size: 3067
+  modified: '2020-01-17T18:18:43'
+  type: WARC
+  extension: .warc.gz
+- name: sakha-websbor.gks.ru-2018-12-26-a1c435e7.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/sakha-websbor.gks.ru-2018-12-26-a1c435e7/sakha-websbor.gks.ru-2018-12-26-a1c435e7.cdx
+  size: 816
+  modified: '2020-01-17T18:18:44'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/sakha-websbor.gks.ru-2018-12-26-a1c435e7/wpull.db
+  size: 10240
+  modified: '2020-01-17T18:18:42'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/sakha-websbor.gks.ru-2018-12-26-a1c435e7/wpull.log
+  size: 1631
+  modified: '2020-01-17T18:18:41'
+  type: wpull log
+  extension: .log

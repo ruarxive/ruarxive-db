@@ -1,0 +1,40 @@
+id: transport-veb-ru
+name: transport.veb.ru (2020-12-07)
+url: https://transport.veb.ru
+domain: transport.veb.ru
+created: '2020-12-07T02:23:29'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: transport.veb.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/transport.veb.ru/transport.veb.ru.cdx
+  size: 4668872
+  modified: '2020-12-07T02:23:29'
+  type: CDX
+  extension: .cdx
+- name: transport.veb.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/transport.veb.ru/transport.veb.ru.db
+  size: 145297408
+  modified: '2020-12-07T02:23:32'
+  type: ''
+  extension: .db
+- name: transport.veb.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/transport.veb.ru/transport.veb.ru.log
+  size: 7616819
+  modified: '2020-12-07T02:23:32'
+  type: wpull log
+  extension: .log
+- name: transport.veb.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/transport.veb.ru/transport.veb.ru.warc.gz
+  size: 1154973743
+  modified: '2020-12-07T02:23:29'
+  type: WARC
+  extension: .warc.gz

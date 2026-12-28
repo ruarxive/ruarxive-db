@@ -1,0 +1,76 @@
+id: xn--b1aew-xn--p1ai-2020-01-17-252e5ac0
+name: мвд.рф (2020-01-17)
+url: https://xn--b1aew.xn--p1ai
+domain: xn--b1aew.xn--p1ai
+created: '2020-01-17'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0/wpull.db
+  size: 200561664
+  modified: '2020-01-22T02:01:57'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0/wpull.log
+  size: 39083737
+  modified: '2020-01-22T02:01:56'
+  type: wpull log
+  extension: .log
+- name: xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00000.warc.gz
+  size: 5368813990
+  modified: '2020-01-18T11:08:23'
+  type: WARC
+  extension: .warc.gz
+- name: xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00001.warc.gz
+  size: 5369135815
+  modified: '2020-01-18T18:30:35'
+  type: WARC
+  extension: .warc.gz
+- name: xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00002.warc.gz
+  size: 5368760508
+  modified: '2020-01-19T09:21:15'
+  type: WARC
+  extension: .warc.gz
+- name: xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00003.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00003.warc.gz
+  size: 5417248991
+  modified: '2020-01-21T07:48:59'
+  type: WARC
+  extension: .warc.gz
+- name: xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00004.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00004.warc.gz
+  size: 5461766405
+  modified: '2020-01-21T16:03:01'
+  type: WARC
+  extension: .warc.gz
+- name: xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00005.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00005.warc.gz
+  size: 5378539239
+  modified: '2020-01-21T23:06:57'
+  type: WARC
+  extension: .warc.gz
+- name: xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00006.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0-00006.warc.gz
+  size: 2322146926
+  modified: '2020-01-22T02:01:56'
+  type: WARC
+  extension: .warc.gz
+- name: xn--b1aew.xn--p1ai-2020-01-17-252e5ac0.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0/xn--b1aew.xn--p1ai-2020-01-17-252e5ac0.cdx
+  size: 27167034
+  modified: '2020-01-22T02:01:56'
+  type: CDX
+  extension: .cdx

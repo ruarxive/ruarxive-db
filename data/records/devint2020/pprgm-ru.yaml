@@ -1,0 +1,40 @@
+id: pprgm-ru
+name: pprgm.ru (2020-12-02)
+url: https://pprgm.ru
+domain: pprgm.ru
+created: '2020-12-02T18:14:09'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: pprgm.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/pprgm.ru/pprgm.ru.cdx
+  size: 2082105
+  modified: '2020-12-02T18:14:09'
+  type: CDX
+  extension: .cdx
+- name: pprgm.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/pprgm.ru/pprgm.ru.db
+  size: 3006464
+  modified: '2020-12-02T18:14:09'
+  type: ''
+  extension: .db
+- name: pprgm.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/pprgm.ru/pprgm.ru.log
+  size: 3754216
+  modified: '2020-12-02T18:14:09'
+  type: wpull log
+  extension: .log
+- name: pprgm.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/pprgm.ru/pprgm.ru.warc.gz
+  size: 669362627
+  modified: '2020-12-02T18:14:09'
+  type: WARC
+  extension: .warc.gz

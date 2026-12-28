@@ -1,0 +1,34 @@
+id: stalin-memo-ru-20211114
+name: stalin.memo.ru (2021-11-14)
+url: https://stalin.memo.ru
+domain: stalin.memo.ru
+created: '2021-11-14T05:41:57'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: memorial2021
+  slug: memorial2021
+  name: «Мемориал», 2021
+resources:
+- name: sitearchive-stalin.memo.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/stalin.memo.ru/sitearchive-stalin.memo.ru.db
+  size: 35397632
+  modified: '2021-11-14T05:41:57'
+  type: wpull database
+  extension: .db
+- name: stalin.memo.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/stalin.memo.ru/stalin.memo.ru.log
+  size: 33248185
+  modified: '2021-11-14T05:41:51'
+  type: wpull log
+  extension: .log
+- name: stalin.memo.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/stalin.memo.ru/stalin.memo.ru.warc.gz
+  size: 1827296795
+  modified: '2021-11-14T05:41:57'
+  type: WARC
+  extension: .warc.gz

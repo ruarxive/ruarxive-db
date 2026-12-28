@@ -1,0 +1,46 @@
+id: gordonzabab-ru-2018-02-02-8ec2e3b4
+name: gordonzabab.ru (2018-02-02)
+url: https://gordonzabab.ru
+domain: gordonzabab.ru
+created: '2018-02-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: prescamp2018
+  slug: prescamp2018
+  name: 'Выборы президента России: сайты кандидатов, 2017–2018'
+resources:
+- name: gordonzabab.ru-2018-02-02-8ec2e3b4-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/gordonzabab.ru-2018-02-02-8ec2e3b4/gordonzabab.ru-2018-02-02-8ec2e3b4-00000.warc.gz
+  size: 27437018
+  modified: '2018-02-03T00:01:40'
+  type: WARC
+  extension: .warc.gz
+- name: gordonzabab.ru-2018-02-02-8ec2e3b4-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/gordonzabab.ru-2018-02-02-8ec2e3b4/gordonzabab.ru-2018-02-02-8ec2e3b4-meta.warc.gz
+  size: 8726
+  modified: '2018-02-03T00:01:40'
+  type: WARC
+  extension: .warc.gz
+- name: gordonzabab.ru-2018-02-02-8ec2e3b4.cdx
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/gordonzabab.ru-2018-02-02-8ec2e3b4/gordonzabab.ru-2018-02-02-8ec2e3b4.cdx
+  size: 33293
+  modified: '2018-02-03T00:01:40'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/gordonzabab.ru-2018-02-02-8ec2e3b4/wpull.db
+  size: 48128
+  modified: '2018-02-03T00:01:40'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/gordonzabab.ru-2018-02-02-8ec2e3b4/wpull.log
+  size: 46947
+  modified: '2018-02-03T00:01:40'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,44 @@
+id: adm-saransk-ru
+name: adm-saransk.ru (2023-03-14)
+url: https://adm-saransk.ru
+domain: adm-saransk.ru
+created: '2023-03-14T17:15:28'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: adm-saransk.ru-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/adm-saransk.ru/adm-saransk.ru-00000.warc.gz
+  size: 3085
+  modified: '2023-03-14T17:15:28'
+  type: WARC
+  extension: .warc.gz
+- name: adm-saransk.ru-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/adm-saransk.ru/adm-saransk.ru-meta.warc.gz
+  size: 2528
+  modified: '2023-03-14T17:15:28'
+  type: WARC
+  extension: .warc.gz
+- name: adm-saransk.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/adm-saransk.ru/adm-saransk.ru.cdx
+  size: 190
+  modified: '2023-03-14T17:15:28'
+  type: CDX
+  extension: .cdx
+- name: adm-saransk.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/adm-saransk.ru/adm-saransk.ru.log
+  size: 14996
+  modified: '2023-03-14T17:15:28'
+  type: wpull log
+  extension: .log
+- name: sitearchive-adm-saransk.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/adm-saransk.ru/sitearchive-adm-saransk.ru.db
+  size: 53248
+  modified: '2023-03-14T17:15:28'
+  type: wpull database
+  extension: .db

@@ -1,0 +1,46 @@
+id: budget-open-gov-ru-2018-04-01-32d574db
+name: budget.open.gov.ru (2018-04-01)
+url: https://budget.open.gov.ru
+domain: budget.open.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: budget.open.gov.ru-2018-04-01-32d574db-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/budget.open.gov.ru-2018-04-01-32d574db/budget.open.gov.ru-2018-04-01-32d574db-00000.warc.gz
+  size: 1045782734
+  modified: '2018-04-02T00:26:34'
+  type: WARC
+  extension: .warc.gz
+- name: budget.open.gov.ru-2018-04-01-32d574db-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/budget.open.gov.ru-2018-04-01-32d574db/budget.open.gov.ru-2018-04-01-32d574db-meta.warc.gz
+  size: 159064
+  modified: '2018-04-02T00:26:34'
+  type: WARC
+  extension: .warc.gz
+- name: budget.open.gov.ru-2018-04-01-32d574db.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/budget.open.gov.ru-2018-04-01-32d574db/budget.open.gov.ru-2018-04-01-32d574db.cdx
+  size: 1113272
+  modified: '2018-04-02T00:26:34'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/budget.open.gov.ru-2018-04-01-32d574db/wpull.db
+  size: 1182720
+  modified: '2018-04-02T00:26:34'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/budget.open.gov.ru-2018-04-01-32d574db/wpull.log
+  size: 1647026
+  modified: '2018-04-02T00:26:34'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,34 @@
+id: memo-ru
+name: memo.ru (2021-11-17)
+url: https://www.memo.ru
+domain: memo.ru
+created: '2021-11-17T08:47:55'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: memorial2021
+  slug: memorial2021
+  name: «Мемориал», 2021
+resources:
+- name: sitearchive-www.memo.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/www.memo.ru/sitearchive-www.memo.ru.db
+  size: 10047488
+  modified: '2021-11-17T08:47:55'
+  type: wpull database
+  extension: .db
+- name: www.memo.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/www.memo.ru/www.memo.ru.log
+  size: 1898668
+  modified: '2021-11-17T08:47:55'
+  type: wpull log
+  extension: .log
+- name: www.memo.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/www.memo.ru/www.memo.ru.warc.gz
+  size: 2673389852
+  modified: '2021-11-17T08:47:55'
+  type: WARC
+  extension: .warc.gz

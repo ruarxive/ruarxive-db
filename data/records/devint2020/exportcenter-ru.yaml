@@ -1,0 +1,40 @@
+id: exportcenter-ru
+name: exportcenter.ru (2020-12-04)
+url: https://exportcenter.ru
+domain: exportcenter.ru
+created: '2020-12-04T15:58:01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: exportcenter.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/exportcenter.ru/exportcenter.ru.cdx
+  size: 29321304
+  modified: '2020-12-04T15:58:01'
+  type: CDX
+  extension: .cdx
+- name: exportcenter.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/exportcenter.ru/exportcenter.ru.db
+  size: 77623296
+  modified: '2020-12-04T15:58:03'
+  type: ''
+  extension: .db
+- name: exportcenter.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/exportcenter.ru/exportcenter.ru.log
+  size: 51477457
+  modified: '2020-12-04T15:58:03'
+  type: wpull log
+  extension: .log
+- name: exportcenter.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/exportcenter.ru/exportcenter.ru.warc.gz
+  size: 3602599340
+  modified: '2020-12-04T15:58:01'
+  type: WARC
+  extension: .warc.gz

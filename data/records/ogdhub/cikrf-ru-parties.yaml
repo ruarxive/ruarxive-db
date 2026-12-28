@@ -1,0 +1,18 @@
+id: cikrf-ru-parties
+name: 'ЦИК России: отчёты политических партий, 2009–2012'
+url: https://cikrf.ru
+domain: cikrf.ru
+created: '2013-12-30T11:47:38'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: data.zip
+  url: https://cdn.ruarxive.org/public/OGDHub/cikrf/data.zip
+  size: 188284387
+  modified: '2013-12-30T10:19:29'
+  type: ''
+  extension: .zip

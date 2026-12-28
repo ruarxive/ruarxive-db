@@ -1,0 +1,14 @@
+id: muni
+slug: muni
+name: Муниципальные сайты, 2018
+storage_paths:
+- webcollect2018/muni/
+num_records: 1
+records:
+- id: ivanteevka-org-2018-08-23-a72adba4
+  name: ivanteevka.org (2018-08-23)
+  url: https://ivanteevka.org
+  status: собран
+  status_id: collected
+  created: '2018-08-23'
+  domain: ivanteevka.org

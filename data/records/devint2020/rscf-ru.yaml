@@ -1,0 +1,58 @@
+id: rscf-ru
+name: rscf.ru (2020-12-02)
+url: https://rscf.ru
+domain: rscf.ru
+created: '2020-12-02T10:53:03'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: rscf.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rscf.ru/rscf.ru.cdx
+  size: 45733529
+  modified: '2020-12-02T10:47:41'
+  type: CDX
+  extension: .cdx
+- name: rscf.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rscf.ru/rscf.ru.db
+  size: 134184960
+  modified: '2020-12-02T10:47:18'
+  type: ''
+  extension: .db
+- name: rscf.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rscf.ru/rscf.ru.db-shm
+  size: 32768
+  modified: '2020-12-01T09:53:50'
+  type: service
+  extension: .db-shm
+- name: rscf.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rscf.ru/rscf.ru.db-wal
+  size: 4301312
+  modified: '2020-12-02T11:10:26'
+  type: service
+  extension: .db-wal
+- name: rscf.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rscf.ru/rscf.ru.log
+  size: 86655672
+  modified: '2020-12-02T11:10:26'
+  type: wpull log
+  extension: .log
+- name: rscf.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rscf.ru/rscf.ru.warc.gz
+  size: 20675630589
+  modified: '2020-12-02T10:53:03'
+  type: WARC
+  extension: .warc.gz
+- name: stats
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rscf.ru/stats
+  size: 2784
+  modified: '2020-12-02T11:17:12'
+  type: ''
+  extension: ''

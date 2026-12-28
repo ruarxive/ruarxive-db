@@ -1,0 +1,46 @@
+id: pnz-gks-ru-2018-12-26-d2d557f1
+name: pnz.gks.ru (2018-12-26)
+url: https://pnz.gks.ru
+domain: pnz.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: pnz.gks.ru-2018-12-26-d2d557f1-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/pnz.gks.ru-2018-12-26-d2d557f1/pnz.gks.ru-2018-12-26-d2d557f1-00000.warc.gz
+  size: 1335558594
+  modified: '2020-01-17T16:52:43'
+  type: WARC
+  extension: .warc.gz
+- name: pnz.gks.ru-2018-12-26-d2d557f1-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/pnz.gks.ru-2018-12-26-d2d557f1/pnz.gks.ru-2018-12-26-d2d557f1-meta.warc.gz
+  size: 363433
+  modified: '2020-01-17T16:52:00'
+  type: WARC
+  extension: .warc.gz
+- name: pnz.gks.ru-2018-12-26-d2d557f1.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/pnz.gks.ru-2018-12-26-d2d557f1/pnz.gks.ru-2018-12-26-d2d557f1.cdx
+  size: 2456722
+  modified: '2020-01-17T16:51:59'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/pnz.gks.ru-2018-12-26-d2d557f1/wpull.db
+  size: 4278272
+  modified: '2020-01-17T16:52:00'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/pnz.gks.ru-2018-12-26-d2d557f1/wpull.log
+  size: 3837522
+  modified: '2020-01-17T16:51:51'
+  type: wpull log
+  extension: .log

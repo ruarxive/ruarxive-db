@@ -1,0 +1,46 @@
+id: club-mon-gov-ru-2018-04-01-1cbad402
+name: club.mon.gov.ru (2018-04-01)
+url: https://club.mon.gov.ru
+domain: club.mon.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: club.mon.gov.ru-2018-04-01-1cbad402-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/club.mon.gov.ru-2018-04-01-1cbad402/club.mon.gov.ru-2018-04-01-1cbad402-00000.warc.gz
+  size: 466666352
+  modified: '2018-04-02T10:28:56'
+  type: WARC
+  extension: .warc.gz
+- name: club.mon.gov.ru-2018-04-01-1cbad402-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/club.mon.gov.ru-2018-04-01-1cbad402/club.mon.gov.ru-2018-04-01-1cbad402-meta.warc.gz
+  size: 923753
+  modified: '2018-04-02T10:28:58'
+  type: WARC
+  extension: .warc.gz
+- name: club.mon.gov.ru-2018-04-01-1cbad402.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/club.mon.gov.ru-2018-04-01-1cbad402/club.mon.gov.ru-2018-04-01-1cbad402.cdx
+  size: 10278105
+  modified: '2018-04-02T10:28:56'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/club.mon.gov.ru-2018-04-01-1cbad402/wpull.db
+  size: 10061824
+  modified: '2018-04-02T10:28:57'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/club.mon.gov.ru-2018-04-01-1cbad402/wpull.log
+  size: 14460491
+  modified: '2018-04-02T10:28:57'
+  type: wpull log
+  extension: .log

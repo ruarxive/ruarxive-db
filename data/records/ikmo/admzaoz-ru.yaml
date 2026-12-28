@@ -1,0 +1,40 @@
+id: admzaoz-ru
+name: admzaoz.ru (2023-04-19)
+url: https://admzaoz.ru
+domain: admzaoz.ru
+created: '2023-04-19T20:03:42'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: admzaoz.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admzaoz.ru/admzaoz.ru.cdx
+  size: 9761
+  modified: '2023-04-19T20:03:42'
+  type: CDX
+  extension: .cdx
+- name: admzaoz.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admzaoz.ru/admzaoz.ru.log
+  size: 204834
+  modified: '2023-04-19T20:03:42'
+  type: wpull log
+  extension: .log
+- name: admzaoz.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admzaoz.ru/admzaoz.ru.warc.gz
+  size: 1038935
+  modified: '2023-04-19T20:03:42'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-admzaoz.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admzaoz.ru/sitearchive-admzaoz.ru.db
+  size: 32768
+  modified: '2023-04-19T20:03:42'
+  type: wpull database
+  extension: .db

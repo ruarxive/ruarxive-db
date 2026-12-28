@@ -1,0 +1,46 @@
+id: 2018-yavlinsky-ru-2018-01-16-cacc28b0
+name: 2018.yavlinsky.ru (2018-01-16)
+url: https://2018.yavlinsky.ru
+domain: 2018.yavlinsky.ru
+created: '2018-01-16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: prescamp2018
+  slug: prescamp2018
+  name: 'Выборы президента России: сайты кандидатов, 2017–2018'
+resources:
+- name: 2018.yavlinsky.ru-2018-01-16-cacc28b0-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/2018.yavlinsky.ru-2018-01-16-cacc28b0/2018.yavlinsky.ru-2018-01-16-cacc28b0-00000.warc.gz
+  size: 125023822
+  modified: '2018-01-16T12:08:18'
+  type: WARC
+  extension: .warc.gz
+- name: 2018.yavlinsky.ru-2018-01-16-cacc28b0-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/2018.yavlinsky.ru-2018-01-16-cacc28b0/2018.yavlinsky.ru-2018-01-16-cacc28b0-meta.warc.gz
+  size: 32212
+  modified: '2018-01-16T12:08:18'
+  type: WARC
+  extension: .warc.gz
+- name: 2018.yavlinsky.ru-2018-01-16-cacc28b0.cdx
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/2018.yavlinsky.ru-2018-01-16-cacc28b0/2018.yavlinsky.ru-2018-01-16-cacc28b0.cdx
+  size: 244542
+  modified: '2018-01-16T12:08:18'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/2018.yavlinsky.ru-2018-01-16-cacc28b0/wpull.db
+  size: 291840
+  modified: '2018-01-16T12:08:18'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/2018.yavlinsky.ru-2018-01-16-cacc28b0/wpull.log
+  size: 362610
+  modified: '2018-01-16T12:08:18'
+  type: wpull log
+  extension: .log

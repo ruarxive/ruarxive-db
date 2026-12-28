@@ -1,0 +1,18 @@
+id: crimestat-ru-social
+name: 'crimestat.ru: набор данных crimestatsocial'
+url: https://crimestat.ru
+domain: crimestat.ru
+created: '2018-02-22T19:10:09'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: crimestatsocial_final.json
+  url: https://cdn.ruarxive.org/public/datacollect/crimestat.ru/crimestatsocial_final.json
+  size: 13177106
+  modified: '2018-02-22T19:10:09'
+  type: ''
+  extension: .json

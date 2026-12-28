@@ -1,0 +1,22 @@
+id: knd-ac-gov-ru-20200315
+name: knd.ac.gov.ru (2020-03-15)
+url: https://knd.ac.gov.ru
+domain: knd.ac.gov.ru
+created: '2020-03-15T22:07:03'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: knd.ac.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/knd.ac.gov.ru/knd.ac.gov.ru.warc.gz
+  size: 69502216
+  modified: '2020-03-15T22:07:03'
+  type: WARC
+  extension: .warc.gz

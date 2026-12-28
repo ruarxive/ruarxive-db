@@ -1,0 +1,46 @@
+id: alina2018-ru-2017-12-16-6332e6d6
+name: alina2018.ru (2017-12-16)
+url: https://alina2018.ru
+domain: alina2018.ru
+created: '2017-12-16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: prescamp2018
+  slug: prescamp2018
+  name: 'Выборы президента России: сайты кандидатов, 2017–2018'
+resources:
+- name: alina2018.ru-2017-12-16-6332e6d6-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/alina2018.ru-2017-12-16-6332e6d6/alina2018.ru-2017-12-16-6332e6d6-00000.warc.gz
+  size: 88674460
+  modified: '2017-12-16T11:35:30'
+  type: WARC
+  extension: .warc.gz
+- name: alina2018.ru-2017-12-16-6332e6d6-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/alina2018.ru-2017-12-16-6332e6d6/alina2018.ru-2017-12-16-6332e6d6-meta.warc.gz
+  size: 25267
+  modified: '2017-12-16T11:35:30'
+  type: WARC
+  extension: .warc.gz
+- name: alina2018.ru-2017-12-16-6332e6d6.cdx
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/alina2018.ru-2017-12-16-6332e6d6/alina2018.ru-2017-12-16-6332e6d6.cdx
+  size: 158267
+  modified: '2017-12-16T11:35:30'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/alina2018.ru-2017-12-16-6332e6d6/wpull.db
+  size: 181248
+  modified: '2017-12-16T11:35:30'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/alina2018.ru-2017-12-16-6332e6d6/wpull.log
+  size: 232325
+  modified: '2017-12-16T11:35:30'
+  type: wpull log
+  extension: .log

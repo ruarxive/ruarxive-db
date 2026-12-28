@@ -1,0 +1,28 @@
+id: gzcontracts-2007-2011
+name: Реестр государственных контрактов, 2007–2011
+created: '2018-10-06T09:28:03'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: README.md
+  url: https://cdn.ruarxive.org/public/datacollect/gzcontracts2007_2011/README.md
+  size: 530
+  modified: '2018-10-06T09:28:03'
+  type: ''
+  extension: .md
+- name: formats.doc
+  url: https://cdn.ruarxive.org/public/datacollect/gzcontracts2007_2011/formats.doc
+  size: 246784
+  modified: '2008-08-11T17:22:20'
+  type: ''
+  extension: .doc
+- name: reestrgk.zip
+  url: https://cdn.ruarxive.org/public/datacollect/gzcontracts2007_2011/reestrgk.zip
+  size: 744373651
+  modified: '2018-10-06T09:24:34'
+  type: ''
+  extension: .zip

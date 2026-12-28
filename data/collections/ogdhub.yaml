@@ -1,0 +1,151 @@
+id: ogdhub
+slug: ogdhub
+name: 'OGDHub: наборы данных, 2011–2017'
+description: Наборы данных о государстве и выгрузки из социальных сетей из папки OGDHub
+storage_paths:
+- OGDHub/blog.kremlin.ru/
+- OGDHub/cbr.ru/
+- OGDHub/census2010/
+- OGDHub/cikrf/
+- OGDHub/ege/
+- OGDHub/egestats/
+- OGDHub/esimo/
+- OGDHub/fom.ru/
+- OGDHub/gibdd.ru/
+- OGDHub/gosuslugi.ru/
+- OGDHub/gtwitter/
+- OGDHub/gzt.ru/
+- OGDHub/kremlin.ru/
+- OGDHub/minjust_stats/
+- OGDHub/roskazna.ru/
+- OGDHub/rsp/
+- OGDHub/science_common/
+- OGDHub/spb/
+- OGDHub/youtube/
+- OGDHub/zakupki.gov.ru/
+num_records: 20
+records:
+- id: blog-kremlin-ru-20111122
+  name: 'Блог Президента России: записи и комментарии'
+  url: https://blog.kremlin.ru
+  status: собран
+  status_id: collected
+  created: '2011-11-22'
+  domain: blog.kremlin.ru
+- id: cbr-ru-20140102
+  name: 'cbr.ru: набор данных data'
+  url: https://cbr.ru
+  status: собран
+  status_id: collected
+  created: '2014-01-02T00:13:23'
+  domain: cbr.ru
+- id: census2010
+  name: Всероссийская перепись населения, 2010 (p2010)
+  status: собран
+  status_id: collected
+  created: '2013-02-18T21:39:45'
+- id: cikrf-ru-parties
+  name: 'ЦИК России: отчёты политических партий, 2009–2012'
+  url: https://cikrf.ru
+  status: собран
+  status_id: collected
+  created: '2013-12-30T11:47:38'
+  domain: cikrf.ru
+- id: ege-18-udm
+  name: ЕГЭ в Удмуртии (ege_18_udm)
+  status: собран
+  status_id: collected
+  created: '2013-08-14T21:22:57'
+- id: ege-stats
+  name: Статистика ЕГЭ
+  status: собран
+  status_id: collected
+  created: '2013-08-14T20:42:31'
+- id: esimo-ru
+  name: 'ЕСИМО: данные об обстановке в Мировом океане'
+  status: собран
+  status_id: collected
+  created: '2013-08-07T12:46:17'
+- id: fom-ru
+  name: 'Фонд «Общественное мнение»: данные опросов'
+  url: https://fom.ru
+  status: собран
+  status_id: collected
+  created: '2013-12-29T01:44:22'
+  domain: fom.ru
+- id: gibdd-ru-autocodes
+  name: 'ГИБДД: автомобильные коды регионов'
+  url: https://gibdd.ru
+  status: собран
+  status_id: collected
+  created: '2013-08-17T15:33:32'
+  domain: gibdd.ru
+- id: gosuslugi-ru-gs
+  name: 'Госуслуги: телефоны и рейтинги'
+  url: https://gosuslugi.ru
+  status: собран
+  status_id: collected
+  created: '2013-08-17T15:33:38'
+  domain: gosuslugi.ru
+- id: gzt-ru
+  name: 'gzt.ru: архив gztru'
+  url: https://gzt.ru
+  status: собран
+  status_id: collected
+  created: '2017-07-18T22:07:32'
+  domain: gzt.ru
+- id: kremlin-ru-kadryreserv
+  name: Кадровый резерв Президента России
+  url: https://kremlin.ru
+  status: собран
+  status_id: collected
+  created: '2013-08-17T14:33:49'
+  domain: kremlin.ru
+- id: minjust-stats
+  name: 'Минюст России: статистические сборники'
+  status: собран
+  status_id: collected
+  created: '2013-08-15T11:45:37'
+- id: ogdhub-gtwitter
+  name: Твиттер государственных органов и чиновников, 2013
+  url: https://twitter.com
+  status: собран
+  status_id: collected
+  created: '2013-08-17T10:03:30'
+  domain: twitter.com
+- id: ogdhub-rsp
+  name: 'rsp: allnames.csv'
+  status: собран
+  status_id: collected
+  created: '2013-02-19T06:23:17'
+- id: ogdhub-spb
+  name: 'Санкт-Петербург: historyaddr, tel-sprav.pdf'
+  status: собран
+  status_id: collected
+  created: '2012-12-28T09:26:30'
+- id: ogdhub-youtube
+  name: YouTube-каналы государственных органов, 2013
+  url: https://www.youtube.com
+  status: собран
+  status_id: collected
+  created: '2013-09-29T10:13:19'
+  domain: youtube.com
+- id: roskazna-ru-terrdepartments
+  name: 'Казначейство России: территориальные органы'
+  url: https://roskazna.ru
+  status: собран
+  status_id: collected
+  created: '2013-08-17T15:33:56'
+  domain: roskazna.ru
+- id: science-common
+  name: Справочники ГРНТИ и МКБ-10
+  status: собран
+  status_id: collected
+  created: '2013-08-17T15:34:36'
+- id: zakupki-gov-ru-nomenklatura
+  name: 'Госзакупки: номенклатура (zakupki.gov.ru)'
+  url: https://zakupki.gov.ru
+  status: собран
+  status_id: collected
+  created: '2013-08-17T15:34:12'
+  domain: zakupki.gov.ru

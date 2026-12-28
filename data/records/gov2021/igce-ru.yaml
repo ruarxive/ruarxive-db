@@ -1,0 +1,34 @@
+id: igce-ru
+name: igce.ru (2021-08-20)
+url: https://www.igce.ru
+domain: igce.ru
+created: '2021-08-20T12:37:43'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2021
+  slug: gov2021
+  name: Государственные сайты, 2021
+resources:
+- name: sitearchive-www.igce.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/www.igce.ru/sitearchive-www.igce.ru.db
+  size: 4247552
+  modified: '2021-08-20T12:37:43'
+  type: wpull database
+  extension: .db
+- name: www.igce.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/www.igce.ru/www.igce.ru.log
+  size: 5274098
+  modified: '2021-08-20T12:37:43'
+  type: wpull log
+  extension: .log
+- name: www.igce.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/www.igce.ru/www.igce.ru.warc.gz
+  size: 499304326
+  modified: '2021-08-20T12:37:43'
+  type: WARC
+  extension: .warc.gz

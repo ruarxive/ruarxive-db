@@ -1,0 +1,583 @@
+id: worldskills
+slug: worldskills
+name: WorldSkills Россия, 2022
+description: Сайт worldskills.ru и его поддомены, собранные в ноябре 2022 года
+storage_paths:
+- webcollect2022/worldskills/
+num_records: 91
+records:
+- id: 50plus-worldskills-ru-20221110
+  name: 50plus.worldskills.ru (2022-11-10)
+  url: https://50plus.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:22:04'
+  domain: 50plus.worldskills.ru
+- id: admin-esat-worldskills-ru
+  name: admin.esat.worldskills.ru (2022-11-10)
+  url: https://admin.esat.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:50:20'
+  domain: admin.esat.worldskills.ru
+- id: analytics-worldskills-ru
+  name: analytics.worldskills.ru (2022-11-10)
+  url: https://analytics.worldskills.ru
+  created: '2022-11-10T12:21:46'
+  domain: analytics.worldskills.ru
+- id: answer-worldskills-ru
+  name: answer.worldskills.ru (2022-11-10)
+  url: https://answer.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:51:25'
+  domain: answer.worldskills.ru
+- id: api-career-worldskills-ru
+  name: api.career.worldskills.ru (2022-11-10)
+  url: https://api.career.worldskills.ru
+  created: '2022-11-10T16:55:03'
+  domain: api.career.worldskills.ru
+- id: api-esat-worldskills-ru
+  name: api.esat.worldskills.ru (2022-11-10)
+  url: https://api.esat.worldskills.ru
+  created: '2022-11-10T16:55:03'
+  domain: api.esat.worldskills.ru
+- id: api-iso-worldskills-ru
+  name: api.iso.worldskills.ru (2022-11-10)
+  url: https://api.iso.worldskills.ru
+  created: '2022-11-10T13:48:27'
+  domain: api.iso.worldskills.ru
+- id: api-worldskills-ru
+  name: api.worldskills.ru (2022-11-10)
+  url: https://api.worldskills.ru
+  created: '2022-11-10T12:21:48'
+  domain: api.worldskills.ru
+- id: betaapi-worldskills-ru
+  name: betaapi.worldskills.ru (2022-11-10)
+  url: https://betaapi.worldskills.ru
+  created: '2022-11-10T13:48:28'
+  domain: betaapi.worldskills.ru
+- id: betaesim-worldskills-ru
+  name: betaesim.worldskills.ru (2022-11-10)
+  url: https://betaesim.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:22:43'
+  domain: betaesim.worldskills.ru
+- id: bilet-course-worldskills-ru
+  name: bilet-course.worldskills.ru (2022-11-10)
+  url: https://bilet-course.worldskills.ru
+  created: '2022-11-10T12:21:46'
+  domain: bilet-course.worldskills.ru
+- id: bilet-help-worldskills-ru
+  name: bilet-help.worldskills.ru (2022-11-10)
+  url: https://bilet-help.worldskills.ru
+  created: '2022-11-10T13:48:26'
+  domain: bilet-help.worldskills.ru
+- id: bilet-static-worldskills-ru
+  name: bilet-static.worldskills.ru (2022-11-10)
+  url: https://bilet-static.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:21:50'
+  domain: bilet-static.worldskills.ru
+- id: bilet-worldskills-ru-20221110
+  name: bilet.worldskills.ru (2022-11-10)
+  url: https://bilet.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T16:55:19'
+  domain: bilet.worldskills.ru
+- id: bricsfschallenge-worldskills-ru
+  name: bricsfschallenge.worldskills.ru (2022-11-10)
+  url: https://bricsfschallenge.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:22:39'
+  domain: bricsfschallenge.worldskills.ru
+- id: career-worldskills-ru
+  name: career.worldskills.ru (2022-11-10)
+  url: https://career.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:27:39'
+  domain: career.worldskills.ru
+- id: cc-worldskills-ru
+  name: cc.worldskills.ru (2022-11-10)
+  url: https://cc.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:29:55'
+  domain: cc.worldskills.ru
+- id: ccs-worldskills-ru
+  name: ccs.worldskills.ru (2022-11-10)
+  url: https://ccs.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:50:50'
+  domain: ccs.worldskills.ru
+- id: cdn-bilet-worldskills-ru
+  name: cdn.bilet.worldskills.ru (2022-11-10)
+  url: https://cdn.bilet.worldskills.ru
+  created: '2022-11-10T12:22:05'
+  domain: cdn.bilet.worldskills.ru
+- id: cis-worldskills-ru
+  name: cis.worldskills.ru (2022-11-10)
+  url: https://cis.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:48:32'
+  domain: cis.worldskills.ru
+- id: dde-worldskills-ru
+  name: dde.worldskills.ru (2022-11-10)
+  url: https://dde.worldskills.ru
+  created: '2022-11-10T13:48:26'
+  domain: dde.worldskills.ru
+- id: digitalskills-worldskills-ru
+  name: digitalskills.worldskills.ru (2022-11-10)
+  url: https://digitalskills.worldskills.ru
+  created: '2022-11-10T12:21:46'
+  domain: digitalskills.worldskills.ru
+- id: docs-forums-worldskills-ru
+  name: docs-forums.worldskills.ru (2022-11-10)
+  url: https://docs-forums.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:28:34'
+  domain: docs-forums.worldskills.ru
+- id: docs-iso-worldskills-ru
+  name: docs.iso.worldskills.ru (2022-11-10)
+  url: https://docs.iso.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T16:55:13'
+  domain: docs.iso.worldskills.ru
+- id: en-worldskills-ru
+  name: en.worldskills.ru (2022-11-10)
+  url: https://en.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:38:19'
+  domain: en.worldskills.ru
+- id: esat-worldskills-ru-20221110
+  name: esat.worldskills.ru (2022-11-10)
+  url: https://esat.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:22:58'
+  domain: esat.worldskills.ru
+- id: esim-worldskills-ru
+  name: esim.worldskills.ru (2022-11-10)
+  url: https://esim.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T16:55:27'
+  domain: esim.worldskills.ru
+- id: express-filestorage-worldskills-ru
+  name: express.filestorage.worldskills.ru (2022-11-10)
+  url: https://express.filestorage.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:49:20'
+  domain: express.filestorage.worldskills.ru
+- id: express-kibana-worldskills-ru
+  name: express.kibana.worldskills.ru (2022-11-10)
+  url: https://express.kibana.worldskills.ru
+  created: '2022-11-10T13:48:26'
+  domain: express.kibana.worldskills.ru
+- id: express-new-staging-worldskills-ru
+  name: express.new.staging.worldskills.ru (2022-11-10)
+  url: https://express.new.staging.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:51:43'
+  domain: express.new.staging.worldskills.ru
+- id: express-sentry-worldskills-ru
+  name: express.sentry.worldskills.ru (2022-11-10)
+  url: https://express.sentry.worldskills.ru
+  created: '2022-11-10T16:55:03'
+  domain: express.sentry.worldskills.ru
+- id: express-staging-filestorage-worldskills-ru
+  name: express.staging.filestorage.worldskills.ru (2022-11-10)
+  url: https://express.staging.filestorage.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:23:11'
+  domain: express.staging.filestorage.worldskills.ru
+- id: express-staging-worldskills-ru
+  name: express.staging.worldskills.ru (2022-11-10)
+  url: https://express.staging.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:51:27'
+  domain: express.staging.worldskills.ru
+- id: express-temp-worldskills-ru
+  name: express.temp.worldskills.ru (2022-11-10)
+  url: https://express.temp.worldskills.ru
+  created: '2022-11-10T13:48:26'
+  domain: express.temp.worldskills.ru
+- id: express-worldskills-ru
+  name: express.worldskills.ru (2022-11-10)
+  url: https://express.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T16:56:30'
+  domain: express.worldskills.ru
+- id: final2017-worldskills-ru
+  name: final2017.worldskills.ru (2022-11-10)
+  url: https://final2017.worldskills.ru
+  created: '2022-11-10T13:48:26'
+  domain: final2017.worldskills.ru
+- id: forum-worldskills-ru
+  name: forum.worldskills.ru (2022-11-10)
+  url: https://forum.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:41:32'
+  domain: forum.worldskills.ru
+- id: forums-worldskills-ru
+  name: forums.worldskills.ru (2022-11-10)
+  url: https://forums.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:57:09'
+  domain: forums.worldskills.ru
+- id: fs-worldskills-ru
+  name: fs.worldskills.ru (2022-11-10)
+  url: https://fs.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:28:36'
+  domain: fs.worldskills.ru
+- id: fscamp-worldskills-ru
+  name: fscamp.worldskills.ru (2022-11-10)
+  url: https://fscamp.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T16:55:59'
+  domain: fscamp.worldskills.ru
+- id: fstc2021-worldskills-ru
+  name: fstc2021.worldskills.ru (2022-11-10)
+  url: https://fstc2021.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T16:59:33'
+  domain: fstc2021.worldskills.ru
+- id: future-worldskills-ru
+  name: future.worldskills.ru (2022-11-10)
+  url: https://future.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:28:30'
+  domain: future.worldskills.ru
+- id: futurefest-worldskills-ru
+  name: futurefest.worldskills.ru (2022-11-10)
+  url: https://futurefest.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:24:20'
+  domain: futurefest.worldskills.ru
+- id: gitlab-worldskills-ru
+  name: gitlab.worldskills.ru (2022-11-10)
+  url: https://gitlab.worldskills.ru
+  created: '2022-11-10T13:48:26'
+  domain: gitlab.worldskills.ru
+- id: hackathon-worldskills-ru-20221110
+  name: hackathon.worldskills.ru (2022-11-10)
+  url: https://hackathon.worldskills.ru
+  created: '2022-11-10T12:21:44'
+  domain: hackathon.worldskills.ru
+- id: hd-worldskills-ru
+  name: hd.worldskills.ru (2022-11-10)
+  url: https://hd.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:49:29'
+  domain: hd.worldskills.ru
+- id: hrstories-worldskills-ru
+  name: hrstories.worldskills.ru (2022-11-10)
+  url: https://hrstories.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:24:57'
+  domain: hrstories.worldskills.ru
+- id: iso-worldskills-ru
+  name: iso.worldskills.ru (2022-11-10)
+  url: https://iso.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:23:47'
+  domain: iso.worldskills.ru
+- id: kibana-express-worldskills-ru
+  name: kibana.express.worldskills.ru (2022-11-10)
+  url: https://kibana.express.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T17:01:57'
+  domain: kibana.express.worldskills.ru
+- id: knowhow-worldskills-ru
+  name: knowhow.worldskills.ru (2022-11-10)
+  url: https://knowhow.worldskills.ru
+  created: '2022-11-10T13:48:26'
+  domain: knowhow.worldskills.ru
+- id: kubok2021-worldskills-ru
+  name: kubok2021.worldskills.ru (2022-11-10)
+  url: https://kubok2021.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T17:02:41'
+  domain: kubok2021.worldskills.ru
+- id: kubok2022-worldskills-ru
+  name: kubok2022.worldskills.ru (2022-11-10)
+  url: https://kubok2022.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T17:03:45'
+  domain: kubok2022.worldskills.ru
+- id: lifelonglearning-worldskills-ru
+  name: lifelonglearning.worldskills.ru (2022-11-10)
+  url: https://lifelonglearning.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:50:57'
+  domain: lifelonglearning.worldskills.ru
+- id: lms-worldskills-ru
+  name: lms.worldskills.ru (2022-11-10)
+  url: https://lms.worldskills.ru
+  created: '2022-11-10T16:55:03'
+  domain: lms.worldskills.ru
+- id: mamaprofi-worldskills-ru
+  name: mamaprofi.worldskills.ru (2022-11-10)
+  url: https://mamaprofi.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T16:55:58'
+  domain: mamaprofi.worldskills.ru
+- id: master-worldskills-ru
+  name: master.worldskills.ru (2022-11-10)
+  url: https://master.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T16:56:53'
+  domain: master.worldskills.ru
+- id: nationalteam-worldskills-ru
+  name: nationalteam.worldskills.ru (2022-11-11)
+  url: https://nationalteam.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-11T09:02:16'
+  domain: nationalteam.worldskills.ru
+- id: office-worldskills-ru
+  name: office.worldskills.ru (2022-11-11)
+  url: https://office.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-11T10:28:57'
+  domain: office.worldskills.ru
+- id: partners-worldskills-ru
+  name: partners.worldskills.ru (2022-11-10)
+  url: https://partners.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:27:02'
+  domain: partners.worldskills.ru
+- id: profi-worldskills-ru
+  name: profi.worldskills.ru (2022-11-10)
+  url: https://profi.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:23:37'
+  domain: profi.worldskills.ru
+- id: projectmap-worldskills-ru
+  name: projectmap.worldskills.ru (2022-11-10)
+  url: https://projectmap.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:49:06'
+  domain: projectmap.worldskills.ru
+- id: promo-sp-worldskills-ru-20221110
+  name: promo.sp.worldskills.ru (2022-11-10)
+  url: https://promo.sp.worldskills.ru
+  created: '2022-11-10T13:48:26'
+  domain: promo.sp.worldskills.ru
+- id: proud-worldskills-ru
+  name: proud.worldskills.ru (2022-11-10)
+  url: https://proud.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:49:07'
+  domain: proud.worldskills.ru
+- id: psi-express-worldskills-ru
+  name: psi.express.worldskills.ru (2022-11-10)
+  url: https://psi.express.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:22:24'
+  domain: psi.express.worldskills.ru
+- id: ratio-worldskills-ru
+  name: ratio.worldskills.ru (2022-11-10)
+  url: https://ratio.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:49:06'
+  domain: ratio.worldskills.ru
+- id: rda-worldskills-ru
+  name: rda.worldskills.ru (2022-11-10)
+  url: https://rda.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T16:59:01'
+  domain: rda.worldskills.ru
+- id: registry-worldskills-ru
+  name: registry.worldskills.ru (2022-11-10)
+  url: https://registry.worldskills.ru
+  created: '2022-11-10T13:48:28'
+  domain: registry.worldskills.ru
+- id: report-worldskills-ru
+  name: report.worldskills.ru (2022-11-10)
+  url: https://report.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:26:23'
+  domain: report.worldskills.ru
+- id: results-worldskills-ru-20221110
+  name: results.worldskills.ru (2022-11-10)
+  url: https://results.worldskills.ru
+  created: '2022-11-10T16:55:03'
+  domain: results.worldskills.ru
+- id: sentry-express-worldskills-ru
+  name: sentry.express.worldskills.ru (2022-11-10)
+  url: https://sentry.express.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:51:01'
+  domain: sentry.express.worldskills.ru
+- id: sky-worldskills-ru
+  name: sky.worldskills.ru (2022-11-10)
+  url: https://sky.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T16:56:28'
+  domain: sky.worldskills.ru
+- id: softskills-worldskills-ru
+  name: softskills.worldskills.ru (2022-11-10)
+  url: https://softskills.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:48:29'
+  domain: softskills.worldskills.ru
+- id: sp-worldskills-ru
+  name: sp.worldskills.ru (2022-11-10)
+  url: https://sp.worldskills.ru
+  created: '2022-11-10T13:48:28'
+  domain: sp.worldskills.ru
+- id: ssd-worldskills-ru
+  name: ssd.worldskills.ru (2022-11-10)
+  url: https://ssd.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T16:55:10'
+  domain: ssd.worldskills.ru
+- id: ssms-worldskills-ru
+  name: ssms.worldskills.ru (2022-11-10)
+  url: https://ssms.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T16:55:04'
+  domain: ssms.worldskills.ru
+- id: staff-bilet-worldskills-ru
+  name: staff.bilet.worldskills.ru (2022-11-10)
+  url: https://staff.bilet.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:22:09'
+  domain: staff.bilet.worldskills.ru
+- id: storage-express-new-staging-worldskills-ru
+  name: storage.express.new.staging.worldskills.ru (2022-11-10)
+  url: https://storage.express.new.staging.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:23:09'
+  domain: storage.express.new.staging.worldskills.ru
+- id: storage-psi-express-worldskills-ru
+  name: storage.psi.express.worldskills.ru (2022-11-10)
+  url: https://storage.psi.express.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T13:48:56'
+  domain: storage.psi.express.worldskills.ru
+- id: trud-worldskills-ru
+  name: trud.worldskills.ru (2022-11-10)
+  url: https://trud.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T16:56:27'
+  domain: trud.worldskills.ru
+- id: worldskills-ru-20221111
+  name: worldskills.ru (2022-11-11)
+  url: https://worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-11T09:55:51'
+  domain: worldskills.ru
+- id: worldskillsacademy-ru
+  name: worldskillsacademy.ru (2022-11-13)
+  url: https://worldskillsacademy.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-13T23:54:29'
+  domain: worldskillsacademy.ru
+- id: wses-worldskills-ru
+  name: wses.worldskills.ru (2022-11-10)
+  url: https://wses.worldskills.ru
+  created: '2022-11-10T12:21:46'
+  domain: wses.worldskills.ru
+- id: wsservices-ru
+  name: wsservices.ru (2022-11-13)
+  url: https://wsservices.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-13T23:53:19'
+  domain: wsservices.ru
+- id: www-50plus-worldskills-ru-20221110
+  name: www.50plus.worldskills.ru (2022-11-10)
+  url: https://www.50plus.worldskills.ru
+  created: '2022-11-10T16:55:03'
+  domain: 50plus.worldskills.ru
+- id: www-bilet-worldskills-ru-20221110
+  name: www.bilet.worldskills.ru (2022-11-10)
+  url: https://www.bilet.worldskills.ru
+  created: '2022-11-10T12:21:47'
+  domain: bilet.worldskills.ru
+- id: www-esat-worldskills-ru-20221110
+  name: www.esat.worldskills.ru (2022-11-10)
+  url: https://www.esat.worldskills.ru
+  created: '2022-11-10T12:21:47'
+  domain: esat.worldskills.ru
+- id: www-hackathon-worldskills-ru-20221110
+  name: www.hackathon.worldskills.ru (2022-11-10)
+  url: https://www.hackathon.worldskills.ru
+  created: '2022-11-10T12:21:46'
+  domain: hackathon.worldskills.ru
+- id: www-promo-sp-worldskills-ru-20221110
+  name: www.promo.sp.worldskills.ru (2022-11-10)
+  url: https://www.promo.sp.worldskills.ru
+  created: '2022-11-10T12:21:48'
+  domain: promo.sp.worldskills.ru
+- id: www-results-worldskills-ru-20221110
+  name: www.results.worldskills.ru (2022-11-10)
+  url: https://www.results.worldskills.ru
+  created: '2022-11-10T12:21:48'
+  domain: results.worldskills.ru
+- id: www-worldskills-ru-20221110
+  name: www.worldskills.ru (2022-11-10)
+  url: https://www.worldskills.ru
+  created: '2022-11-10T13:48:27'
+  domain: worldskills.ru
+- id: youthforum-worldskills-ru
+  name: youthforum.worldskills.ru (2022-11-10)
+  url: https://youthforum.worldskills.ru
+  status: собран
+  status_id: collected
+  created: '2022-11-10T12:22:57'
+  domain: youthforum.worldskills.ru

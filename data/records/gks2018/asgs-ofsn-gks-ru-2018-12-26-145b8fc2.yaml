@@ -1,0 +1,46 @@
+id: asgs-ofsn-gks-ru-2018-12-26-145b8fc2
+name: asgs-ofsn.gks.ru (2018-12-26)
+url: https://asgs-ofsn.gks.ru
+domain: asgs-ofsn.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: asgs-ofsn.gks.ru-2018-12-26-145b8fc2-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/asgs-ofsn.gks.ru-2018-12-26-145b8fc2/asgs-ofsn.gks.ru-2018-12-26-145b8fc2-00000.warc.gz
+  size: 4507051615
+  modified: '2020-01-17T17:14:09'
+  type: WARC
+  extension: .warc.gz
+- name: asgs-ofsn.gks.ru-2018-12-26-145b8fc2-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/asgs-ofsn.gks.ru-2018-12-26-145b8fc2/asgs-ofsn.gks.ru-2018-12-26-145b8fc2-meta.warc.gz
+  size: 134674
+  modified: '2020-01-17T17:11:35'
+  type: WARC
+  extension: .warc.gz
+- name: asgs-ofsn.gks.ru-2018-12-26-145b8fc2.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/asgs-ofsn.gks.ru-2018-12-26-145b8fc2/asgs-ofsn.gks.ru-2018-12-26-145b8fc2.cdx
+  size: 1162696
+  modified: '2020-01-17T17:11:34'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/asgs-ofsn.gks.ru-2018-12-26-145b8fc2/wpull.db
+  size: 1232896
+  modified: '2020-01-17T17:11:34'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/asgs-ofsn.gks.ru-2018-12-26-145b8fc2/wpull.log
+  size: 1722394
+  modified: '2020-01-17T17:11:33'
+  type: wpull log
+  extension: .log

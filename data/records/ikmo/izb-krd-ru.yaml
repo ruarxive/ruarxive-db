@@ -1,0 +1,40 @@
+id: izb-krd-ru
+name: izb.krd.ru (2023-04-19)
+url: https://izb.krd.ru
+domain: izb.krd.ru
+created: '2023-04-19T20:19:41'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: izb.krd.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/izb.krd.ru/izb.krd.ru.cdx
+  size: 19781420
+  modified: '2023-04-19T20:17:56'
+  type: CDX
+  extension: .cdx
+- name: izb.krd.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/izb.krd.ru/izb.krd.ru.log
+  size: 337980412
+  modified: '2023-04-19T20:19:52'
+  type: wpull log
+  extension: .log
+- name: izb.krd.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/izb.krd.ru/izb.krd.ru.warc.gz
+  size: 3051367990
+  modified: '2023-04-19T20:19:41'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-izb.krd.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/izb.krd.ru/sitearchive-izb.krd.ru.db
+  size: 25862144
+  modified: '2023-04-19T20:19:53'
+  type: wpull database
+  extension: .db

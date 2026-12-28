@@ -1,0 +1,973 @@
+id: gov2018
+slug: gov2018
+name: Государственные сайты, 2018
+description: 'Сайты федеральных органов власти, собранные в марте–июне 2018 года:
+  Правительство РФ, Минобрнауки, Минкомсвязь, Минсельхоз, «Открытое правительство»
+  и сайты Следственного комитета'
+storage_paths:
+- webcollect2018/gov2018/
+num_records: 141
+records:
+- id: 01-sledcom-ru-2018-04-02-58f6d15c
+  name: 01.sledcom.ru (2018-04-02)
+  url: https://01.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 01.sledcom.ru
+- id: 02-sledcom-ru-2018-04-02-6afbe049
+  name: 02.sledcom.ru (2018-04-02)
+  url: https://02.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 02.sledcom.ru
+- id: 04-sledcom-ru-2018-04-02-3deeb7f7
+  name: 04.sledcom.ru (2018-04-02)
+  url: https://04.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 04.sledcom.ru
+- id: 05-sledcom-ru-2018-04-02-174ed42c
+  name: 05.sledcom.ru (2018-04-02)
+  url: https://05.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 05.sledcom.ru
+- id: 06-sledcom-ru-2018-04-02-9ef254bb
+  name: 06.sledcom.ru (2018-04-02)
+  url: https://06.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 06.sledcom.ru
+- id: 07-sledcom-ru-2018-04-02-22025df3
+  name: 07.sledcom.ru (2018-04-02)
+  url: https://07.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 07.sledcom.ru
+- id: 08-sledcom-ru-2018-04-02-c9d91c0e
+  name: 08.sledcom.ru (2018-04-02)
+  url: https://08.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 08.sledcom.ru
+- id: 09-sledcom-ru-2018-04-02-91ea7e62
+  name: 09.sledcom.ru (2018-04-02)
+  url: https://09.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 09.sledcom.ru
+- id: 10-sledcom-ru-2018-04-02-01a0ccf8
+  name: 10.sledcom.ru (2018-04-02)
+  url: https://10.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 10.sledcom.ru
+- id: 102-sledcom-ru-2018-04-02-90820b90
+  name: 102.sledcom.ru (2018-04-02)
+  url: https://102.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 102.sledcom.ru
+- id: 103-sledcom-ru-2018-04-02-d232c4f1
+  name: 103.sledcom.ru (2018-04-02)
+  url: https://103.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 103.sledcom.ru
+- id: 105-sledcom-ru-2018-04-02-004f0078
+  name: 105.sledcom.ru (2018-04-02)
+  url: https://105.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 105.sledcom.ru
+- id: 106-sledcom-ru-2018-04-02-9e21899e
+  name: 106.sledcom.ru (2018-04-02)
+  url: https://106.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 106.sledcom.ru
+- id: 109-sledcom-ru-2018-04-02-63bfc791
+  name: 109.sledcom.ru (2018-04-02)
+  url: https://109.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 109.sledcom.ru
+- id: 11-sledcom-ru-2018-04-02-8172a648
+  name: 11.sledcom.ru (2018-04-02)
+  url: https://11.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 11.sledcom.ru
+- id: 12-sledcom-ru-2018-04-02-51809c37
+  name: 12.sledcom.ru (2018-04-02)
+  url: https://12.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 12.sledcom.ru
+- id: 13-sledcom-ru-2018-04-02-561a3bc1
+  name: 13.sledcom.ru (2018-04-02)
+  url: https://13.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 13.sledcom.ru
+- id: 14-sledcom-ru-2018-04-02-62ff539d
+  name: 14.sledcom.ru (2018-04-02)
+  url: https://14.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 14.sledcom.ru
+- id: 15-sledcom-ru-2018-04-02-d3df6030
+  name: 15.sledcom.ru (2018-04-02)
+  url: https://15.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 15.sledcom.ru
+- id: 156-fz-minsvyaz-ru-2018-04-01-52097d50
+  name: 156-fz.minsvyaz.ru (2018-04-01)
+  url: https://156-fz.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: 156-fz.minsvyaz.ru
+- id: 16-sledcom-ru-2018-04-02-a1d99cbd
+  name: 16.sledcom.ru (2018-04-02)
+  url: https://16.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 16.sledcom.ru
+- id: 18-sledcom-ru-2018-04-02-c6b4826f
+  name: 18.sledcom.ru (2018-04-02)
+  url: https://18.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 18.sledcom.ru
+- id: 2018-minsvyaz-ru-2018-04-01-702475bd
+  name: 2018.minsvyaz.ru (2018-04-01)
+  url: https://2018.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: 2018.minsvyaz.ru
+- id: 21-sledcom-ru-2018-04-02-2c3ffc8a
+  name: 21.sledcom.ru (2018-04-02)
+  url: https://21.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 21.sledcom.ru
+- id: 22-sledcom-ru-2018-04-02-571487c3
+  name: 22.sledcom.ru (2018-04-02)
+  url: https://22.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 22.sledcom.ru
+- id: 23-sledcom-ru-2018-04-02-e3292401
+  name: 23.sledcom.ru (2018-04-02)
+  url: https://23.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 23.sledcom.ru
+- id: 24-sledcom-ru-2018-04-02-831f0278
+  name: 24.sledcom.ru (2018-04-02)
+  url: https://24.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 24.sledcom.ru
+- id: 26-sledcom-ru-2018-04-02-0b420e59
+  name: 26.sledcom.ru (2018-04-02)
+  url: https://26.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 26.sledcom.ru
+- id: 29-sledcom-ru-2018-04-02-5aa93553
+  name: 29.sledcom.ru (2018-04-02)
+  url: https://29.sledcom.ru
+  created: '2018-04-02'
+  domain: 29.sledcom.ru
+- id: 30-sledcom-ru-2018-04-02-c2b5d145
+  name: 30.sledcom.ru (2018-04-02)
+  url: https://30.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 30.sledcom.ru
+- id: 33-sledcom-ru-2018-04-02-213a5f69
+  name: 33.sledcom.ru (2018-04-02)
+  url: https://33.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 33.sledcom.ru
+- id: 35-sledcom-ru-2018-04-02-6ed12005
+  name: 35.sledcom.ru (2018-04-02)
+  url: https://35.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 35.sledcom.ru
+- id: 36-sledcom-ru-2018-04-02-a2f8bdbf
+  name: 36.sledcom.ru (2018-04-02)
+  url: https://36.sledcom.ru
+  created: '2018-04-02'
+  domain: 36.sledcom.ru
+- id: 365-minsvyaz-ru-2018-04-01-f272bed4
+  name: 365.minsvyaz.ru (2018-04-01)
+  url: https://365.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: 365.minsvyaz.ru
+- id: 37-sledcom-ru-2018-04-02-8999415c
+  name: 37.sledcom.ru (2018-04-02)
+  url: https://37.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 37.sledcom.ru
+- id: 48-sledcom-ru-2018-04-02-b20ddd80
+  name: 48.sledcom.ru (2018-04-02)
+  url: https://48.sledcom.ru
+  created: '2018-04-02'
+  domain: 48.sledcom.ru
+- id: 52-sledcom-ru-2018-04-02-d91c1e90
+  name: 52.sledcom.ru (2018-04-02)
+  url: https://52.sledcom.ru
+  created: '2018-04-02'
+  domain: 52.sledcom.ru
+- id: 61-sledcom-ru-2018-04-02-8cbb2d79
+  name: 61.sledcom.ru (2018-04-02)
+  url: https://61.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 61.sledcom.ru
+- id: 67-sledcom-ru-2018-04-02-2b17fa35
+  name: 67.sledcom.ru (2018-04-02)
+  url: https://67.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 67.sledcom.ru
+- id: 73-sledcom-ru-2018-04-02-0f828ef4
+  name: 73.sledcom.ru (2018-04-02)
+  url: https://73.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 73.sledcom.ru
+- id: 74-sledcom-ru-2018-04-02-58d32d6e
+  name: 74.sledcom.ru (2018-04-02)
+  url: https://74.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: 74.sledcom.ru
+- id: adm-minsvyaz-ru-2018-04-01-65ae7486
+  name: adm.minsvyaz.ru (2018-04-01)
+  url: https://adm.minsvyaz.ru
+  created: '2018-04-01'
+  domain: adm.minsvyaz.ru
+- id: app-sledcom-ru-2018-04-02-53afb0ac
+  name: app.sledcom.ru (2018-04-02)
+  url: https://app.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: app.sledcom.ru
+- id: ar-mon-gov-ru-2018-04-01-22737cf1
+  name: ar.mon.gov.ru (2018-04-01)
+  url: https://ar.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: ar.mon.gov.ru
+- id: ar-mon-gov-ru-2018-04-01-68aaaae9
+  name: ar.mon.gov.ru (2018-04-01)
+  url: https://ar.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: ar.mon.gov.ru
+- id: archive-government-ru-2018-03-26-c55e789f
+  name: archive.government.ru (2018-03-26)
+  url: https://archive.government.ru
+  status: собран
+  status_id: collected
+  created: '2018-03-26'
+  domain: archive.government.ru
+- id: as-dpe-mon-gov-ru-2018-04-01-83ebc65a
+  name: as-dpe.mon.gov.ru (2018-04-01)
+  url: https://as-dpe.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: as-dpe.mon.gov.ru
+- id: as-dpe-mon-gov-ru-2018-04-01-95a6f17e
+  name: as-dpe.mon.gov.ru (2018-04-01)
+  url: https://as-dpe.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: as-dpe.mon.gov.ru
+- id: audit-gov-ru-2018-05-14-5bf38433
+  name: audit.gov.ru (2018-05-14)
+  url: https://audit.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-14'
+  domain: audit.gov.ru
+- id: bgir-minsvyaz-ru-2018-04-01-522d0877
+  name: bgir.minsvyaz.ru (2018-04-01)
+  url: https://bgir.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: bgir.minsvyaz.ru
+- id: budget-open-gov-ru-2018-04-01-32d574db
+  name: budget.open.gov.ru (2018-04-01)
+  url: https://budget.open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: budget.open.gov.ru
+- id: budget-open-gov-ru-2018-05-17-ab119216
+  name: budget.open.gov.ru (2018-05-17)
+  url: https://budget.open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-17'
+  domain: budget.open.gov.ru
+- id: cabinet-mon-gov-ru-2018-04-01-6111e2b6
+  name: cabinet.mon.gov.ru (2018-04-01)
+  url: https://cabinet.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: cabinet.mon.gov.ru
+- id: cabinet-mon-gov-ru-2018-04-01-c0a3372d
+  name: cabinet.mon.gov.ru (2018-04-01)
+  url: https://cabinet.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: cabinet.mon.gov.ru
+- id: chr-sledcom-ru-2018-04-02-081d1238
+  name: chr.sledcom.ru (2018-04-02)
+  url: https://chr.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: chr.sledcom.ru
+- id: chukotka-sledcom-ru-2018-04-02-68b8c14f
+  name: chukotka.sledcom.ru (2018-04-02)
+  url: https://chukotka.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: chukotka.sledcom.ru
+- id: chuvashia-sledcom-ru-2018-04-02-e2b14413
+  name: chuvashia.sledcom.ru (2018-04-02)
+  url: https://chuvashia.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: chuvashia.sledcom.ru
+- id: club-mon-gov-ru-2018-04-01-1cbad402
+  name: club.mon.gov.ru (2018-04-01)
+  url: https://club.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: club.mon.gov.ru
+- id: conference-open-gov-ru-2018-04-01-00ae688b
+  name: conference.open.gov.ru (2018-04-01)
+  url: https://conference.open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: conference.open.gov.ru
+- id: data-open-gov-ru-2018-04-01-960d3c13
+  name: data.open.gov.ru (2018-04-01)
+  url: https://data.open.gov.ru
+  created: '2018-04-01'
+  domain: data.open.gov.ru
+- id: dvsut-sledcom-ru-2018-04-02-899c14ea
+  name: dvsut.sledcom.ru (2018-04-02)
+  url: https://dvsut.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: dvsut.sledcom.ru
+- id: education-mon-gov-ru-2018-04-01-7789f5d5
+  name: education.mon.gov.ru (2018-04-01)
+  url: https://education.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: education.mon.gov.ru
+- id: education-mon-gov-ru-2018-04-01-793d0990
+  name: education.mon.gov.ru (2018-04-01)
+  url: https://education.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: education.mon.gov.ru
+- id: eis-mon-gov-ru-2018-04-01-cc6085d1
+  name: eis.mon.gov.ru (2018-04-01)
+  url: https://eis.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: eis.mon.gov.ru
+- id: en-education-mon-gov-ru-2018-04-01-53e512bd
+  name: en.education.mon.gov.ru (2018-04-01)
+  url: https://en.education.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: en.education.mon.gov.ru
+- id: en-m-sledcom-ru-2018-04-02-5b1d5612
+  name: en.m.sledcom.ru (2018-04-02)
+  url: https://en.m.sledcom.ru
+  created: '2018-04-02'
+  domain: en.m.sledcom.ru
+- id: es-education-mon-gov-ru-2018-04-01-953604d7
+  name: es.education.mon.gov.ru (2018-04-01)
+  url: https://es.education.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: es.education.mon.gov.ru
+- id: espdmon-minsvyaz-ru-2018-04-01-9d1c2797
+  name: espdmon.minsvyaz.ru (2018-04-01)
+  url: https://espdmon.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: espdmon.minsvyaz.ru
+- id: fano-gov-ru-2018-05-18-3088bdf7
+  name: fano.gov.ru (2018-05-18)
+  url: https://fano.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-18'
+  domain: fano.gov.ru
+- id: forum-minsvyaz-ru-2018-04-01-6f9220b8
+  name: forum.minsvyaz.ru (2018-04-01)
+  url: https://forum.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: forum.minsvyaz.ru
+- id: fr-education-mon-gov-ru-2018-04-01-c35165ab
+  name: fr.education.mon.gov.ru (2018-04-01)
+  url: https://fr.education.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: fr.education.mon.gov.ru
+- id: geo-api-minsvyaz-ru-2018-04-01-fd064305
+  name: geo-api.minsvyaz.ru (2018-04-01)
+  url: https://geo-api.minsvyaz.ru
+  created: '2018-04-01'
+  domain: geo-api.minsvyaz.ru
+- id: geo-minsvyaz-ru-2018-04-01-484b6dda
+  name: geo.minsvyaz.ru (2018-04-01)
+  url: https://geo.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: geo.minsvyaz.ru
+- id: gosinvest-open-gov-ru-2018-04-01-542f09eb
+  name: gosinvest.open.gov.ru (2018-04-01)
+  url: https://gosinvest.open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: gosinvest.open.gov.ru
+- id: gosinvest-open-gov-ru-2018-05-17-56a1ff8c
+  name: gosinvest.open.gov.ru (2018-05-17)
+  url: https://gosinvest.open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-17'
+  domain: gosinvest.open.gov.ru
+- id: goszakupki-open-gov-ru-2018-04-01-d7fedc27
+  name: goszakupki.open.gov.ru (2018-04-01)
+  url: https://goszakupki.open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: goszakupki.open.gov.ru
+- id: goszakupki-open-gov-ru-2018-05-17-3365f9a6
+  name: goszakupki.open.gov.ru (2018-05-17)
+  url: https://goszakupki.open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-17'
+  domain: goszakupki.open.gov.ru
+- id: government-ru-2018-03-26-a757a10a
+  name: government.ru (2018-03-26)
+  url: https://government.ru
+  status: собран
+  status_id: collected
+  created: '2018-03-26'
+  domain: government.ru
+- id: government-ru-2018-05-18-e7f733ab
+  name: government.ru (2018-05-18)
+  url: https://government.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-18'
+  domain: government.ru
+- id: ias-mon-gov-ru-2018-04-01-4ddbf190
+  name: ias.mon.gov.ru (2018-04-01)
+  url: https://ias.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: ias.mon.gov.ru
+- id: ias-mon-gov-ru-2018-04-01-e3581891
+  name: ias.mon.gov.ru (2018-04-01)
+  url: https://ias.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: ias.mon.gov.ru
+- id: ingushetia-sledcom-ru-2018-04-02-8c4e5df1
+  name: ingushetia.sledcom.ru (2018-04-02)
+  url: https://ingushetia.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: ingushetia.sledcom.ru
+- id: ivanovo-sledcom-ru-2018-04-02-5bf9cc01
+  name: ivanovo.sledcom.ru (2018-04-02)
+  url: https://ivanovo.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: ivanovo.sledcom.ru
+- id: kaluga-sledcom-ru-2018-04-02-f834e117
+  name: kaluga.sledcom.ru (2018-04-02)
+  url: https://kaluga.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: kaluga.sledcom.ru
+- id: kamchatka-sledcom-ru-2018-04-02-e497a726
+  name: kamchatka.sledcom.ru (2018-04-02)
+  url: https://kamchatka.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: kamchatka.sledcom.ru
+- id: kbr-sledcom-ru-2018-04-02-59a4e204
+  name: kbr.sledcom.ru (2018-04-02)
+  url: https://kbr.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: kbr.sledcom.ru
+- id: kchr-sledcom-ru-2018-04-02-4aed1e76
+  name: kchr.sledcom.ru (2018-04-02)
+  url: https://kchr.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: kchr.sledcom.ru
+- id: kirov-sledcom-ru-2018-04-02-4f0c2009
+  name: kirov.sledcom.ru (2018-04-02)
+  url: https://kirov.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: kirov.sledcom.ru
+- id: kld-sledcom-ru-2018-04-02-306ea175
+  name: kld.sledcom.ru (2018-04-02)
+  url: https://kld.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: kld.sledcom.ru
+- id: knd-minsvyaz-ru-2018-04-01-532aca7d
+  name: knd.minsvyaz.ru (2018-04-01)
+  url: https://knd.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: knd.minsvyaz.ru
+- id: m-sledcom-ru-2018-04-02-f505fa46
+  name: m.sledcom.ru (2018-04-02)
+  url: https://m.sledcom.ru
+  created: '2018-04-02'
+  domain: m.sledcom.ru
+- id: mail-sledcom-ru-2018-04-02-a838f48c
+  name: mail.sledcom.ru (2018-04-02)
+  url: https://mail.sledcom.ru
+  created: '2018-04-02'
+  domain: mail.sledcom.ru
+- id: mchs-gov-ru-2018-05-18-d8351623
+  name: mchs.gov.ru (2018-05-18)
+  url: https://mchs.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-18'
+  domain: mchs.gov.ru
+- id: mcx-ru-2018-05-18-4bc9c66d
+  name: mcx.ru (2018-05-18)
+  url: https://mcx.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-18'
+  domain: mcx.ru
+- id: minfin-ru-2018-05-08-5e62a944
+  name: minfin.ru (2018-05-08)
+  url: https://minfin.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-08'
+  domain: minfin.ru
+- id: minstroyrf-ru-2018-05-18-92b37c59
+  name: minstroyrf.ru (2018-05-18)
+  url: https://minstroyrf.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-18'
+  domain: minstroyrf.ru
+- id: minsvyaz-ru-2018-05-18-da39f269
+  name: minsvyaz.ru (2018-05-18)
+  url: https://minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-18'
+  domain: minsvyaz.ru
+- id: mintrans-ru-2018-05-18-02ef216b
+  name: mintrans.ru (2018-05-18)
+  url: https://mintrans.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-18'
+  domain: mintrans.ru
+- id: mordovia-sledcom-ru-2018-04-02-d604ff5d
+  name: mordovia.sledcom.ru (2018-04-02)
+  url: https://mordovia.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: mordovia.sledcom.ru
+- id: moscow-sledcom-ru-2018-04-02-eff50132
+  name: moscow.sledcom.ru (2018-04-02)
+  url: https://moscow.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: moscow.sledcom.ru
+- id: nfap-minsvyaz-ru-2018-04-01-f1777fd4
+  name: nfap.minsvyaz.ru (2018-04-01)
+  url: https://nfap.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: nfap.minsvyaz.ru
+- id: nnovgorod-sledcom-ru-2018-04-02-8d552df4
+  name: nnovgorod.sledcom.ru (2018-04-02)
+  url: https://nnovgorod.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: nnovgorod.sledcom.ru
+- id: odc-open-gov-ru-2018-04-01-0273221e
+  name: odc.open.gov.ru (2018-04-01)
+  url: https://odc.open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: odc.open.gov.ru
+- id: odc-open-gov-ru-2018-05-17-18c5ef09
+  name: odc.open.gov.ru (2018-05-17)
+  url: https://odc.open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-17'
+  domain: odc.open.gov.ru
+- id: old-minsvyaz-ru-2018-04-01-dec36215
+  name: old.minsvyaz.ru (2018-04-01)
+  url: https://old.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: old.minsvyaz.ru
+- id: old-mon-gov-ru-2018-04-01-2ddd22fd
+  name: old.mon.gov.ru (2018-04-01)
+  url: https://old.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: old.mon.gov.ru
+- id: open-gov-ru-2018-03-26-3072c58d
+  name: open.gov.ru (2018-03-26)
+  url: https://open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-03-26'
+  domain: open.gov.ru
+- id: open-gov-ru-2018-05-14-0a6ce1f0
+  name: open.gov.ru (2018-05-14)
+  url: https://open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-14'
+  domain: open.gov.ru
+- id: opendata-mon-gov-ru-2018-04-01-cfb4c748
+  name: opendata.mon.gov.ru (2018-04-01)
+  url: https://opendata.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: opendata.mon.gov.ru
+- id: opendata-open-gov-ru-2018-04-01-8e079faf
+  name: opendata.open.gov.ru (2018-04-01)
+  url: https://opendata.open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: opendata.open.gov.ru
+- id: oprf-roi-ru-2018-04-02-46920c7f
+  name: oprf.roi.ru (2018-04-02)
+  url: https://oprf.roi.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: oprf.roi.ru
+- id: pcab-portal-mon-gov-ru-2018-04-01-fc1849d4
+  name: pcab.portal.mon.gov.ru (2018-04-01)
+  url: https://pcab.portal.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: pcab.portal.mon.gov.ru
+- id: perm-sledcom-ru-2018-04-02-15760148
+  name: perm.sledcom.ru (2018-04-02)
+  url: https://perm.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: perm.sledcom.ru
+- id: presscenter-minsvyaz-ru-2018-04-01-eb4d7f9c
+  name: presscenter.minsvyaz.ru (2018-04-01)
+  url: https://presscenter.minsvyaz.ru
+  created: '2018-04-01'
+  domain: presscenter.minsvyaz.ru
+- id: pskov-sledcom-ru-2018-04-02-23058a7f
+  name: pskov.sledcom.ru (2018-04-02)
+  url: https://pskov.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: pskov.sledcom.ru
+- id: psut-sledcom-ru-2018-04-02-4c3e3b27
+  name: psut.sledcom.ru (2018-04-02)
+  url: https://psut.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: psut.sledcom.ru
+- id: reestr-minsvyaz-ru-2018-04-01-883aed38
+  name: reestr.minsvyaz.ru (2018-04-01)
+  url: https://reestr.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: reestr.minsvyaz.ru
+- id: reestr2-minsvyaz-ru-2018-04-01-b144ef57
+  name: reestr2.minsvyaz.ru (2018-04-01)
+  url: https://reestr2.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: reestr2.minsvyaz.ru
+- id: report-open-gov-ru-2018-06-02-b29c7b7d
+  name: report.open.gov.ru (2018-06-02)
+  url: https://report.open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-06-02'
+  domain: report.open.gov.ru
+- id: roi-ru-2018-04-02-fd194565
+  name: roi.ru (2018-04-02)
+  url: https://www.roi.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: roi.ru
+- id: ru-education-mon-gov-ru-2018-04-01-ba4d6411
+  name: ru.education.mon.gov.ru (2018-04-01)
+  url: https://ru.education.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: ru.education.mon.gov.ru
+- id: saratov-sledcom-ru-2018-04-02-8d003d7b
+  name: saratov.sledcom.ru (2018-04-02)
+  url: https://saratov.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: saratov.sledcom.ru
+- id: sbp-mon-gov-ru-2018-04-01-1eb37967
+  name: sbp.mon.gov.ru (2018-04-01)
+  url: https://sbp.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: sbp.mon.gov.ru
+- id: sbp-mon-gov-ru-2018-04-01-5e502b95
+  name: sbp.mon.gov.ru (2018-04-01)
+  url: https://sbp.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: sbp.mon.gov.ru
+- id: sc-minsvyaz-ru-2018-04-01-cf9594d5
+  name: sc.minsvyaz.ru (2018-04-01)
+  url: https://sc.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: sc.minsvyaz.ru
+- id: sc-new-minsvyaz-ru-2018-04-01-322450ec
+  name: sc-new.minsvyaz.ru (2018-04-01)
+  url: https://sc-new.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: sc-new.minsvyaz.ru
+- id: services-government-ru-2018-03-26-9c0bf097
+  name: services.government.ru (2018-03-26)
+  url: https://services.government.ru
+  created: '2018-03-26'
+  domain: services.government.ru
+- id: sledcom-ru-2018-04-02-472484f9
+  name: sledcom.ru (2018-04-02)
+  url: https://www.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: sledcom.ru
+- id: smgk-mon-gov-ru-2018-04-01-35e7016c
+  name: smgk.mon.gov.ru (2018-04-01)
+  url: https://smgk.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: smgk.mon.gov.ru
+- id: special-government-ru-2018-03-26-8f1070ac
+  name: special.government.ru (2018-03-26)
+  url: https://special.government.ru
+  status: собран
+  status_id: collected
+  created: '2018-03-26'
+  domain: special.government.ru
+- id: tula-sledcom-ru-2018-04-02-75dbb75f
+  name: tula.sledcom.ru (2018-04-02)
+  url: https://tula.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: tula.sledcom.ru
+- id: tver-sledcom-ru-2018-04-02-081a17fd
+  name: tver.sledcom.ru (2018-04-02)
+  url: https://tver.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: tver.sledcom.ru
+- id: vmpsu-sledcom-ru-2018-04-02-35fc9dbf
+  name: vmpsu.sledcom.ru (2018-04-02)
+  url: https://vmpsu.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: vmpsu.sledcom.ru
+- id: volgograd-sledcom-ru-2018-04-02-97de52fa
+  name: volgograd.sledcom.ru (2018-04-02)
+  url: https://volgograd.sledcom.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-02'
+  domain: volgograd.sledcom.ru
+- id: wiki-ac-forum-ru-2018-05-17-e2f6fb67
+  name: wiki.ac-forum.ru (2018-05-17)
+  url: https://wiki.ac-forum.ru
+  status: собран
+  status_id: collected
+  created: '2018-05-17'
+  domain: wiki.ac-forum.ru
+- id: www-365-minsvyaz-ru-2018-04-01-ff807987
+  name: www.365.minsvyaz.ru (2018-04-01)
+  url: https://www.365.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: 365.minsvyaz.ru
+- id: www-as-dpe-mon-gov-ru-2018-04-01-f36408dd
+  name: www.as-dpe.mon.gov.ru (2018-04-01)
+  url: https://www.as-dpe.mon.gov.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: as-dpe.mon.gov.ru
+- id: www-government-ru-2018-03-26-cc64aa35
+  name: www.government.ru (2018-03-26)
+  url: https://www.government.ru
+  status: собран
+  status_id: collected
+  created: '2018-03-26'
+  domain: government.ru
+- id: www-minsvyaz-ru-2018-04-01-ce346489
+  name: www.minsvyaz.ru (2018-04-01)
+  url: https://www.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: minsvyaz.ru
+- id: www-nfap-minsvyaz-ru-2018-04-01-cf842676
+  name: www.nfap.minsvyaz.ru (2018-04-01)
+  url: https://www.nfap.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2018-04-01'
+  domain: nfap.minsvyaz.ru
+- id: xn--80abucjiibhv9a-xn--p1ai-2018-05-08-d5458ea2
+  name: минобрнауки.рф (2018-05-08)
+  url: https://xn--80abucjiibhv9a.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2018-05-08'
+  domain: xn--80abucjiibhv9a.xn--p1ai

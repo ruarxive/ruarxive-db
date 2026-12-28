@@ -1,0 +1,40 @@
+id: projectmap-worldskills-ru
+name: projectmap.worldskills.ru (2022-11-10)
+url: https://projectmap.worldskills.ru
+domain: projectmap.worldskills.ru
+created: '2022-11-10T13:49:06'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: projectmap.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/projectmap.worldskills.ru/projectmap.worldskills.ru.cdx
+  size: 3283
+  modified: '2022-11-10T13:49:04'
+  type: CDX
+  extension: .cdx
+- name: projectmap.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/projectmap.worldskills.ru/projectmap.worldskills.ru.log
+  size: 48334
+  modified: '2022-11-10T13:49:06'
+  type: wpull log
+  extension: .log
+- name: projectmap.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/projectmap.worldskills.ru/projectmap.worldskills.ru.warc.gz
+  size: 22556
+  modified: '2022-11-10T13:49:06'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-projectmap.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/projectmap.worldskills.ru/sitearchive-projectmap.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T13:49:06'
+  type: wpull database
+  extension: .db

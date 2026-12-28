@@ -1,0 +1,184 @@
+id: gov2021
+slug: gov2021
+name: Государственные сайты, 2021
+description: Сайты федеральных органов власти и подведомственных организаций, собранные
+  в апреле–декабре 2021 года
+storage_paths:
+- webcollect2021/gov2021/
+num_records: 25
+records:
+- id: ac-gov-ru-20210817
+  name: ac.gov.ru (2021-08-17)
+  url: https://www.ac.gov.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-17T08:19:38'
+  domain: ac.gov.ru
+- id: asi-ru-20210818
+  name: asi.ru (2021-08-18)
+  url: https://www.asi.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-18T03:34:45'
+  domain: asi.ru
+- id: bkdrf-ru-20210826
+  name: bkdrf.ru (2021-08-26)
+  url: https://bkdrf.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-26T23:54:16'
+  domain: bkdrf.ru
+- id: council-gov-ru
+  name: council.gov.ru (2021-08-16)
+  url: https://council.gov.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-16T23:55:31'
+  domain: council.gov.ru
+- id: csr-ru
+  name: csr.ru (2021-04-04)
+  url: https://csr.ru
+  status: собран
+  status_id: collected
+  created: '2021-04-04T01:30:46'
+  domain: csr.ru
+- id: digital-gov-ru
+  name: digital.gov.ru (2021-08-18)
+  url: https://digital.gov.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-18T07:55:43'
+  domain: digital.gov.ru
+- id: downloads-igce-ru
+  name: downloads.igce.ru (2021-08-20)
+  url: https://downloads.igce.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-20T15:18:47'
+  domain: downloads.igce.ru
+- id: fmba-gov-ru
+  name: fmba.gov.ru (2021-08-22)
+  url: https://fmba.gov.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-22T21:23:21'
+  domain: fmba.gov.ru
+- id: fsin-gov-ru
+  name: fsin.gov.ru (2021-08-20)
+  url: https://fsin.gov.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-20T01:07:19'
+  domain: fsin.gov.ru
+- id: fstec-ru
+  name: fstec.ru (2021-08-19)
+  url: https://fstec.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-19T16:08:38'
+  domain: fstec.ru
+- id: gossluzhba-gov-ru-20210816
+  name: gossluzhba.gov.ru (2021-08-16)
+  url: https://gossluzhba.gov.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-16T21:02:15'
+  domain: gossluzhba.gov.ru
+- id: gov-ru-20210816
+  name: gov.ru (2021-08-16)
+  url: https://www.gov.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-16T07:26:18'
+  domain: gov.ru
+- id: government-ru
+  name: government.ru (2021-08-16)
+  url: https://government.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-16T00:37:13'
+  domain: government.ru
+- id: igce-ru
+  name: igce.ru (2021-08-20)
+  url: https://www.igce.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-20T12:37:43'
+  domain: igce.ru
+- id: knd-ac-gov-ru-20210817
+  name: knd.ac.gov.ru (2021-08-17)
+  url: https://knd.ac.gov.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-17T07:26:46'
+  domain: knd.ac.gov.ru
+- id: ksrf-ru-20210817
+  name: ksrf.ru (2021-08-17)
+  url: https://ksrf.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-17T05:25:03'
+  domain: ksrf.ru
+- id: minpromtorg-gov-ru-20211211
+  name: minpromtorg.gov.ru (2021-12-11)
+  url: https://minpromtorg.gov.ru
+  status: собран
+  status_id: collected
+  created: '2021-12-11T01:30:03'
+  domain: minpromtorg.gov.ru
+- id: morflot-gov-ru
+  name: morflot.gov.ru (2021-08-18)
+  url: https://morflot.gov.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-18T23:12:49'
+  domain: morflot.gov.ru
+- id: programs-gov-ru-20210817
+  name: programs.gov.ru (2021-08-17)
+  url: https://programs.gov.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-17T22:00:19'
+  domain: programs.gov.ru
+- id: roszdravnadzor-gov-ru
+  name: roszdravnadzor.gov.ru (2021-08-21)
+  url: https://roszdravnadzor.gov.ru
+  status: собран
+  status_id: collected
+  created: '2021-08-21T20:02:37'
+  domain: roszdravnadzor.gov.ru
+- id: rs-gov-ru
+  name: rs.gov.ru (2021-12-09)
+  url: https://rs.gov.ru
+  status: собран
+  status_id: collected
+  created: '2021-12-09T10:31:50'
+  domain: rs.gov.ru
+- id: strategy-csr-ru
+  name: strategy.csr.ru (2021-04-04)
+  url: https://strategy.csr.ru
+  status: собран
+  status_id: collected
+  created: '2021-04-04T01:35:29'
+  domain: strategy.csr.ru
+- id: xn--80aesfpebagmfblc0a-xn--p1ai-20210818
+  name: стопкоронавирус.рф (2021-08-18)
+  url: https://xn--80aesfpebagmfblc0a.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2021-08-18T02:11:12'
+  domain: xn--80aesfpebagmfblc0a.xn--p1ai
+- id: xn--80afcdbalict6afooklqi5o-xn--p1ai
+  name: президентскиегранты.рф (2021-08-16)
+  url: https://xn--80afcdbalict6afooklqi5o.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2021-08-16T12:13:55'
+  domain: xn--80afcdbalict6afooklqi5o.xn--p1ai
+- id: youth-csr-ru
+  name: youth.csr.ru (2021-04-04)
+  url: https://youth.csr.ru
+  status: собран
+  status_id: collected
+  created: '2021-04-04T01:34:50'
+  domain: youth.csr.ru

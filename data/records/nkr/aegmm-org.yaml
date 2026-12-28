@@ -1,0 +1,40 @@
+id: aegmm-org
+name: aegmm.org (2023-09-24)
+url: https://aegmm.org
+domain: aegmm.org
+created: '2023-09-24T21:46:20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: aegmm.org.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/aegmm.org/aegmm.org.cdx
+  size: 66543
+  modified: '2023-09-24T21:46:17'
+  type: CDX
+  extension: .cdx
+- name: aegmm.org.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/aegmm.org/aegmm.org.log
+  size: 797037
+  modified: '2023-09-24T21:46:17'
+  type: wpull log
+  extension: .log
+- name: aegmm.org.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/aegmm.org/aegmm.org.warc.gz
+  size: 32645873
+  modified: '2023-09-24T21:46:20'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-aegmm.org.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/aegmm.org/sitearchive-aegmm.org.db
+  size: 139264
+  modified: '2023-09-24T21:46:17'
+  type: wpull database
+  extension: .db

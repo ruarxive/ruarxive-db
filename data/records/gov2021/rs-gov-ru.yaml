@@ -1,0 +1,46 @@
+id: rs-gov-ru
+name: rs.gov.ru (2021-12-09)
+url: https://rs.gov.ru
+domain: rs.gov.ru
+created: '2021-12-09T10:31:50'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2021
+  slug: gov2021
+  name: Государственные сайты, 2021
+resources:
+- name: rs.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/rs.gov.ru/rs.gov.ru.log
+  size: 6544407
+  modified: '2021-12-09T10:32:14'
+  type: wpull log
+  extension: .log
+- name: rs.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/rs.gov.ru/rs.gov.ru.warc.gz
+  size: 14144026837
+  modified: '2021-12-09T10:31:50'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-rs.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/rs.gov.ru/sitearchive-rs.gov.ru.db
+  size: 42221568
+  modified: '2021-12-09T10:30:54'
+  type: wpull database
+  extension: .db
+- name: sitearchive-rs.gov.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/rs.gov.ru/sitearchive-rs.gov.ru.db-shm
+  size: 32768
+  modified: '2021-12-09T10:32:15'
+  type: service
+  extension: .db-shm
+- name: sitearchive-rs.gov.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/rs.gov.ru/sitearchive-rs.gov.ru.db-wal
+  size: 4424912
+  modified: '2021-12-09T10:31:50'
+  type: service
+  extension: .db-wal

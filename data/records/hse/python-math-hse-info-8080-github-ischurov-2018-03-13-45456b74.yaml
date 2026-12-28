@@ -43,5 +43,3 @@ resources:
   extension: .db
 url: http://python.math-hse.info:8080/github/ischurov
 created: '2018-03-13'
-status: собран
-status_id: collected

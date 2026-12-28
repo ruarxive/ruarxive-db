@@ -1,0 +1,34 @@
+id: memory-pvost-org-20211116
+name: memory.pvost.org (2021-11-16)
+url: https://memory.pvost.org
+domain: memory.pvost.org
+created: '2021-11-16T16:38:15'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: memorial2021
+  slug: memorial2021
+  name: «Мемориал», 2021
+resources:
+- name: memory.pvost.org.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/memory.pvost.org/memory.pvost.org.log
+  size: 282094
+  modified: '2021-11-16T16:38:15'
+  type: wpull log
+  extension: .log
+- name: memory.pvost.org.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/memory.pvost.org/memory.pvost.org.warc.gz
+  size: 6744762
+  modified: '2021-11-16T16:38:15'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-memory.pvost.org.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/memory.pvost.org/sitearchive-memory.pvost.org.db
+  size: 241664
+  modified: '2021-11-16T16:38:15'
+  type: wpull database
+  extension: .db

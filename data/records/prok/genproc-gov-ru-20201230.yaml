@@ -1,0 +1,52 @@
+id: genproc-gov-ru-20201230
+name: genproc.gov.ru (2020-12-30)
+url: https://www.genproc.gov.ru
+domain: genproc.gov.ru
+created: '2020-12-30T01:47:46'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: prok
+  slug: prok
+  name: Прокуратура РФ
+resources:
+- name: www.genproc.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/prok/www.genproc.gov.ru/www.genproc.gov.ru.cdx
+  size: 91031834
+  modified: '2020-12-30T01:47:46'
+  type: CDX
+  extension: .cdx
+- name: www.genproc.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/prok/www.genproc.gov.ru/www.genproc.gov.ru.db
+  size: 110833664
+  modified: '2020-12-30T01:47:41'
+  type: ''
+  extension: .db
+- name: www.genproc.gov.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2020/prok/www.genproc.gov.ru/www.genproc.gov.ru.db-shm
+  size: 32768
+  modified: '2020-12-29T01:53:58'
+  type: service
+  extension: .db-shm
+- name: www.genproc.gov.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2020/prok/www.genproc.gov.ru/www.genproc.gov.ru.db-wal
+  size: 4202432
+  modified: '2020-12-30T01:47:46'
+  type: service
+  extension: .db-wal
+- name: www.genproc.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/prok/www.genproc.gov.ru/www.genproc.gov.ru.log
+  size: 171156431
+  modified: '2020-12-30T01:47:46'
+  type: wpull log
+  extension: .log
+- name: www.genproc.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/prok/www.genproc.gov.ru/www.genproc.gov.ru.warc.gz
+  size: 25052578069
+  modified: '2020-12-30T01:47:46'
+  type: WARC
+  extension: .warc.gz

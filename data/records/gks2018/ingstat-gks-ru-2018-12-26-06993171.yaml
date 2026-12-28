@@ -1,0 +1,46 @@
+id: ingstat-gks-ru-2018-12-26-06993171
+name: ingstat.gks.ru (2018-12-26)
+url: https://ingstat.gks.ru
+domain: ingstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: ingstat.gks.ru-2018-12-26-06993171-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/ingstat.gks.ru-2018-12-26-06993171/ingstat.gks.ru-2018-12-26-06993171-00000.warc.gz
+  size: 47374198
+  modified: '2020-01-17T18:14:27'
+  type: WARC
+  extension: .warc.gz
+- name: ingstat.gks.ru-2018-12-26-06993171-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/ingstat.gks.ru-2018-12-26-06993171/ingstat.gks.ru-2018-12-26-06993171-meta.warc.gz
+  size: 29767
+  modified: '2020-01-17T18:14:25'
+  type: WARC
+  extension: .warc.gz
+- name: ingstat.gks.ru-2018-12-26-06993171.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/ingstat.gks.ru-2018-12-26-06993171/ingstat.gks.ru-2018-12-26-06993171.cdx
+  size: 220132
+  modified: '2020-01-17T18:14:28'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/ingstat.gks.ru-2018-12-26-06993171/wpull.db
+  size: 202752
+  modified: '2020-01-17T18:14:31'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/ingstat.gks.ru-2018-12-26-06993171/wpull.log
+  size: 314212
+  modified: '2020-01-17T18:14:25'
+  type: wpull log
+  extension: .log

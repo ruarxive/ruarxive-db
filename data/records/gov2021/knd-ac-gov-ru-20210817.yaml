@@ -1,0 +1,34 @@
+id: knd-ac-gov-ru-20210817
+name: knd.ac.gov.ru (2021-08-17)
+url: https://knd.ac.gov.ru
+domain: knd.ac.gov.ru
+created: '2021-08-17T07:26:46'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2021
+  slug: gov2021
+  name: Государственные сайты, 2021
+resources:
+- name: knd.ac.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/knd.ac.gov.ru/knd.ac.gov.ru.log
+  size: 1555583
+  modified: '2021-08-17T07:26:46'
+  type: wpull log
+  extension: .log
+- name: knd.ac.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/knd.ac.gov.ru/knd.ac.gov.ru.warc.gz
+  size: 1192715309
+  modified: '2021-08-17T07:26:46'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-knd.ac.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/knd.ac.gov.ru/sitearchive-knd.ac.gov.ru.db
+  size: 1159168
+  modified: '2021-08-17T07:26:46'
+  type: wpull database
+  extension: .db

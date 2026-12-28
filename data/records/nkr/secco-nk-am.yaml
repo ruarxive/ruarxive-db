@@ -1,0 +1,40 @@
+id: secco-nk-am
+name: secco.nk.am (2023-09-22)
+url: https://secco.nk.am
+domain: secco.nk.am
+created: '2023-09-22T16:45:46'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: secco.nk.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/secco.nk.am/secco.nk.am.cdx
+  size: 81001
+  modified: '2023-09-22T16:45:46'
+  type: CDX
+  extension: .cdx
+- name: secco.nk.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/secco.nk.am/secco.nk.am.log
+  size: 998642
+  modified: '2023-09-22T16:45:46'
+  type: wpull log
+  extension: .log
+- name: secco.nk.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/secco.nk.am/secco.nk.am.warc.gz
+  size: 2467671
+  modified: '2023-09-22T16:45:46'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-secco.nk.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/secco.nk.am/sitearchive-secco.nk.am.db
+  size: 172032
+  modified: '2023-09-22T16:45:46'
+  type: wpull database
+  extension: .db

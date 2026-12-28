@@ -8,7 +8,7 @@ collection_date: '2022-03-04'
 reason: Ликвидация организации после отзыва лицензии на вещание у радиостанции
 storage_paths:
 - webcollect2022/echomskru2022/
-num_records: 4
+num_records: 5
 records:
 - id: echo-msk-ru-1
   name: Сайт Эхо Москвы
@@ -31,6 +31,11 @@ records:
   status_id: awaiting-storage
   created: '2022-03-04T05:21:01.000Z'
   domain: echo.tomsk.ru
+- id: echomsk-vk-20220303
+  name: Страница Эхо Москвы ВКонтакте
+  status: собран
+  status_id: collected
+  created: '2022-03-03'
 - id: t-me-echomskru
   name: Телеграм канал Эхо Москвы
   status: собран

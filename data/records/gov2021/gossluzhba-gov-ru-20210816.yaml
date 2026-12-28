@@ -1,0 +1,46 @@
+id: gossluzhba-gov-ru-20210816
+name: gossluzhba.gov.ru (2021-08-16)
+url: https://gossluzhba.gov.ru
+domain: gossluzhba.gov.ru
+created: '2021-08-16T21:02:15'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2021
+  slug: gov2021
+  name: Государственные сайты, 2021
+resources:
+- name: gossluzhba.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/gossluzhba.gov.ru/gossluzhba.gov.ru.log
+  size: 897029
+  modified: '2021-08-16T22:07:22'
+  type: wpull log
+  extension: .log
+- name: gossluzhba.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/gossluzhba.gov.ru/gossluzhba.gov.ru.warc.gz
+  size: 32800900
+  modified: '2021-08-16T21:02:15'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-gossluzhba.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/gossluzhba.gov.ru/sitearchive-gossluzhba.gov.ru.db
+  size: 737280
+  modified: '2021-08-16T21:02:05'
+  type: wpull database
+  extension: .db
+- name: sitearchive-gossluzhba.gov.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/gossluzhba.gov.ru/sitearchive-gossluzhba.gov.ru.db-shm
+  size: 32768
+  modified: '2021-08-16T16:47:26'
+  type: service
+  extension: .db-shm
+- name: sitearchive-gossluzhba.gov.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/gossluzhba.gov.ru/sitearchive-gossluzhba.gov.ru.db-wal
+  size: 4165352
+  modified: '2021-08-16T21:02:15'
+  type: service
+  extension: .db-wal

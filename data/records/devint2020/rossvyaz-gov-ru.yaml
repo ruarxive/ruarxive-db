@@ -1,0 +1,40 @@
+id: rossvyaz-gov-ru
+name: rossvyaz.gov.ru (2020-11-21)
+url: https://rossvyaz.gov.ru
+domain: rossvyaz.gov.ru
+created: '2020-11-21T09:41:15'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: rossvyaz.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rossvyaz.gov.ru/rossvyaz.gov.ru.db
+  size: 96321536
+  modified: '2020-11-21T09:41:15'
+  type: ''
+  extension: .db
+- name: rossvyaz.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rossvyaz.gov.ru/rossvyaz.gov.ru.log
+  size: 38397208
+  modified: '2020-11-21T09:41:12'
+  type: wpull log
+  extension: .log
+- name: rossvyaz.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rossvyaz.gov.ru/rossvyaz.gov.ru.warc.gz
+  size: 17127914616
+  modified: '2020-11-21T09:41:15'
+  type: WARC
+  extension: .warc.gz
+- name: run_grab.py
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rossvyaz.gov.ru/run_grab.py
+  size: 670
+  modified: '2020-11-20T17:04:41'
+  type: ''
+  extension: .py

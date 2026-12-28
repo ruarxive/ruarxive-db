@@ -1,0 +1,18 @@
+id: lib-ru-20160106
+name: lib.ru (2016-01-06)
+url: http://lib.ru
+domain: lib.ru
+created: '2016-01-06T10:32:03'
+status: собран
+status_id: collected
+collection:
+  id: ftpmirrors
+  slug: ftpmirrors
+  name: Зеркала FTP, 2016
+resources:
+- name: lib.ru_06Jan2016_08:29_Wed.tar.gz
+  url: https://cdn.ruarxive.org/public/ftpmirrors/lib.ru/lib.ru_06Jan2016_08:29_Wed.tar.gz
+  size: 2932922791
+  modified: '2016-01-06T10:32:03'
+  type: ''
+  extension: .gz

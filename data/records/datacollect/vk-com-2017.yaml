@@ -1,0 +1,30 @@
+id: vk-com-2017
+name: 'ВКонтакте: набор данных vk'
+url: https://vk.com
+domain: vk.com
+created: '2017-07-17T15:32:21'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: README.md
+  url: https://cdn.ruarxive.org/public/datacollect/vk.com/README.md
+  size: 70
+  modified: '2017-06-25T18:38:34'
+  type: ''
+  extension: .md
+- name: vk.csv
+  url: https://cdn.ruarxive.org/public/datacollect/vk.com/vk.csv
+  size: 1680293888
+  modified: '2017-07-17T15:32:21'
+  type: ''
+  extension: .csv
+- name: vk.zip
+  url: https://cdn.ruarxive.org/public/datacollect/vk.com/vk.zip
+  size: 9771121134
+  modified: '2017-06-25T17:49:59'
+  type: ''
+  extension: .zip

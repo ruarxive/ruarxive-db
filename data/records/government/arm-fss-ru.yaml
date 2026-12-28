@@ -1,0 +1,38 @@
+id: arm-fss-ru
+name: arm.fss.ru (2022-07-15)
+url: https://arm.fss.ru
+domain: arm.fss.ru
+created: '2022-07-15T16:01:04'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: arm.fss.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/arm.fss.ru/arm.fss.ru.cdx
+  size: 474
+  modified: '2022-07-15T16:01:04'
+  type: CDX
+  extension: .cdx
+- name: arm.fss.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/arm.fss.ru/arm.fss.ru.log
+  size: 18720
+  modified: '2022-07-15T16:01:04'
+  type: wpull log
+  extension: .log
+- name: arm.fss.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/arm.fss.ru/arm.fss.ru.warc.gz
+  size: 8719
+  modified: '2022-07-15T16:01:04'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-arm.fss.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/arm.fss.ru/sitearchive-arm.fss.ru.db
+  size: 53248
+  modified: '2022-07-15T16:01:04'
+  type: wpull database
+  extension: .db

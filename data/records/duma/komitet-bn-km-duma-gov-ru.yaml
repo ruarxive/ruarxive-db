@@ -1,0 +1,40 @@
+id: komitet-bn-km-duma-gov-ru
+name: komitet-bn.km.duma.gov.ru (2022-04-10)
+url: https://komitet-bn.km.duma.gov.ru
+domain: komitet-bn.km.duma.gov.ru
+created: '2022-04-10T10:28:11'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: duma
+  slug: duma
+  name: Государственная Дума
+resources:
+- name: komitet-bn.km.duma.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet-bn.km.duma.gov.ru/komitet-bn.km.duma.gov.ru.cdx
+  size: 8984686
+  modified: '2022-04-10T10:28:10'
+  type: CDX
+  extension: .cdx
+- name: komitet-bn.km.duma.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet-bn.km.duma.gov.ru/komitet-bn.km.duma.gov.ru.log
+  size: 97402851
+  modified: '2022-04-10T10:28:11'
+  type: wpull log
+  extension: .log
+- name: komitet-bn.km.duma.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet-bn.km.duma.gov.ru/komitet-bn.km.duma.gov.ru.warc.gz
+  size: 594102376
+  modified: '2022-04-10T10:28:11'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-komitet-bn.km.duma.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet-bn.km.duma.gov.ru/sitearchive-komitet-bn.km.duma.gov.ru.db
+  size: 10694656
+  modified: '2022-04-10T10:28:12'
+  type: wpull database
+  extension: .db

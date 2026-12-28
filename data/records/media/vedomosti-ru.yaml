@@ -1,0 +1,46 @@
+id: vedomosti-ru
+name: vedomosti.ru (2020-04-13)
+url: https://vedomosti.ru
+domain: vedomosti.ru
+created: '2020-04-13T10:08:12'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: media
+  slug: media
+  name: Онлайн СМИ
+resources:
+- name: tmp-wpull-warc-3nwq3p6t.log.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/media/vedomosti.ru/tmp-wpull-warc-3nwq3p6t.log.gz
+  size: 848
+  modified: '2020-04-13T10:06:51'
+  type: ''
+  extension: .gz
+- name: vedomosti-2020013.ru.warc.gz.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/media/vedomosti.ru/vedomosti-2020013.ru.warc.gz.warc.gz
+  size: 135482
+  modified: '2020-04-13T10:08:12'
+  type: WARC
+  extension: .warc.gz
+- name: vedomosti.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/media/vedomosti.ru/vedomosti.db
+  size: 53248
+  modified: '2020-04-13T10:08:13'
+  type: ''
+  extension: .db
+- name: vedomosti.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/media/vedomosti.ru/vedomosti.log
+  size: 2135
+  modified: '2020-04-13T10:08:12'
+  type: wpull log
+  extension: .log
+- name: vedomosti.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/media/vedomosti.ru/vedomosti.ru.warc.gz
+  size: 1150517302
+  modified: '2020-04-13T09:57:48'
+  type: WARC
+  extension: .warc.gz

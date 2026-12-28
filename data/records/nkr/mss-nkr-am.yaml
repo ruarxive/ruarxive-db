@@ -1,0 +1,40 @@
+id: mss-nkr-am
+name: mss.nkr.am (2023-09-24)
+url: https://mss.nkr.am
+domain: mss.nkr.am
+created: '2023-09-24T04:37:09'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: mss.nkr.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/mss.nkr.am/mss.nkr.am.cdx
+  size: 999300
+  modified: '2023-09-24T04:37:09'
+  type: CDX
+  extension: .cdx
+- name: mss.nkr.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/mss.nkr.am/mss.nkr.am.log
+  size: 13871848
+  modified: '2023-09-24T08:23:30'
+  type: wpull log
+  extension: .log
+- name: mss.nkr.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/mss.nkr.am/mss.nkr.am.warc.gz
+  size: 125084516
+  modified: '2023-09-24T04:37:09'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-mss.nkr.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/mss.nkr.am/sitearchive-mss.nkr.am.db
+  size: 5849088
+  modified: '2023-09-24T08:23:40'
+  type: wpull database
+  extension: .db

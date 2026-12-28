@@ -1,0 +1,188 @@
+id: ikmo
+slug: ikmo
+name: Избирательные комиссии муниципальных образований, 2023
+description: Сайты избирательных комиссий муниципальных образований и самих муниципалитетов,
+  собранные в марте–апреле 2023 года
+reason_url: https://t.me/ruarxive/63
+storage_paths:
+- webcollect2023/ikmo/
+num_records: 26
+records:
+- id: adm-fokino-prim-ru
+  name: adm.fokino-prim.ru (2023-04-19)
+  url: https://adm.fokino-prim.ru
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:17:42'
+  domain: adm.fokino-prim.ru
+- id: adm-ilansk-ru
+  name: adm-ilansk.ru (2023-04-19)
+  url: https://adm-ilansk.ru
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:17:41'
+  domain: adm-ilansk.ru
+- id: adm-saransk-ru
+  name: adm-saransk.ru (2023-03-14)
+  url: https://adm-saransk.ru
+  created: '2023-03-14T17:15:28'
+  domain: adm-saransk.ru
+- id: admingus-ru
+  name: admingus.ru (2023-03-14)
+  url: https://admingus.ru
+  status: собран
+  status_id: collected
+  created: '2023-03-14T17:17:34'
+  domain: admingus.ru
+- id: admkodinsk-ru
+  name: admkodinsk.ru (2023-04-19)
+  url: https://admkodinsk.ru
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:17:54'
+  domain: admkodinsk.ru
+- id: admzaoz-ru
+  name: admzaoz.ru (2023-04-19)
+  url: https://admzaoz.ru
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:03:42'
+  domain: admzaoz.ru
+- id: amursk-ru
+  name: amursk.ru (2023-04-19)
+  url: https://amursk.ru
+  status: собран
+  status_id: collected
+  created: '2023-04-19T18:32:33'
+  domain: amursk.ru
+- id: dikson-taimyr-ru
+  name: dikson-taimyr.ru (2023-04-19)
+  url: https://dikson-taimyr.ru
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:20:45'
+  domain: dikson-taimyr.ru
+- id: duma-perm-ru
+  name: duma.perm.ru (2023-04-19)
+  url: https://duma.perm.ru
+  created: '2023-04-19T20:20:12'
+  domain: duma.perm.ru
+- id: dumast-ru
+  name: dumast.ru (2023-04-19)
+  url: https://dumast.ru
+  status: собран
+  status_id: collected
+  created: '2023-04-19T16:13:59'
+  domain: dumast.ru
+- id: gorsovet-ufa-ru
+  name: gorsovet-ufa.ru (2023-03-14)
+  url: https://gorsovet-ufa.ru
+  status: собран
+  status_id: collected
+  created: '2023-03-14T17:17:22'
+  domain: gorsovet-ufa.ru
+- id: holbonskoe-ru
+  name: holbonskoe.ru (2023-04-19)
+  url: https://holbonskoe.ru
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:22:37'
+  domain: holbonskoe.ru
+- id: i-ola-ru
+  name: i-ola.ru (2023-03-14)
+  url: https://i-ola.ru
+  status: собран
+  status_id: collected
+  created: '2023-03-14T17:17:26'
+  domain: i-ola.ru
+- id: izb-krd-ru
+  name: izb.krd.ru (2023-04-19)
+  url: https://izb.krd.ru
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:19:41'
+  domain: izb.krd.ru
+- id: izbirkom-admkrsk-ru
+  name: izbirkom.admkrsk.ru (2023-04-19)
+  url: https://izbirkom.admkrsk.ru
+  status: собран
+  status_id: collected
+  created: '2023-04-19T16:14:12'
+  domain: izbirkom.admkrsk.ru
+- id: izbirkom-sochi-ru
+  name: izbirkom.sochi.ru (2023-04-19)
+  url: https://izbirkom.sochi.ru
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:20:45'
+  domain: izbirkom.sochi.ru
+- id: minusinsk-info
+  name: minusinsk.info (2023-04-19)
+  url: https://minusinsk.info
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:17:41'
+  domain: minusinsk.info
+- id: novokruch-chitinsky-ru
+  name: novokruch.chitinsky.ru (2023-04-19)
+  url: https://novokruch.chitinsky.ru
+  status: собран
+  status_id: collected
+  created: '2023-04-19T14:58:43'
+  domain: novokruch.chitinsky.ru
+- id: vgmik-ru
+  name: vgmik.ru (2023-04-19)
+  url: https://vgmik.ru
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:20:11'
+  domain: vgmik.ru
+- id: xn----7sbbgmd6achqpc1b4e-xn--p1ai
+  name: чкаловское-адм.рф (2023-04-19)
+  url: https://xn----7sbbgmd6achqpc1b4e.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2023-04-19T16:14:00'
+  domain: xn----7sbbgmd6achqpc1b4e.xn--p1ai
+- id: xn----7sbbuvccofffvoi-xn--p1ai
+  name: красно-каменск.рф (2023-04-19)
+  url: https://xn----7sbbuvccofffvoi.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:01:48'
+  domain: xn----7sbbuvccofffvoi.xn--p1ai
+- id: xn--80ad0ajacb1ld-xn--p1ai
+  name: оловянная.рф (2023-04-19)
+  url: https://xn--80ad0ajacb1ld.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2023-04-19T14:25:08'
+  domain: xn--80ad0ajacb1ld.xn--p1ai
+- id: xn--b1abdfomtbffdns6q-xn--e1alwb7b-xn--80ap4as-xn--p1ai
+  name: гпдровянинское.улеты.чита.рф (2023-04-19)
+  url: https://xn--b1abdfomtbffdns6q.xn--e1alwb7b.xn--80ap4as.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:08:18'
+  domain: xn--b1abdfomtbffdns6q.xn--e1alwb7b.xn--80ap4as.xn--p1ai
+- id: xn--c1aagtngbbdogf9o-xn--b1arhbb7h-xn--80ap4as-xn--p1ai
+  name: гпясногорское.оловян.чита.рф (2023-04-19)
+  url: https://xn--c1aagtngbbdogf9o.xn--b1arhbb7h.xn--80ap4as.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:03:36'
+  domain: xn--c1aagtngbbdogf9o.xn--b1arhbb7h.xn--80ap4as.xn--p1ai
+- id: xn--c1acg4aaldwb-xn--p1ai
+  name: городужур.рф (2023-04-19)
+  url: https://xn--c1acg4aaldwb.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2023-04-19T14:59:39'
+  domain: xn--c1acg4aaldwb.xn--p1ai
+- id: xn--e1afahbdqjz8d-xn--p1ai
+  name: шилкинское.рф (2023-04-19)
+  url: https://xn--e1afahbdqjz8d.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2023-04-19T20:08:06'
+  domain: xn--e1afahbdqjz8d.xn--p1ai

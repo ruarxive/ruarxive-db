@@ -1,0 +1,46 @@
+id: omsk-gks-ru-2018-12-26-b164d7fc
+name: omsk.gks.ru (2018-12-26)
+url: https://omsk.gks.ru
+domain: omsk.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: omsk.gks.ru-2018-12-26-b164d7fc-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/omsk.gks.ru-2018-12-26-b164d7fc/omsk.gks.ru-2018-12-26-b164d7fc-00000.warc.gz
+  size: 3762003753
+  modified: '2020-01-17T17:20:10'
+  type: WARC
+  extension: .warc.gz
+- name: omsk.gks.ru-2018-12-26-b164d7fc-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/omsk.gks.ru-2018-12-26-b164d7fc/omsk.gks.ru-2018-12-26-b164d7fc-meta.warc.gz
+  size: 1132986
+  modified: '2020-01-17T17:18:19'
+  type: WARC
+  extension: .warc.gz
+- name: omsk.gks.ru-2018-12-26-b164d7fc.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/omsk.gks.ru-2018-12-26-b164d7fc/omsk.gks.ru-2018-12-26-b164d7fc.cdx
+  size: 9019410
+  modified: '2020-01-17T17:18:15'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/omsk.gks.ru-2018-12-26-b164d7fc/wpull.db
+  size: 14002176
+  modified: '2020-01-17T17:18:16'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/omsk.gks.ru-2018-12-26-b164d7fc/wpull.log
+  size: 13798953
+  modified: '2020-01-17T17:18:14'
+  type: wpull log
+  extension: .log

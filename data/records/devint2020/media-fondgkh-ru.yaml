@@ -1,0 +1,40 @@
+id: media-fondgkh-ru
+name: media.fondgkh.ru (2020-12-04)
+url: https://media.fondgkh.ru
+domain: media.fondgkh.ru
+created: '2020-12-04T20:59:43'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: media.fondgkh.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/media.fondgkh.ru/media.fondgkh.ru.cdx
+  size: 918321
+  modified: '2020-12-04T20:59:43'
+  type: CDX
+  extension: .cdx
+- name: media.fondgkh.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/media.fondgkh.ru/media.fondgkh.ru.db
+  size: 1642496
+  modified: '2020-12-04T20:59:43'
+  type: ''
+  extension: .db
+- name: media.fondgkh.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/media.fondgkh.ru/media.fondgkh.ru.log
+  size: 1433566
+  modified: '2020-12-04T20:59:43'
+  type: wpull log
+  extension: .log
+- name: media.fondgkh.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/media.fondgkh.ru/media.fondgkh.ru.warc.gz
+  size: 54332127
+  modified: '2020-12-04T20:59:43'
+  type: WARC
+  extension: .warc.gz

@@ -1,0 +1,46 @@
+id: as-dpe-mon-gov-ru-2018-04-01-83ebc65a
+name: as-dpe.mon.gov.ru (2018-04-01)
+url: https://as-dpe.mon.gov.ru
+domain: as-dpe.mon.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: as-dpe.mon.gov.ru-2018-04-01-83ebc65a-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/as-dpe.mon.gov.ru-2018-04-01-83ebc65a/as-dpe.mon.gov.ru-2018-04-01-83ebc65a-00000.warc.gz
+  size: 309576182
+  modified: '2018-04-01T23:38:09'
+  type: WARC
+  extension: .warc.gz
+- name: as-dpe.mon.gov.ru-2018-04-01-83ebc65a-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/as-dpe.mon.gov.ru-2018-04-01-83ebc65a/as-dpe.mon.gov.ru-2018-04-01-83ebc65a-meta.warc.gz
+  size: 6441
+  modified: '2018-04-01T23:38:10'
+  type: WARC
+  extension: .warc.gz
+- name: as-dpe.mon.gov.ru-2018-04-01-83ebc65a.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/as-dpe.mon.gov.ru-2018-04-01-83ebc65a/as-dpe.mon.gov.ru-2018-04-01-83ebc65a.cdx
+  size: 25096
+  modified: '2018-04-01T23:38:09'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/as-dpe.mon.gov.ru-2018-04-01-83ebc65a/wpull.db
+  size: 34816
+  modified: '2018-04-01T23:38:09'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/as-dpe.mon.gov.ru-2018-04-01-83ebc65a/wpull.log
+  size: 35144
+  modified: '2018-04-01T23:38:10'
+  type: wpull log
+  extension: .log

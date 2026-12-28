@@ -1,0 +1,72 @@
+id: blog-kremlin-ru-20111122
+name: 'Блог Президента России: записи и комментарии'
+url: https://blog.kremlin.ru
+domain: blog.kremlin.ru
+created: '2011-11-22'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: comments.zip
+  url: https://cdn.ruarxive.org/public/OGDHub/blog.kremlin.ru/22112011/comments.zip
+  size: 81712346
+  modified: '2013-08-17T14:37:02'
+  type: ''
+  extension: .zip
+- name: medblog_csv.7z
+  url: https://cdn.ruarxive.org/public/OGDHub/blog.kremlin.ru/22112011/medblog_csv.7z
+  size: 1775148
+  modified: '2013-08-17T14:36:55'
+  type: ''
+  extension: .7z
+- name: medblog_json.7z
+  url: https://cdn.ruarxive.org/public/OGDHub/blog.kremlin.ru/22112011/medblog_json.7z
+  size: 50088537
+  modified: '2013-08-17T14:36:47'
+  type: ''
+  extension: .7z
+- name: medblog_mongodb.7z
+  url: https://cdn.ruarxive.org/public/OGDHub/blog.kremlin.ru/22112011/medblog_mongodb.7z
+  size: 51083648
+  modified: '2013-08-17T14:36:32'
+  type: ''
+  extension: .7z
+- name: opendata.xml
+  url: https://cdn.ruarxive.org/public/OGDHub/blog.kremlin.ru/22112011/opendata.xml
+  size: 3712
+  modified: '2013-08-17T14:36:30'
+  type: ''
+  extension: .xml
+- name: posts.json
+  url: https://cdn.ruarxive.org/public/OGDHub/blog.kremlin.ru/22112011/posts.json
+  size: 82523
+  modified: '2013-08-17T14:36:27'
+  type: ''
+  extension: .json
+- name: regions.json
+  url: https://cdn.ruarxive.org/public/OGDHub/blog.kremlin.ru/22112011/regions.json
+  size: 20239
+  modified: '2013-08-17T14:36:26'
+  type: ''
+  extension: .json
+- name: stats.json
+  url: https://cdn.ruarxive.org/public/OGDHub/blog.kremlin.ru/22112011/stats.json
+  size: 17478
+  modified: '2013-08-17T14:36:26'
+  type: ''
+  extension: .json
+- name: themes.json
+  url: https://cdn.ruarxive.org/public/OGDHub/blog.kremlin.ru/22112011/themes.json
+  size: 13196
+  modified: '2013-08-17T14:36:26'
+  type: ''
+  extension: .json
+- name: users.zip
+  url: https://cdn.ruarxive.org/public/OGDHub/blog.kremlin.ru/22112011/users.zip
+  size: 851929
+  modified: '2013-08-17T14:36:25'
+  type: ''
+  extension: .zip

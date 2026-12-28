@@ -1,0 +1,46 @@
+id: smgk-mon-gov-ru-2018-04-01-35e7016c
+name: smgk.mon.gov.ru (2018-04-01)
+url: https://smgk.mon.gov.ru
+domain: smgk.mon.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: smgk.mon.gov.ru-2018-04-01-35e7016c-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/smgk.mon.gov.ru-2018-04-01-35e7016c/smgk.mon.gov.ru-2018-04-01-35e7016c-00000.warc.gz
+  size: 834596
+  modified: '2018-04-01T23:15:49'
+  type: WARC
+  extension: .warc.gz
+- name: smgk.mon.gov.ru-2018-04-01-35e7016c-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/smgk.mon.gov.ru-2018-04-01-35e7016c/smgk.mon.gov.ru-2018-04-01-35e7016c-meta.warc.gz
+  size: 5047
+  modified: '2018-04-01T23:15:50'
+  type: WARC
+  extension: .warc.gz
+- name: smgk.mon.gov.ru-2018-04-01-35e7016c.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/smgk.mon.gov.ru-2018-04-01-35e7016c/smgk.mon.gov.ru-2018-04-01-35e7016c.cdx
+  size: 14792
+  modified: '2018-04-01T23:15:49'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/smgk.mon.gov.ru-2018-04-01-35e7016c/wpull.db
+  size: 23552
+  modified: '2018-04-01T23:15:49'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/smgk.mon.gov.ru-2018-04-01-35e7016c/wpull.log
+  size: 21357
+  modified: '2018-04-01T23:15:50'
+  type: wpull log
+  extension: .log

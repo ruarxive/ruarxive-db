@@ -1,0 +1,40 @@
+id: energodoma-ru
+name: energodoma.ru (2020-12-04)
+url: https://energodoma.ru
+domain: energodoma.ru
+created: '2020-12-04T22:29:44'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: energodoma.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/energodoma.ru/energodoma.ru.cdx
+  size: 49883
+  modified: '2020-12-04T22:29:44'
+  type: CDX
+  extension: .cdx
+- name: energodoma.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/energodoma.ru/energodoma.ru.db
+  size: 122880
+  modified: '2020-12-04T22:29:44'
+  type: ''
+  extension: .db
+- name: energodoma.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/energodoma.ru/energodoma.ru.log
+  size: 82465
+  modified: '2020-12-04T22:29:44'
+  type: wpull log
+  extension: .log
+- name: energodoma.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/energodoma.ru/energodoma.ru.warc.gz
+  size: 5600160
+  modified: '2020-12-04T22:29:44'
+  type: WARC
+  extension: .warc.gz

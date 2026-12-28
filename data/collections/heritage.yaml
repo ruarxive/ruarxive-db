@@ -3,7 +3,8 @@ slug: heritage
 name: Наследие
 storage_paths:
 - webcollect/heritage/
-num_records: 30
+- webcollect2020/heritage/
+num_records: 31
 records:
 - id: algolist-manual-ru
   name: algolist.manual.ru (2014-08-21)
@@ -26,6 +27,13 @@ records:
   status_id: collected
   created: '2013-12-17T13:25:22'
   domain: battlefield.ru
+- id: crimean-monuments-ru
+  name: crimean-monuments.ru (2020-03-14)
+  url: https://crimean-monuments.ru
+  status: собран
+  status_id: collected
+  created: '2020-03-14T19:24:42'
+  domain: crimean-monuments.ru
 - id: danefae-org
   name: danefae.org (2013-12-17)
   url: https://danefae.org

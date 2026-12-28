@@ -1,0 +1,44 @@
+id: reginfo-srtv-gks-ru-2018-12-26-e32c04f8
+name: reginfo.srtv.gks.ru (2018-12-26)
+url: https://reginfo.srtv.gks.ru
+domain: reginfo.srtv.gks.ru
+created: '2018-12-26'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: reginfo.srtv.gks.ru-2018-12-26-e32c04f8-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/reginfo.srtv.gks.ru-2018-12-26-e32c04f8/reginfo.srtv.gks.ru-2018-12-26-e32c04f8-00000.warc.gz
+  size: 9210
+  modified: '2020-01-17T17:51:23'
+  type: WARC
+  extension: .warc.gz
+- name: reginfo.srtv.gks.ru-2018-12-26-e32c04f8-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/reginfo.srtv.gks.ru-2018-12-26-e32c04f8/reginfo.srtv.gks.ru-2018-12-26-e32c04f8-meta.warc.gz
+  size: 3046
+  modified: '2020-01-17T17:51:23'
+  type: WARC
+  extension: .warc.gz
+- name: reginfo.srtv.gks.ru-2018-12-26-e32c04f8.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/reginfo.srtv.gks.ru-2018-12-26-e32c04f8/reginfo.srtv.gks.ru-2018-12-26-e32c04f8.cdx
+  size: 805
+  modified: '2020-01-17T17:51:21'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/reginfo.srtv.gks.ru-2018-12-26-e32c04f8/wpull.db
+  size: 10240
+  modified: '2020-01-17T17:51:22'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/reginfo.srtv.gks.ru-2018-12-26-e32c04f8/wpull.log
+  size: 1618
+  modified: '2020-01-17T17:51:20'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,46 @@
+id: russez-ru
+name: russez.ru (2020-12-03)
+url: https://www.russez.ru
+domain: russez.ru
+created: '2020-12-03T06:44:57'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: warc-extractor.py
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/www.russez.ru/warc-extractor.py
+  size: 26748
+  modified: '2020-12-02T12:43:05'
+  type: ''
+  extension: .py
+- name: www.russez.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/www.russez.ru/www.russez.ru.cdx
+  size: 4163003
+  modified: '2020-12-03T06:44:54'
+  type: CDX
+  extension: .cdx
+- name: www.russez.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/www.russez.ru/www.russez.ru.db
+  size: 5099520
+  modified: '2020-12-03T06:44:57'
+  type: ''
+  extension: .db
+- name: www.russez.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/www.russez.ru/www.russez.ru.log
+  size: 7989509
+  modified: '2020-12-03T06:44:56'
+  type: wpull log
+  extension: .log
+- name: www.russez.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/www.russez.ru/www.russez.ru.warc.gz
+  size: 2634360988
+  modified: '2020-12-03T06:44:57'
+  type: WARC
+  extension: .warc.gz

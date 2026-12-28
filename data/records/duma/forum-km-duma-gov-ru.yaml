@@ -1,0 +1,40 @@
+id: forum-km-duma-gov-ru
+name: forum.km.duma.gov.ru (2022-04-09)
+url: https://forum.km.duma.gov.ru
+domain: forum.km.duma.gov.ru
+created: '2022-04-09T14:37:57'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: duma
+  slug: duma
+  name: Государственная Дума
+resources:
+- name: forum.km.duma.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/forum.km.duma.gov.ru/forum.km.duma.gov.ru.cdx
+  size: 343073
+  modified: '2022-04-09T14:37:55'
+  type: CDX
+  extension: .cdx
+- name: forum.km.duma.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/forum.km.duma.gov.ru/forum.km.duma.gov.ru.log
+  size: 4019814
+  modified: '2022-04-09T14:37:56'
+  type: wpull log
+  extension: .log
+- name: forum.km.duma.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/forum.km.duma.gov.ru/forum.km.duma.gov.ru.warc.gz
+  size: 11779115
+  modified: '2022-04-09T14:37:57'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-forum.km.duma.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/forum.km.duma.gov.ru/sitearchive-forum.km.duma.gov.ru.db
+  size: 458752
+  modified: '2022-04-09T14:37:57'
+  type: wpull database
+  extension: .db

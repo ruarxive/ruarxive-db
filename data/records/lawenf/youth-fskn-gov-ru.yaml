@@ -1,0 +1,46 @@
+id: youth-fskn-gov-ru
+name: youth.fskn.gov.ru (2016-05-04)
+url: https://youth.fskn.gov.ru
+domain: youth.fskn.gov.ru
+created: '2016-05-04T17:47:52'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: lawenf
+  slug: lawenf
+  name: Правоохранительные органы
+resources:
+- name: youth.fskn.gov.ru.7z
+  url: https://cdn.ruarxive.org/public/webcollect/lawenf/youth.fskn.gov.ru/youth.fskn.gov.ru.7z
+  size: 3244442406
+  modified: '2016-05-06T11:33:13'
+  type: ''
+  extension: .7z
+- name: youth.fskn.gov.ru.cdx.xz
+  url: https://cdn.ruarxive.org/public/webcollect/lawenf/youth.fskn.gov.ru/youth.fskn.gov.ru.cdx.xz
+  size: 4324344
+  modified: '2016-05-04T17:47:50'
+  type: CDX
+  extension: .xz
+- name: youth.fskn.gov.ru.cookie.txt
+  url: https://cdn.ruarxive.org/public/webcollect/lawenf/youth.fskn.gov.ru/youth.fskn.gov.ru.cookie.txt
+  size: 90
+  modified: '2016-05-04T17:47:50'
+  type: ''
+  extension: .txt
+- name: youth.fskn.gov.ru.log.xz
+  url: https://cdn.ruarxive.org/public/webcollect/lawenf/youth.fskn.gov.ru/youth.fskn.gov.ru.log.xz
+  size: 2374352
+  modified: '2016-05-04T17:47:52'
+  type: ''
+  extension: .xz
+- name: youth.fskn.gov.ru.warc.xz
+  url: https://cdn.ruarxive.org/public/webcollect/lawenf/youth.fskn.gov.ru/youth.fskn.gov.ru.warc.xz
+  size: 3245602176
+  modified: '2016-05-04T17:47:52'
+  type: WARC
+  extension: .warc.xz

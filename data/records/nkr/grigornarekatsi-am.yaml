@@ -1,0 +1,40 @@
+id: grigornarekatsi-am
+name: grigornarekatsi.am (2023-09-23)
+url: https://www.grigornarekatsi.am
+domain: grigornarekatsi.am
+created: '2023-09-23T09:46:27'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: sitearchive-www.grigornarekatsi.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.grigornarekatsi.am/sitearchive-www.grigornarekatsi.am.db
+  size: 696320
+  modified: '2023-09-23T00:37:53'
+  type: wpull database
+  extension: .db
+- name: www.grigornarekatsi.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.grigornarekatsi.am/www.grigornarekatsi.am.cdx
+  size: 586767
+  modified: '2023-09-23T00:37:52'
+  type: CDX
+  extension: .cdx
+- name: www.grigornarekatsi.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.grigornarekatsi.am/www.grigornarekatsi.am.log
+  size: 6938362
+  modified: '2023-09-23T09:46:27'
+  type: wpull log
+  extension: .log
+- name: www.grigornarekatsi.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.grigornarekatsi.am/www.grigornarekatsi.am.warc.gz
+  size: 202997291
+  modified: '2023-09-23T09:46:27'
+  type: WARC
+  extension: .warc.gz

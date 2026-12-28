@@ -1,0 +1,40 @@
+id: en-worldskills-ru
+name: en.worldskills.ru (2022-11-10)
+url: https://en.worldskills.ru
+domain: en.worldskills.ru
+created: '2022-11-10T12:38:19'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: en.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/en.worldskills.ru/en.worldskills.ru.cdx
+  size: 364731
+  modified: '2022-11-10T12:38:19'
+  type: CDX
+  extension: .cdx
+- name: en.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/en.worldskills.ru/en.worldskills.ru.log
+  size: 3914217
+  modified: '2022-11-10T12:38:19'
+  type: wpull log
+  extension: .log
+- name: en.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/en.worldskills.ru/en.worldskills.ru.warc.gz
+  size: 810479845
+  modified: '2022-11-10T12:38:19'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-en.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/en.worldskills.ru/sitearchive-en.worldskills.ru.db
+  size: 544768
+  modified: '2022-11-10T12:38:19'
+  type: wpull database
+  extension: .db

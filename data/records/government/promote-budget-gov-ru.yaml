@@ -1,0 +1,34 @@
+id: promote-budget-gov-ru
+name: promote.budget.gov.ru (2022-02-20)
+url: https://promote.budget.gov.ru
+domain: promote.budget.gov.ru
+created: '2022-02-20T10:20:26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: promote.budget.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/promote.budget.gov.ru/promote.budget.gov.ru.log
+  size: 341666
+  modified: '2022-02-20T10:20:26'
+  type: wpull log
+  extension: .log
+- name: promote.budget.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/promote.budget.gov.ru/promote.budget.gov.ru.warc.gz
+  size: 67112053
+  modified: '2022-02-20T10:20:26'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-promote.budget.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/promote.budget.gov.ru/sitearchive-promote.budget.gov.ru.db
+  size: 393216
+  modified: '2022-02-20T10:20:26'
+  type: wpull database
+  extension: .db

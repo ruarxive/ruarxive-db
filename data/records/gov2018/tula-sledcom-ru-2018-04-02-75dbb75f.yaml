@@ -1,0 +1,52 @@
+id: tula-sledcom-ru-2018-04-02-75dbb75f
+name: tula.sledcom.ru (2018-04-02)
+url: https://tula.sledcom.ru
+domain: tula.sledcom.ru
+created: '2018-04-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: tula.sledcom.ru-2018-04-02-75dbb75f-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tula.sledcom.ru-2018-04-02-75dbb75f/tula.sledcom.ru-2018-04-02-75dbb75f-00000.warc.gz
+  size: 5695096947
+  modified: '2018-04-02T14:37:13'
+  type: WARC
+  extension: .warc.gz
+- name: tula.sledcom.ru-2018-04-02-75dbb75f-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tula.sledcom.ru-2018-04-02-75dbb75f/tula.sledcom.ru-2018-04-02-75dbb75f-00001.warc.gz
+  size: 3784467092
+  modified: '2018-04-03T02:46:00'
+  type: WARC
+  extension: .warc.gz
+- name: tula.sledcom.ru-2018-04-02-75dbb75f-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tula.sledcom.ru-2018-04-02-75dbb75f/tula.sledcom.ru-2018-04-02-75dbb75f-meta.warc.gz
+  size: 941847
+  modified: '2018-04-03T02:46:01'
+  type: WARC
+  extension: .warc.gz
+- name: tula.sledcom.ru-2018-04-02-75dbb75f.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tula.sledcom.ru-2018-04-02-75dbb75f/tula.sledcom.ru-2018-04-02-75dbb75f.cdx
+  size: 9444275
+  modified: '2018-04-03T02:46:00'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tula.sledcom.ru-2018-04-02-75dbb75f/wpull.db
+  size: 9231360
+  modified: '2018-04-03T02:46:00'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tula.sledcom.ru-2018-04-02-75dbb75f/wpull.log
+  size: 13027960
+  modified: '2018-04-03T02:46:00'
+  type: wpull log
+  extension: .log

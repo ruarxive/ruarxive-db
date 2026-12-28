@@ -1,0 +1,40 @@
+id: monitoring-corpmsp-ru
+name: monitoring.corpmsp.ru (2020-12-04)
+url: https://monitoring.corpmsp.ru
+domain: monitoring.corpmsp.ru
+created: '2020-12-04T21:45:19'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: monitoring.corpmsp.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/monitoring.corpmsp.ru/monitoring.corpmsp.ru.cdx
+  size: 278541
+  modified: '2020-12-04T21:45:16'
+  type: CDX
+  extension: .cdx
+- name: monitoring.corpmsp.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/monitoring.corpmsp.ru/monitoring.corpmsp.ru.db
+  size: 393216
+  modified: '2020-12-04T21:45:19'
+  type: ''
+  extension: .db
+- name: monitoring.corpmsp.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/monitoring.corpmsp.ru/monitoring.corpmsp.ru.log
+  size: 458599
+  modified: '2020-12-04T21:45:19'
+  type: wpull log
+  extension: .log
+- name: monitoring.corpmsp.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/monitoring.corpmsp.ru/monitoring.corpmsp.ru.warc.gz
+  size: 16493495
+  modified: '2020-12-04T21:45:19'
+  type: WARC
+  extension: .warc.gz

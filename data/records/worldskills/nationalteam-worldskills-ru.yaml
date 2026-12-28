@@ -1,0 +1,58 @@
+id: nationalteam-worldskills-ru
+name: nationalteam.worldskills.ru (2022-11-11)
+url: https://nationalteam.worldskills.ru
+domain: nationalteam.worldskills.ru
+created: '2022-11-11T09:02:16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: exts
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/nationalteam.worldskills.ru/exts
+  size: 1078
+  modified: '2022-11-10T16:57:32'
+  type: ''
+  extension: ''
+- name: metawarc.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/nationalteam.worldskills.ru/metawarc.db
+  size: 1908736
+  modified: '2022-11-10T16:57:18'
+  type: ''
+  extension: .db
+- name: mimes
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/nationalteam.worldskills.ru/mimes
+  size: 1701
+  modified: '2022-11-10T16:57:29'
+  type: ''
+  extension: ''
+- name: nationalteam.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/nationalteam.worldskills.ru/nationalteam.worldskills.ru.cdx
+  size: 2970410
+  modified: '2022-11-11T09:02:16'
+  type: CDX
+  extension: .cdx
+- name: nationalteam.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/nationalteam.worldskills.ru/nationalteam.worldskills.ru.log
+  size: 39689002
+  modified: '2022-11-11T09:02:16'
+  type: wpull log
+  extension: .log
+- name: nationalteam.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/nationalteam.worldskills.ru/nationalteam.worldskills.ru.warc.gz
+  size: 20240453203
+  modified: '2022-11-11T09:02:16'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-nationalteam.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/nationalteam.worldskills.ru/sitearchive-nationalteam.worldskills.ru.db
+  size: 8298496
+  modified: '2022-11-11T09:02:17'
+  type: wpull database
+  extension: .db

@@ -1,0 +1,40 @@
+id: ogon-rfbr-ru
+name: ogon.rfbr.ru (2020-12-04)
+url: https://ogon.rfbr.ru
+domain: ogon.rfbr.ru
+created: '2020-12-04T20:20:42'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: ogon.rfbr.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/ogon.rfbr.ru/ogon.rfbr.ru.cdx
+  size: 32865
+  modified: '2020-12-04T20:20:42'
+  type: CDX
+  extension: .cdx
+- name: ogon.rfbr.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/ogon.rfbr.ru/ogon.rfbr.ru.db
+  size: 94208
+  modified: '2020-12-04T20:20:42'
+  type: ''
+  extension: .db
+- name: ogon.rfbr.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/ogon.rfbr.ru/ogon.rfbr.ru.log
+  size: 54392
+  modified: '2020-12-04T20:20:42'
+  type: wpull log
+  extension: .log
+- name: ogon.rfbr.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/ogon.rfbr.ru/ogon.rfbr.ru.warc.gz
+  size: 749800
+  modified: '2020-12-04T20:20:42'
+  type: WARC
+  extension: .warc.gz

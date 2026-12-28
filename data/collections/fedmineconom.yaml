@@ -15,8 +15,6 @@ records:
 - id: ar-economy-gov-ru-2017-08-09-ee52ef60
   name: ar.economy.gov.ru (2017-08-09)
   url: https://ar.economy.gov.ru
-  status: собран
-  status_id: collected
   created: '2017-08-09'
   domain: ar.economy.gov.ru
 - id: comissia-economy-gov-ru-2017-08-09-8e0ea835

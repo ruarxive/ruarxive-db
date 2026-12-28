@@ -1,0 +1,40 @@
+id: esim-worldskills-ru
+name: esim.worldskills.ru (2022-11-10)
+url: https://esim.worldskills.ru
+domain: esim.worldskills.ru
+created: '2022-11-10T16:55:27'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: esim.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/esim.worldskills.ru/esim.worldskills.ru.cdx
+  size: 12409
+  modified: '2022-11-10T16:55:27'
+  type: CDX
+  extension: .cdx
+- name: esim.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/esim.worldskills.ru/esim.worldskills.ru.log
+  size: 159140
+  modified: '2022-11-10T16:55:27'
+  type: wpull log
+  extension: .log
+- name: esim.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/esim.worldskills.ru/esim.worldskills.ru.warc.gz
+  size: 268589
+  modified: '2022-11-10T16:55:27'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-esim.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/esim.worldskills.ru/sitearchive-esim.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T16:55:27'
+  type: wpull database
+  extension: .db

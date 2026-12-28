@@ -1,0 +1,52 @@
+id: forbes-ru
+name: forbes.ru (2022-06-01)
+url: https://forbes.ru
+domain: forbes.ru
+created: '2022-06-01T07:01:18'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: media2022
+  slug: media2022
+  name: Онлайн медиа 2022
+resources:
+- name: forbes.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/forbes.ru/forbes.ru.cdx
+  size: 3192357
+  modified: '2022-06-01T07:01:18'
+  type: CDX
+  extension: .cdx
+- name: forbes.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/forbes.ru/forbes.ru.log
+  size: 37374366
+  modified: '2022-06-01T07:01:18'
+  type: wpull log
+  extension: .log
+- name: forbes.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/forbes.ru/forbes.ru.warc.gz
+  size: 482596309
+  modified: '2022-06-01T07:01:18'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-forbes.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/forbes.ru/sitearchive-forbes.ru.db
+  size: 84914176
+  modified: '2022-06-01T07:00:58'
+  type: wpull database
+  extension: .db
+- name: sitearchive-forbes.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/forbes.ru/sitearchive-forbes.ru.db-shm
+  size: 32768
+  modified: '2022-06-01T07:01:18'
+  type: service
+  extension: .db-shm
+- name: sitearchive-forbes.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/forbes.ru/sitearchive-forbes.ru.db-wal
+  size: 852872
+  modified: '2022-06-01T07:01:18'
+  type: service
+  extension: .db-wal

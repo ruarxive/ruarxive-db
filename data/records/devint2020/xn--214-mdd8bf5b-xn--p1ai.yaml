@@ -1,0 +1,40 @@
+id: xn--214-mdd8bf5b-xn--p1ai
+name: фонд214.рф (2020-12-05)
+url: https://xn--214-mdd8bf5b.xn--p1ai
+domain: xn--214-mdd8bf5b.xn--p1ai
+created: '2020-12-05T03:23:40'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: xn--214-mdd8bf5b.xn--p1ai.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/xn--214-mdd8bf5b.xn--p1ai/xn--214-mdd8bf5b.xn--p1ai.cdx
+  size: 5893948
+  modified: '2020-12-05T03:23:40'
+  type: CDX
+  extension: .cdx
+- name: xn--214-mdd8bf5b.xn--p1ai.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/xn--214-mdd8bf5b.xn--p1ai/xn--214-mdd8bf5b.xn--p1ai.db
+  size: 11493376
+  modified: '2020-12-05T10:26:52'
+  type: ''
+  extension: .db
+- name: xn--214-mdd8bf5b.xn--p1ai.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/xn--214-mdd8bf5b.xn--p1ai/xn--214-mdd8bf5b.xn--p1ai.log
+  size: 9784738
+  modified: '2020-12-05T10:26:51'
+  type: wpull log
+  extension: .log
+- name: xn--214-mdd8bf5b.xn--p1ai.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/xn--214-mdd8bf5b.xn--p1ai/xn--214-mdd8bf5b.xn--p1ai.warc.gz
+  size: 28300880838
+  modified: '2020-12-05T03:23:40'
+  type: WARC
+  extension: .warc.gz

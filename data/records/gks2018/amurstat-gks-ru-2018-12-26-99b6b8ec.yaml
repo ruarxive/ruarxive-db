@@ -1,0 +1,46 @@
+id: amurstat-gks-ru-2018-12-26-99b6b8ec
+name: amurstat.gks.ru (2018-12-26)
+url: https://amurstat.gks.ru
+domain: amurstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: amurstat.gks.ru-2018-12-26-99b6b8ec-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/amurstat.gks.ru-2018-12-26-99b6b8ec/amurstat.gks.ru-2018-12-26-99b6b8ec-00000.warc.gz
+  size: 3968699158
+  modified: '2020-01-17T18:18:19'
+  type: WARC
+  extension: .warc.gz
+- name: amurstat.gks.ru-2018-12-26-99b6b8ec-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/amurstat.gks.ru-2018-12-26-99b6b8ec/amurstat.gks.ru-2018-12-26-99b6b8ec-meta.warc.gz
+  size: 1414342
+  modified: '2020-01-17T18:18:37'
+  type: WARC
+  extension: .warc.gz
+- name: amurstat.gks.ru-2018-12-26-99b6b8ec.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/amurstat.gks.ru-2018-12-26-99b6b8ec/amurstat.gks.ru-2018-12-26-99b6b8ec.cdx
+  size: 13464644
+  modified: '2020-01-17T18:18:36'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/amurstat.gks.ru-2018-12-26-99b6b8ec/wpull.db
+  size: 19272704
+  modified: '2020-01-17T18:18:38'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/amurstat.gks.ru-2018-12-26-99b6b8ec/wpull.log
+  size: 20320078
+  modified: '2020-01-17T18:18:30'
+  type: wpull log
+  extension: .log

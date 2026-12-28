@@ -1,0 +1,40 @@
+id: education-gkh-ru
+name: education-gkh.ru (2020-12-04)
+url: https://education-gkh.ru
+domain: education-gkh.ru
+created: '2020-12-04T13:47:31'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: education-gkh.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/education-gkh.ru/education-gkh.ru.cdx
+  size: 9656707
+  modified: '2020-12-04T13:47:31'
+  type: CDX
+  extension: .cdx
+- name: education-gkh.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/education-gkh.ru/education-gkh.ru.db
+  size: 17911808
+  modified: '2020-12-04T13:47:34'
+  type: ''
+  extension: .db
+- name: education-gkh.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/education-gkh.ru/education-gkh.ru.log
+  size: 15601649
+  modified: '2020-12-04T13:47:32'
+  type: wpull log
+  extension: .log
+- name: education-gkh.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/education-gkh.ru/education-gkh.ru.warc.gz
+  size: 3278312082
+  modified: '2020-12-04T13:47:31'
+  type: WARC
+  extension: .warc.gz

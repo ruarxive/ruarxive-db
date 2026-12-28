@@ -1,0 +1,46 @@
+id: economy-gov-ru-2020-01-20-2a495fde
+name: economy.gov.ru (2020-01-20)
+url: https://www.economy.gov.ru
+domain: economy.gov.ru
+created: '2020-01-20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.economy.gov.ru-2020-01-20-2a495fde/wpull.db
+  size: 3481600
+  modified: '2020-01-20T15:17:20'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.economy.gov.ru-2020-01-20-2a495fde/wpull.log
+  size: 3512553
+  modified: '2020-01-20T15:17:21'
+  type: wpull log
+  extension: .log
+- name: www.economy.gov.ru-2020-01-20-2a495fde-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.economy.gov.ru-2020-01-20-2a495fde/www.economy.gov.ru-2020-01-20-2a495fde-00000.warc.gz
+  size: 3291616108
+  modified: '2020-01-20T15:17:20'
+  type: WARC
+  extension: .warc.gz
+- name: www.economy.gov.ru-2020-01-20-2a495fde-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.economy.gov.ru-2020-01-20-2a495fde/www.economy.gov.ru-2020-01-20-2a495fde-meta.warc.gz
+  size: 373247
+  modified: '2020-01-20T15:17:21'
+  type: WARC
+  extension: .warc.gz
+- name: www.economy.gov.ru-2020-01-20-2a495fde.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.economy.gov.ru-2020-01-20-2a495fde/www.economy.gov.ru-2020-01-20-2a495fde.cdx
+  size: 2291126
+  modified: '2020-01-20T15:17:20'
+  type: CDX
+  extension: .cdx

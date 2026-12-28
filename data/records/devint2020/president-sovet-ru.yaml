@@ -1,0 +1,22 @@
+id: president-sovet-ru
+name: president-sovet.ru (2020-03-15)
+url: https://president-sovet.ru
+domain: president-sovet.ru
+created: '2020-03-15T08:34:38'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: president-sovet.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/president-sovet.ru/president-sovet.ru.warc.gz
+  size: 61790737
+  modified: '2020-03-15T08:34:38'
+  type: WARC
+  extension: .warc.gz

@@ -1,0 +1,18 @@
+id: opendata-mkrf-ru-parquet
+name: Открытые данные Минкультуры России в формате Parquet
+url: https://opendata.mkrf.ru
+domain: opendata.mkrf.ru
+created: '2025-01-16T16:55:33'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: data.parquet
+  url: https://cdn.ruarxive.org/public/datacollect/opendatamkrf_parquet/data.parquet
+  size: 2858122786
+  modified: '2025-01-16T16:55:33'
+  type: ''
+  extension: .parquet

@@ -1,0 +1,40 @@
+id: amursk-ru
+name: amursk.ru (2023-04-19)
+url: https://amursk.ru
+domain: amursk.ru
+created: '2023-04-19T18:32:33'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: amursk.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/amursk.ru/amursk.ru.cdx
+  size: 7322624771
+  modified: '2023-04-19T16:18:24'
+  type: CDX
+  extension: .cdx
+- name: amursk.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/amursk.ru/amursk.ru.log
+  size: 129600858480
+  modified: '2023-04-19T19:46:49'
+  type: wpull log
+  extension: .log
+- name: amursk.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/amursk.ru/amursk.ru.warc.gz
+  size: 230976483070
+  modified: '2023-04-19T18:32:33'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-amursk.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/amursk.ru/sitearchive-amursk.ru.db
+  size: 23244812288
+  modified: '2023-04-19T20:01:10'
+  type: wpull database
+  extension: .db

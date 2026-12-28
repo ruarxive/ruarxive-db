@@ -1,0 +1,18 @@
+id: echomsk-vk-20220303
+name: Страница Эхо Москвы ВКонтакте
+created: '2022-03-03'
+status: собран
+status_id: collected
+resource_type: публичная страница Вконтакте
+resource_type_id: vk-page
+collection:
+  id: echomskru2022
+  slug: echomskru2022
+  name: Эхо Москвы 2022
+resources:
+- name: echomsk_vk_20220303.zip
+  url: https://cdn.ruarxive.org/public/webcollect2022/echomskru2022/echomskru_vk/echomsk_vk_20220303.zip
+  size: 138044916
+  modified: '2022-03-03T16:27:55'
+  type: ''
+  extension: .zip

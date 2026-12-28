@@ -1,0 +1,38 @@
+id: www-esat-worldskills-ru-20221110
+name: www.esat.worldskills.ru (2022-11-10)
+url: https://www.esat.worldskills.ru
+domain: esat.worldskills.ru
+created: '2022-11-10T12:21:47'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: sitearchive-www.esat.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/www.esat.worldskills.ru/sitearchive-www.esat.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T12:21:47'
+  type: wpull database
+  extension: .db
+- name: www.esat.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/www.esat.worldskills.ru/www.esat.worldskills.ru.cdx
+  size: 551
+  modified: '2022-11-10T12:21:46'
+  type: CDX
+  extension: .cdx
+- name: www.esat.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/www.esat.worldskills.ru/www.esat.worldskills.ru.log
+  size: 18546
+  modified: '2022-11-10T12:21:47'
+  type: wpull log
+  extension: .log
+- name: www.esat.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/www.esat.worldskills.ru/www.esat.worldskills.ru.warc.gz
+  size: 5791
+  modified: '2022-11-10T12:21:47'
+  type: WARC
+  extension: .warc.gz

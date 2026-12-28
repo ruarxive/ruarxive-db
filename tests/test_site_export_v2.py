@@ -73,6 +73,23 @@ class ExportTest(SmallProject):
         self.assertEqual(
             found['webcollect2020/gov2020/new.example/new.example.warc.gz'], ('webcollect2020/gov2020/', None))
 
+    def test_files_next_to_the_listed_ones_belong_to_the_record(self):
+        def record(record_id, path, *copies):
+            return {'id': record_id, 'collection': {'slug': 'gov'},
+                    'resources': [{'url': CDN + path, 'mirrors': [CDN + copy for copy in copies]}]}
+
+        finder = v2.Catalog({'names': {}, 'collections': [], 'records': [
+            record('first', 'webtimedcoll/votes/20180101/a.example/a.warc.gz', 'webcollect2018/votes/a.example/a.warc.gz'),
+            record('second', 'webtimedcoll/votes/20180101/b.example/b.warc.gz'),
+            record('dataset', 'datacollect/stat.example/data.7z'),
+        ]})
+        found = {path: (finder.record(path) or {}).get('id') for path in (
+            'webtimedcoll/votes/20180101/a.example/dupes_db/data.mdb', 'webtimedcoll/votes/20180101/b.example/wpull.log',
+            'webtimedcoll/votes/20180101/nohup.out', 'webcollect2018/votes/a.example/a.warc.gz',
+            'webcollect2018/votes/a.example/other.cdx', 'datacollect/stat.example/data/1.csv', 'datacollect/list.txt',
+        )}
+        self.assertEqual(list(found.values()), ['first', 'second', None, 'first', None, 'dataset', None])
+
     def test_uncatalogued_collections(self):
         self.assertEqual(self.load('summary.json')['catalog']['uncatalogued'], 1)
         summary = self.load('v2/summary.json')

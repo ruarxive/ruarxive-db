@@ -1,0 +1,46 @@
+id: voronezhstat-gks-ru-2018-12-26-4eef5e1e
+name: voronezhstat.gks.ru (2018-12-26)
+url: https://voronezhstat.gks.ru
+domain: voronezhstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: voronezhstat.gks.ru-2018-12-26-4eef5e1e-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/voronezhstat.gks.ru-2018-12-26-4eef5e1e/voronezhstat.gks.ru-2018-12-26-4eef5e1e-00000.warc.gz
+  size: 2363516208
+  modified: '2020-01-17T17:42:25'
+  type: WARC
+  extension: .warc.gz
+- name: voronezhstat.gks.ru-2018-12-26-4eef5e1e-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/voronezhstat.gks.ru-2018-12-26-4eef5e1e/voronezhstat.gks.ru-2018-12-26-4eef5e1e-meta.warc.gz
+  size: 397118
+  modified: '2020-01-17T17:42:27'
+  type: WARC
+  extension: .warc.gz
+- name: voronezhstat.gks.ru-2018-12-26-4eef5e1e.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/voronezhstat.gks.ru-2018-12-26-4eef5e1e/voronezhstat.gks.ru-2018-12-26-4eef5e1e.cdx
+  size: 2991173
+  modified: '2020-01-17T17:42:27'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/voronezhstat.gks.ru-2018-12-26-4eef5e1e/wpull.db
+  size: 5079040
+  modified: '2020-01-17T17:42:26'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/voronezhstat.gks.ru-2018-12-26-4eef5e1e/wpull.log
+  size: 4615952
+  modified: '2020-01-17T17:40:54'
+  type: wpull log
+  extension: .log

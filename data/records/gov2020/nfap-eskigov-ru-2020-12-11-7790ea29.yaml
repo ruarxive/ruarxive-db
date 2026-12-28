@@ -1,0 +1,46 @@
+id: nfap-eskigov-ru-2020-12-11-7790ea29
+name: nfap.eskigov.ru (2020-12-11)
+url: https://nfap.eskigov.ru
+domain: nfap.eskigov.ru
+created: '2020-12-11'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: nfap.eskigov.ru-2020-12-11-7790ea29-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/nfap.eskigov.ru-2020-12-11-7790ea29/nfap.eskigov.ru-2020-12-11-7790ea29-00000.warc.gz
+  size: 5500678
+  modified: '2020-12-11T14:47:08'
+  type: WARC
+  extension: .warc.gz
+- name: nfap.eskigov.ru-2020-12-11-7790ea29-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/nfap.eskigov.ru-2020-12-11-7790ea29/nfap.eskigov.ru-2020-12-11-7790ea29-meta.warc.gz
+  size: 11758
+  modified: '2020-12-11T14:47:10'
+  type: WARC
+  extension: .warc.gz
+- name: nfap.eskigov.ru-2020-12-11-7790ea29.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/nfap.eskigov.ru-2020-12-11-7790ea29/nfap.eskigov.ru-2020-12-11-7790ea29.cdx
+  size: 71024
+  modified: '2020-12-11T14:47:08'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/nfap.eskigov.ru-2020-12-11-7790ea29/wpull.db
+  size: 131072
+  modified: '2020-12-11T14:47:10'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/nfap.eskigov.ru-2020-12-11-7790ea29/wpull.log
+  size: 779561
+  modified: '2020-12-11T14:47:10'
+  type: wpull log
+  extension: .log

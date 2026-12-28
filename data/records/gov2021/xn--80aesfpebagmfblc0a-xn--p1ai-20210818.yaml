@@ -1,0 +1,34 @@
+id: xn--80aesfpebagmfblc0a-xn--p1ai-20210818
+name: стопкоронавирус.рф (2021-08-18)
+url: https://xn--80aesfpebagmfblc0a.xn--p1ai
+domain: xn--80aesfpebagmfblc0a.xn--p1ai
+created: '2021-08-18T02:11:12'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2021
+  slug: gov2021
+  name: Государственные сайты, 2021
+resources:
+- name: sitearchive-xn--80aesfpebagmfblc0a.xn--p1ai.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/xn--80aesfpebagmfblc0a.xn--p1ai/sitearchive-xn--80aesfpebagmfblc0a.xn--p1ai.db
+  size: 384651264
+  modified: '2021-08-18T02:11:12'
+  type: wpull database
+  extension: .db
+- name: xn--80aesfpebagmfblc0a.xn--p1ai.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/xn--80aesfpebagmfblc0a.xn--p1ai/xn--80aesfpebagmfblc0a.xn--p1ai.log
+  size: 5181500
+  modified: '2021-08-18T02:11:12'
+  type: wpull log
+  extension: .log
+- name: xn--80aesfpebagmfblc0a.xn--p1ai.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/xn--80aesfpebagmfblc0a.xn--p1ai/xn--80aesfpebagmfblc0a.xn--p1ai.warc.gz
+  size: 3054797376
+  modified: '2021-08-18T02:11:12'
+  type: WARC
+  extension: .warc.gz

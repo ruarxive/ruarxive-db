@@ -1,0 +1,46 @@
+id: sakhalinstat-gks-ru-2018-12-26-adc0ccb7
+name: sakhalinstat.gks.ru (2018-12-26)
+url: https://sakhalinstat.gks.ru
+domain: sakhalinstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: sakhalinstat.gks.ru-2018-12-26-adc0ccb7-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/sakhalinstat.gks.ru-2018-12-26-adc0ccb7/sakhalinstat.gks.ru-2018-12-26-adc0ccb7-00000.warc.gz
+  size: 994255486
+  modified: '2020-01-17T15:26:12'
+  type: WARC
+  extension: .warc.gz
+- name: sakhalinstat.gks.ru-2018-12-26-adc0ccb7-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/sakhalinstat.gks.ru-2018-12-26-adc0ccb7/sakhalinstat.gks.ru-2018-12-26-adc0ccb7-meta.warc.gz
+  size: 439858
+  modified: '2020-01-17T15:26:13'
+  type: WARC
+  extension: .warc.gz
+- name: sakhalinstat.gks.ru-2018-12-26-adc0ccb7.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/sakhalinstat.gks.ru-2018-12-26-adc0ccb7/sakhalinstat.gks.ru-2018-12-26-adc0ccb7.cdx
+  size: 3566542
+  modified: '2020-01-17T15:25:38'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/sakhalinstat.gks.ru-2018-12-26-adc0ccb7/wpull.db
+  size: 7245824
+  modified: '2020-01-17T15:25:39'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/sakhalinstat.gks.ru-2018-12-26-adc0ccb7/wpull.log
+  size: 5619943
+  modified: '2020-01-17T15:25:38'
+  type: wpull log
+  extension: .log

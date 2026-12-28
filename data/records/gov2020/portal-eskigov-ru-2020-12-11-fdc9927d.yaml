@@ -1,0 +1,64 @@
+id: portal-eskigov-ru-2020-12-11-fdc9927d
+name: portal.eskigov.ru (2020-12-11)
+url: https://portal.eskigov.ru
+domain: portal.eskigov.ru
+created: '2020-12-11'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: portal.eskigov.ru-2020-12-11-fdc9927d-00000.pcf
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/portal.eskigov.ru-2020-12-11-fdc9927d/portal.eskigov.ru-2020-12-11-fdc9927d-00000.pcf
+  size: 212360316
+  modified: '2021-07-08T17:28:02'
+  type: ''
+  extension: .pcf
+- name: portal.eskigov.ru-2020-12-11-fdc9927d-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/portal.eskigov.ru-2020-12-11-fdc9927d/portal.eskigov.ru-2020-12-11-fdc9927d-00000.warc.gz
+  size: 310830026
+  modified: '2020-12-11T14:51:50'
+  type: WARC
+  extension: .warc.gz
+- name: portal.eskigov.ru-2020-12-11-fdc9927d-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/portal.eskigov.ru-2020-12-11-fdc9927d/portal.eskigov.ru-2020-12-11-fdc9927d-meta.warc.gz
+  size: 45453
+  modified: '2020-12-11T14:51:55'
+  type: WARC
+  extension: .warc.gz
+- name: portal.eskigov.ru-2020-12-11-fdc9927d.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/portal.eskigov.ru-2020-12-11-fdc9927d/portal.eskigov.ru-2020-12-11-fdc9927d.cdx
+  size: 413247
+  modified: '2020-12-11T14:51:50'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/portal.eskigov.ru-2020-12-11-fdc9927d/wpull.db
+  size: 532480
+  modified: '2020-12-11T14:51:55'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/portal.eskigov.ru-2020-12-11-fdc9927d/wpull.log
+  size: 4302684
+  modified: '2020-12-11T14:51:55'
+  type: wpull log
+  extension: .log
+- name: ~temp000000001.dat
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/portal.eskigov.ru-2020-12-11-fdc9927d/~temp000000001.dat
+  size: 1319837
+  modified: '2021-07-08T17:32:20'
+  type: ''
+  extension: .dat
+- name: ~temp000000001.dat_
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/portal.eskigov.ru-2020-12-11-fdc9927d/~temp000000001.dat_
+  size: 80
+  modified: '2021-07-08T17:32:20'
+  type: ''
+  extension: .dat_

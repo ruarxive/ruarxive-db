@@ -1,0 +1,40 @@
+id: novosti-kosmonavtiki-ru-2018-08-23-fb628c66
+name: novosti-kosmonavtiki.ru (2018-08-23)
+url: https://novosti-kosmonavtiki.ru
+domain: novosti-kosmonavtiki.ru
+created: '2018-08-23'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: media
+  slug: media
+  name: Онлайн СМИ
+resources:
+- name: novosti-kosmonavtiki.ru-2018-08-23-fb628c66-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/space/novosti-kosmonavtiki.ru-2018-08-23-fb628c66/novosti-kosmonavtiki.ru-2018-08-23-fb628c66-00000.warc.gz
+  size: 2299606369
+  modified: '2018-08-29T09:02:16'
+  type: WARC
+  extension: .warc.gz
+- name: novosti-kosmonavtiki.ru-2018-08-23-fb628c66.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/space/novosti-kosmonavtiki.ru-2018-08-23-fb628c66/novosti-kosmonavtiki.ru-2018-08-23-fb628c66.cdx
+  size: 11552658
+  modified: '2018-08-29T09:02:16'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/space/novosti-kosmonavtiki.ru-2018-08-23-fb628c66/wpull.db
+  size: 114194432
+  modified: '2018-08-29T09:02:16'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/space/novosti-kosmonavtiki.ru-2018-08-23-fb628c66/wpull.log
+  size: 16772839
+  modified: '2018-08-29T09:02:16'
+  type: wpull log
+  extension: .log

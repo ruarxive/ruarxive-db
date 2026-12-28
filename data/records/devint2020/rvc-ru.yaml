@@ -1,0 +1,40 @@
+id: rvc-ru
+name: rvc.ru (2020-11-25)
+url: https://rvc.ru
+domain: rvc.ru
+created: '2020-11-25T18:53:30'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: rvc.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rvc.ru/rvc.ru.cdx
+  size: 81141872
+  modified: '2020-11-25T18:53:30'
+  type: CDX
+  extension: .cdx
+- name: rvc.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rvc.ru/rvc.ru.db
+  size: 176492544
+  modified: '2020-11-25T18:53:38'
+  type: ''
+  extension: .db
+- name: rvc.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rvc.ru/rvc.ru.log
+  size: 138122608
+  modified: '2020-11-25T18:53:37'
+  type: wpull log
+  extension: .log
+- name: rvc.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rvc.ru/rvc.ru.warc.gz
+  size: 25507971342
+  modified: '2020-11-25T18:53:30'
+  type: WARC
+  extension: .warc.gz

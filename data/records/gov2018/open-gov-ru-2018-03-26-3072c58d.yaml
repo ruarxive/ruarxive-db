@@ -1,0 +1,52 @@
+id: open-gov-ru-2018-03-26-3072c58d
+name: open.gov.ru (2018-03-26)
+url: https://open.gov.ru
+domain: open.gov.ru
+created: '2018-03-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: open.gov.ru-2018-03-26-3072c58d-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/open.gov.ru-2018-03-26-3072c58d/open.gov.ru-2018-03-26-3072c58d-00000.warc.gz
+  size: 5368955160
+  modified: '2018-03-27T10:24:01'
+  type: WARC
+  extension: .warc.gz
+- name: open.gov.ru-2018-03-26-3072c58d-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/open.gov.ru-2018-03-26-3072c58d/open.gov.ru-2018-03-26-3072c58d-00001.warc.gz
+  size: 2218032528
+  modified: '2018-03-28T02:14:30'
+  type: WARC
+  extension: .warc.gz
+- name: open.gov.ru-2018-03-26-3072c58d-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/open.gov.ru-2018-03-26-3072c58d/open.gov.ru-2018-03-26-3072c58d-meta.warc.gz
+  size: 2491619
+  modified: '2018-03-28T02:14:34'
+  type: WARC
+  extension: .warc.gz
+- name: open.gov.ru-2018-03-26-3072c58d.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/open.gov.ru-2018-03-26-3072c58d/open.gov.ru-2018-03-26-3072c58d.cdx
+  size: 18894941
+  modified: '2018-03-28T02:14:30'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/open.gov.ru-2018-03-26-3072c58d/wpull.db
+  size: 27595776
+  modified: '2018-03-28T02:14:30'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/open.gov.ru-2018-03-26-3072c58d/wpull.log
+  size: 34281457
+  modified: '2018-03-28T02:14:31'
+  type: wpull log
+  extension: .log

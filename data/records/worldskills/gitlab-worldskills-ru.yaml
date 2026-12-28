@@ -1,0 +1,38 @@
+id: gitlab-worldskills-ru
+name: gitlab.worldskills.ru (2022-11-10)
+url: https://gitlab.worldskills.ru
+domain: gitlab.worldskills.ru
+created: '2022-11-10T13:48:26'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: gitlab.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/gitlab.worldskills.ru/gitlab.worldskills.ru.cdx
+  size: 539
+  modified: '2022-11-10T13:48:25'
+  type: CDX
+  extension: .cdx
+- name: gitlab.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/gitlab.worldskills.ru/gitlab.worldskills.ru.log
+  size: 18486
+  modified: '2022-11-10T13:48:26'
+  type: wpull log
+  extension: .log
+- name: gitlab.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/gitlab.worldskills.ru/gitlab.worldskills.ru.warc.gz
+  size: 5800
+  modified: '2022-11-10T13:48:26'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-gitlab.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/gitlab.worldskills.ru/sitearchive-gitlab.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T13:48:26'
+  type: wpull database
+  extension: .db

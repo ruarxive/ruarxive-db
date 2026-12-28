@@ -1,0 +1,58 @@
+id: old-minsvyaz-ru-2018-04-01-dec36215
+name: old.minsvyaz.ru (2018-04-01)
+url: https://old.minsvyaz.ru
+domain: old.minsvyaz.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: old.minsvyaz.ru-2018-04-01-dec36215-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/old.minsvyaz.ru-2018-04-01-dec36215/old.minsvyaz.ru-2018-04-01-dec36215-00000.warc.gz
+  size: 5369770609
+  modified: '2018-04-02T08:51:02'
+  type: WARC
+  extension: .warc.gz
+- name: old.minsvyaz.ru-2018-04-01-dec36215-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/old.minsvyaz.ru-2018-04-01-dec36215/old.minsvyaz.ru-2018-04-01-dec36215-00001.warc.gz
+  size: 5368888144
+  modified: '2018-04-02T16:32:17'
+  type: WARC
+  extension: .warc.gz
+- name: old.minsvyaz.ru-2018-04-01-dec36215-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/old.minsvyaz.ru-2018-04-01-dec36215/old.minsvyaz.ru-2018-04-01-dec36215-00002.warc.gz
+  size: 561393413
+  modified: '2018-04-03T00:20:38'
+  type: WARC
+  extension: .warc.gz
+- name: old.minsvyaz.ru-2018-04-01-dec36215-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/old.minsvyaz.ru-2018-04-01-dec36215/old.minsvyaz.ru-2018-04-01-dec36215-meta.warc.gz
+  size: 2370380
+  modified: '2018-04-03T00:23:25'
+  type: WARC
+  extension: .warc.gz
+- name: old.minsvyaz.ru-2018-04-01-dec36215.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/old.minsvyaz.ru-2018-04-01-dec36215/old.minsvyaz.ru-2018-04-01-dec36215.cdx
+  size: 25098436
+  modified: '2018-04-03T00:20:38'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/old.minsvyaz.ru-2018-04-01-dec36215/wpull.db
+  size: 18483200
+  modified: '2018-04-03T00:23:23'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/old.minsvyaz.ru-2018-04-01-dec36215/wpull.log
+  size: 35307345
+  modified: '2018-04-03T00:23:23'
+  type: wpull log
+  extension: .log

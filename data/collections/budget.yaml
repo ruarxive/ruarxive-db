@@ -2,8 +2,9 @@ id: budget
 slug: budget
 name: Бюджет
 storage_paths:
+- OGDHub/budget/
 - webcollect2017/budget/
-num_records: 1
+num_records: 2
 records:
 - id: fcp-faip-ru-2017-10-15-d9fb6ac4
   name: fcp-faip.ru (2017-10-15)
@@ -12,6 +13,11 @@ records:
   status_id: collected
   created: '2017-10-15'
   domain: fcp-faip.ru
+- id: ogdhub-budget-ussr
+  name: Государственный бюджет СССР, 1981–1989
+  status: собран
+  status_id: collected
+  created: '2012-12-27T19:40:17'
 files:
   total_count: 21
   total_size: 1483054836

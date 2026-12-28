@@ -1,0 +1,48 @@
+id: partarhiv35-ru
+name: partarhiv35.ru (2022-12-01)
+url: https://partarhiv35.ru
+domain: partarhiv35.ru
+created: '2022-12-01T22:21:14'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: partarhiv35.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/partarhiv35.ru/partarhiv35.ru.cdx
+  size: 2285099
+  modified: '2022-12-01T22:21:14'
+  type: CDX
+  extension: .cdx
+  mirrors:
+  - https://cdn.ruarxive.org/public/webcollect2022/reggov/partarhiv35.ru/partarhiv35.ru.cdx
+- name: partarhiv35.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/partarhiv35.ru/partarhiv35.ru.log
+  size: 26305709
+  modified: '2022-12-01T22:21:14'
+  type: wpull log
+  extension: .log
+  mirrors:
+  - https://cdn.ruarxive.org/public/webcollect2022/reggov/partarhiv35.ru/partarhiv35.ru.log
+- name: partarhiv35.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/partarhiv35.ru/partarhiv35.ru.warc.gz
+  size: 4130913872
+  modified: '2022-12-01T22:21:14'
+  type: WARC
+  extension: .warc.gz
+  mirrors:
+  - https://cdn.ruarxive.org/public/webcollect2022/reggov/partarhiv35.ru/partarhiv35.ru.warc.gz
+- name: sitearchive-partarhiv35.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/partarhiv35.ru/sitearchive-partarhiv35.ru.db
+  size: 2793472
+  modified: '2022-12-01T22:21:14'
+  type: wpull database
+  extension: .db
+  mirrors:
+  - https://cdn.ruarxive.org/public/webcollect2022/reggov/partarhiv35.ru/sitearchive-partarhiv35.ru.db

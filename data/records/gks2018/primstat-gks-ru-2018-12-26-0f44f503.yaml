@@ -1,0 +1,46 @@
+id: primstat-gks-ru-2018-12-26-0f44f503
+name: primstat.gks.ru (2018-12-26)
+url: https://primstat.gks.ru
+domain: primstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: primstat.gks.ru-2018-12-26-0f44f503-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/primstat.gks.ru-2018-12-26-0f44f503/primstat.gks.ru-2018-12-26-0f44f503-00000.warc.gz
+  size: 816373338
+  modified: '2020-01-17T16:34:16'
+  type: WARC
+  extension: .warc.gz
+- name: primstat.gks.ru-2018-12-26-0f44f503-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/primstat.gks.ru-2018-12-26-0f44f503/primstat.gks.ru-2018-12-26-0f44f503-meta.warc.gz
+  size: 540563
+  modified: '2020-01-17T16:34:22'
+  type: WARC
+  extension: .warc.gz
+- name: primstat.gks.ru-2018-12-26-0f44f503.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/primstat.gks.ru-2018-12-26-0f44f503/primstat.gks.ru-2018-12-26-0f44f503.cdx
+  size: 4112445
+  modified: '2020-01-17T16:34:18'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/primstat.gks.ru-2018-12-26-0f44f503/wpull.db
+  size: 6369280
+  modified: '2020-01-17T16:34:21'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/primstat.gks.ru-2018-12-26-0f44f503/wpull.log
+  size: 6244109
+  modified: '2020-01-17T16:34:19'
+  type: wpull log
+  extension: .log

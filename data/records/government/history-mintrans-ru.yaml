@@ -1,0 +1,34 @@
+id: history-mintrans-ru
+name: history.mintrans.ru (2022-02-19)
+url: https://history.mintrans.ru
+domain: history.mintrans.ru
+created: '2022-02-19T17:15:21'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: history.mintrans.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/history.mintrans.ru/history.mintrans.ru.log
+  size: 200099
+  modified: '2022-02-19T17:15:21'
+  type: wpull log
+  extension: .log
+- name: history.mintrans.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/history.mintrans.ru/history.mintrans.ru.warc.gz
+  size: 144146898
+  modified: '2022-02-19T17:15:21'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-history.mintrans.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/history.mintrans.ru/sitearchive-history.mintrans.ru.db
+  size: 212992
+  modified: '2022-02-19T17:15:21'
+  type: wpull database
+  extension: .db

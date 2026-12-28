@@ -1,0 +1,46 @@
+id: xn--80aejjauldhp8evc-xn--p1ai-2018-02-02-718fc3c0
+name: иринаволынец.рф (2018-02-02)
+url: https://xn--80aejjauldhp8evc.xn--p1ai
+domain: xn--80aejjauldhp8evc.xn--p1ai
+created: '2018-02-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: prescamp2018
+  slug: prescamp2018
+  name: 'Выборы президента России: сайты кандидатов, 2017–2018'
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/xn--80aejjauldhp8evc.xn--p1ai-2018-02-02-718fc3c0/wpull.db
+  size: 173056
+  modified: '2018-02-03T00:25:32'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/xn--80aejjauldhp8evc.xn--p1ai-2018-02-02-718fc3c0/wpull.log
+  size: 222163
+  modified: '2018-02-03T00:25:32'
+  type: wpull log
+  extension: .log
+- name: xn--80aejjauldhp8evc.xn--p1ai-2018-02-02-718fc3c0-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/xn--80aejjauldhp8evc.xn--p1ai-2018-02-02-718fc3c0/xn--80aejjauldhp8evc.xn--p1ai-2018-02-02-718fc3c0-00000.warc.gz
+  size: 116314598
+  modified: '2018-02-03T00:25:32'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80aejjauldhp8evc.xn--p1ai-2018-02-02-718fc3c0-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/xn--80aejjauldhp8evc.xn--p1ai-2018-02-02-718fc3c0/xn--80aejjauldhp8evc.xn--p1ai-2018-02-02-718fc3c0-meta.warc.gz
+  size: 23316
+  modified: '2018-02-03T00:25:32'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80aejjauldhp8evc.xn--p1ai-2018-02-02-718fc3c0.cdx
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/xn--80aejjauldhp8evc.xn--p1ai-2018-02-02-718fc3c0/xn--80aejjauldhp8evc.xn--p1ai-2018-02-02-718fc3c0.cdx
+  size: 159106
+  modified: '2018-02-03T00:25:32'
+  type: CDX
+  extension: .cdx

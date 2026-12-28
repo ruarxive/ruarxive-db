@@ -1,0 +1,52 @@
+id: artsakhdiocese-am
+name: artsakhdiocese.am (2023-09-24)
+url: https://artsakhdiocese.am
+domain: artsakhdiocese.am
+created: '2023-09-24T20:58:55'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: artsakhdiocese.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhdiocese.am/artsakhdiocese.am.cdx
+  size: 5472004
+  modified: '2023-09-24T21:46:27'
+  type: CDX
+  extension: .cdx
+- name: artsakhdiocese.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhdiocese.am/artsakhdiocese.am.log
+  size: 54165819
+  modified: '2023-09-24T21:48:04'
+  type: wpull log
+  extension: .log
+- name: artsakhdiocese.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhdiocese.am/artsakhdiocese.am.warc.gz
+  size: 3013920314
+  modified: '2023-09-24T20:58:55'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-artsakhdiocese.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhdiocese.am/sitearchive-artsakhdiocese.am.db
+  size: 13488128
+  modified: '2023-09-24T21:46:30'
+  type: wpull database
+  extension: .db
+- name: sitearchive-artsakhdiocese.am.db-shm
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhdiocese.am/sitearchive-artsakhdiocese.am.db-shm
+  size: 32768
+  modified: '2023-09-24T21:46:33'
+  type: service
+  extension: .db-shm
+- name: sitearchive-artsakhdiocese.am.db-wal
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhdiocese.am/sitearchive-artsakhdiocese.am.db-wal
+  size: 4400192
+  modified: '2023-09-24T20:58:55'
+  type: service
+  extension: .db-wal

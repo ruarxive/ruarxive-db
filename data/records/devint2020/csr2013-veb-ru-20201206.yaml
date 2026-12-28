@@ -1,0 +1,40 @@
+id: csr2013-veb-ru-20201206
+name: csr2013.veb.ru (2020-12-06)
+url: https://csr2013.veb.ru
+domain: csr2013.veb.ru
+created: '2020-12-06T22:37:25'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: csr2013.veb.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/csr2013.veb.ru/csr2013.veb.ru.cdx
+  size: 188736
+  modified: '2020-12-06T22:37:25'
+  type: CDX
+  extension: .cdx
+- name: csr2013.veb.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/csr2013.veb.ru/csr2013.veb.ru.db
+  size: 446464
+  modified: '2020-12-06T22:37:25'
+  type: ''
+  extension: .db
+- name: csr2013.veb.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/csr2013.veb.ru/csr2013.veb.ru.log
+  size: 295255
+  modified: '2020-12-06T22:37:25'
+  type: wpull log
+  extension: .log
+- name: csr2013.veb.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/csr2013.veb.ru/csr2013.veb.ru.warc.gz
+  size: 164697726
+  modified: '2020-12-06T22:37:25'
+  type: WARC
+  extension: .warc.gz
