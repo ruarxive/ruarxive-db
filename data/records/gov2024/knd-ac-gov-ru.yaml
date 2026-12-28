@@ -1,0 +1,40 @@
+id: knd-ac-gov-ru
+name: knd.ac.gov.ru (2023-12-13)
+url: https://knd.ac.gov.ru
+domain: knd.ac.gov.ru
+created: '2023-12-13T10:57:50'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2024
+  slug: gov2024
+  name: Государственные сайты 2024
+resources:
+- name: sitearchive-knd.ac.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/knd.ac.gov.ru/sitearchive-knd.ac.gov.ru.db
+  size: 1159168
+  modified: '2023-12-13T10:57:50'
+  type: wpull database
+  extension: .db
+- name: knd.ac.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/knd.ac.gov.ru/knd.ac.gov.ru.cdx
+  size: 981831
+  modified: '2023-12-13T10:57:50'
+  type: CDX
+  extension: .cdx
+- name: knd.ac.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/knd.ac.gov.ru/knd.ac.gov.ru.warc.gz
+  size: 1269409853
+  modified: '2023-12-13T10:57:50'
+  type: WARC
+  extension: .warc.gz
+- name: knd.ac.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/knd.ac.gov.ru/knd.ac.gov.ru.log
+  size: 11536021
+  modified: '2023-12-13T10:57:50'
+  type: wpull log
+  extension: .log

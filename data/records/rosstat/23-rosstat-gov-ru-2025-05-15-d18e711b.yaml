@@ -1,0 +1,58 @@
+id: 23-rosstat-gov-ru-2025-05-15-d18e711b
+name: 23.rosstat.gov.ru (2025-05-15)
+url: https://23.rosstat.gov.ru
+domain: 23.rosstat.gov.ru
+created: '2025-05-15'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: rosstat
+  slug: rosstat
+  name: Росстат
+resources:
+- name: 23.rosstat.gov.ru-2025-05-15-d18e711b-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/23.rosstat.gov.ru-2025-05-15-d18e711b/23.rosstat.gov.ru-2025-05-15-d18e711b-00000.warc.gz
+  size: 4560629155
+  modified: '2025-05-15T12:18:28'
+  type: WARC
+  extension: .warc.gz
+- name: data.mdb
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/23.rosstat.gov.ru-2025-05-15-d18e711b/dupes_db/data.mdb
+  size: 1687552
+  modified: '2025-05-15T12:18:28'
+  type: ''
+  extension: .mdb
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/23.rosstat.gov.ru-2025-05-15-d18e711b/wpull.db-shm
+  size: 32768
+  modified: '2025-05-15T12:18:28'
+  type: ''
+  extension: .db-shm
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/23.rosstat.gov.ru-2025-05-15-d18e711b/wpull.db-wal
+  size: 4474352
+  modified: '2025-05-15T12:18:28'
+  type: ''
+  extension: .db-wal
+- name: 23.rosstat.gov.ru-2025-05-15-d18e711b-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/23.rosstat.gov.ru-2025-05-15-d18e711b/23.rosstat.gov.ru-2025-05-15-d18e711b-meta.warc.gz
+  size: 500781
+  modified: '2025-05-15T12:18:28'
+  type: WARC
+  extension: .warc.gz
+- name: 23.rosstat.gov.ru-2025-05-15-d18e711b.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/23.rosstat.gov.ru-2025-05-15-d18e711b/23.rosstat.gov.ru-2025-05-15-d18e711b.cdx
+  size: 4677227
+  modified: '2025-05-15T12:18:28'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/23.rosstat.gov.ru-2025-05-15-d18e711b/wpull.db
+  size: 114462720
+  modified: '2025-05-15T12:17:22'
+  type: wpull database
+  extension: .db

@@ -1,0 +1,40 @@
+id: probpalata-gov-ru
+name: probpalata.gov.ru (2023-12-13)
+url: https://probpalata.gov.ru
+domain: probpalata.gov.ru
+created: '2023-12-13T20:37:51'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2024
+  slug: gov2024
+  name: Государственные сайты 2024
+resources:
+- name: sitearchive-probpalata.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/probpalata.gov.ru/sitearchive-probpalata.gov.ru.db
+  size: 5574656
+  modified: '2023-12-13T20:37:51'
+  type: wpull database
+  extension: .db
+- name: probpalata.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/probpalata.gov.ru/probpalata.gov.ru.log
+  size: 10346975
+  modified: '2023-12-13T20:37:51'
+  type: wpull log
+  extension: .log
+- name: probpalata.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/probpalata.gov.ru/probpalata.gov.ru.warc.gz
+  size: 639305355
+  modified: '2023-12-13T20:37:51'
+  type: WARC
+  extension: .warc.gz
+- name: probpalata.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/probpalata.gov.ru/probpalata.gov.ru.cdx
+  size: 700683
+  modified: '2023-12-13T20:37:51'
+  type: CDX
+  extension: .cdx

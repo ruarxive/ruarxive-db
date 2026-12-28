@@ -1,0 +1,17 @@
+id: usaid
+slug: usaid
+name: USAID
+num_records: 1
+records:
+- id: dhsprogram-com
+  name: dhsprogram.com (2025-02-12)
+  url: https://dhsprogram.com
+  status: собран
+  status_id: collected
+  created: '2025-02-12T13:58:51'
+  domain: dhsprogram.com
+files:
+  total_count: 4
+  total_size: 29219832076
+  directories:
+  - webcollect2025

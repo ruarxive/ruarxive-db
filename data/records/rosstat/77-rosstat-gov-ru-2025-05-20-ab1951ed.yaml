@@ -1,0 +1,70 @@
+id: 77-rosstat-gov-ru-2025-05-20-ab1951ed
+name: 77.rosstat.gov.ru (2025-05-20)
+url: https://77.rosstat.gov.ru
+domain: 77.rosstat.gov.ru
+created: '2025-05-20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: rosstat
+  slug: rosstat
+  name: Росстат
+resources:
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/77.rosstat.gov.ru-2025-05-20-ab1951ed/wpull.db-wal
+  size: 5529072
+  modified: '2025-05-20T19:49:42'
+  type: ''
+  extension: .db-wal
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/77.rosstat.gov.ru-2025-05-20-ab1951ed/wpull.db-shm
+  size: 32768
+  modified: '2025-05-20T19:49:12'
+  type: ''
+  extension: .db-shm
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/77.rosstat.gov.ru-2025-05-20-ab1951ed/wpull.db
+  size: 93351936
+  modified: '2025-05-20T19:48:40'
+  type: wpull database
+  extension: .db
+- name: 77.rosstat.gov.ru-2025-05-20-ab1951ed-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/77.rosstat.gov.ru-2025-05-20-ab1951ed/77.rosstat.gov.ru-2025-05-20-ab1951ed-meta.warc.gz
+  size: 445518
+  modified: '2025-05-20T19:49:42'
+  type: WARC
+  extension: .warc.gz
+- name: 77.rosstat.gov.ru-2025-05-20-ab1951ed-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/77.rosstat.gov.ru-2025-05-20-ab1951ed/77.rosstat.gov.ru-2025-05-20-ab1951ed-00000.warc.gz
+  size: 5554739727
+  modified: '2025-05-20T19:48:22'
+  type: WARC
+  extension: .warc.gz
+- name: 77.rosstat.gov.ru-2025-05-20-ab1951ed-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/77.rosstat.gov.ru-2025-05-20-ab1951ed/77.rosstat.gov.ru-2025-05-20-ab1951ed-00001.warc.gz
+  size: 47212849
+  modified: '2025-05-20T19:49:42'
+  type: WARC
+  extension: .warc.gz
+- name: data.mdb
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/77.rosstat.gov.ru-2025-05-20-ab1951ed/dupes_db/data.mdb
+  size: 3805184
+  modified: '2025-05-20T19:49:06'
+  type: ''
+  extension: .mdb
+- name: warcindex.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/77.rosstat.gov.ru-2025-05-20-ab1951ed/warcindex.db
+  size: 9449472
+  modified: '2025-05-20T20:26:52'
+  type: ''
+  extension: .db
+- name: 77.rosstat.gov.ru-2025-05-20-ab1951ed.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/77.rosstat.gov.ru-2025-05-20-ab1951ed/77.rosstat.gov.ru-2025-05-20-ab1951ed.cdx
+  size: 4662120
+  modified: '2025-05-20T19:49:42'
+  type: CDX
+  extension: .cdx

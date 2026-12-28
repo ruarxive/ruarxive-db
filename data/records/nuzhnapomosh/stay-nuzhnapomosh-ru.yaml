@@ -1,0 +1,40 @@
+id: stay-nuzhnapomosh-ru
+name: stay.nuzhnapomosh.ru (2024-08-09)
+url: https://stay.nuzhnapomosh.ru
+domain: stay.nuzhnapomosh.ru
+created: '2024-08-09T12:54:12'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nuzhnapomosh
+  slug: nuzhnapomosh
+  name: Нужна помощь
+resources:
+- name: stay.nuzhnapomosh.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/stay.nuzhnapomosh.ru/stay.nuzhnapomosh.ru.log
+  size: 454895
+  modified: '2024-08-09T12:54:12'
+  type: wpull log
+  extension: .log
+- name: stay.nuzhnapomosh.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/stay.nuzhnapomosh.ru/stay.nuzhnapomosh.ru.cdx
+  size: 24095
+  modified: '2024-08-09T12:54:10'
+  type: CDX
+  extension: .cdx
+- name: stay.nuzhnapomosh.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/stay.nuzhnapomosh.ru/stay.nuzhnapomosh.ru.warc.gz
+  size: 4564424
+  modified: '2024-08-09T12:54:12'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-stay.nuzhnapomosh.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/stay.nuzhnapomosh.ru/sitearchive-stay.nuzhnapomosh.ru.db
+  size: 184320
+  modified: '2024-08-09T12:54:12'
+  type: wpull database
+  extension: .db

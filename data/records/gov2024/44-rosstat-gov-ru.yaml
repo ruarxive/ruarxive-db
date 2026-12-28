@@ -1,0 +1,40 @@
+id: 44-rosstat-gov-ru
+name: 44.rosstat.gov.ru (2024-11-30)
+url: https://44.rosstat.gov.ru
+domain: 44.rosstat.gov.ru
+created: '2024-11-30T22:02:11'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2024
+  slug: gov2024
+  name: Государственные сайты 2024
+resources:
+- name: 44.rosstat.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/44.rosstat.gov.ru/44.rosstat.gov.ru.warc.gz
+  size: 3918624666
+  modified: '2024-11-30T22:02:11'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-44.rosstat.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/44.rosstat.gov.ru/sitearchive-44.rosstat.gov.ru.db
+  size: 216305664
+  modified: '2024-11-30T22:02:11'
+  type: wpull database
+  extension: .db
+- name: 44.rosstat.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/44.rosstat.gov.ru/44.rosstat.gov.ru.cdx
+  size: 4091373
+  modified: '2024-11-30T22:02:06'
+  type: CDX
+  extension: .cdx
+- name: 44.rosstat.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/44.rosstat.gov.ru/44.rosstat.gov.ru.log
+  size: 145562674
+  modified: '2024-11-30T22:02:11'
+  type: wpull log
+  extension: .log

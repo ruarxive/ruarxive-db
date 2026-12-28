@@ -1,0 +1,109 @@
+id: nuzhnapomosh
+slug: nuzhnapomosh
+name: Нужна помощь
+description: Сайты фонда «Нужна помощь» и его проектов
+num_records: 14
+records:
+- id: 2019-nuzhnapomosh-ru
+  name: 2019.nuzhnapomosh.ru (2024-08-09)
+  url: https://2019.nuzhnapomosh.ru
+  status: собран
+  status_id: collected
+  created: '2024-08-09T14:40:36'
+  domain: 2019.nuzhnapomosh.ru
+- id: 2020-nuzhnapomosh-ru
+  name: 2020.nuzhnapomosh.ru (2024-08-10)
+  url: https://2020.nuzhnapomosh.ru
+  status: собран
+  status_id: collected
+  created: '2024-08-10T06:54:58'
+  domain: 2020.nuzhnapomosh.ru
+- id: 2021-nuzhnapomosh-ru
+  name: 2021.nuzhnapomosh.ru (2024-08-10)
+  url: https://2021.nuzhnapomosh.ru
+  status: собран
+  status_id: collected
+  created: '2024-08-10T06:59:38'
+  domain: 2021.nuzhnapomosh.ru
+- id: 365-nuzhnapomosh-ru
+  name: 365.nuzhnapomosh.ru (2024-08-09)
+  url: https://365.nuzhnapomosh.ru
+  status: собран
+  status_id: collected
+  created: '2024-08-09T13:20:16'
+  domain: 365.nuzhnapomosh.ru
+- id: core-nuzhnapomosh-ru
+  name: core.nuzhnapomosh.ru (2024-08-09)
+  url: https://core.nuzhnapomosh.ru
+  status: собран
+  status_id: collected
+  created: '2024-08-09T12:56:19'
+  domain: core.nuzhnapomosh.ru
+- id: design-nuzhnapomosh-ru
+  name: design.nuzhnapomosh.ru (2024-08-09)
+  url: https://design.nuzhnapomosh.ru
+  status: собран
+  status_id: collected
+  created: '2024-08-09T13:18:54'
+  domain: design.nuzhnapomosh.ru
+- id: edu-nuzhnapomosh-ru
+  name: edu.nuzhnapomosh.ru (2024-08-10)
+  url: https://edu.nuzhnapomosh.ru
+  status: собран
+  status_id: collected
+  created: '2024-08-10T08:40:14'
+  domain: edu.nuzhnapomosh.ru
+- id: gift-nuzhnapomosh-ru
+  name: gift.nuzhnapomosh.ru (2024-08-09)
+  url: https://gift.nuzhnapomosh.ru
+  status: собран
+  status_id: collected
+  created: '2024-08-09T12:40:21'
+  domain: gift.nuzhnapomosh.ru
+- id: git-nuzhnapomosh-ru
+  name: git.nuzhnapomosh.ru (2024-08-09)
+  url: https://git.nuzhnapomosh.ru
+  status: собран
+  status_id: collected
+  created: '2024-08-09T14:17:40'
+  domain: git.nuzhnapomosh.ru
+- id: greatbook-ru
+  name: greatbook.ru (2024-06-16)
+  url: https://greatbook.ru
+  status: собран
+  status_id: collected
+  created: '2024-06-16T10:05:25'
+  domain: greatbook.ru
+- id: help-nuzhnapomosh-ru
+  name: help.nuzhnapomosh.ru (2024-08-09)
+  url: https://help.nuzhnapomosh.ru
+  status: собран
+  status_id: collected
+  created: '2024-08-09T12:50:21'
+  domain: help.nuzhnapomosh.ru
+- id: nuzhnapomosh-ru
+  name: nuzhnapomosh.ru (2024-08-10)
+  url: https://nuzhnapomosh.ru
+  status: собран
+  status_id: collected
+  created: '2024-08-10T08:05:10'
+  domain: nuzhnapomosh.ru
+- id: smysl-shop
+  name: smysl.shop (2024-08-09)
+  url: https://smysl.shop
+  status: собран
+  status_id: collected
+  created: '2024-08-09T13:12:39'
+  domain: smysl.shop
+- id: stay-nuzhnapomosh-ru
+  name: stay.nuzhnapomosh.ru (2024-08-09)
+  url: https://stay.nuzhnapomosh.ru
+  status: собран
+  status_id: collected
+  created: '2024-08-09T12:54:12'
+  domain: stay.nuzhnapomosh.ru
+files:
+  total_count: 60
+  total_size: 4308095895
+  directories:
+  - webcollect2024

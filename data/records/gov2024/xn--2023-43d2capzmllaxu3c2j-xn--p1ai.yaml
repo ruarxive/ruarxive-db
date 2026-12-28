@@ -1,0 +1,40 @@
+id: xn--2023-43d2capzmllaxu3c2j-xn--p1ai
+name: xn--2023-43d2capzmllaxu3c2j.xn--p1ai (2023-12-13)
+url: https://xn--2023-43d2capzmllaxu3c2j.xn--p1ai
+domain: xn--2023-43d2capzmllaxu3c2j.xn--p1ai
+created: '2023-12-13T16:33:02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2024
+  slug: gov2024
+  name: Государственные сайты 2024
+resources:
+- name: xn--2023-43d2capzmllaxu3c2j.xn--p1ai.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/xn--2023-43d2capzmllaxu3c2j.xn--p1ai/xn--2023-43d2capzmllaxu3c2j.xn--p1ai.log
+  size: 10516588
+  modified: '2023-12-13T16:33:02'
+  type: wpull log
+  extension: .log
+- name: sitearchive-xn--2023-43d2capzmllaxu3c2j.xn--p1ai.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/xn--2023-43d2capzmllaxu3c2j.xn--p1ai/sitearchive-xn--2023-43d2capzmllaxu3c2j.xn--p1ai.db
+  size: 1478656
+  modified: '2023-12-13T16:33:03'
+  type: wpull database
+  extension: .db
+- name: xn--2023-43d2capzmllaxu3c2j.xn--p1ai.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/xn--2023-43d2capzmllaxu3c2j.xn--p1ai/xn--2023-43d2capzmllaxu3c2j.xn--p1ai.warc.gz
+  size: 50960951
+  modified: '2023-12-13T16:33:02'
+  type: WARC
+  extension: .warc.gz
+- name: xn--2023-43d2capzmllaxu3c2j.xn--p1ai.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/gov2024/xn--2023-43d2capzmllaxu3c2j.xn--p1ai/xn--2023-43d2capzmllaxu3c2j.xn--p1ai.cdx
+  size: 879390
+  modified: '2023-12-13T16:33:02'
+  type: CDX
+  extension: .cdx

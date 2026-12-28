@@ -1,7 +1,7 @@
 id: media
 slug: media
 name: Онлайн СМИ
-num_records: 5
+num_records: 7
 records:
 - id: inrussia-com-2017-08-02-3fbf5dc4
   name: inrussia.com (2017-08-02)
@@ -18,6 +18,13 @@ records:
   url: https://old.kronvestnik.ru
   created: '2013-11-06T20:58:40'
   domain: old.kronvestnik.ru
+- id: polit-ru-2024-04-13-a67c7ca3
+  name: polit.ru (2024-04-13)
+  url: https://polit.ru
+  status: собран
+  status_id: collected
+  created: '2024-04-13'
+  domain: polit.ru
 - id: rusplt-ru
   name: rusplt.ru (2014-12-07)
   url: https://rusplt.ru
@@ -28,9 +35,17 @@ records:
   url: https://russlife.ru
   created: '2017-07-05T20:38:30'
   domain: russlife.ru
+- id: sobesednik-ru
+  name: sobesednik.ru (2024-02-29)
+  url: https://sobesednik.ru
+  status: собран
+  status_id: collected
+  created: '2024-02-29T16:09:35'
+  domain: sobesednik.ru
 files:
-  total_count: 52
-  total_size: 34144076059
+  total_count: 81
+  total_size: 57459018036
   directories:
   - webarchive
   - webcollect2017
+  - webcollect2024

@@ -1,0 +1,58 @@
+id: 48-rosstat-gov-ru-2025-05-19-eacc17f9
+name: 48.rosstat.gov.ru (2025-05-19)
+url: https://48.rosstat.gov.ru
+domain: 48.rosstat.gov.ru
+created: '2025-05-19'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: rosstat
+  slug: rosstat
+  name: Росстат
+resources:
+- name: data.mdb
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/48.rosstat.gov.ru-2025-05-19-eacc17f9/dupes_db/data.mdb
+  size: 2596864
+  modified: '2025-05-19T16:59:07'
+  type: ''
+  extension: .mdb
+- name: 48.rosstat.gov.ru-2025-05-19-eacc17f9-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/48.rosstat.gov.ru-2025-05-19-eacc17f9/48.rosstat.gov.ru-2025-05-19-eacc17f9-00000.warc.gz
+  size: 2845445429
+  modified: '2025-05-19T17:00:10'
+  type: WARC
+  extension: .warc.gz
+- name: 48.rosstat.gov.ru-2025-05-19-eacc17f9.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/48.rosstat.gov.ru-2025-05-19-eacc17f9/48.rosstat.gov.ru-2025-05-19-eacc17f9.cdx
+  size: 3723275
+  modified: '2025-05-19T17:00:10'
+  type: CDX
+  extension: .cdx
+- name: 48.rosstat.gov.ru-2025-05-19-eacc17f9-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/48.rosstat.gov.ru-2025-05-19-eacc17f9/48.rosstat.gov.ru-2025-05-19-eacc17f9-meta.warc.gz
+  size: 378233
+  modified: '2025-05-19T17:00:10'
+  type: WARC
+  extension: .warc.gz
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/48.rosstat.gov.ru-2025-05-19-eacc17f9/wpull.db
+  size: 154636288
+  modified: '2025-05-19T16:59:06'
+  type: wpull database
+  extension: .db
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/48.rosstat.gov.ru-2025-05-19-eacc17f9/wpull.db-wal
+  size: 4569112
+  modified: '2025-05-19T17:00:10'
+  type: ''
+  extension: .db-wal
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/48.rosstat.gov.ru-2025-05-19-eacc17f9/wpull.db-shm
+  size: 32768
+  modified: '2025-05-19T17:00:10'
+  type: ''
+  extension: .db-shm

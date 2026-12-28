@@ -1,0 +1,64 @@
+id: 82-rosstat-gov-ru-2025-05-20-3ca6977e
+name: 82.rosstat.gov.ru (2025-05-20)
+url: https://82.rosstat.gov.ru
+domain: 82.rosstat.gov.ru
+created: '2025-05-20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: rosstat
+  slug: rosstat
+  name: Росстат
+resources:
+- name: 82.rosstat.gov.ru-2025-05-20-3ca6977e.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/82.rosstat.gov.ru-2025-05-20-3ca6977e/82.rosstat.gov.ru-2025-05-20-3ca6977e.cdx
+  size: 6682480
+  modified: '2025-05-20T22:50:10'
+  type: CDX
+  extension: .cdx
+- name: data.mdb
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/82.rosstat.gov.ru-2025-05-20-3ca6977e/dupes_db/data.mdb
+  size: 5427200
+  modified: '2025-05-20T22:50:10'
+  type: ''
+  extension: .mdb
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/82.rosstat.gov.ru-2025-05-20-3ca6977e/wpull.db-shm
+  size: 32768
+  modified: '2025-05-20T22:51:28'
+  type: ''
+  extension: .db-shm
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/82.rosstat.gov.ru-2025-05-20-3ca6977e/wpull.db-wal
+  size: 5232432
+  modified: '2025-05-20T22:51:28'
+  type: ''
+  extension: .db-wal
+- name: 82.rosstat.gov.ru-2025-05-20-3ca6977e-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/82.rosstat.gov.ru-2025-05-20-3ca6977e/82.rosstat.gov.ru-2025-05-20-3ca6977e-meta.warc.gz
+  size: 741625
+  modified: '2025-05-20T22:51:28'
+  type: WARC
+  extension: .warc.gz
+- name: 82.rosstat.gov.ru-2025-05-20-3ca6977e-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/82.rosstat.gov.ru-2025-05-20-3ca6977e/82.rosstat.gov.ru-2025-05-20-3ca6977e-00000.warc.gz
+  size: 5378531235
+  modified: '2025-05-20T22:11:06'
+  type: WARC
+  extension: .warc.gz
+- name: 82.rosstat.gov.ru-2025-05-20-3ca6977e-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/82.rosstat.gov.ru-2025-05-20-3ca6977e/82.rosstat.gov.ru-2025-05-20-3ca6977e-00001.warc.gz
+  size: 3760668639
+  modified: '2025-05-20T22:50:10'
+  type: WARC
+  extension: .warc.gz
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/82.rosstat.gov.ru-2025-05-20-3ca6977e/wpull.db
+  size: 154132480
+  modified: '2025-05-20T22:48:58'
+  type: wpull database
+  extension: .db

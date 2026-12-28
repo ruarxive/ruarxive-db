@@ -1,0 +1,88 @@
+id: bigenc-ru
+name: bigenc.ru (2024-06-14)
+url: https://bigenc.ru
+domain: bigenc.ru
+created: '2024-06-14'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: bigenc
+  slug: bigenc
+  name: Большая российская энциклопедия
+resources:
+- name: sitearchive-bigenc.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/wa/bigenc.ru/sitearchive-bigenc.ru.db-wal
+  size: 4161232
+  modified: '2024-07-05T16:11:40'
+  type: ''
+  extension: .db-wal
+- name: sitearchive-bigenc.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/wa/bigenc.ru/sitearchive-bigenc.ru.db-shm
+  size: 32768
+  modified: '2024-07-05T16:11:36'
+  type: ''
+  extension: .db-shm
+- name: warcindex.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/wa/bigenc.ru/warcindex.db
+  size: 1051734016
+  modified: '2025-01-19T23:54:31'
+  type: ''
+  extension: .db
+- name: bigenc.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/wa/bigenc.ru/bigenc.ru.log
+  size: 1952980026
+  modified: '2024-07-05T16:11:40'
+  type: wpull log
+  extension: .log
+- name: sitearchive-bigenc.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/wa/bigenc.ru/sitearchive-bigenc.ru.db
+  size: 551567360
+  modified: '2024-07-05T16:11:06'
+  type: wpull database
+  extension: .db
+- name: bigenc.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/wa/bigenc.ru/bigenc.ru.warc.gz
+  size: 94323540430
+  modified: '2024-07-05T16:11:40'
+  type: WARC
+  extension: .warc.gz
+- name: bigenc.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/wa/bigenc.ru/bigenc.ru.cdx
+  size: 179047649
+  modified: '2024-07-05T16:11:40'
+  type: CDX
+  extension: .cdx
+- name: sitemap-links-bigenc.ru-2024-06-14-201725.txt
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/filedumps/bigenc/sitemap-links-bigenc.ru-2024-06-14-201725.txt
+  size: 12085416
+  modified: '2024-06-15T08:51:28'
+  type: ''
+  extension: .txt
+- name: filegetter.cfg
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/filedumps/bigenc/filegetter.cfg
+  size: 314
+  modified: '2024-06-15T08:54:25'
+  type: ''
+  extension: .cfg
+- name: allfiles.csv
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/filedumps/bigenc/storage/allfiles.csv
+  size: 12309982
+  modified: '2024-06-15T08:58:08'
+  type: ''
+  extension: .csv
+- name: processed.csv
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/filedumps/bigenc/storage/processed.csv
+  size: 29835696
+  modified: '2024-06-16T21:46:07'
+  type: ''
+  extension: .csv
+- name: files.zip
+  url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/filedumps/bigenc/storage/files.zip
+  size: 7315444076
+  modified: '2024-06-16T21:46:07'
+  type: ''
+  extension: .zip

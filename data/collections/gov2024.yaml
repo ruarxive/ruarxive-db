@@ -1,0 +1,66 @@
+id: gov2024
+slug: gov2024
+name: Государственные сайты 2024
+num_records: 8
+records:
+- id: 28-rosstat-gov-ru
+  name: 28.rosstat.gov.ru (2024-12-01)
+  url: https://28.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2024-12-01T21:16:40'
+  domain: 28.rosstat.gov.ru
+- id: 44-rosstat-gov-ru
+  name: 44.rosstat.gov.ru (2024-11-30)
+  url: https://44.rosstat.gov.ru
+  status: собран
+  status_id: collected
+  created: '2024-11-30T22:02:11'
+  domain: 44.rosstat.gov.ru
+- id: ai-gov-ru
+  name: ai.gov.ru (2023-12-13)
+  url: https://ai.gov.ru
+  status: собран
+  status_id: collected
+  created: '2023-12-13T12:10:28'
+  domain: ai.gov.ru
+- id: dmdk-ru
+  name: dmdk.ru (2023-12-16)
+  url: https://dmdk.ru
+  status: собран
+  status_id: collected
+  created: '2023-12-16T15:52:54'
+  domain: dmdk.ru
+- id: knd-ac-gov-ru
+  name: knd.ac.gov.ru (2023-12-13)
+  url: https://knd.ac.gov.ru
+  status: собран
+  status_id: collected
+  created: '2023-12-13T10:57:50'
+  domain: knd.ac.gov.ru
+- id: probpalata-gov-ru
+  name: probpalata.gov.ru (2023-12-13)
+  url: https://probpalata.gov.ru
+  status: собран
+  status_id: collected
+  created: '2023-12-13T20:37:51'
+  domain: probpalata.gov.ru
+- id: russia-ru
+  name: russia.ru (2023-12-13)
+  url: https://russia.ru
+  status: собран
+  status_id: collected
+  created: '2023-12-13T10:30:30'
+  domain: russia.ru
+- id: xn--2023-43d2capzmllaxu3c2j-xn--p1ai
+  name: xn--2023-43d2capzmllaxu3c2j.xn--p1ai (2023-12-13)
+  url: https://xn--2023-43d2capzmllaxu3c2j.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2023-12-13T16:33:02'
+  domain: xn--2023-43d2capzmllaxu3c2j.xn--p1ai
+files:
+  total_count: 424
+  total_size: 12758545417
+  directories:
+  - webcollect2024

@@ -1,0 +1,40 @@
+id: git-nuzhnapomosh-ru
+name: git.nuzhnapomosh.ru (2024-08-09)
+url: https://git.nuzhnapomosh.ru
+domain: git.nuzhnapomosh.ru
+created: '2024-08-09T14:17:40'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nuzhnapomosh
+  slug: nuzhnapomosh
+  name: Нужна помощь
+resources:
+- name: git.nuzhnapomosh.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/git.nuzhnapomosh.ru/git.nuzhnapomosh.ru.log
+  size: 70826236
+  modified: '2024-08-09T14:17:40'
+  type: wpull log
+  extension: .log
+- name: sitearchive-git.nuzhnapomosh.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/git.nuzhnapomosh.ru/sitearchive-git.nuzhnapomosh.ru.db
+  size: 9969664
+  modified: '2024-08-09T14:17:40'
+  type: wpull database
+  extension: .db
+- name: git.nuzhnapomosh.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/git.nuzhnapomosh.ru/git.nuzhnapomosh.ru.cdx
+  size: 6056000
+  modified: '2024-08-09T14:17:35'
+  type: CDX
+  extension: .cdx
+- name: git.nuzhnapomosh.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/git.nuzhnapomosh.ru/git.nuzhnapomosh.ru.warc.gz
+  size: 437223591
+  modified: '2024-08-09T14:17:40'
+  type: WARC
+  extension: .warc.gz

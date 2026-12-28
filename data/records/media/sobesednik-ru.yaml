@@ -1,0 +1,40 @@
+id: sobesednik-ru
+name: sobesednik.ru (2024-02-29)
+url: https://sobesednik.ru
+domain: sobesednik.ru
+created: '2024-02-29T16:09:35'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: media
+  slug: media
+  name: Онлайн СМИ
+resources:
+- name: sobesednik.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/sobesednik.ru/sobesednik.ru.cdx
+  size: 102809267
+  modified: '2024-02-29T16:09:35'
+  type: CDX
+  extension: .cdx
+- name: sobesednik.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/sobesednik.ru/sobesednik.ru.warc.gz
+  size: 20457253763
+  modified: '2024-02-29T16:09:35'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-sobesednik.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/sobesednik.ru/sitearchive-sobesednik.ru.db
+  size: 153829376
+  modified: '2024-02-29T16:09:36'
+  type: wpull database
+  extension: .db
+- name: sobesednik.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/media/sobesednik.ru/sobesednik.ru.log
+  size: 1163998757
+  modified: '2024-02-29T16:09:36'
+  type: wpull log
+  extension: .log

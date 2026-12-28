@@ -1,0 +1,40 @@
+id: babook-org
+name: babook.org (2023-12-19)
+url: https://babook.org
+domain: babook.org
+created: '2023-12-19T09:16:46'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: bakunin
+  slug: bakunin
+  name: Борис Акунин
+resources:
+- name: babook.org.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/babook.org/babook.org.cdx
+  size: 332437
+  modified: '2023-12-19T09:16:46'
+  type: CDX
+  extension: .cdx
+- name: babook.org.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/babook.org/babook.org.log
+  size: 3687968
+  modified: '2023-12-19T09:16:56'
+  type: wpull log
+  extension: .log
+- name: babook.org.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/babook.org/babook.org.warc.gz
+  size: 766671658
+  modified: '2023-12-19T09:16:46'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-babook.org.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/babook.org/sitearchive-babook.org.db
+  size: 499712
+  modified: '2023-12-19T09:16:56'
+  type: wpull database
+  extension: .db

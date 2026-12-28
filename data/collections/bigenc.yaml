@@ -1,0 +1,29 @@
+id: bigenc
+slug: bigenc
+name: Большая российская энциклопедия
+description: 'Сайты Большой российской энциклопедии: веб-архив bigenc.ru и выгрузки
+  статей bigenc.ru и old.bigenc.ru'
+reason: Предупреждение руководства проекта о возможном закрытии сайта 17 июня 2024
+  года
+reason_url: https://t.me/ruarxive/129
+num_records: 2
+records:
+- id: bigenc-ru
+  name: bigenc.ru (2024-06-14)
+  url: https://bigenc.ru
+  status: собран
+  status_id: collected
+  created: '2024-06-14'
+  domain: bigenc.ru
+- id: old-bigenc-ru
+  name: old.bigenc.ru (2024-06-15)
+  url: https://old.bigenc.ru
+  status: собран
+  status_id: collected
+  created: '2024-06-15'
+  domain: old.bigenc.ru
+files:
+  total_count: 17
+  total_size: 106915913227
+  directories:
+  - webcollect2024

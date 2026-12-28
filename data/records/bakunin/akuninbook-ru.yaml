@@ -1,0 +1,40 @@
+id: akuninbook-ru
+name: akuninbook.ru (2023-12-19)
+url: https://akuninbook.ru
+domain: akuninbook.ru
+created: '2023-12-19T08:43:44'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: bakunin
+  slug: bakunin
+  name: Борис Акунин
+resources:
+- name: sitearchive-akuninbook.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/akuninbook.ru/sitearchive-akuninbook.ru.db
+  size: 98304
+  modified: '2023-12-19T08:43:44'
+  type: wpull database
+  extension: .db
+- name: akuninbook.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/akuninbook.ru/akuninbook.ru.cdx
+  size: 36954
+  modified: '2023-12-19T08:43:44'
+  type: CDX
+  extension: .cdx
+- name: akuninbook.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/akuninbook.ru/akuninbook.ru.log
+  size: 513503
+  modified: '2023-12-19T08:43:44'
+  type: wpull log
+  extension: .log
+- name: akuninbook.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/akuninbook.ru/akuninbook.ru.warc.gz
+  size: 6261622
+  modified: '2023-12-19T08:43:44'
+  type: WARC
+  extension: .warc.gz

@@ -62,9 +62,9 @@
   ],
   "catalog": {
     "url": "https://github.com/ruarxive/ruarxive-db",
-    "collections": 89,
-    "records": 2641,
-    "uncatalogued": 117
+    "collections": 97,
+    "records": 2754,
+    "uncatalogued": 109
   },
   "totals": {
     "bytes": 14536865523227,
@@ -255,7 +255,7 @@
     },
     {
       "name": "rosstat",
-      "title": null,
+      "title": "Росстат",
       "bytes": 339885530129,
       "files": 2015,
       "domains": 86,
@@ -367,7 +367,7 @@
     },
     {
       "name": "bigenc",
-      "title": null,
+      "title": "Большая российская энциклопедия",
       "bytes": 106915913227,
       "files": 17,
       "domains": 2,
@@ -599,7 +599,7 @@
     },
     {
       "name": "usaid",
-      "title": null,
+      "title": "USAID",
       "bytes": 29219832076,
       "files": 4,
       "domains": 1,
@@ -735,7 +735,7 @@
     },
     {
       "name": "gov2024",
-      "title": null,
+      "title": "Государственные сайты 2024",
       "bytes": 12758545417,
       "files": 424,
       "domains": 8,
@@ -815,7 +815,7 @@
     },
     {
       "name": "armenia",
-      "title": null,
+      "title": "Армения",
       "bytes": 7669123652,
       "files": 54,
       "domains": 2,
@@ -831,7 +831,7 @@
     },
     {
       "name": "opendata",
-      "title": null,
+      "title": "Порталы открытых данных 2024",
       "bytes": 7304712014,
       "files": 34,
       "domains": 8,
@@ -887,7 +887,7 @@
     },
     {
       "name": "bakunin",
-      "title": null,
+      "title": "Борис Акунин",
       "bytes": 5741398489,
       "files": 22,
       "domains": 5,
@@ -935,7 +935,7 @@
     },
     {
       "name": "nuzhnapomosh",
-      "title": null,
+      "title": "Нужна помощь",
       "bytes": 4308095895,
       "files": 60,
       "domains": 15,

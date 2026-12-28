@@ -1,0 +1,40 @@
+id: smysl-shop
+name: smysl.shop (2024-08-09)
+url: https://smysl.shop
+domain: smysl.shop
+created: '2024-08-09T13:12:39'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nuzhnapomosh
+  slug: nuzhnapomosh
+  name: Нужна помощь
+resources:
+- name: smysl.shop.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/smysl.shop/smysl.shop.log
+  size: 3642463
+  modified: '2024-08-09T13:12:39'
+  type: wpull log
+  extension: .log
+- name: smysl.shop.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/smysl.shop/smysl.shop.warc.gz
+  size: 85957676
+  modified: '2024-08-09T13:12:39'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-smysl.shop.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/smysl.shop/sitearchive-smysl.shop.db
+  size: 540672
+  modified: '2024-08-09T13:12:39'
+  type: wpull database
+  extension: .db
+- name: smysl.shop.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/smysl.shop/smysl.shop.cdx
+  size: 286520
+  modified: '2024-08-09T13:12:39'
+  type: CDX
+  extension: .cdx

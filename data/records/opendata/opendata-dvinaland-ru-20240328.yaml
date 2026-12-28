@@ -1,0 +1,40 @@
+id: opendata-dvinaland-ru-20240328
+name: opendata.dvinaland.ru (2024-03-28)
+url: https://opendata.dvinaland.ru
+domain: opendata.dvinaland.ru
+created: '2024-03-28T08:31:57'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: opendata
+  slug: opendata
+  name: Порталы открытых данных 2024
+resources:
+- name: opendata.dvinaland.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.dvinaland.ru/opendata.dvinaland.ru.log
+  size: 5519195
+  modified: '2024-03-28T08:31:57'
+  type: wpull log
+  extension: .log
+- name: sitearchive-opendata.dvinaland.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.dvinaland.ru/sitearchive-opendata.dvinaland.ru.db
+  size: 630784
+  modified: '2024-03-28T08:31:57'
+  type: wpull database
+  extension: .db
+- name: opendata.dvinaland.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.dvinaland.ru/opendata.dvinaland.ru.warc.gz
+  size: 19829066
+  modified: '2024-03-28T08:31:57'
+  type: WARC
+  extension: .warc.gz
+- name: opendata.dvinaland.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.dvinaland.ru/opendata.dvinaland.ru.cdx
+  size: 500453
+  modified: '2024-03-28T08:31:57'
+  type: CDX
+  extension: .cdx

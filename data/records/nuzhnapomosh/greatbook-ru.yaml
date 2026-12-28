@@ -1,0 +1,40 @@
+id: greatbook-ru
+name: greatbook.ru (2024-06-16)
+url: https://greatbook.ru
+domain: greatbook.ru
+created: '2024-06-16T10:05:25'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nuzhnapomosh
+  slug: nuzhnapomosh
+  name: Нужна помощь
+resources:
+- name: sitearchive-greatbook.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/greatbook.ru/sitearchive-greatbook.ru.db
+  size: 98304
+  modified: '2024-06-16T10:05:25'
+  type: wpull database
+  extension: .db
+- name: greatbook.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/greatbook.ru/greatbook.ru.log
+  size: 180678
+  modified: '2024-06-16T10:05:25'
+  type: wpull log
+  extension: .log
+- name: greatbook.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/greatbook.ru/greatbook.ru.warc.gz
+  size: 16711375
+  modified: '2024-06-16T10:05:25'
+  type: WARC
+  extension: .warc.gz
+- name: greatbook.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/nuzhnapomosh/greatbook.ru/greatbook.ru.cdx
+  size: 6163
+  modified: '2024-06-16T10:05:25'
+  type: CDX
+  extension: .cdx

@@ -1,0 +1,52 @@
+id: borisakunin-livejournal-com
+name: borisakunin.livejournal.com (2023-12-20)
+url: https://borisakunin.livejournal.com
+domain: borisakunin.livejournal.com
+created: '2023-12-20T01:29:32'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: bakunin
+  slug: bakunin
+  name: Борис Акунин
+resources:
+- name: borisakunin.livejournal.com.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/borisakunin.livejournal.com/borisakunin.livejournal.com.cdx
+  size: 5599232
+  modified: '2023-12-20T01:29:32'
+  type: CDX
+  extension: .cdx
+- name: sitearchive-borisakunin.livejournal.com.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/borisakunin.livejournal.com/sitearchive-borisakunin.livejournal.com.db
+  size: 218517504
+  modified: '2023-12-20T01:29:23'
+  type: wpull database
+  extension: .db
+- name: sitearchive-borisakunin.livejournal.com.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/borisakunin.livejournal.com/sitearchive-borisakunin.livejournal.com.db-wal
+  size: 4449632
+  modified: '2023-12-20T01:29:33'
+  type: ''
+  extension: .db-wal
+- name: sitearchive-borisakunin.livejournal.com.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/borisakunin.livejournal.com/sitearchive-borisakunin.livejournal.com.db-shm
+  size: 32768
+  modified: '2023-12-20T01:29:23'
+  type: ''
+  extension: .db-shm
+- name: borisakunin.livejournal.com.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/borisakunin.livejournal.com/borisakunin.livejournal.com.warc.gz
+  size: 4645195776
+  modified: '2023-12-20T01:29:32'
+  type: WARC
+  extension: .warc.gz
+- name: borisakunin.livejournal.com.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/bakunin/borisakunin.livejournal.com/borisakunin.livejournal.com.log
+  size: 73334784
+  modified: '2023-12-20T01:29:33'
+  type: wpull log
+  extension: .log

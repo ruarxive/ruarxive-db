@@ -1,0 +1,40 @@
+id: chesspro-ru
+name: chesspro.ru (2024-03-01)
+url: https://chesspro.ru
+domain: chesspro.ru
+created: '2024-03-01T10:01:33'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: deathwatch
+  slug: deathwatch
+  name: Мониторинг закрытия сайтов
+resources:
+- name: chesspro.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/chesspro.ru/chesspro.ru.log
+  size: 1001620541
+  modified: '2024-03-01T10:01:34'
+  type: wpull log
+  extension: .log
+- name: chesspro.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/chesspro.ru/chesspro.ru.warc.gz
+  size: 6656942176
+  modified: '2024-03-01T10:01:33'
+  type: WARC
+  extension: .warc.gz
+- name: chesspro.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/chesspro.ru/chesspro.ru.cdx
+  size: 94211765
+  modified: '2024-03-01T10:01:33'
+  type: CDX
+  extension: .cdx
+- name: sitearchive-chesspro.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2024/deathwatch/chesspro.ru/sitearchive-chesspro.ru.db
+  size: 137998336
+  modified: '2024-03-01T10:01:34'
+  type: wpull database
+  extension: .db

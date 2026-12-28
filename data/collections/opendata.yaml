@@ -1,0 +1,61 @@
+id: opendata
+slug: opendata
+name: Порталы открытых данных 2024
+description: Региональные и муниципальные порталы открытых данных, собранные в марте
+  2024 года
+num_records: 7
+records:
+- id: data-gov35-ru
+  name: data.gov35.ru (2024-03-28)
+  url: https://data.gov35.ru
+  status: собран
+  status_id: collected
+  created: '2024-03-28T11:36:24'
+  domain: data.gov35.ru
+- id: opendata-49gov-ru-20240328
+  name: opendata.49gov.ru (2024-03-28)
+  url: https://opendata.49gov.ru
+  status: собран
+  status_id: collected
+  created: '2024-03-28T11:36:20'
+  domain: opendata.49gov.ru
+- id: opendata-amurobl-ru
+  name: opendata.amurobl.ru (2024-03-28)
+  url: https://opendata.amurobl.ru
+  status: собран
+  status_id: collected
+  created: '2024-03-28T08:11:49'
+  domain: opendata.amurobl.ru
+- id: opendata-city-tambov-gov-ru
+  name: opendata.city.tambov.gov.ru (2024-03-28)
+  url: https://opendata.city.tambov.gov.ru
+  status: собран
+  status_id: collected
+  created: '2024-03-28T09:48:02'
+  domain: opendata.city.tambov.gov.ru
+- id: opendata-dvinaland-ru-20240328
+  name: opendata.dvinaland.ru (2024-03-28)
+  url: https://opendata.dvinaland.ru
+  status: собран
+  status_id: collected
+  created: '2024-03-28T08:31:57'
+  domain: opendata.dvinaland.ru
+- id: opendata48-ru
+  name: opendata48.ru (2024-03-28)
+  url: https://opendata48.ru
+  status: собран
+  status_id: collected
+  created: '2024-03-28T08:12:36'
+  domain: opendata48.ru
+- id: openregion-gov-murman-ru
+  name: openregion.gov-murman.ru (2024-03-28)
+  url: https://openregion.gov-murman.ru
+  status: собран
+  status_id: collected
+  created: '2024-03-28T11:36:16'
+  domain: openregion.gov-murman.ru
+files:
+  total_count: 34
+  total_size: 7304712014
+  directories:
+  - webcollect2024
