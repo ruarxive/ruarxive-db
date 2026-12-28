@@ -1,0 +1,16 @@
+id: datacollect-chats
+name: 'chats: архив без описания'
+created: '2021-07-01T09:01:05'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: QmX5KYqavgsaLSNWW8aub8VkRY6ir6CEgs5DNKJMcNLjob.zip
+  url: https://cdn.ruarxive.org/public/datacollect/chats/QmX5KYqavgsaLSNWW8aub8VkRY6ir6CEgs5DNKJMcNLjob.zip
+  size: 114764573
+  modified: '2021-07-01T09:01:05'
+  type: ''
+  extension: .zip

@@ -1,0 +1,40 @@
+id: proud-worldskills-ru
+name: proud.worldskills.ru (2022-11-10)
+url: https://proud.worldskills.ru
+domain: proud.worldskills.ru
+created: '2022-11-10T13:49:07'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: proud.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/proud.worldskills.ru/proud.worldskills.ru.cdx
+  size: 11263
+  modified: '2022-11-10T13:49:06'
+  type: CDX
+  extension: .cdx
+- name: proud.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/proud.worldskills.ru/proud.worldskills.ru.log
+  size: 149405
+  modified: '2022-11-10T13:49:07'
+  type: wpull log
+  extension: .log
+- name: proud.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/proud.worldskills.ru/proud.worldskills.ru.warc.gz
+  size: 4016402
+  modified: '2022-11-10T13:49:07'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-proud.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/proud.worldskills.ru/sitearchive-proud.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T13:49:07'
+  type: wpull database
+  extension: .db

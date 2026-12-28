@@ -1,0 +1,40 @@
+id: gosmonitor-ru
+name: gosmonitor.ru (2023-03-14)
+url: https://gosmonitor.ru
+domain: gosmonitor.ru
+created: '2023-03-14T13:44:13'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov
+  slug: gov
+  name: Государственные сайты
+resources:
+- name: gosmonitor.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/gosmonitor.ru/gosmonitor.ru.cdx
+  size: 385631
+  modified: '2023-03-14T13:44:13'
+  type: CDX
+  extension: .cdx
+- name: gosmonitor.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/gosmonitor.ru/gosmonitor.ru.log
+  size: 4822332
+  modified: '2023-03-14T13:44:13'
+  type: wpull log
+  extension: .log
+- name: gosmonitor.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/gosmonitor.ru/gosmonitor.ru.warc.gz
+  size: 22467739
+  modified: '2023-03-14T13:44:13'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-gosmonitor.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/gosmonitor.ru/sitearchive-gosmonitor.ru.db
+  size: 4521984
+  modified: '2023-03-14T13:44:14'
+  type: wpull database
+  extension: .db

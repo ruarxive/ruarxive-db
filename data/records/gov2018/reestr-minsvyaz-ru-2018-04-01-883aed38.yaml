@@ -1,0 +1,46 @@
+id: reestr-minsvyaz-ru-2018-04-01-883aed38
+name: reestr.minsvyaz.ru (2018-04-01)
+url: https://reestr.minsvyaz.ru
+domain: reestr.minsvyaz.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: reestr.minsvyaz.ru-2018-04-01-883aed38-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/reestr.minsvyaz.ru-2018-04-01-883aed38/reestr.minsvyaz.ru-2018-04-01-883aed38-00000.warc.gz
+  size: 856399761
+  modified: '2018-04-02T05:16:21'
+  type: WARC
+  extension: .warc.gz
+- name: reestr.minsvyaz.ru-2018-04-01-883aed38-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/reestr.minsvyaz.ru-2018-04-01-883aed38/reestr.minsvyaz.ru-2018-04-01-883aed38-meta.warc.gz
+  size: 610825
+  modified: '2018-04-02T05:16:22'
+  type: WARC
+  extension: .warc.gz
+- name: reestr.minsvyaz.ru-2018-04-01-883aed38.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/reestr.minsvyaz.ru-2018-04-01-883aed38/reestr.minsvyaz.ru-2018-04-01-883aed38.cdx
+  size: 5309564
+  modified: '2018-04-02T05:16:21'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/reestr.minsvyaz.ru-2018-04-01-883aed38/wpull.db
+  size: 4973568
+  modified: '2018-04-02T05:16:21'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/reestr.minsvyaz.ru-2018-04-01-883aed38/wpull.log
+  size: 8713669
+  modified: '2018-04-02T05:16:22'
+  type: wpull log
+  extension: .log

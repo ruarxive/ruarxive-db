@@ -1,0 +1,46 @@
+id: baburin2018-ru-2018-02-02-d24b8710
+name: baburin2018.ru (2018-02-02)
+url: https://baburin2018.ru
+domain: baburin2018.ru
+created: '2018-02-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: prescamp2018
+  slug: prescamp2018
+  name: 'Выборы президента России: сайты кандидатов, 2017–2018'
+resources:
+- name: baburin2018.ru-2018-02-02-d24b8710-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/baburin2018.ru-2018-02-02-d24b8710/baburin2018.ru-2018-02-02-d24b8710-00000.warc.gz
+  size: 108165696
+  modified: '2018-02-03T00:26:03'
+  type: WARC
+  extension: .warc.gz
+- name: baburin2018.ru-2018-02-02-d24b8710-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/baburin2018.ru-2018-02-02-d24b8710/baburin2018.ru-2018-02-02-d24b8710-meta.warc.gz
+  size: 25523
+  modified: '2018-02-03T00:26:04'
+  type: WARC
+  extension: .warc.gz
+- name: baburin2018.ru-2018-02-02-d24b8710.cdx
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/baburin2018.ru-2018-02-02-d24b8710/baburin2018.ru-2018-02-02-d24b8710.cdx
+  size: 160823
+  modified: '2018-02-03T00:26:03'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/baburin2018.ru-2018-02-02-d24b8710/wpull.db
+  size: 190464
+  modified: '2018-02-03T00:26:03'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/baburin2018.ru-2018-02-02-d24b8710/wpull.log
+  size: 241686
+  modified: '2018-02-03T00:26:04'
+  type: wpull log
+  extension: .log

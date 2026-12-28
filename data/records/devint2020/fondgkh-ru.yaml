@@ -1,0 +1,40 @@
+id: fondgkh-ru
+name: fondgkh.ru (2020-12-05)
+url: https://fondgkh.ru
+domain: fondgkh.ru
+created: '2020-12-05T03:23:44'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: fondgkh.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/fondgkh.ru/fondgkh.ru.cdx
+  size: 5207003
+  modified: '2020-12-05T03:23:44'
+  type: CDX
+  extension: .cdx
+- name: fondgkh.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/fondgkh.ru/fondgkh.ru.db
+  size: 106586112
+  modified: '2020-12-05T10:26:53'
+  type: ''
+  extension: .db
+- name: fondgkh.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/fondgkh.ru/fondgkh.ru.log
+  size: 10821074
+  modified: '2020-12-05T10:26:52'
+  type: wpull log
+  extension: .log
+- name: fondgkh.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/fondgkh.ru/fondgkh.ru.warc.gz
+  size: 2205294694
+  modified: '2020-12-05T03:23:44'
+  type: WARC
+  extension: .warc.gz

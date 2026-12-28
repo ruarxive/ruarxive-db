@@ -1,0 +1,38 @@
+id: www-promo-sp-worldskills-ru-20221110
+name: www.promo.sp.worldskills.ru (2022-11-10)
+url: https://www.promo.sp.worldskills.ru
+domain: promo.sp.worldskills.ru
+created: '2022-11-10T12:21:48'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: sitearchive-www.promo.sp.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/www.promo.sp.worldskills.ru/sitearchive-www.promo.sp.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T12:21:48'
+  type: wpull database
+  extension: .db
+- name: www.promo.sp.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/www.promo.sp.worldskills.ru/www.promo.sp.worldskills.ru.cdx
+  size: 576
+  modified: '2022-11-10T12:21:47'
+  type: CDX
+  extension: .cdx
+- name: www.promo.sp.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/www.promo.sp.worldskills.ru/www.promo.sp.worldskills.ru.log
+  size: 17844
+  modified: '2022-11-10T12:21:47'
+  type: wpull log
+  extension: .log
+- name: www.promo.sp.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/www.promo.sp.worldskills.ru/www.promo.sp.worldskills.ru.warc.gz
+  size: 7067
+  modified: '2022-11-10T12:21:48'
+  type: WARC
+  extension: .warc.gz

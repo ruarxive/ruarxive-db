@@ -1,0 +1,46 @@
+id: tumstat-gks-ru-2018-12-26-2fcfb259
+name: tumstat.gks.ru (2018-12-26)
+url: https://tumstat.gks.ru
+domain: tumstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: tumstat.gks.ru-2018-12-26-2fcfb259-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tumstat.gks.ru-2018-12-26-2fcfb259/tumstat.gks.ru-2018-12-26-2fcfb259-00000.warc.gz
+  size: 2249748616
+  modified: '2020-01-17T15:23:24'
+  type: WARC
+  extension: .warc.gz
+- name: tumstat.gks.ru-2018-12-26-2fcfb259-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tumstat.gks.ru-2018-12-26-2fcfb259/tumstat.gks.ru-2018-12-26-2fcfb259-meta.warc.gz
+  size: 428435
+  modified: '2020-01-17T15:22:19'
+  type: WARC
+  extension: .warc.gz
+- name: tumstat.gks.ru-2018-12-26-2fcfb259.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tumstat.gks.ru-2018-12-26-2fcfb259/tumstat.gks.ru-2018-12-26-2fcfb259.cdx
+  size: 3320175
+  modified: '2020-01-17T15:23:25'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tumstat.gks.ru-2018-12-26-2fcfb259/wpull.db
+  size: 5207040
+  modified: '2020-01-17T15:22:18'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tumstat.gks.ru-2018-12-26-2fcfb259/wpull.log
+  size: 5093471
+  modified: '2020-01-17T15:21:46'
+  type: wpull log
+  extension: .log

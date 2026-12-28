@@ -1,0 +1,18 @@
+id: echo-msk-ru-html
+name: 'Сайт Эхо Москвы: только страницы HTML'
+url: https://echo.msk.ru
+domain: echo.msk.ru
+created: '2022-04-05T08:02:09'
+status: собран
+status_id: collected
+collection:
+  id: media2022
+  slug: media2022
+  name: Онлайн медиа 2022
+resources:
+- name: echo.msk.ru_html.zip
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/echo.msk.ru_html/echo.msk.ru_html.zip
+  size: 954861344
+  modified: '2022-04-05T08:02:09'
+  type: ''
+  extension: .zip

@@ -1,0 +1,52 @@
+id: fano-gov-ru-2018-05-18-3088bdf7
+name: fano.gov.ru (2018-05-18)
+url: https://fano.gov.ru
+domain: fano.gov.ru
+created: '2018-05-18'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: fano.gov.ru-2018-05-18-3088bdf7-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/fano.gov.ru-2018-05-18-3088bdf7/fano.gov.ru-2018-05-18-3088bdf7-00000.warc.gz
+  size: 5397368143
+  modified: '2018-05-18T21:48:50'
+  type: WARC
+  extension: .warc.gz
+- name: fano.gov.ru-2018-05-18-3088bdf7-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/fano.gov.ru-2018-05-18-3088bdf7/fano.gov.ru-2018-05-18-3088bdf7-00001.warc.gz
+  size: 4631805951
+  modified: '2018-05-19T07:53:20'
+  type: WARC
+  extension: .warc.gz
+- name: fano.gov.ru-2018-05-18-3088bdf7-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/fano.gov.ru-2018-05-18-3088bdf7/fano.gov.ru-2018-05-18-3088bdf7-meta.warc.gz
+  size: 801711
+  modified: '2018-05-19T07:53:22'
+  type: WARC
+  extension: .warc.gz
+- name: fano.gov.ru-2018-05-18-3088bdf7.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/fano.gov.ru-2018-05-18-3088bdf7/fano.gov.ru-2018-05-18-3088bdf7.cdx
+  size: 7629224
+  modified: '2018-05-19T07:53:20'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/fano.gov.ru-2018-05-18-3088bdf7/wpull.db
+  size: 8895488
+  modified: '2018-05-19T07:53:20'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/fano.gov.ru-2018-05-18-3088bdf7/wpull.log
+  size: 11295084
+  modified: '2018-05-19T07:53:21'
+  type: wpull log
+  extension: .log

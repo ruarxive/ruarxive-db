@@ -1,0 +1,40 @@
+id: psi-express-worldskills-ru
+name: psi.express.worldskills.ru (2022-11-10)
+url: https://psi.express.worldskills.ru
+domain: psi.express.worldskills.ru
+created: '2022-11-10T12:22:24'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: psi.express.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/psi.express.worldskills.ru/psi.express.worldskills.ru.cdx
+  size: 3319
+  modified: '2022-11-10T12:22:23'
+  type: CDX
+  extension: .cdx
+- name: psi.express.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/psi.express.worldskills.ru/psi.express.worldskills.ru.log
+  size: 48185
+  modified: '2022-11-10T12:22:24'
+  type: wpull log
+  extension: .log
+- name: psi.express.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/psi.express.worldskills.ru/psi.express.worldskills.ru.warc.gz
+  size: 23033
+  modified: '2022-11-10T12:22:24'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-psi.express.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/psi.express.worldskills.ru/sitearchive-psi.express.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T12:22:25'
+  type: wpull database
+  extension: .db

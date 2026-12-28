@@ -1,0 +1,52 @@
+id: police-nk-am
+name: police.nk.am (2023-09-25)
+url: https://police.nk.am
+domain: police.nk.am
+created: '2023-09-25T22:00:58'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: police.nk.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/police.nk.am/police.nk.am.cdx
+  size: 7920135
+  modified: '2023-09-25T22:00:57'
+  type: CDX
+  extension: .cdx
+- name: police.nk.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/police.nk.am/police.nk.am.log
+  size: 80516564
+  modified: '2023-09-25T22:00:57'
+  type: wpull log
+  extension: .log
+- name: police.nk.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/police.nk.am/police.nk.am.warc.gz
+  size: 3296084064
+  modified: '2023-09-25T22:00:58'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-police.nk.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/police.nk.am/sitearchive-police.nk.am.db
+  size: 10842112
+  modified: '2023-09-25T22:00:59'
+  type: wpull database
+  extension: .db
+- name: sitearchive-police.nk.am.db-shm
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/police.nk.am/sitearchive-police.nk.am.db-shm
+  size: 32768
+  modified: '2023-09-23T11:03:04'
+  type: service
+  extension: .db-shm
+- name: sitearchive-police.nk.am.db-wal
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/police.nk.am/sitearchive-police.nk.am.db-wal
+  size: 259592
+  modified: '2023-09-23T11:03:25'
+  type: service
+  extension: .db-wal

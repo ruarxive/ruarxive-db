@@ -1,0 +1,48 @@
+id: ogdhub-duma
+name: 'Государственная Дума: депутаты и голосования'
+url: https://duma.gov.ru
+domain: duma.gov.ru
+created: '2013-02-18T19:15:49'
+status: собран
+status_id: collected
+collection:
+  id: duma
+  slug: duma
+  name: Государственная Дума
+resources:
+- name: deputies.json
+  url: https://cdn.ruarxive.org/public/OGDHub/duma/duma/deputies.json
+  size: 126677
+  modified: '2013-02-18T19:15:17'
+  type: ''
+  extension: .json
+- name: duma.7z
+  url: https://cdn.ruarxive.org/public/OGDHub/duma/duma/duma.7z
+  size: 2932355
+  modified: '2013-02-18T19:15:18'
+  type: ''
+  extension: .7z
+- name: dumavotes.7z
+  url: https://cdn.ruarxive.org/public/OGDHub/duma/duma/dumavotes.7z
+  size: 5107522
+  modified: '2013-02-18T19:15:25'
+  type: ''
+  extension: .7z
+- name: votings.json
+  url: https://cdn.ruarxive.org/public/OGDHub/duma/duma/votings.json
+  size: 3248273
+  modified: '2013-02-18T19:15:49'
+  type: ''
+  extension: .json
+- name: personalvotes_json.zip
+  url: https://cdn.ruarxive.org/public/OGDHub/duma/personalvotes_json.zip
+  size: 14603178
+  modified: '2013-01-01T19:03:15'
+  type: ''
+  extension: .zip
+- name: personvotes_csv.zip
+  url: https://cdn.ruarxive.org/public/OGDHub/duma/personvotes_csv.zip
+  size: 11969840
+  modified: '2013-01-01T19:01:59'
+  type: ''
+  extension: .zip

@@ -1,0 +1,16 @@
+id: ogdhub-rsp
+name: 'rsp: allnames.csv'
+created: '2013-02-19T06:23:17'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: allnames.csv.zip
+  url: https://cdn.ruarxive.org/public/OGDHub/rsp/allnames.csv.zip
+  size: 267767910
+  modified: '2013-02-19T06:23:17'
+  type: ''
+  extension: .zip

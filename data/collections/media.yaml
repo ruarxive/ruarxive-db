@@ -5,8 +5,11 @@ storage_paths:
 - webarchive/media/
 - webcollect/media/
 - webcollect2017/media/
+- webcollect2018/media/
+- webcollect2018/space/
+- webcollect2020/media/
 - webcollect2024/media/
-num_records: 7
+num_records: 12
 records:
 - id: inrussia-com-2017-08-02-3fbf5dc4
   name: inrussia.com (2017-08-02)
@@ -22,6 +25,20 @@ records:
   status_id: collected
   created: '2017-05-11'
   domain: lysova.love
+- id: magazines-russ-ru-2018-10-01-eef00348
+  name: magazines.russ.ru (2018-10-01)
+  url: https://magazines.russ.ru
+  status: собран
+  status_id: collected
+  created: '2018-10-01'
+  domain: magazines.russ.ru
+- id: novosti-kosmonavtiki-ru-2018-08-23-fb628c66
+  name: novosti-kosmonavtiki.ru (2018-08-23)
+  url: https://novosti-kosmonavtiki.ru
+  status: собран
+  status_id: collected
+  created: '2018-08-23'
+  domain: novosti-kosmonavtiki.ru
 - id: old-kronvestnik-ru
   name: old.kronvestnik.ru (2013-11-06)
   url: https://old.kronvestnik.ru
@@ -43,6 +60,13 @@ records:
   status_id: collected
   created: '2014-12-07T09:23:54'
   domain: rusplt.ru
+- id: rusrep-ru-suget-dnya-2020-04-12-e78a4a1e
+  name: rusrep.ru/suget_dnya (2020-04-12)
+  url: https://rusrep.ru/suget_dnya
+  status: собран
+  status_id: collected
+  created: '2020-04-12'
+  domain: rusrep.ru
 - id: russlife-ru
   name: russlife.ru (2017-07-05)
   url: https://russlife.ru
@@ -57,6 +81,20 @@ records:
   status_id: collected
   created: '2024-02-29T16:09:35'
   domain: sobesednik.ru
+- id: ulgrad-ru-2018-10-01-0eb7e2f5
+  name: ulgrad.ru (2018-10-01)
+  url: https://ulgrad.ru
+  status: собран
+  status_id: collected
+  created: '2018-10-01'
+  domain: ulgrad.ru
+- id: vedomosti-ru
+  name: vedomosti.ru (2020-04-13)
+  url: https://vedomosti.ru
+  status: собран
+  status_id: collected
+  created: '2020-04-13T10:08:12'
+  domain: vedomosti.ru
 files:
   total_count: 81
   total_size: 57459018036

@@ -1,0 +1,40 @@
+id: opendata-mon-gov-ru-2018-04-01-cfb4c748
+name: opendata.mon.gov.ru (2018-04-01)
+url: https://opendata.mon.gov.ru
+domain: opendata.mon.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: opendata.mon.gov.ru-2018-04-01-cfb4c748-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/opendata.mon.gov.ru-2018-04-01-cfb4c748/opendata.mon.gov.ru-2018-04-01-cfb4c748-00000.warc.gz
+  size: 30364320
+  modified: '2018-04-02T07:09:24'
+  type: WARC
+  extension: .warc.gz
+- name: opendata.mon.gov.ru-2018-04-01-cfb4c748.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/opendata.mon.gov.ru-2018-04-01-cfb4c748/opendata.mon.gov.ru-2018-04-01-cfb4c748.cdx
+  size: 1617046
+  modified: '2018-04-02T07:09:14'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/opendata.mon.gov.ru-2018-04-01-cfb4c748/wpull.db
+  size: 244068352
+  modified: '2018-04-02T07:09:24'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/opendata.mon.gov.ru-2018-04-01-cfb4c748/wpull.log
+  size: 2866024
+  modified: '2018-04-02T07:09:24'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,40 @@
+id: podpiska-rfbr-ru
+name: podpiska.rfbr.ru (2020-12-04)
+url: https://podpiska.rfbr.ru
+domain: podpiska.rfbr.ru
+created: '2020-12-04T21:29:27'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: podpiska.rfbr.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/podpiska.rfbr.ru/podpiska.rfbr.ru.cdx
+  size: 249808
+  modified: '2020-12-04T21:29:27'
+  type: CDX
+  extension: .cdx
+- name: podpiska.rfbr.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/podpiska.rfbr.ru/podpiska.rfbr.ru.db
+  size: 47583232
+  modified: '2020-12-04T21:29:27'
+  type: ''
+  extension: .db
+- name: podpiska.rfbr.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/podpiska.rfbr.ru/podpiska.rfbr.ru.log
+  size: 484670
+  modified: '2020-12-04T21:29:27'
+  type: wpull log
+  extension: .log
+- name: podpiska.rfbr.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/podpiska.rfbr.ru/podpiska.rfbr.ru.warc.gz
+  size: 264142712
+  modified: '2020-12-04T21:29:27'
+  type: WARC
+  extension: .warc.gz

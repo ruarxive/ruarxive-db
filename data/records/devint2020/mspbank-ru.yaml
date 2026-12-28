@@ -1,0 +1,40 @@
+id: mspbank-ru
+name: mspbank.ru (2020-12-09)
+url: https://mspbank.ru
+domain: mspbank.ru
+created: '2020-12-09T16:04:19'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: mspbank.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/mspbank.ru/mspbank.ru.cdx
+  size: 1020847
+  modified: '2020-12-09T16:04:19'
+  type: CDX
+  extension: .cdx
+- name: mspbank.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/mspbank.ru/mspbank.ru.db
+  size: 1245184
+  modified: '2020-12-09T16:04:19'
+  type: ''
+  extension: .db
+- name: mspbank.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/mspbank.ru/mspbank.ru.log
+  size: 1809472
+  modified: '2020-12-09T16:04:19'
+  type: wpull log
+  extension: .log
+- name: mspbank.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/mspbank.ru/mspbank.ru.warc.gz
+  size: 141636014
+  modified: '2020-12-09T16:04:19'
+  type: WARC
+  extension: .warc.gz

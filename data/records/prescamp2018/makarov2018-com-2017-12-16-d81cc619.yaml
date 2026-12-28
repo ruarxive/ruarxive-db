@@ -1,0 +1,46 @@
+id: makarov2018-com-2017-12-16-d81cc619
+name: makarov2018.com (2017-12-16)
+url: https://makarov2018.com
+domain: makarov2018.com
+created: '2017-12-16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: prescamp2018
+  slug: prescamp2018
+  name: 'Выборы президента России: сайты кандидатов, 2017–2018'
+resources:
+- name: makarov2018.com-2017-12-16-d81cc619-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/makarov2018.com-2017-12-16-d81cc619/makarov2018.com-2017-12-16-d81cc619-00000.warc.gz
+  size: 6159603
+  modified: '2017-12-16T11:19:38'
+  type: WARC
+  extension: .warc.gz
+- name: makarov2018.com-2017-12-16-d81cc619-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/makarov2018.com-2017-12-16-d81cc619/makarov2018.com-2017-12-16-d81cc619-meta.warc.gz
+  size: 10375
+  modified: '2017-12-16T11:19:38'
+  type: WARC
+  extension: .warc.gz
+- name: makarov2018.com-2017-12-16-d81cc619.cdx
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/makarov2018.com-2017-12-16-d81cc619/makarov2018.com-2017-12-16-d81cc619.cdx
+  size: 47305
+  modified: '2017-12-16T11:19:38'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/makarov2018.com-2017-12-16-d81cc619/wpull.db
+  size: 62464
+  modified: '2017-12-16T11:19:38'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20171215/makarov2018.com-2017-12-16-d81cc619/wpull.log
+  size: 67180
+  modified: '2017-12-16T11:19:38'
+  type: wpull log
+  extension: .log

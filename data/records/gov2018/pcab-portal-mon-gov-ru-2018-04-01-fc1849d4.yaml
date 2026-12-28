@@ -1,0 +1,46 @@
+id: pcab-portal-mon-gov-ru-2018-04-01-fc1849d4
+name: pcab.portal.mon.gov.ru (2018-04-01)
+url: https://pcab.portal.mon.gov.ru
+domain: pcab.portal.mon.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: pcab.portal.mon.gov.ru-2018-04-01-fc1849d4-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/pcab.portal.mon.gov.ru-2018-04-01-fc1849d4/pcab.portal.mon.gov.ru-2018-04-01-fc1849d4-00000.warc.gz
+  size: 4316277
+  modified: '2018-04-01T23:33:46'
+  type: WARC
+  extension: .warc.gz
+- name: pcab.portal.mon.gov.ru-2018-04-01-fc1849d4-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/pcab.portal.mon.gov.ru-2018-04-01-fc1849d4/pcab.portal.mon.gov.ru-2018-04-01-fc1849d4-meta.warc.gz
+  size: 45194
+  modified: '2018-04-01T23:33:46'
+  type: WARC
+  extension: .warc.gz
+- name: pcab.portal.mon.gov.ru-2018-04-01-fc1849d4.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/pcab.portal.mon.gov.ru-2018-04-01-fc1849d4/pcab.portal.mon.gov.ru-2018-04-01-fc1849d4.cdx
+  size: 374530
+  modified: '2018-04-01T23:33:46'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/pcab.portal.mon.gov.ru-2018-04-01-fc1849d4/wpull.db
+  size: 402432
+  modified: '2018-04-01T23:33:46'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/pcab.portal.mon.gov.ru-2018-04-01-fc1849d4/wpull.log
+  size: 521347
+  modified: '2018-04-01T23:33:46'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,76 @@
+id: nalog-ru-2020-01-17-fb8c7090
+name: nalog.ru (2020-01-17)
+url: https://www.nalog.ru
+domain: nalog.ru
+created: '2020-01-17'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.nalog.ru-2020-01-17-fb8c7090/wpull.db
+  size: 106365952
+  modified: '2020-01-22T02:04:14'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.nalog.ru-2020-01-17-fb8c7090/wpull.log
+  size: 35988651
+  modified: '2020-01-22T02:04:14'
+  type: wpull log
+  extension: .log
+- name: www.nalog.ru-2020-01-17-fb8c7090-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.nalog.ru-2020-01-17-fb8c7090/www.nalog.ru-2020-01-17-fb8c7090-00000.warc.gz
+  size: 5581194307
+  modified: '2020-01-18T00:34:12'
+  type: WARC
+  extension: .warc.gz
+- name: www.nalog.ru-2020-01-17-fb8c7090-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.nalog.ru-2020-01-17-fb8c7090/www.nalog.ru-2020-01-17-fb8c7090-00001.warc.gz
+  size: 5368790801
+  modified: '2020-01-18T15:46:24'
+  type: WARC
+  extension: .warc.gz
+- name: www.nalog.ru-2020-01-17-fb8c7090-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.nalog.ru-2020-01-17-fb8c7090/www.nalog.ru-2020-01-17-fb8c7090-00002.warc.gz
+  size: 5372685071
+  modified: '2020-01-18T17:34:37'
+  type: WARC
+  extension: .warc.gz
+- name: www.nalog.ru-2020-01-17-fb8c7090-00003.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.nalog.ru-2020-01-17-fb8c7090/www.nalog.ru-2020-01-17-fb8c7090-00003.warc.gz
+  size: 5369558370
+  modified: '2020-01-19T22:54:15'
+  type: WARC
+  extension: .warc.gz
+- name: www.nalog.ru-2020-01-17-fb8c7090-00004.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.nalog.ru-2020-01-17-fb8c7090/www.nalog.ru-2020-01-17-fb8c7090-00004.warc.gz
+  size: 5368714975
+  modified: '2020-01-20T09:39:42'
+  type: WARC
+  extension: .warc.gz
+- name: www.nalog.ru-2020-01-17-fb8c7090-00005.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.nalog.ru-2020-01-17-fb8c7090/www.nalog.ru-2020-01-17-fb8c7090-00005.warc.gz
+  size: 5368749328
+  modified: '2020-01-21T20:14:58'
+  type: WARC
+  extension: .warc.gz
+- name: www.nalog.ru-2020-01-17-fb8c7090-00006.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.nalog.ru-2020-01-17-fb8c7090/www.nalog.ru-2020-01-17-fb8c7090-00006.warc.gz
+  size: 843500156
+  modified: '2020-01-22T02:04:14'
+  type: WARC
+  extension: .warc.gz
+- name: www.nalog.ru-2020-01-17-fb8c7090.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.nalog.ru-2020-01-17-fb8c7090/www.nalog.ru-2020-01-17-fb8c7090.cdx
+  size: 24783479
+  modified: '2020-01-22T02:04:14'
+  type: CDX
+  extension: .cdx

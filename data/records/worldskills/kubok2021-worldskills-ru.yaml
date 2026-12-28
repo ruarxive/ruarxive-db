@@ -1,0 +1,40 @@
+id: kubok2021-worldskills-ru
+name: kubok2021.worldskills.ru (2022-11-10)
+url: https://kubok2021.worldskills.ru
+domain: kubok2021.worldskills.ru
+created: '2022-11-10T17:02:41'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: kubok2021.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/kubok2021.worldskills.ru/kubok2021.worldskills.ru.cdx
+  size: 445598
+  modified: '2022-11-10T17:02:40'
+  type: CDX
+  extension: .cdx
+- name: kubok2021.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/kubok2021.worldskills.ru/kubok2021.worldskills.ru.log
+  size: 4107094
+  modified: '2022-11-10T17:02:41'
+  type: wpull log
+  extension: .log
+- name: kubok2021.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/kubok2021.worldskills.ru/kubok2021.worldskills.ru.warc.gz
+  size: 85144392
+  modified: '2022-11-10T17:02:41'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-kubok2021.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/kubok2021.worldskills.ru/sitearchive-kubok2021.worldskills.ru.db
+  size: 696320
+  modified: '2022-11-10T17:02:41'
+  type: wpull database
+  extension: .db

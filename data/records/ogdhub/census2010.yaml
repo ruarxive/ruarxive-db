@@ -1,0 +1,16 @@
+id: census2010
+name: Всероссийская перепись населения, 2010 (p2010)
+created: '2013-02-18T21:39:45'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: p2010.zip
+  url: https://cdn.ruarxive.org/public/OGDHub/census2010/p2010.zip
+  size: 660425229
+  modified: '2013-02-18T21:39:45'
+  type: ''
+  extension: .zip

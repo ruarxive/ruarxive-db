@@ -1,0 +1,46 @@
+id: volgograd-sledcom-ru-2018-04-02-97de52fa
+name: volgograd.sledcom.ru (2018-04-02)
+url: https://volgograd.sledcom.ru
+domain: volgograd.sledcom.ru
+created: '2018-04-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: volgograd.sledcom.ru-2018-04-02-97de52fa-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/volgograd.sledcom.ru-2018-04-02-97de52fa/volgograd.sledcom.ru-2018-04-02-97de52fa-00000.warc.gz
+  size: 2460669957
+  modified: '2018-04-02T22:31:56'
+  type: WARC
+  extension: .warc.gz
+- name: volgograd.sledcom.ru-2018-04-02-97de52fa-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/volgograd.sledcom.ru-2018-04-02-97de52fa/volgograd.sledcom.ru-2018-04-02-97de52fa-meta.warc.gz
+  size: 610252
+  modified: '2018-04-02T22:31:57'
+  type: WARC
+  extension: .warc.gz
+- name: volgograd.sledcom.ru-2018-04-02-97de52fa.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/volgograd.sledcom.ru-2018-04-02-97de52fa/volgograd.sledcom.ru-2018-04-02-97de52fa.cdx
+  size: 6625046
+  modified: '2018-04-02T22:31:56'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/volgograd.sledcom.ru-2018-04-02-97de52fa/wpull.db
+  size: 6448128
+  modified: '2018-04-02T22:31:56'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/volgograd.sledcom.ru-2018-04-02-97de52fa/wpull.log
+  size: 9012471
+  modified: '2018-04-02T22:31:57'
+  type: wpull log
+  extension: .log

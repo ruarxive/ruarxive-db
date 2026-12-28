@@ -1,0 +1,46 @@
+id: service-kemerovostat-gks-ru-2018-12-26-b5e89e1a
+name: service.kemerovostat.gks.ru (2018-12-26)
+url: https://service.kemerovostat.gks.ru
+domain: service.kemerovostat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: service.kemerovostat.gks.ru-2018-12-26-b5e89e1a-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/service.kemerovostat.gks.ru-2018-12-26-b5e89e1a/service.kemerovostat.gks.ru-2018-12-26-b5e89e1a-00000.warc.gz
+  size: 2405555
+  modified: '2020-01-17T17:11:31'
+  type: WARC
+  extension: .warc.gz
+- name: service.kemerovostat.gks.ru-2018-12-26-b5e89e1a-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/service.kemerovostat.gks.ru-2018-12-26-b5e89e1a/service.kemerovostat.gks.ru-2018-12-26-b5e89e1a-meta.warc.gz
+  size: 20339
+  modified: '2020-01-17T17:11:30'
+  type: WARC
+  extension: .warc.gz
+- name: service.kemerovostat.gks.ru-2018-12-26-b5e89e1a.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/service.kemerovostat.gks.ru-2018-12-26-b5e89e1a/service.kemerovostat.gks.ru-2018-12-26-b5e89e1a.cdx
+  size: 134259
+  modified: '2020-01-17T17:10:37'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/service.kemerovostat.gks.ru-2018-12-26-b5e89e1a/wpull.db
+  size: 163840
+  modified: '2020-01-17T17:11:12'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/service.kemerovostat.gks.ru-2018-12-26-b5e89e1a/wpull.log
+  size: 191390
+  modified: '2020-01-17T17:10:37'
+  type: wpull log
+  extension: .log

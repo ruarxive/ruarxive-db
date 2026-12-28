@@ -1,0 +1,46 @@
+id: sbp-mon-gov-ru-2018-04-01-5e502b95
+name: sbp.mon.gov.ru (2018-04-01)
+url: https://sbp.mon.gov.ru
+domain: sbp.mon.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: sbp.mon.gov.ru-2018-04-01-5e502b95-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/sbp.mon.gov.ru-2018-04-01-5e502b95/sbp.mon.gov.ru-2018-04-01-5e502b95-00000.warc.gz
+  size: 1913765
+  modified: '2018-04-01T23:23:20'
+  type: WARC
+  extension: .warc.gz
+- name: sbp.mon.gov.ru-2018-04-01-5e502b95-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/sbp.mon.gov.ru-2018-04-01-5e502b95/sbp.mon.gov.ru-2018-04-01-5e502b95-meta.warc.gz
+  size: 3080
+  modified: '2018-04-01T23:23:21'
+  type: WARC
+  extension: .warc.gz
+- name: sbp.mon.gov.ru-2018-04-01-5e502b95.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/sbp.mon.gov.ru-2018-04-01-5e502b95/sbp.mon.gov.ru-2018-04-01-5e502b95.cdx
+  size: 1261
+  modified: '2018-04-01T23:23:20'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/sbp.mon.gov.ru-2018-04-01-5e502b95/wpull.db
+  size: 10240
+  modified: '2018-04-01T23:23:20'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/sbp.mon.gov.ru-2018-04-01-5e502b95/wpull.log
+  size: 2119
+  modified: '2018-04-01T23:23:21'
+  type: wpull log
+  extension: .log

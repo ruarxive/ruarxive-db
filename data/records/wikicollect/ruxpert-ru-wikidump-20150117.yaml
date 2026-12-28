@@ -1,0 +1,18 @@
+id: ruxpert-ru-wikidump-20150117
+name: 'ruxpert.ru: дамп вики (2015-01-17)'
+url: https://ruxpert.ru
+domain: ruxpert.ru
+created: '2015-01-17'
+status: собран
+status_id: collected
+collection:
+  id: wikicollect
+  slug: wikicollect
+  name: Дампы вики-сайтов, 2015–2017
+resources:
+- name: ruxpertru-20150117-wikidump.7z
+  url: https://cdn.ruarxive.org/public/wikicollect/ruxpertru-20150117-wikidump.7z
+  size: 48750000
+  modified: '2020-01-09T23:43:07'
+  type: ''
+  extension: .7z

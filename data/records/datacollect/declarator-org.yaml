@@ -1,0 +1,18 @@
+id: declarator-org
+name: 'declarator.org: выгрузка declarator_latest'
+url: https://declarator.org
+domain: declarator.org
+created: '2018-02-23T20:21:44'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: declarator_latest.zip
+  url: https://cdn.ruarxive.org/public/datacollect/declarator.org/declarator_latest.zip
+  size: 57906995
+  modified: '2018-02-23T20:21:44'
+  type: ''
+  extension: .zip

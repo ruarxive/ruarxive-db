@@ -1,0 +1,40 @@
+id: novokruch-chitinsky-ru
+name: novokruch.chitinsky.ru (2023-04-19)
+url: https://novokruch.chitinsky.ru
+domain: novokruch.chitinsky.ru
+created: '2023-04-19T14:58:43'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: novokruch.chitinsky.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/novokruch.chitinsky.ru/novokruch.chitinsky.ru.cdx
+  size: 812109
+  modified: '2023-04-19T14:57:54'
+  type: CDX
+  extension: .cdx
+- name: novokruch.chitinsky.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/novokruch.chitinsky.ru/novokruch.chitinsky.ru.log
+  size: 14361187
+  modified: '2023-04-19T14:58:44'
+  type: wpull log
+  extension: .log
+- name: novokruch.chitinsky.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/novokruch.chitinsky.ru/novokruch.chitinsky.ru.warc.gz
+  size: 1492992920
+  modified: '2023-04-19T14:58:43'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-novokruch.chitinsky.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/novokruch.chitinsky.ru/sitearchive-novokruch.chitinsky.ru.db
+  size: 835584
+  modified: '2023-04-19T14:58:44'
+  type: wpull database
+  extension: .db

@@ -1,0 +1,42 @@
+id: gosuslugi-ru-gs
+name: 'Госуслуги: телефоны и рейтинги'
+url: https://gosuslugi.ru
+domain: gosuslugi.ru
+created: '2013-08-17T15:33:38'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: freemail.xlsx
+  url: https://cdn.ruarxive.org/public/OGDHub/gosuslugi.ru/gs/freemail.xlsx
+  size: 168530
+  modified: '2013-08-17T15:33:38'
+  type: ''
+  extension: .xlsx
+- name: gosuslugi_bson_mongodb.7z
+  url: https://cdn.ruarxive.org/public/OGDHub/gosuslugi.ru/gs/gosuslugi_bson_mongodb.7z
+  size: 1312197
+  modified: '2013-08-17T14:33:37'
+  type: ''
+  extension: .7z
+- name: phones.xlsx
+  url: https://cdn.ruarxive.org/public/OGDHub/gosuslugi.ru/gs/phones.xlsx
+  size: 1031006
+  modified: '2013-08-17T14:33:37'
+  type: ''
+  extension: .xlsx
+- name: ratings.xlsx
+  url: https://cdn.ruarxive.org/public/OGDHub/gosuslugi.ru/gs/ratings.xlsx
+  size: 688478
+  modified: '2013-08-17T14:33:36'
+  type: ''
+  extension: .xlsx
+- name: ratings_short.xlsx
+  url: https://cdn.ruarxive.org/public/OGDHub/gosuslugi.ru/gs/ratings_short.xlsx
+  size: 12814
+  modified: '2013-08-17T14:33:35'
+  type: ''
+  extension: .xlsx

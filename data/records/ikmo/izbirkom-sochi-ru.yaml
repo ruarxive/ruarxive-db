@@ -1,0 +1,40 @@
+id: izbirkom-sochi-ru
+name: izbirkom.sochi.ru (2023-04-19)
+url: https://izbirkom.sochi.ru
+domain: izbirkom.sochi.ru
+created: '2023-04-19T20:20:45'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: izbirkom.sochi.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/izbirkom.sochi.ru/izbirkom.sochi.ru.cdx
+  size: 2361397
+  modified: '2023-04-19T20:20:45'
+  type: CDX
+  extension: .cdx
+- name: izbirkom.sochi.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/izbirkom.sochi.ru/izbirkom.sochi.ru.log
+  size: 41458609
+  modified: '2023-04-19T20:20:14'
+  type: wpull log
+  extension: .log
+- name: izbirkom.sochi.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/izbirkom.sochi.ru/izbirkom.sochi.ru.warc.gz
+  size: 754850224
+  modified: '2023-04-19T20:20:45'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-izbirkom.sochi.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/izbirkom.sochi.ru/sitearchive-izbirkom.sochi.ru.db
+  size: 2854912
+  modified: '2023-04-19T20:20:13'
+  type: wpull database
+  extension: .db

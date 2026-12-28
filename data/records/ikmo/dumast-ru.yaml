@@ -1,0 +1,28 @@
+id: dumast-ru
+name: dumast.ru (2023-04-19)
+url: https://dumast.ru
+domain: dumast.ru
+created: '2023-04-19T16:13:59'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: dumast.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/dumast.ru/dumast.ru.cdx
+  size: 7195888460
+  modified: '2023-04-19T15:03:51'
+  type: CDX
+  extension: .cdx
+- name: dumast.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/dumast.ru/dumast.ru.warc.gz
+  size: 121013339497
+  modified: '2023-04-19T16:13:59'
+  type: WARC
+  extension: .warc.gz

@@ -1,0 +1,46 @@
+id: ekmemorial-com-20211116
+name: ekmemorial.com (2021-11-16)
+url: https://ekmemorial.com
+domain: ekmemorial.com
+created: '2021-11-16T18:34:15'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: memorial2021
+  slug: memorial2021
+  name: «Мемориал», 2021
+resources:
+- name: ekmemorial.com.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/ekmemorial.com/ekmemorial.com.log
+  size: 4938941
+  modified: '2021-11-16T18:34:15'
+  type: wpull log
+  extension: .log
+- name: ekmemorial.com.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/ekmemorial.com/ekmemorial.com.warc.gz
+  size: 318810389
+  modified: '2021-11-16T18:34:15'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-ekmemorial.com.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/ekmemorial.com/sitearchive-ekmemorial.com.db
+  size: 4288512
+  modified: '2021-11-16T18:34:11'
+  type: wpull database
+  extension: .db
+- name: sitearchive-ekmemorial.com.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/ekmemorial.com/sitearchive-ekmemorial.com.db-shm
+  size: 32768
+  modified: '2021-11-16T18:34:18'
+  type: service
+  extension: .db-shm
+- name: sitearchive-ekmemorial.com.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/ekmemorial.com/sitearchive-ekmemorial.com.db-wal
+  size: 4169472
+  modified: '2021-11-16T18:34:11'
+  type: service
+  extension: .db-wal

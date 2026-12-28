@@ -1,0 +1,46 @@
+id: sc-minsvyaz-ru-2018-04-01-cf9594d5
+name: sc.minsvyaz.ru (2018-04-01)
+url: https://sc.minsvyaz.ru
+domain: sc.minsvyaz.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: sc.minsvyaz.ru-2018-04-01-cf9594d5-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/sc.minsvyaz.ru-2018-04-01-cf9594d5/sc.minsvyaz.ru-2018-04-01-cf9594d5-00000.warc.gz
+  size: 14468642
+  modified: '2018-04-01T22:42:52'
+  type: WARC
+  extension: .warc.gz
+- name: sc.minsvyaz.ru-2018-04-01-cf9594d5-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/sc.minsvyaz.ru-2018-04-01-cf9594d5/sc.minsvyaz.ru-2018-04-01-cf9594d5-meta.warc.gz
+  size: 5351
+  modified: '2018-04-01T22:42:53'
+  type: WARC
+  extension: .warc.gz
+- name: sc.minsvyaz.ru-2018-04-01-cf9594d5.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/sc.minsvyaz.ru-2018-04-01-cf9594d5/sc.minsvyaz.ru-2018-04-01-cf9594d5.cdx
+  size: 14203
+  modified: '2018-04-01T22:42:52'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/sc.minsvyaz.ru-2018-04-01-cf9594d5/wpull.db
+  size: 26624
+  modified: '2018-04-01T22:42:52'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/sc.minsvyaz.ru-2018-04-01-cf9594d5/wpull.log
+  size: 21135
+  modified: '2018-04-01T22:42:53'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,44 @@
+id: yamalstat-gks-ru-2018-12-26-b10c2ca5
+name: yamalstat.gks.ru (2018-12-26)
+url: https://yamalstat.gks.ru
+domain: yamalstat.gks.ru
+created: '2018-12-26'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/yamalstat.gks.ru-2018-12-26-b10c2ca5/wpull.db
+  size: 10240
+  modified: '2020-01-17T17:20:14'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/yamalstat.gks.ru-2018-12-26-b10c2ca5/wpull.log
+  size: 1340
+  modified: '2020-01-17T17:20:13'
+  type: wpull log
+  extension: .log
+- name: yamalstat.gks.ru-2018-12-26-b10c2ca5-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/yamalstat.gks.ru-2018-12-26-b10c2ca5/yamalstat.gks.ru-2018-12-26-b10c2ca5-00000.warc.gz
+  size: 6651
+  modified: '2020-01-17T17:20:14'
+  type: WARC
+  extension: .warc.gz
+- name: yamalstat.gks.ru-2018-12-26-b10c2ca5-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/yamalstat.gks.ru-2018-12-26-b10c2ca5/yamalstat.gks.ru-2018-12-26-b10c2ca5-meta.warc.gz
+  size: 3008
+  modified: '2020-01-17T17:20:12'
+  type: WARC
+  extension: .warc.gz
+- name: yamalstat.gks.ru-2018-12-26-b10c2ca5.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/yamalstat.gks.ru-2018-12-26-b10c2ca5/yamalstat.gks.ru-2018-12-26-b10c2ca5.cdx
+  size: 588
+  modified: '2020-01-17T17:20:13'
+  type: CDX
+  extension: .cdx

@@ -1,0 +1,40 @@
+id: eximbank-ru
+name: eximbank.ru (2020-12-09)
+url: https://eximbank.ru
+domain: eximbank.ru
+created: '2020-12-09T15:22:14'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: eximbank.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/eximbank.ru/eximbank.ru.cdx
+  size: 404348
+  modified: '2020-12-09T15:22:12'
+  type: CDX
+  extension: .cdx
+- name: eximbank.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/eximbank.ru/eximbank.ru.db
+  size: 376832
+  modified: '2020-12-09T15:22:14'
+  type: ''
+  extension: .db
+- name: eximbank.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/eximbank.ru/eximbank.ru.log
+  size: 667542
+  modified: '2020-12-09T15:22:13'
+  type: wpull log
+  extension: .log
+- name: eximbank.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/eximbank.ru/eximbank.ru.warc.gz
+  size: 369248251
+  modified: '2020-12-09T15:22:14'
+  type: WARC
+  extension: .warc.gz

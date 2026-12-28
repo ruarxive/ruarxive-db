@@ -1,0 +1,40 @@
+id: izbirkom-admkrsk-ru
+name: izbirkom.admkrsk.ru (2023-04-19)
+url: https://izbirkom.admkrsk.ru
+domain: izbirkom.admkrsk.ru
+created: '2023-04-19T16:14:12'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: izbirkom.admkrsk.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/izbirkom.admkrsk.ru/izbirkom.admkrsk.ru.cdx
+  size: 781613
+  modified: '2023-04-19T16:14:12'
+  type: CDX
+  extension: .cdx
+- name: izbirkom.admkrsk.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/izbirkom.admkrsk.ru/izbirkom.admkrsk.ru.log
+  size: 13273935
+  modified: '2023-04-19T16:14:01'
+  type: wpull log
+  extension: .log
+- name: izbirkom.admkrsk.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/izbirkom.admkrsk.ru/izbirkom.admkrsk.ru.warc.gz
+  size: 285652210
+  modified: '2023-04-19T16:14:12'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-izbirkom.admkrsk.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/izbirkom.admkrsk.ru/sitearchive-izbirkom.admkrsk.ru.db
+  size: 978944
+  modified: '2023-04-19T16:14:00'
+  type: wpull database
+  extension: .db

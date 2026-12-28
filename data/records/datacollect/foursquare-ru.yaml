@@ -1,0 +1,16 @@
+id: foursquare-ru
+name: 'Foursquare: места в России (RU.parquet)'
+created: '2024-11-22T11:57:09'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: RU.parquet
+  url: https://cdn.ruarxive.org/public/datacollect/4square/RU.parquet
+  size: 323995453
+  modified: '2024-11-22T11:57:09'
+  type: ''
+  extension: .parquet

@@ -1,0 +1,40 @@
+id: ntk-roscosmos-ru
+name: ntk.roscosmos.ru (2022-07-17)
+url: https://ntk.roscosmos.ru
+domain: ntk.roscosmos.ru
+created: '2022-07-17T10:51:19'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: ntk.roscosmos.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ntk.roscosmos.ru/ntk.roscosmos.ru.cdx
+  size: 178743
+  modified: '2022-07-17T10:51:16'
+  type: CDX
+  extension: .cdx
+- name: ntk.roscosmos.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ntk.roscosmos.ru/ntk.roscosmos.ru.log
+  size: 2121128
+  modified: '2022-07-17T10:51:18'
+  type: wpull log
+  extension: .log
+- name: ntk.roscosmos.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ntk.roscosmos.ru/ntk.roscosmos.ru.warc.gz
+  size: 198515659
+  modified: '2022-07-17T10:51:19'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-ntk.roscosmos.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ntk.roscosmos.ru/sitearchive-ntk.roscosmos.ru.db
+  size: 241664
+  modified: '2022-07-17T10:51:19'
+  type: wpull database
+  extension: .db

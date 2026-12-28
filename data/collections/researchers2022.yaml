@@ -3,5 +3,14 @@ slug: researchers2022
 name: Исследователи и ученые
 created: '2022-03-30T16:29:26.000Z'
 description: Коллекция личных сайтов и сайтов проектов исследователей и учёных
-num_records: 0
-records: []
+storage_paths:
+- webcollect2022/researchers2022/
+num_records: 1
+records:
+- id: sbelan-ru-20220330
+  name: sbelan.ru (2022-03-30)
+  url: https://sbelan.ru
+  status: собран
+  status_id: collected
+  created: '2022-03-30T19:04:33'
+  domain: sbelan.ru

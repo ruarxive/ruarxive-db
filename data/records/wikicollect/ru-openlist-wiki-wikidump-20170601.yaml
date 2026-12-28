@@ -1,0 +1,18 @@
+id: ru-openlist-wiki-wikidump-20170601
+name: 'ru.openlist.wiki: дамп вики (2017-06-01)'
+url: https://ru.openlist.wiki
+domain: ru.openlist.wiki
+created: '2017-06-01'
+status: собран
+status_id: collected
+collection:
+  id: wikicollect
+  slug: wikicollect
+  name: Дампы вики-сайтов, 2015–2017
+resources:
+- name: ruopenlistwiki-20170601-wikidump.7z
+  url: https://cdn.ruarxive.org/public/wikicollect/ruopenlistwiki-20170601-wikidump.7z
+  size: 352890000
+  modified: '2020-01-09T21:52:08'
+  type: ''
+  extension: .7z

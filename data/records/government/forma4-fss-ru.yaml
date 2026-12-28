@@ -1,0 +1,40 @@
+id: forma4-fss-ru
+name: forma4.fss.ru (2022-07-15)
+url: https://forma4.fss.ru
+domain: forma4.fss.ru
+created: '2022-07-15T15:58:58'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: forma4.fss.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/forma4.fss.ru/forma4.fss.ru.cdx
+  size: 4143
+  modified: '2022-07-15T15:58:58'
+  type: CDX
+  extension: .cdx
+- name: forma4.fss.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/forma4.fss.ru/forma4.fss.ru.log
+  size: 96481
+  modified: '2022-07-15T15:58:58'
+  type: wpull log
+  extension: .log
+- name: forma4.fss.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/forma4.fss.ru/forma4.fss.ru.warc.gz
+  size: 157377
+  modified: '2022-07-15T15:58:58'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-forma4.fss.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/forma4.fss.ru/sitearchive-forma4.fss.ru.db
+  size: 53248
+  modified: '2022-07-15T15:58:58'
+  type: wpull database
+  extension: .db

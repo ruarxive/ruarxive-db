@@ -1,0 +1,34 @@
+id: mff-minfin-ru
+name: mff.minfin.ru (2022-02-20)
+url: https://mff.minfin.ru
+domain: mff.minfin.ru
+created: '2022-02-20T11:22:26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: mff.minfin.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/mff.minfin.ru/mff.minfin.ru.log
+  size: 3898090
+  modified: '2022-02-20T11:22:26'
+  type: wpull log
+  extension: .log
+- name: mff.minfin.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/mff.minfin.ru/mff.minfin.ru.warc.gz
+  size: 6281249740
+  modified: '2022-02-20T11:22:26'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-mff.minfin.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/mff.minfin.ru/sitearchive-mff.minfin.ru.db
+  size: 3366912
+  modified: '2022-02-20T11:22:26'
+  type: wpull database
+  extension: .db

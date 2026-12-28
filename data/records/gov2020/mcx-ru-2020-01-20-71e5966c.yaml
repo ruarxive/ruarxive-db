@@ -1,0 +1,124 @@
+id: mcx-ru-2020-01-20-71e5966c
+name: mcx.ru (2020-01-20)
+url: https://mcx.ru
+domain: mcx.ru
+created: '2020-01-20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: mcx.ru-2020-01-20-71e5966c-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00000.warc.gz
+  size: 5629296447
+  modified: '2020-01-20T14:15:32'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00001.warc.gz
+  size: 5492145812
+  modified: '2020-01-20T14:42:24'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00002.warc.gz
+  size: 5417442125
+  modified: '2020-01-20T15:30:54'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00003.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00003.warc.gz
+  size: 5378167644
+  modified: '2020-01-20T16:09:20'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00004.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00004.warc.gz
+  size: 5386064091
+  modified: '2020-01-20T16:45:08'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00005.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00005.warc.gz
+  size: 5473973575
+  modified: '2020-01-20T17:30:59'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00006.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00006.warc.gz
+  size: 5373455732
+  modified: '2020-01-20T18:14:57'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00007.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00007.warc.gz
+  size: 5409661347
+  modified: '2020-01-20T19:35:50'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00008.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00008.warc.gz
+  size: 5997424783
+  modified: '2020-01-20T20:28:50'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00009.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00009.warc.gz
+  size: 5454684138
+  modified: '2020-01-20T20:55:57'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00010.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00010.warc.gz
+  size: 7528002188
+  modified: '2020-01-20T22:45:47'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00011.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00011.warc.gz
+  size: 5839533480
+  modified: '2020-01-20T23:44:51'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00012.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00012.warc.gz
+  size: 5654391786
+  modified: '2020-01-21T00:03:22'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00013.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00013.warc.gz
+  size: 5371232493
+  modified: '2020-01-21T01:02:47'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c-00014.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c-00014.warc.gz
+  size: 4001013932
+  modified: '2020-01-21T14:30:28'
+  type: WARC
+  extension: .warc.gz
+- name: mcx.ru-2020-01-20-71e5966c.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/mcx.ru-2020-01-20-71e5966c.cdx
+  size: 55077191
+  modified: '2020-01-21T14:30:28'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/wpull.db
+  size: 170730496
+  modified: '2020-01-21T14:30:28'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/mcx.ru-2020-01-20-71e5966c/wpull.log
+  size: 105089308
+  modified: '2020-01-21T14:30:28'
+  type: wpull log
+  extension: .log

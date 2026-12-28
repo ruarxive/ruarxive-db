@@ -1,0 +1,52 @@
+id: armavir-mtad-am
+name: armavir.mtad.am (2023-11-27)
+url: https://armavir.mtad.am
+domain: armavir.mtad.am
+created: '2023-11-27T10:38:38'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: armenia
+  slug: armenia
+  name: Армения
+resources:
+- name: armavir.mtad.am.cdx
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/armavir.mtad.am/armavir.mtad.am.cdx
+  size: 10472189
+  modified: '2023-11-27T10:38:37'
+  type: CDX
+  extension: .cdx
+- name: armavir.mtad.am.log
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/armavir.mtad.am/armavir.mtad.am.log
+  size: 123365527
+  modified: '2023-11-27T10:38:38'
+  type: wpull log
+  extension: .log
+- name: armavir.mtad.am.warc.gz
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/armavir.mtad.am/armavir.mtad.am.warc.gz
+  size: 31824971991
+  modified: '2023-11-27T10:38:38'
+  type: WARC
+  extension: .warc.gz
+- name: indexer.py
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/armavir.mtad.am/indexer.py
+  size: 5486
+  modified: '2024-03-26T12:39:11'
+  type: ''
+  extension: .py
+- name: metawarc.db
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/armavir.mtad.am/metawarc.db
+  size: 25739264
+  modified: '2023-11-27T14:03:20'
+  type: ''
+  extension: .db
+- name: sitearchive-armavir.mtad.am.db
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/armavir.mtad.am/sitearchive-armavir.mtad.am.db
+  size: 12169216
+  modified: '2023-11-27T10:38:38'
+  type: wpull database
+  extension: .db

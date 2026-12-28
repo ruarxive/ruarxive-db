@@ -1,0 +1,34 @@
+id: ot-gov-ru
+name: ot.gov.ru (2022-02-19)
+url: https://ot.gov.ru
+domain: ot.gov.ru
+created: '2022-02-19T02:49:11'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: ot.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ot.gov.ru/ot.gov.ru.log
+  size: 24902
+  modified: '2022-02-19T02:49:11'
+  type: wpull log
+  extension: .log
+- name: ot.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ot.gov.ru/ot.gov.ru.warc.gz
+  size: 4589400
+  modified: '2022-02-19T02:49:11'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-ot.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ot.gov.ru/sitearchive-ot.gov.ru.db
+  size: 69632
+  modified: '2022-02-19T02:49:12'
+  type: wpull database
+  extension: .db

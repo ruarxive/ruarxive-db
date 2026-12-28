@@ -1,0 +1,40 @@
+id: molpol-km-duma-gov-ru
+name: molpol.km.duma.gov.ru (2022-04-09)
+url: https://molpol.km.duma.gov.ru
+domain: molpol.km.duma.gov.ru
+created: '2022-04-09T14:09:04'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: duma
+  slug: duma
+  name: Государственная Дума
+resources:
+- name: molpol.km.duma.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/molpol.km.duma.gov.ru/molpol.km.duma.gov.ru.cdx
+  size: 42484
+  modified: '2022-04-09T14:09:04'
+  type: CDX
+  extension: .cdx
+- name: molpol.km.duma.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/molpol.km.duma.gov.ru/molpol.km.duma.gov.ru.log
+  size: 517119
+  modified: '2022-04-09T14:09:04'
+  type: wpull log
+  extension: .log
+- name: molpol.km.duma.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/molpol.km.duma.gov.ru/molpol.km.duma.gov.ru.warc.gz
+  size: 13591359
+  modified: '2022-04-09T14:09:04'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-molpol.km.duma.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/molpol.km.duma.gov.ru/sitearchive-molpol.km.duma.gov.ru.db
+  size: 102400
+  modified: '2022-04-09T14:09:04'
+  type: wpull database
+  extension: .db

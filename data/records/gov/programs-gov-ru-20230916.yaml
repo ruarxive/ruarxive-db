@@ -1,0 +1,52 @@
+id: programs-gov-ru-20230916
+name: programs.gov.ru (2023-09-16)
+url: https://programs.gov.ru
+domain: programs.gov.ru
+created: '2023-09-16T11:38:17'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov
+  slug: gov
+  name: Государственные сайты
+resources:
+- name: export.jsonl
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/programs.gov.ru/export.jsonl
+  size: 1115013
+  modified: '2023-09-16T11:58:45'
+  type: ''
+  extension: .jsonl
+- name: metawarc.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/programs.gov.ru/metawarc.db
+  size: 1351680
+  modified: '2023-09-16T11:54:44'
+  type: ''
+  extension: .db
+- name: programs.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/programs.gov.ru/programs.gov.ru.cdx
+  size: 451189
+  modified: '2023-09-16T11:38:14'
+  type: CDX
+  extension: .cdx
+- name: programs.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/programs.gov.ru/programs.gov.ru.log
+  size: 5840707
+  modified: '2023-09-16T11:38:17'
+  type: wpull log
+  extension: .log
+- name: programs.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/programs.gov.ru/programs.gov.ru.warc.gz
+  size: 836322260
+  modified: '2023-09-16T11:38:17'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-programs.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/programs.gov.ru/sitearchive-programs.gov.ru.db
+  size: 1609728
+  modified: '2023-09-16T11:38:17'
+  type: wpull database
+  extension: .db

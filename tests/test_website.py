@@ -110,6 +110,23 @@ class BuildTest(SmallProject):
         self.build()
         self.assertIn('url=/collections/gov2020/', self.page('folders/webcollect2020/gov2020'))
 
+        self.record('gov2020', 'new-example', [{'url': f'{CDN}webcollect2020/gov2020/new.example/new.example.warc.gz'}])
+        self.build()
+        self.assertIn('url=/records/new-example/', self.page('folders/webcollect2020/gov2020'))
+
+    def test_copy_in_the_storage_is_not_one_more_file(self):
+        copy = 'webcollect2017/gov/other.org/Отчёт 50%?.pdf'
+        self.record('gov', 'with-a-copy', [{
+            'url': f'{CDN}webcollect2020/gov2020/new.example/new.example.warc.gz',
+            'mirrors': [f'{CDN}webcollect2017/gov/other.org/Отчёт 50%?.pdf'],
+        }])
+        self.build()
+        files = json.loads((self.out / 'api/v1/records/with-a-copy.json').read_text())['files']
+        self.assertTrue(files)
+        self.assertNotIn(copy, [f['path'] for f in files])
+        self.assertEqual([len(f['mirrors']) for f in files if f['kind'] == 'warc'], [1])
+        self.assertEqual(self.page('records/with-a-copy').count('class="copy"'), 1)
+
     def test_text_from_the_catalog_is_escaped(self):
         self.write('data/records/gov/script.yaml', {
             'id': 'script', 'name': '<script>alert(1)</script>', 'url': 'javascript:alert(1)',

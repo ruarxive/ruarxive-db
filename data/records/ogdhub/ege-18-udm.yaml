@@ -1,0 +1,16 @@
+id: ege-18-udm
+name: ЕГЭ в Удмуртии (ege_18_udm)
+created: '2013-08-14T21:22:57'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: data.zip
+  url: https://cdn.ruarxive.org/public/OGDHub/ege/ege_18_udm/data.zip
+  size: 325730
+  modified: '2013-08-14T20:19:03'
+  type: ''
+  extension: .zip

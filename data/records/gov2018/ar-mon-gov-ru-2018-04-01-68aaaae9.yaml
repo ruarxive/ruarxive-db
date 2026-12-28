@@ -1,0 +1,46 @@
+id: ar-mon-gov-ru-2018-04-01-68aaaae9
+name: ar.mon.gov.ru (2018-04-01)
+url: https://ar.mon.gov.ru
+domain: ar.mon.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: ar.mon.gov.ru-2018-04-01-68aaaae9-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ar.mon.gov.ru-2018-04-01-68aaaae9/ar.mon.gov.ru-2018-04-01-68aaaae9-00000.warc.gz
+  size: 94438263
+  modified: '2018-04-01T23:26:25'
+  type: WARC
+  extension: .warc.gz
+- name: ar.mon.gov.ru-2018-04-01-68aaaae9-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ar.mon.gov.ru-2018-04-01-68aaaae9/ar.mon.gov.ru-2018-04-01-68aaaae9-meta.warc.gz
+  size: 5738
+  modified: '2018-04-01T23:26:26'
+  type: WARC
+  extension: .warc.gz
+- name: ar.mon.gov.ru-2018-04-01-68aaaae9.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ar.mon.gov.ru-2018-04-01-68aaaae9/ar.mon.gov.ru-2018-04-01-68aaaae9.cdx
+  size: 22880
+  modified: '2018-04-01T23:26:25'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ar.mon.gov.ru-2018-04-01-68aaaae9/wpull.db
+  size: 28672
+  modified: '2018-04-01T23:26:25'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ar.mon.gov.ru-2018-04-01-68aaaae9/wpull.log
+  size: 31499
+  modified: '2018-04-01T23:26:26'
+  type: wpull log
+  extension: .log

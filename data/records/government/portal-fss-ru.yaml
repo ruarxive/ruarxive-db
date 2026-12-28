@@ -1,0 +1,40 @@
+id: portal-fss-ru
+name: portal.fss.ru (2022-07-15)
+url: https://portal.fss.ru
+domain: portal.fss.ru
+created: '2022-07-15T15:56:08'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: portal.fss.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/portal.fss.ru/portal.fss.ru.cdx
+  size: 43317
+  modified: '2022-07-15T15:56:08'
+  type: CDX
+  extension: .cdx
+- name: portal.fss.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/portal.fss.ru/portal.fss.ru.log
+  size: 572893
+  modified: '2022-07-15T15:56:08'
+  type: wpull log
+  extension: .log
+- name: portal.fss.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/portal.fss.ru/portal.fss.ru.warc.gz
+  size: 1371212
+  modified: '2022-07-15T15:56:08'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-portal.fss.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/portal.fss.ru/sitearchive-portal.fss.ru.db
+  size: 106496
+  modified: '2022-07-15T15:56:08'
+  type: wpull database
+  extension: .db

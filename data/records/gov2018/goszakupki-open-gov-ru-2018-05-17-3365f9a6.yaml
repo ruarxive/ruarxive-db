@@ -1,0 +1,46 @@
+id: goszakupki-open-gov-ru-2018-05-17-3365f9a6
+name: goszakupki.open.gov.ru (2018-05-17)
+url: https://goszakupki.open.gov.ru
+domain: goszakupki.open.gov.ru
+created: '2018-05-17'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: goszakupki.open.gov.ru-2018-05-17-3365f9a6-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/goszakupki.open.gov.ru-2018-05-17-3365f9a6/goszakupki.open.gov.ru-2018-05-17-3365f9a6-00000.warc.gz
+  size: 448219157
+  modified: '2018-05-17T18:48:10'
+  type: WARC
+  extension: .warc.gz
+- name: goszakupki.open.gov.ru-2018-05-17-3365f9a6-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/goszakupki.open.gov.ru-2018-05-17-3365f9a6/goszakupki.open.gov.ru-2018-05-17-3365f9a6-meta.warc.gz
+  size: 84593
+  modified: '2018-05-17T18:48:10'
+  type: WARC
+  extension: .warc.gz
+- name: goszakupki.open.gov.ru-2018-05-17-3365f9a6.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/goszakupki.open.gov.ru-2018-05-17-3365f9a6/goszakupki.open.gov.ru-2018-05-17-3365f9a6.cdx
+  size: 585121
+  modified: '2018-05-17T18:48:10'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/goszakupki.open.gov.ru-2018-05-17-3365f9a6/wpull.db
+  size: 618496
+  modified: '2018-05-17T18:48:10'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/goszakupki.open.gov.ru-2018-05-17-3365f9a6/wpull.log
+  size: 866943
+  modified: '2018-05-17T18:48:10'
+  type: wpull log
+  extension: .log

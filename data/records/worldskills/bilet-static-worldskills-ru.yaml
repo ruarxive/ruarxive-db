@@ -1,0 +1,40 @@
+id: bilet-static-worldskills-ru
+name: bilet-static.worldskills.ru (2022-11-10)
+url: https://bilet-static.worldskills.ru
+domain: bilet-static.worldskills.ru
+created: '2022-11-10T12:21:50'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: bilet-static.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/bilet-static.worldskills.ru/bilet-static.worldskills.ru.cdx
+  size: 1217
+  modified: '2022-11-10T12:21:50'
+  type: CDX
+  extension: .cdx
+- name: bilet-static.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/bilet-static.worldskills.ru/bilet-static.worldskills.ru.log
+  size: 30579
+  modified: '2022-11-10T12:21:50'
+  type: wpull log
+  extension: .log
+- name: bilet-static.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/bilet-static.worldskills.ru/bilet-static.worldskills.ru.warc.gz
+  size: 73606
+  modified: '2022-11-10T12:21:50'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-bilet-static.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/bilet-static.worldskills.ru/sitearchive-bilet-static.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T12:21:51'
+  type: wpull database
+  extension: .db

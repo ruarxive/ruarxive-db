@@ -1,0 +1,40 @@
+id: fstc2021-worldskills-ru
+name: fstc2021.worldskills.ru (2022-11-10)
+url: https://fstc2021.worldskills.ru
+domain: fstc2021.worldskills.ru
+created: '2022-11-10T16:59:33'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: fstc2021.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/fstc2021.worldskills.ru/fstc2021.worldskills.ru.cdx
+  size: 24276
+  modified: '2022-11-10T16:59:33'
+  type: CDX
+  extension: .cdx
+- name: fstc2021.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/fstc2021.worldskills.ru/fstc2021.worldskills.ru.log
+  size: 299456
+  modified: '2022-11-10T16:59:33'
+  type: wpull log
+  extension: .log
+- name: fstc2021.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/fstc2021.worldskills.ru/fstc2021.worldskills.ru.warc.gz
+  size: 160352729
+  modified: '2022-11-10T16:59:33'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-fstc2021.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/fstc2021.worldskills.ru/sitearchive-fstc2021.worldskills.ru.db
+  size: 102400
+  modified: '2022-11-10T16:59:33'
+  type: wpull database
+  extension: .db

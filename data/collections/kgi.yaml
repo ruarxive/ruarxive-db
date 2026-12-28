@@ -1,0 +1,72 @@
+id: kgi
+slug: kgi
+name: Комитет гражданских инициатив, 2020
+description: Сайты Комитета гражданских инициатив и его проектов, собранные в декабре
+  2020 года
+storage_paths:
+- webcollect2020/kgi/
+num_records: 9
+records:
+- id: 2018-civil-forum-ru
+  name: 2018.civil-forum.ru (2020-12-14)
+  url: https://2018.civil-forum.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-14T16:21:50'
+  domain: 2018.civil-forum.ru
+- id: 2019-civil-forum-ru
+  name: 2019.civil-forum.ru (2020-12-14)
+  url: https://2019.civil-forum.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-14T16:03:31'
+  domain: 2019.civil-forum.ru
+- id: budget4me-ru
+  name: budget4me.ru (2020-12-14)
+  url: https://budget4me.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-14T17:04:53'
+  domain: budget4me.ru
+- id: civil-forum-ru
+  name: civil-forum.ru (2020-12-14)
+  url: https://civil-forum.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-14T18:24:46'
+  domain: civil-forum.ru
+- id: komitetgi-ru
+  name: komitetgi.ru (2020-12-14)
+  url: https://komitetgi.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-14T19:16:28'
+  domain: komitetgi.ru
+- id: msindex-ru
+  name: msindex.ru (2020-12-14)
+  url: https://msindex.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-14T15:59:01'
+  domain: msindex.ru
+- id: premiagi-ru
+  name: premiagi.ru (2020-12-14)
+  url: https://premiagi.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-14T19:16:28'
+  domain: premiagi.ru
+- id: stalindalprikaz-komitetgi-ru
+  name: stalindalprikaz.komitetgi.ru (2020-12-14)
+  url: https://stalindalprikaz.komitetgi.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-14T15:51:45'
+  domain: stalindalprikaz.komitetgi.ru
+- id: volistob-ru
+  name: volistob.ru (2020-12-14)
+  url: https://volistob.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-14T16:16:46'
+  domain: volistob.ru

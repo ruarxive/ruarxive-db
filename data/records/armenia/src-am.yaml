@@ -1,0 +1,70 @@
+id: src-am
+name: src.am (2023-11-26)
+url: https://www.src.am
+domain: src.am
+created: '2023-11-26T17:27:40'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: armenia
+  slug: armenia
+  name: Армения
+resources:
+- name: headers
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/www.src.am/headers
+  size: 3856
+  modified: '2023-11-27T19:08:51'
+  type: ''
+  extension: ''
+- name: indexer.py
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/www.src.am/indexer.py
+  size: 5488
+  modified: '2024-03-26T10:25:07'
+  type: ''
+  extension: .py
+- name: metadata.jsonl
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/www.src.am/metadata.jsonl
+  size: 148946
+  modified: '2024-03-23T14:19:22'
+  type: ''
+  extension: .jsonl
+- name: metawarc.db
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/www.src.am/metawarc.db
+  size: 3080192
+  modified: '2023-11-27T16:45:17'
+  type: ''
+  extension: .db
+- name: sitearchive-www.src.am.db
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/www.src.am/sitearchive-www.src.am.db
+  size: 1044480
+  modified: '2023-11-26T17:27:40'
+  type: wpull database
+  extension: .db
+- name: warcindex.db
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/www.src.am/warcindex.db
+  size: 1847296
+  modified: '2024-03-26T10:19:06'
+  type: wpull database
+  extension: .db
+- name: www.src.am.cdx
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/www.src.am/www.src.am.cdx
+  size: 866394
+  modified: '2023-11-26T17:27:39'
+  type: CDX
+  extension: .cdx
+- name: www.src.am.log
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/www.src.am/www.src.am.log
+  size: 9898663
+  modified: '2023-11-26T17:27:40'
+  type: wpull log
+  extension: .log
+- name: www.src.am.warc.gz
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/www.src.am/www.src.am.warc.gz
+  size: 2917884073
+  modified: '2023-11-26T17:27:40'
+  type: WARC
+  extension: .warc.gz

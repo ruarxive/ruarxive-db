@@ -1,0 +1,58 @@
+id: audit-gov-ru-2018-05-14-5bf38433
+name: audit.gov.ru (2018-05-14)
+url: https://audit.gov.ru
+domain: audit.gov.ru
+created: '2018-05-14'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: audit.gov.ru-2018-05-14-5bf38433-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/audit.gov.ru-2018-05-14-5bf38433/audit.gov.ru-2018-05-14-5bf38433-00000.warc.gz
+  size: 5368879536
+  modified: '2018-05-14T18:20:55'
+  type: WARC
+  extension: .warc.gz
+- name: audit.gov.ru-2018-05-14-5bf38433-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/audit.gov.ru-2018-05-14-5bf38433/audit.gov.ru-2018-05-14-5bf38433-00001.warc.gz
+  size: 5368866807
+  modified: '2018-05-15T07:20:45'
+  type: WARC
+  extension: .warc.gz
+- name: audit.gov.ru-2018-05-14-5bf38433-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/audit.gov.ru-2018-05-14-5bf38433/audit.gov.ru-2018-05-14-5bf38433-00002.warc.gz
+  size: 4819952060
+  modified: '2018-05-16T17:27:17'
+  type: WARC
+  extension: .warc.gz
+- name: audit.gov.ru-2018-05-14-5bf38433-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/audit.gov.ru-2018-05-14-5bf38433/audit.gov.ru-2018-05-14-5bf38433-meta.warc.gz
+  size: 3467028
+  modified: '2018-05-16T17:27:21'
+  type: WARC
+  extension: .warc.gz
+- name: audit.gov.ru-2018-05-14-5bf38433.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/audit.gov.ru-2018-05-14-5bf38433/audit.gov.ru-2018-05-14-5bf38433.cdx
+  size: 29793367
+  modified: '2018-05-16T17:27:17'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/audit.gov.ru-2018-05-14-5bf38433/wpull.db
+  size: 36510720
+  modified: '2018-05-16T17:27:17'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/audit.gov.ru-2018-05-14-5bf38433/wpull.log
+  size: 50160154
+  modified: '2018-05-16T17:27:18'
+  type: wpull log
+  extension: .log

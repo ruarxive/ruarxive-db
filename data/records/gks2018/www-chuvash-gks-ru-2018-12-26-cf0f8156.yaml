@@ -1,0 +1,46 @@
+id: www-chuvash-gks-ru-2018-12-26-cf0f8156
+name: www.chuvash.gks.ru (2018-12-26)
+url: https://www.chuvash.gks.ru
+domain: chuvash.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.chuvash.gks.ru-2018-12-26-cf0f8156/wpull.db
+  size: 10765312
+  modified: '2020-01-17T17:25:49'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.chuvash.gks.ru-2018-12-26-cf0f8156/wpull.log
+  size: 9453525
+  modified: '2020-01-17T17:23:56'
+  type: wpull log
+  extension: .log
+- name: www.chuvash.gks.ru-2018-12-26-cf0f8156-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.chuvash.gks.ru-2018-12-26-cf0f8156/www.chuvash.gks.ru-2018-12-26-cf0f8156-00000.warc.gz
+  size: 3269510802
+  modified: '2020-01-17T17:25:48'
+  type: WARC
+  extension: .warc.gz
+- name: www.chuvash.gks.ru-2018-12-26-cf0f8156-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.chuvash.gks.ru-2018-12-26-cf0f8156/www.chuvash.gks.ru-2018-12-26-cf0f8156-meta.warc.gz
+  size: 866644
+  modified: '2020-01-17T17:25:51'
+  type: WARC
+  extension: .warc.gz
+- name: www.chuvash.gks.ru-2018-12-26-cf0f8156.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.chuvash.gks.ru-2018-12-26-cf0f8156/www.chuvash.gks.ru-2018-12-26-cf0f8156.cdx
+  size: 6111052
+  modified: '2020-01-17T17:25:50'
+  type: CDX
+  extension: .cdx

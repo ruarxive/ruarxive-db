@@ -1,0 +1,46 @@
+id: grudininkprf-ru-2018-02-02-2fccb06e
+name: grudininkprf.ru (2018-02-02)
+url: https://grudininkprf.ru
+domain: grudininkprf.ru
+created: '2018-02-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: prescamp2018
+  slug: prescamp2018
+  name: 'Выборы президента России: сайты кандидатов, 2017–2018'
+resources:
+- name: grudininkprf.ru-2018-02-02-2fccb06e-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/grudininkprf.ru-2018-02-02-2fccb06e/grudininkprf.ru-2018-02-02-2fccb06e-00000.warc.gz
+  size: 139569070
+  modified: '2018-02-03T00:40:49'
+  type: WARC
+  extension: .warc.gz
+- name: grudininkprf.ru-2018-02-02-2fccb06e-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/grudininkprf.ru-2018-02-02-2fccb06e/grudininkprf.ru-2018-02-02-2fccb06e-meta.warc.gz
+  size: 67830
+  modified: '2018-02-03T00:40:49'
+  type: WARC
+  extension: .warc.gz
+- name: grudininkprf.ru-2018-02-02-2fccb06e.cdx
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/grudininkprf.ru-2018-02-02-2fccb06e/grudininkprf.ru-2018-02-02-2fccb06e.cdx
+  size: 492624
+  modified: '2018-02-03T00:40:49'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/grudininkprf.ru-2018-02-02-2fccb06e/wpull.db
+  size: 494592
+  modified: '2018-02-03T00:40:49'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180203/grudininkprf.ru-2018-02-02-2fccb06e/wpull.log
+  size: 698410
+  modified: '2018-02-03T00:40:49'
+  type: wpull log
+  extension: .log

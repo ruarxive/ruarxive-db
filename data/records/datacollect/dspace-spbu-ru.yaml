@@ -1,0 +1,24 @@
+id: dspace-spbu-ru
+name: Репозиторий СПбГУ (dspace.spbu.ru)
+url: https://dspace.spbu.ru
+domain: dspace.spbu.ru
+created: '2025-03-20T20:34:07'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: data.jsonl.zst
+  url: https://cdn.ruarxive.org/public/datacollect/dspace.spbu.ru/data.jsonl.zst
+  size: 25786085
+  modified: '2025-03-20T20:34:07'
+  type: ''
+  extension: .zst
+- name: data.parquet
+  url: https://cdn.ruarxive.org/public/datacollect/dspace.spbu.ru/data.parquet
+  size: 38892763
+  modified: '2024-12-25T08:55:09'
+  type: ''
+  extension: .parquet

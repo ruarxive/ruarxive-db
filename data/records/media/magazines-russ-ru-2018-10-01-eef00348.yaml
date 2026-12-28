@@ -1,0 +1,52 @@
+id: magazines-russ-ru-2018-10-01-eef00348
+name: magazines.russ.ru (2018-10-01)
+url: https://magazines.russ.ru
+domain: magazines.russ.ru
+created: '2018-10-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: media
+  slug: media
+  name: Онлайн СМИ
+resources:
+- name: magazines.russ.ru-2018-10-01-eef00348-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/media/magazines.russ.ru-2018-10-01-eef00348/magazines.russ.ru-2018-10-01-eef00348-00000.warc.gz
+  size: 5368713211
+  modified: '2020-01-16T08:51:43'
+  type: WARC
+  extension: .warc.gz
+- name: magazines.russ.ru-2018-10-01-eef00348-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/media/magazines.russ.ru-2018-10-01-eef00348/magazines.russ.ru-2018-10-01-eef00348-00001.warc.gz
+  size: 209155485
+  modified: '2020-01-16T08:48:20'
+  type: WARC
+  extension: .warc.gz
+- name: magazines.russ.ru-2018-10-01-eef00348-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/media/magazines.russ.ru-2018-10-01-eef00348/magazines.russ.ru-2018-10-01-eef00348-meta.warc.gz
+  size: 7489620
+  modified: '2020-01-16T08:47:52'
+  type: WARC
+  extension: .warc.gz
+- name: magazines.russ.ru-2018-10-01-eef00348.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/media/magazines.russ.ru-2018-10-01-eef00348/magazines.russ.ru-2018-10-01-eef00348.cdx
+  size: 84714625
+  modified: '2020-01-16T08:48:33'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/media/magazines.russ.ru-2018-10-01-eef00348/wpull.db
+  size: 59029504
+  modified: '2020-01-16T08:48:04'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/media/magazines.russ.ru-2018-10-01-eef00348/wpull.log
+  size: 125284809
+  modified: '2020-01-16T08:47:00'
+  type: wpull log
+  extension: .log

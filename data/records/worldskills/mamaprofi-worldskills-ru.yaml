@@ -1,0 +1,40 @@
+id: mamaprofi-worldskills-ru
+name: mamaprofi.worldskills.ru (2022-11-10)
+url: https://mamaprofi.worldskills.ru
+domain: mamaprofi.worldskills.ru
+created: '2022-11-10T16:55:58'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: mamaprofi.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/mamaprofi.worldskills.ru/mamaprofi.worldskills.ru.cdx
+  size: 25382
+  modified: '2022-11-10T16:55:58'
+  type: CDX
+  extension: .cdx
+- name: mamaprofi.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/mamaprofi.worldskills.ru/mamaprofi.worldskills.ru.log
+  size: 299888
+  modified: '2022-11-10T16:55:58'
+  type: wpull log
+  extension: .log
+- name: mamaprofi.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/mamaprofi.worldskills.ru/mamaprofi.worldskills.ru.warc.gz
+  size: 7701623
+  modified: '2022-11-10T16:55:58'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-mamaprofi.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/mamaprofi.worldskills.ru/sitearchive-mamaprofi.worldskills.ru.db
+  size: 77824
+  modified: '2022-11-10T16:55:58'
+  type: wpull database
+  extension: .db

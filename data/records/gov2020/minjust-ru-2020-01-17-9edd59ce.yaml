@@ -1,0 +1,52 @@
+id: minjust-ru-2020-01-17-9edd59ce
+name: minjust.ru (2020-01-17)
+url: https://minjust.ru
+domain: minjust.ru
+created: '2020-01-17'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: minjust.ru-2020-01-17-9edd59ce-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minjust.ru-2020-01-17-9edd59ce/minjust.ru-2020-01-17-9edd59ce-00000.warc.gz
+  size: 5373922110
+  modified: '2020-01-18T21:09:01'
+  type: WARC
+  extension: .warc.gz
+- name: minjust.ru-2020-01-17-9edd59ce-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minjust.ru-2020-01-17-9edd59ce/minjust.ru-2020-01-17-9edd59ce-00001.warc.gz
+  size: 5374171873
+  modified: '2020-01-20T13:41:06'
+  type: WARC
+  extension: .warc.gz
+- name: minjust.ru-2020-01-17-9edd59ce-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minjust.ru-2020-01-17-9edd59ce/minjust.ru-2020-01-17-9edd59ce-00002.warc.gz
+  size: 3014841552
+  modified: '2020-01-22T02:04:13'
+  type: WARC
+  extension: .warc.gz
+- name: minjust.ru-2020-01-17-9edd59ce.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minjust.ru-2020-01-17-9edd59ce/minjust.ru-2020-01-17-9edd59ce.cdx
+  size: 25002968
+  modified: '2020-01-22T02:04:13'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minjust.ru-2020-01-17-9edd59ce/wpull.db
+  size: 39326720
+  modified: '2020-01-22T02:04:13'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minjust.ru-2020-01-17-9edd59ce/wpull.log
+  size: 37220561
+  modified: '2020-01-22T02:04:13'
+  type: wpull log
+  extension: .log

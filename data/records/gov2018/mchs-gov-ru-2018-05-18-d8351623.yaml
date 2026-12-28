@@ -1,0 +1,46 @@
+id: mchs-gov-ru-2018-05-18-d8351623
+name: mchs.gov.ru (2018-05-18)
+url: https://mchs.gov.ru
+domain: mchs.gov.ru
+created: '2018-05-18'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: mchs.gov.ru-2018-05-18-d8351623-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/mchs.gov.ru-2018-05-18-d8351623/mchs.gov.ru-2018-05-18-d8351623-00000.warc.gz
+  size: 143470585
+  modified: '2020-01-17T18:36:52'
+  type: WARC
+  extension: .warc.gz
+- name: mchs.gov.ru-2018-05-18-d8351623-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/mchs.gov.ru-2018-05-18-d8351623/mchs.gov.ru-2018-05-18-d8351623-meta.warc.gz
+  size: 29243
+  modified: '2020-01-17T18:36:46'
+  type: WARC
+  extension: .warc.gz
+- name: mchs.gov.ru-2018-05-18-d8351623.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/mchs.gov.ru-2018-05-18-d8351623/mchs.gov.ru-2018-05-18-d8351623.cdx
+  size: 194487
+  modified: '2020-01-17T18:36:47'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/mchs.gov.ru-2018-05-18-d8351623/wpull.db
+  size: 217088
+  modified: '2020-01-17T18:36:47'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/mchs.gov.ru-2018-05-18-d8351623/wpull.log
+  size: 286373
+  modified: '2020-01-17T18:36:46'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,124 @@
+id: xn--80abucjiibhv9a-xn--p1ai-2018-05-08-d5458ea2
+name: минобрнауки.рф (2018-05-08)
+url: https://xn--80abucjiibhv9a.xn--p1ai
+domain: xn--80abucjiibhv9a.xn--p1ai
+created: '2018-05-08'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/wpull.db
+  size: 137810944
+  modified: '2018-05-13T00:14:29'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/wpull.log
+  size: 170459611
+  modified: '2018-05-13T00:14:29'
+  type: wpull log
+  extension: .log
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00000.warc.gz
+  size: 6580712648
+  modified: '2018-05-08T21:21:20'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00001.warc.gz
+  size: 5369980480
+  modified: '2018-05-09T01:24:05'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00002.warc.gz
+  size: 5499601544
+  modified: '2018-05-09T02:59:54'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00003.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00003.warc.gz
+  size: 5450382626
+  modified: '2018-05-09T03:34:31'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00004.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00004.warc.gz
+  size: 5397947390
+  modified: '2018-05-09T09:02:42'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00005.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00005.warc.gz
+  size: 5368765028
+  modified: '2018-05-09T12:29:45'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00006.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00006.warc.gz
+  size: 5510161470
+  modified: '2018-05-09T14:53:34'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00007.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00007.warc.gz
+  size: 5409628621
+  modified: '2018-05-09T16:07:05'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00008.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00008.warc.gz
+  size: 5420377192
+  modified: '2018-05-09T17:46:24'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00009.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00009.warc.gz
+  size: 5713417507
+  modified: '2018-05-09T18:49:18'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00010.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00010.warc.gz
+  size: 5369528869
+  modified: '2018-05-09T21:16:49'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00011.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00011.warc.gz
+  size: 5372050463
+  modified: '2018-05-10T00:37:03'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00012.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00012.warc.gz
+  size: 5368710124
+  modified: '2018-05-11T04:05:19'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00013.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-00013.warc.gz
+  size: 929759978
+  modified: '2018-05-13T00:14:28'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2-meta.warc.gz
+  size: 8464533
+  modified: '2018-05-13T00:14:37'
+  type: WARC
+  extension: .warc.gz
+- name: xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2/xn--80abucjiibhv9a.xn--p1ai-2018-05-08-d5458ea2.cdx
+  size: 116865985
+  modified: '2018-05-13T00:14:28'
+  type: CDX
+  extension: .cdx

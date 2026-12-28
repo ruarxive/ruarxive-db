@@ -1,0 +1,40 @@
+id: aid-corpmsp-ru
+name: aid.corpmsp.ru (2020-12-04)
+url: https://aid.corpmsp.ru
+domain: aid.corpmsp.ru
+created: '2020-12-04T20:27:27'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: aid.corpmsp.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/aid.corpmsp.ru/aid.corpmsp.ru.cdx
+  size: 137728
+  modified: '2020-12-04T20:27:26'
+  type: CDX
+  extension: .cdx
+- name: aid.corpmsp.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/aid.corpmsp.ru/aid.corpmsp.ru.db
+  size: 434176
+  modified: '2020-12-04T20:27:27'
+  type: ''
+  extension: .db
+- name: aid.corpmsp.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/aid.corpmsp.ru/aid.corpmsp.ru.log
+  size: 226525
+  modified: '2020-12-04T20:27:27'
+  type: wpull log
+  extension: .log
+- name: aid.corpmsp.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/aid.corpmsp.ru/aid.corpmsp.ru.warc.gz
+  size: 20930781
+  modified: '2020-12-04T20:27:27'
+  type: WARC
+  extension: .warc.gz

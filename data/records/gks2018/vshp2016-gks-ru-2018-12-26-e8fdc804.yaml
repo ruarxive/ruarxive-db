@@ -1,0 +1,46 @@
+id: vshp2016-gks-ru-2018-12-26-e8fdc804
+name: vshp2016.gks.ru (2018-12-26)
+url: https://vshp2016.gks.ru
+domain: vshp2016.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: vshp2016.gks.ru-2018-12-26-e8fdc804-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/vshp2016.gks.ru-2018-12-26-e8fdc804/vshp2016.gks.ru-2018-12-26-e8fdc804-00000.warc.gz
+  size: 30037
+  modified: '2020-01-17T17:47:17'
+  type: WARC
+  extension: .warc.gz
+- name: vshp2016.gks.ru-2018-12-26-e8fdc804-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/vshp2016.gks.ru-2018-12-26-e8fdc804/vshp2016.gks.ru-2018-12-26-e8fdc804-meta.warc.gz
+  size: 3057
+  modified: '2020-01-17T17:56:29'
+  type: WARC
+  extension: .warc.gz
+- name: vshp2016.gks.ru-2018-12-26-e8fdc804.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/vshp2016.gks.ru-2018-12-26-e8fdc804/vshp2016.gks.ru-2018-12-26-e8fdc804.cdx
+  size: 777
+  modified: '2020-01-17T17:47:18'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/vshp2016.gks.ru-2018-12-26-e8fdc804/wpull.db
+  size: 10240
+  modified: '2020-01-17T17:56:50'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/vshp2016.gks.ru-2018-12-26-e8fdc804/wpull.log
+  size: 1640
+  modified: '2020-01-17T17:56:29'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,24 @@
+id: cbr-ru-bankbenef
+name: 'Банк России: бенефициары кредитных организаций (creditorgs_benef)'
+url: https://cbr.ru
+domain: cbr.ru
+created: '2021-04-14T08:31:36'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: creditorgs_benef_20201229.zip
+  url: https://cdn.ruarxive.org/public/datacollect/cbr.ru/bankbenef/creditorgs_benef_20201229.zip
+  size: 851241084
+  modified: '2020-12-29T17:10:52'
+  type: ''
+  extension: .zip
+- name: creditorgs_benef_20210414.zip
+  url: https://cdn.ruarxive.org/public/datacollect/cbr.ru/bankbenef/creditorgs_benef_20210414.zip
+  size: 900613749
+  modified: '2021-04-14T08:31:36'
+  type: ''
+  extension: .zip

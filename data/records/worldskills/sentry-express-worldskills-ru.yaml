@@ -1,0 +1,40 @@
+id: sentry-express-worldskills-ru
+name: sentry.express.worldskills.ru (2022-11-10)
+url: https://sentry.express.worldskills.ru
+domain: sentry.express.worldskills.ru
+created: '2022-11-10T13:51:01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: sentry.express.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/sentry.express.worldskills.ru/sentry.express.worldskills.ru.cdx
+  size: 75438
+  modified: '2022-11-10T13:51:01'
+  type: CDX
+  extension: .cdx
+- name: sentry.express.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/sentry.express.worldskills.ru/sentry.express.worldskills.ru.log
+  size: 731362
+  modified: '2022-11-10T13:51:01'
+  type: wpull log
+  extension: .log
+- name: sentry.express.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/sentry.express.worldskills.ru/sentry.express.worldskills.ru.warc.gz
+  size: 1522037
+  modified: '2022-11-10T13:51:01'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-sentry.express.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/sentry.express.worldskills.ru/sitearchive-sentry.express.worldskills.ru.db
+  size: 155648
+  modified: '2022-11-10T13:51:01'
+  type: wpull database
+  extension: .db

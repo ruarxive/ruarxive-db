@@ -1,0 +1,34 @@
+id: auto-projects-mintrans-ru
+name: auto.projects.mintrans.ru (2022-02-19)
+url: https://auto.projects.mintrans.ru
+domain: auto.projects.mintrans.ru
+created: '2022-02-19T18:02:38'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: auto.projects.mintrans.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/auto.projects.mintrans.ru/auto.projects.mintrans.ru.log
+  size: 13061
+  modified: '2022-02-19T18:02:37'
+  type: wpull log
+  extension: .log
+- name: auto.projects.mintrans.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/auto.projects.mintrans.ru/auto.projects.mintrans.ru.warc.gz
+  size: 17263776
+  modified: '2022-02-19T18:02:38'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-auto.projects.mintrans.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/auto.projects.mintrans.ru/sitearchive-auto.projects.mintrans.ru.db
+  size: 69632
+  modified: '2022-02-19T18:02:38'
+  type: wpull database
+  extension: .db

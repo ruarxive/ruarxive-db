@@ -1,0 +1,46 @@
+id: conference-open-gov-ru-2018-04-01-00ae688b
+name: conference.open.gov.ru (2018-04-01)
+url: https://conference.open.gov.ru
+domain: conference.open.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: conference.open.gov.ru-2018-04-01-00ae688b-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/conference.open.gov.ru-2018-04-01-00ae688b/conference.open.gov.ru-2018-04-01-00ae688b-00000.warc.gz
+  size: 235014237
+  modified: '2018-04-01T23:15:04'
+  type: WARC
+  extension: .warc.gz
+- name: conference.open.gov.ru-2018-04-01-00ae688b-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/conference.open.gov.ru-2018-04-01-00ae688b/conference.open.gov.ru-2018-04-01-00ae688b-meta.warc.gz
+  size: 35561
+  modified: '2018-04-01T23:15:26'
+  type: WARC
+  extension: .warc.gz
+- name: conference.open.gov.ru-2018-04-01-00ae688b.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/conference.open.gov.ru-2018-04-01-00ae688b/conference.open.gov.ru-2018-04-01-00ae688b.cdx
+  size: 232051
+  modified: '2018-04-01T23:15:04'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/conference.open.gov.ru-2018-04-01-00ae688b/wpull.db
+  size: 242688
+  modified: '2018-04-01T23:15:26'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/conference.open.gov.ru-2018-04-01-00ae688b/wpull.log
+  size: 327830
+  modified: '2018-04-01T23:15:26'
+  type: wpull log
+  extension: .log

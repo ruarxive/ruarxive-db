@@ -1,0 +1,40 @@
+id: bricsfschallenge-worldskills-ru
+name: bricsfschallenge.worldskills.ru (2022-11-10)
+url: https://bricsfschallenge.worldskills.ru
+domain: bricsfschallenge.worldskills.ru
+created: '2022-11-10T12:22:39'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: bricsfschallenge.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/bricsfschallenge.worldskills.ru/bricsfschallenge.worldskills.ru.cdx
+  size: 12899
+  modified: '2022-11-10T12:22:39'
+  type: CDX
+  extension: .cdx
+- name: bricsfschallenge.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/bricsfschallenge.worldskills.ru/bricsfschallenge.worldskills.ru.log
+  size: 154974
+  modified: '2022-11-10T12:22:39'
+  type: wpull log
+  extension: .log
+- name: bricsfschallenge.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/bricsfschallenge.worldskills.ru/bricsfschallenge.worldskills.ru.warc.gz
+  size: 1052914
+  modified: '2022-11-10T12:22:39'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-bricsfschallenge.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/bricsfschallenge.worldskills.ru/sitearchive-bricsfschallenge.worldskills.ru.db
+  size: 69632
+  modified: '2022-11-10T12:22:40'
+  type: wpull database
+  extension: .db

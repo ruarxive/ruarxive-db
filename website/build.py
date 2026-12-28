@@ -211,6 +211,10 @@ class Website:
         self.folders = self.make_folders()
 
     def make_record(self, data: Dict, files: List[Dict]) -> Dict:
+        # A copy in the same storage is shown as a link next to the original, not as one more file.
+        # A copy in Backblaze has the path of the original.
+        copies = {path for f in files for url in f['mirrors'] if (path := v2.storage_path(url)) != f['path']}
+        files = [f for f in files if f['path'] not in copies]
         domain = data.get('domain') or next((f['resource'] for f in files), '')
         # `created` is the capture date of the records imported from the storage; the curated ones have a source.
         captured = str(data.get('date') or ('' if data.get('source') else data.get('created')) or '')[:10]
@@ -289,11 +293,21 @@ class Website:
         return sorted(folders, key=lambda f: -f['size'])
 
     def moved_folders(self) -> Dict[str, str]:
-        """Folders of the catalog with their collections: a link made before a folder was described must still work."""
+        """Folder of the catalog -> page of its record, or of its collection when it has several records.
+
+        A link made before the folder was described must still work.
+        """
         own = {f['name'] for f in self.folders}
-        files = v2.group([f for f in self.files if f['catalogued']], lambda f: v2.folder_of(f['path']))
-        return {folder: Counter(f['collection'] for f in found).most_common(1)[0][0]
-                for folder, found in files.items() if folder not in own}
+        moved = {}
+        for folder, found in v2.group([f for f in self.files if f['catalogued']], lambda f: v2.folder_of(f['path'])).items():
+            records = {f['record'] for f in found}
+            if folder in own:
+                continue
+            if len(records) == 1 and None not in records:
+                moved[folder] = f'/records/{records.pop()}/'
+            else:
+                moved[folder] = f"/collections/{Counter(f['collection'] for f in found).most_common(1)[0][0]}/"
+        return moved
 
     def search_index(self) -> Dict:
         """Rows [site, slug or '', record ID, name, collection, date, bytes, address when it is not a home page]."""
@@ -391,8 +405,8 @@ def build(project_root: Path, output_dir: Path, base_url: str = BASE_URL) -> Web
         page(f"/collections/{c['slug']}/", 'collection.html', collection=c, sites=website.sites)
     for folder in website.folders:
         page(f"/folders/{folder['name']}", 'folder.html', folder=folder, max_files=MAX_FILES)
-    for folder, slug in website.moved_folders().items():
-        page(f'/folders/{folder}', 'moved.html', listed=False, target=f'/collections/{slug}/')
+    for folder, target in website.moved_folders().items():
+        page(f'/folders/{folder}', 'moved.html', listed=False, target=target)
     for r in website.records:
         site = website.sites.get(r['site'])
         page(f"/records/{r['id']}/", 'record.html', record=r, site=site, files=file_groups(r['files']),

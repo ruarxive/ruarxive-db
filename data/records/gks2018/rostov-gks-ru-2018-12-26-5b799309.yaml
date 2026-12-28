@@ -1,0 +1,46 @@
+id: rostov-gks-ru-2018-12-26-5b799309
+name: rostov.gks.ru (2018-12-26)
+url: https://rostov.gks.ru
+domain: rostov.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: rostov.gks.ru-2018-12-26-5b799309-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/rostov.gks.ru-2018-12-26-5b799309/rostov.gks.ru-2018-12-26-5b799309-00000.warc.gz
+  size: 1180587176
+  modified: '2020-01-17T17:16:36'
+  type: WARC
+  extension: .warc.gz
+- name: rostov.gks.ru-2018-12-26-5b799309-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/rostov.gks.ru-2018-12-26-5b799309/rostov.gks.ru-2018-12-26-5b799309-meta.warc.gz
+  size: 795779
+  modified: '2020-01-17T17:17:06'
+  type: WARC
+  extension: .warc.gz
+- name: rostov.gks.ru-2018-12-26-5b799309.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/rostov.gks.ru-2018-12-26-5b799309/rostov.gks.ru-2018-12-26-5b799309.cdx
+  size: 5668001
+  modified: '2020-01-17T17:17:04'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/rostov.gks.ru-2018-12-26-5b799309/wpull.db
+  size: 10062848
+  modified: '2020-01-17T17:17:05'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/rostov.gks.ru-2018-12-26-5b799309/wpull.log
+  size: 8811708
+  modified: '2020-01-17T17:16:46'
+  type: wpull log
+  extension: .log

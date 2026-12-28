@@ -1,0 +1,46 @@
+id: yar-gks-ru-2018-12-26-57068340
+name: yar.gks.ru (2018-12-26)
+url: https://yar.gks.ru
+domain: yar.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/yar.gks.ru-2018-12-26-57068340/wpull.db
+  size: 8529920
+  modified: '2020-01-17T16:20:07'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/yar.gks.ru-2018-12-26-57068340/wpull.log
+  size: 7339082
+  modified: '2020-01-17T16:20:04'
+  type: wpull log
+  extension: .log
+- name: yar.gks.ru-2018-12-26-57068340-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/yar.gks.ru-2018-12-26-57068340/yar.gks.ru-2018-12-26-57068340-00000.warc.gz
+  size: 910869259
+  modified: '2020-01-17T16:20:38'
+  type: WARC
+  extension: .warc.gz
+- name: yar.gks.ru-2018-12-26-57068340-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/yar.gks.ru-2018-12-26-57068340/yar.gks.ru-2018-12-26-57068340-meta.warc.gz
+  size: 654784
+  modified: '2020-01-17T16:20:05'
+  type: WARC
+  extension: .warc.gz
+- name: yar.gks.ru-2018-12-26-57068340.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/yar.gks.ru-2018-12-26-57068340/yar.gks.ru-2018-12-26-57068340.cdx
+  size: 4700056
+  modified: '2020-01-17T16:20:08'
+  type: CDX
+  extension: .cdx

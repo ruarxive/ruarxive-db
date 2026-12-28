@@ -1,0 +1,52 @@
+id: forum-minsvyaz-ru-2018-04-01-6f9220b8
+name: forum.minsvyaz.ru (2018-04-01)
+url: https://forum.minsvyaz.ru
+domain: forum.minsvyaz.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: forum.minsvyaz.ru-2018-04-01-6f9220b8-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/forum.minsvyaz.ru-2018-04-01-6f9220b8/forum.minsvyaz.ru-2018-04-01-6f9220b8-00000.warc.gz
+  size: 5601861475
+  modified: '2018-04-01T23:58:03'
+  type: WARC
+  extension: .warc.gz
+- name: forum.minsvyaz.ru-2018-04-01-6f9220b8-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/forum.minsvyaz.ru-2018-04-01-6f9220b8/forum.minsvyaz.ru-2018-04-01-6f9220b8-00001.warc.gz
+  size: 506225115
+  modified: '2018-04-02T00:08:17'
+  type: WARC
+  extension: .warc.gz
+- name: forum.minsvyaz.ru-2018-04-01-6f9220b8-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/forum.minsvyaz.ru-2018-04-01-6f9220b8/forum.minsvyaz.ru-2018-04-01-6f9220b8-meta.warc.gz
+  size: 59003
+  modified: '2018-04-02T00:08:18'
+  type: WARC
+  extension: .warc.gz
+- name: forum.minsvyaz.ru-2018-04-01-6f9220b8.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/forum.minsvyaz.ru-2018-04-01-6f9220b8/forum.minsvyaz.ru-2018-04-01-6f9220b8.cdx
+  size: 499869
+  modified: '2018-04-02T00:08:17'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/forum.minsvyaz.ru-2018-04-01-6f9220b8/wpull.db
+  size: 484352
+  modified: '2018-04-02T00:08:17'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/forum.minsvyaz.ru-2018-04-01-6f9220b8/wpull.log
+  size: 677559
+  modified: '2018-04-02T00:08:18'
+  type: wpull log
+  extension: .log

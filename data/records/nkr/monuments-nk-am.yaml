@@ -1,0 +1,40 @@
+id: monuments-nk-am
+name: monuments.nk.am (2023-09-23)
+url: https://monuments.nk.am
+domain: monuments.nk.am
+created: '2023-09-23T10:56:51'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: monuments.nk.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/monuments.nk.am/monuments.nk.am.cdx
+  size: 1785322
+  modified: '2023-09-23T10:56:51'
+  type: CDX
+  extension: .cdx
+- name: monuments.nk.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/monuments.nk.am/monuments.nk.am.log
+  size: 19290807
+  modified: '2023-09-23T10:56:51'
+  type: wpull log
+  extension: .log
+- name: monuments.nk.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/monuments.nk.am/monuments.nk.am.warc.gz
+  size: 479891897
+  modified: '2023-09-23T10:56:51'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-monuments.nk.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/monuments.nk.am/sitearchive-monuments.nk.am.db
+  size: 2314240
+  modified: '2023-09-23T10:56:51'
+  type: wpull database
+  extension: .db

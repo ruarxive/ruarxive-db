@@ -1,0 +1,64 @@
+id: pfr-gov-ru
+name: pfr.gov.ru (2022-07-19)
+url: https://pfr.gov.ru
+domain: pfr.gov.ru
+created: '2022-07-19T17:36:44'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: metadata.csv
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/pfr.gov.ru/metadata.csv
+  size: 15554
+  modified: '2022-07-26T13:43:09'
+  type: ''
+  extension: .csv
+- name: pfr.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/pfr.gov.ru/pfr.gov.ru.cdx
+  size: 31303225
+  modified: '2022-07-19T17:36:44'
+  type: CDX
+  extension: .cdx
+- name: pfr.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/pfr.gov.ru/pfr.gov.ru.log
+  size: 353053211
+  modified: '2022-07-19T17:36:45'
+  type: wpull log
+  extension: .log
+- name: pfr.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/pfr.gov.ru/pfr.gov.ru.warc.gz
+  size: 54214827127
+  modified: '2022-07-19T17:36:44'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-pfr.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/pfr.gov.ru/sitearchive-pfr.gov.ru.db
+  size: 47296512
+  modified: '2022-07-19T17:36:39'
+  type: wpull database
+  extension: .db
+- name: sitearchive-pfr.gov.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/pfr.gov.ru/sitearchive-pfr.gov.ru.db-shm
+  size: 32768
+  modified: '2022-07-19T17:36:45'
+  type: service
+  extension: .db-shm
+- name: sitearchive-pfr.gov.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/pfr.gov.ru/sitearchive-pfr.gov.ru.db-wal
+  size: 4177712
+  modified: '2022-07-19T17:36:44'
+  type: service
+  extension: .db-wal
+- name: warcdump.py
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/pfr.gov.ru/warcdump.py
+  size: 7757
+  modified: '2019-04-20T12:44:56'
+  type: ''
+  extension: .py

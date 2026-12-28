@@ -1,0 +1,40 @@
+id: gov-ru-20210816
+name: gov.ru (2021-08-16)
+url: https://www.gov.ru
+domain: gov.ru
+created: '2021-08-16T07:26:18'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2021
+  slug: gov2021
+  name: Государственные сайты, 2021
+resources:
+- name: runwpull.sh
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/www.gov.ru/runwpull.sh
+  size: 508
+  modified: '2021-08-16T07:24:27'
+  type: ''
+  extension: .sh
+- name: sitearchive-www.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/www.gov.ru/sitearchive-www.gov.ru.db
+  size: 176128
+  modified: '2021-08-16T07:26:18'
+  type: wpull database
+  extension: .db
+- name: www.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/www.gov.ru/www.gov.ru.log
+  size: 54273
+  modified: '2021-08-16T07:26:18'
+  type: wpull log
+  extension: .log
+- name: www.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/www.gov.ru/www.gov.ru.warc.gz
+  size: 46932810
+  modified: '2021-08-16T07:26:18'
+  type: WARC
+  extension: .warc.gz

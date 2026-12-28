@@ -1,0 +1,40 @@
+id: fscamp-worldskills-ru
+name: fscamp.worldskills.ru (2022-11-10)
+url: https://fscamp.worldskills.ru
+domain: fscamp.worldskills.ru
+created: '2022-11-10T16:55:59'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: fscamp.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/fscamp.worldskills.ru/fscamp.worldskills.ru.cdx
+  size: 32857
+  modified: '2022-11-10T16:55:59'
+  type: CDX
+  extension: .cdx
+- name: fscamp.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/fscamp.worldskills.ru/fscamp.worldskills.ru.log
+  size: 390345
+  modified: '2022-11-10T16:55:59'
+  type: wpull log
+  extension: .log
+- name: fscamp.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/fscamp.worldskills.ru/fscamp.worldskills.ru.warc.gz
+  size: 6541056
+  modified: '2022-11-10T16:55:59'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-fscamp.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/fscamp.worldskills.ru/sitearchive-fscamp.worldskills.ru.db
+  size: 94208
+  modified: '2022-11-10T16:56:00'
+  type: wpull database
+  extension: .db

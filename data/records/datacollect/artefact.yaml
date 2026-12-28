@@ -1,0 +1,22 @@
+id: artefact
+name: 'artefact: набор данных'
+created: '2021-10-18T18:54:58'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: README.md
+  url: https://cdn.ruarxive.org/public/datacollect/artefact/README.md
+  size: 648
+  modified: '2021-10-18T18:54:58'
+  type: ''
+  extension: .md
+- name: artefact.zip
+  url: https://cdn.ruarxive.org/public/datacollect/artefact/artefact.zip
+  size: 5561906068
+  modified: '2021-10-18T18:31:17'
+  type: ''
+  extension: .zip

@@ -1,0 +1,34 @@
+id: topos-memo-ru-20211112
+name: topos.memo.ru (2021-11-12)
+url: https://topos.memo.ru
+domain: topos.memo.ru
+created: '2021-11-12T22:01:38'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: memorial2021
+  slug: memorial2021
+  name: «Мемориал», 2021
+resources:
+- name: sitearchive-topos.memo.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/topos.memo.ru/sitearchive-topos.memo.ru.db
+  size: 512000
+  modified: '2021-11-12T22:01:38'
+  type: wpull database
+  extension: .db
+- name: topos.memo.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/topos.memo.ru/topos.memo.ru.log
+  size: 953017
+  modified: '2021-11-12T22:01:37'
+  type: wpull log
+  extension: .log
+- name: topos.memo.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/topos.memo.ru/topos.memo.ru.warc.gz
+  size: 192629614
+  modified: '2021-11-12T22:01:38'
+  type: WARC
+  extension: .warc.gz

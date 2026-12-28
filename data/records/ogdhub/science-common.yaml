@@ -1,0 +1,64 @@
+id: science-common
+name: Справочники ГРНТИ и МКБ-10
+created: '2013-08-17T15:34:36'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: opendata.tmpl
+  url: https://cdn.ruarxive.org/public/OGDHub/science_common/GRNTI/opendata.tmpl
+  size: 2751
+  modified: '2013-08-17T15:34:36'
+  type: ''
+  extension: .tmpl
+- name: opendata.xml
+  url: https://cdn.ruarxive.org/public/OGDHub/science_common/GRNTI/opendata.xml
+  size: 3756
+  modified: '2013-08-17T14:34:35'
+  type: ''
+  extension: .xml
+- name: opendatatable.tmpl
+  url: https://cdn.ruarxive.org/public/OGDHub/science_common/GRNTI/opendatatable.tmpl
+  size: 240
+  modified: '2013-08-17T14:34:33'
+  type: ''
+  extension: .tmpl
+- name: grnti.dbf
+  url: https://cdn.ruarxive.org/public/OGDHub/science_common/GRNTI/raw/grnti.dbf
+  size: 2146073
+  modified: '2013-08-17T15:34:32'
+  type: ''
+  extension: .dbf
+- name: science_common_grnti.csv
+  url: https://cdn.ruarxive.org/public/OGDHub/science_common/GRNTI/science_common_grnti.csv
+  size: 618433
+  modified: '2013-08-17T14:34:20'
+  type: ''
+  extension: .csv
+- name: science_common_grnti.tsv
+  url: https://cdn.ruarxive.org/public/OGDHub/science_common/GRNTI/science_common_grnti.tsv
+  size: 618433
+  modified: '2013-08-17T14:34:20'
+  type: ''
+  extension: .tsv
+- name: science_common_grnti.xml
+  url: https://cdn.ruarxive.org/public/OGDHub/science_common/GRNTI/science_common_grnti.xml
+  size: 1613398
+  modified: '2013-08-17T14:34:19'
+  type: ''
+  extension: .xml
+- name: opendata.xml
+  url: https://cdn.ruarxive.org/public/OGDHub/science_common/MKB10/opendata.xml
+  size: 2615
+  modified: '2013-08-17T14:34:18'
+  type: ''
+  extension: .xml
+- name: science_common_mkb10.csv
+  url: https://cdn.ruarxive.org/public/OGDHub/science_common/MKB10/science_common_mkb10.csv
+  size: 1335314
+  modified: '2013-08-17T14:34:17'
+  type: ''
+  extension: .csv

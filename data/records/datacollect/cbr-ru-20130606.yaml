@@ -1,0 +1,18 @@
+id: cbr-ru-20130606
+name: 'Банк России: значения показателей (indvalues)'
+url: https://cbr.ru
+domain: cbr.ru
+created: '2013-06-06'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: indvalues.7z
+  url: https://cdn.ruarxive.org/public/datacollect/cbr.ru/data_20130606/indvalues.7z
+  size: 8411590
+  modified: '2013-08-06T20:06:29'
+  type: ''
+  extension: .7z

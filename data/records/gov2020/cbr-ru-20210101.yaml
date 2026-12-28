@@ -1,0 +1,40 @@
+id: cbr-ru-20210101
+name: cbr.ru (2021-01-01)
+url: https://cbr.ru
+domain: cbr.ru
+created: '2021-01-01T20:26:59'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: cbr.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/cbr.ru/cbr.ru.cdx
+  size: 58150
+  modified: '2021-01-01T20:26:59'
+  type: CDX
+  extension: .cdx
+- name: cbr.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/cbr.ru/cbr.ru.db
+  size: 367075328
+  modified: '2021-01-01T20:29:49'
+  type: ''
+  extension: .db
+- name: cbr.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/cbr.ru/cbr.ru.log
+  size: 49500512
+  modified: '2021-01-01T20:26:59'
+  type: wpull log
+  extension: .log
+- name: cbr.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/cbr.ru/cbr.ru.warc.gz
+  size: 39752275166
+  modified: '2021-01-01T20:26:59'
+  type: WARC
+  extension: .warc.gz

@@ -1,0 +1,46 @@
+id: minfin-ru-2018-05-08-5e62a944
+name: minfin.ru (2018-05-08)
+url: https://minfin.ru
+domain: minfin.ru
+created: '2018-05-08'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: minfin.ru-2018-05-08-5e62a944-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minfin.ru-2018-05-08-5e62a944/minfin.ru-2018-05-08-5e62a944-00000.warc.gz
+  size: 61011741
+  modified: '2020-01-16T23:30:20'
+  type: WARC
+  extension: .warc.gz
+- name: minfin.ru-2018-05-08-5e62a944-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minfin.ru-2018-05-08-5e62a944/minfin.ru-2018-05-08-5e62a944-meta.warc.gz
+  size: 129721
+  modified: '2020-01-16T23:30:14'
+  type: WARC
+  extension: .warc.gz
+- name: minfin.ru-2018-05-08-5e62a944.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minfin.ru-2018-05-08-5e62a944/minfin.ru-2018-05-08-5e62a944.cdx
+  size: 1023273
+  modified: '2020-01-16T23:30:16'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minfin.ru-2018-05-08-5e62a944/wpull.db
+  size: 863232
+  modified: '2020-01-16T23:30:16'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minfin.ru-2018-05-08-5e62a944/wpull.log
+  size: 1525363
+  modified: '2020-01-16T23:30:14'
+  type: wpull log
+  extension: .log

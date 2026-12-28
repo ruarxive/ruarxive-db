@@ -1,0 +1,40 @@
+id: favt-gov-ru
+name: favt.gov.ru (2022-04-01)
+url: https://favt.gov.ru
+domain: favt.gov.ru
+created: '2022-04-01T17:04:43'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: favt.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/favt.gov.ru/favt.gov.ru.cdx
+  size: 6804637
+  modified: '2022-04-01T17:04:43'
+  type: CDX
+  extension: .cdx
+- name: favt.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/favt.gov.ru/favt.gov.ru.log
+  size: 108833306
+  modified: '2022-04-01T18:33:15'
+  type: wpull log
+  extension: .log
+- name: favt.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/favt.gov.ru/favt.gov.ru.warc.gz
+  size: 15579566833
+  modified: '2022-04-01T17:04:43'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-favt.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/favt.gov.ru/sitearchive-favt.gov.ru.db
+  size: 81858560
+  modified: '2022-04-01T18:33:15'
+  type: wpull database
+  extension: .db

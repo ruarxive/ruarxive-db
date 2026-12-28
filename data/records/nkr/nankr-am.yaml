@@ -1,0 +1,40 @@
+id: nankr-am
+name: nankr.am (2023-09-23)
+url: https://www.nankr.am
+domain: nankr.am
+created: '2023-09-23T08:35:16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: sitearchive-www.nankr.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.nankr.am/sitearchive-www.nankr.am.db
+  size: 19132416
+  modified: '2023-09-23T01:13:46'
+  type: wpull database
+  extension: .db
+- name: www.nankr.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.nankr.am/www.nankr.am.cdx
+  size: 5423949
+  modified: '2023-09-23T01:13:46'
+  type: CDX
+  extension: .cdx
+- name: www.nankr.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.nankr.am/www.nankr.am.log
+  size: 85670600
+  modified: '2023-09-23T08:35:16'
+  type: wpull log
+  extension: .log
+- name: www.nankr.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.nankr.am/www.nankr.am.warc.gz
+  size: 13044620892
+  modified: '2023-09-23T08:35:16'
+  type: WARC
+  extension: .warc.gz

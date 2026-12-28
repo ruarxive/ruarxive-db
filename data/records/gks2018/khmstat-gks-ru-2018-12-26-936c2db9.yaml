@@ -1,0 +1,44 @@
+id: khmstat-gks-ru-2018-12-26-936c2db9
+name: khmstat.gks.ru (2018-12-26)
+url: https://khmstat.gks.ru
+domain: khmstat.gks.ru
+created: '2018-12-26'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: khmstat.gks.ru-2018-12-26-936c2db9-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/khmstat.gks.ru-2018-12-26-936c2db9/khmstat.gks.ru-2018-12-26-936c2db9-00000.warc.gz
+  size: 5783
+  modified: '2020-01-17T18:22:03'
+  type: WARC
+  extension: .warc.gz
+- name: khmstat.gks.ru-2018-12-26-936c2db9-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/khmstat.gks.ru-2018-12-26-936c2db9/khmstat.gks.ru-2018-12-26-936c2db9-meta.warc.gz
+  size: 2919
+  modified: '2020-01-17T18:22:03'
+  type: WARC
+  extension: .warc.gz
+- name: khmstat.gks.ru-2018-12-26-936c2db9.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/khmstat.gks.ru-2018-12-26-936c2db9/khmstat.gks.ru-2018-12-26-936c2db9.cdx
+  size: 575
+  modified: '2020-01-17T18:21:35'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/khmstat.gks.ru-2018-12-26-936c2db9/wpull.db
+  size: 10240
+  modified: '2020-01-17T18:21:54'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/khmstat.gks.ru-2018-12-26-936c2db9/wpull.log
+  size: 1151
+  modified: '2020-01-17T18:21:03'
+  type: wpull log
+  extension: .log

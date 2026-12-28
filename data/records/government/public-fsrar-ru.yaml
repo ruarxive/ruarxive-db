@@ -1,0 +1,34 @@
+id: public-fsrar-ru
+name: public.fsrar.ru (2022-02-20)
+url: https://public.fsrar.ru
+domain: public.fsrar.ru
+created: '2022-02-20T14:25:09'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: public.fsrar.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/public.fsrar.ru/public.fsrar.ru.log
+  size: 12518549
+  modified: '2022-02-20T14:25:08'
+  type: wpull log
+  extension: .log
+- name: public.fsrar.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/public.fsrar.ru/public.fsrar.ru.warc.gz
+  size: 14608733564
+  modified: '2022-02-20T14:25:09'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-public.fsrar.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/public.fsrar.ru/sitearchive-public.fsrar.ru.db
+  size: 10809344
+  modified: '2022-02-20T14:25:09'
+  type: wpull database
+  extension: .db

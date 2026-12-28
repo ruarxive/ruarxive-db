@@ -1,0 +1,38 @@
+id: lms-worldskills-ru
+name: lms.worldskills.ru (2022-11-10)
+url: https://lms.worldskills.ru
+domain: lms.worldskills.ru
+created: '2022-11-10T16:55:03'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: lms.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/lms.worldskills.ru/lms.worldskills.ru.cdx
+  size: 521
+  modified: '2022-11-10T16:55:02'
+  type: CDX
+  extension: .cdx
+- name: lms.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/lms.worldskills.ru/lms.worldskills.ru.log
+  size: 18405
+  modified: '2022-11-10T16:55:03'
+  type: wpull log
+  extension: .log
+- name: lms.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/lms.worldskills.ru/lms.worldskills.ru.warc.gz
+  size: 5834
+  modified: '2022-11-10T16:55:03'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-lms.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/lms.worldskills.ru/sitearchive-lms.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T16:55:03'
+  type: wpull database
+  extension: .db

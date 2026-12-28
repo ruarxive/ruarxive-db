@@ -1,0 +1,40 @@
+id: forums-worldskills-ru
+name: forums.worldskills.ru (2022-11-10)
+url: https://forums.worldskills.ru
+domain: forums.worldskills.ru
+created: '2022-11-10T13:57:09'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: forums.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/forums.worldskills.ru/forums.worldskills.ru.cdx
+  size: 438808
+  modified: '2022-11-10T13:57:08'
+  type: CDX
+  extension: .cdx
+- name: forums.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/forums.worldskills.ru/forums.worldskills.ru.log
+  size: 4851679
+  modified: '2022-11-10T13:57:09'
+  type: wpull log
+  extension: .log
+- name: forums.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/forums.worldskills.ru/forums.worldskills.ru.warc.gz
+  size: 21981899
+  modified: '2022-11-10T13:57:09'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-forums.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/forums.worldskills.ru/sitearchive-forums.worldskills.ru.db
+  size: 593920
+  modified: '2022-11-10T13:57:09'
+  type: wpull database
+  extension: .db

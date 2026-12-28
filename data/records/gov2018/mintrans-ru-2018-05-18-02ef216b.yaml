@@ -1,0 +1,58 @@
+id: mintrans-ru-2018-05-18-02ef216b
+name: mintrans.ru (2018-05-18)
+url: https://mintrans.ru
+domain: mintrans.ru
+created: '2018-05-18'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: mintrans.ru-2018-05-18-02ef216b-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/mintrans.ru-2018-05-18-02ef216b/mintrans.ru-2018-05-18-02ef216b-00000.warc.gz
+  size: 5369856099
+  modified: '2020-01-18T10:41:40'
+  type: WARC
+  extension: .warc.gz
+- name: mintrans.ru-2018-05-18-02ef216b-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/mintrans.ru-2018-05-18-02ef216b/mintrans.ru-2018-05-18-02ef216b-00001.warc.gz
+  size: 5368751386
+  modified: '2020-01-18T10:46:33'
+  type: WARC
+  extension: .warc.gz
+- name: mintrans.ru-2018-05-18-02ef216b-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/mintrans.ru-2018-05-18-02ef216b/mintrans.ru-2018-05-18-02ef216b-00002.warc.gz
+  size: 2683650201
+  modified: '2020-01-18T10:48:43'
+  type: WARC
+  extension: .warc.gz
+- name: mintrans.ru-2018-05-18-02ef216b-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/mintrans.ru-2018-05-18-02ef216b/mintrans.ru-2018-05-18-02ef216b-meta.warc.gz
+  size: 2244596
+  modified: '2020-01-18T10:38:53'
+  type: WARC
+  extension: .warc.gz
+- name: mintrans.ru-2018-05-18-02ef216b.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/mintrans.ru-2018-05-18-02ef216b/mintrans.ru-2018-05-18-02ef216b.cdx
+  size: 22700018
+  modified: '2020-01-18T10:34:46'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/mintrans.ru-2018-05-18-02ef216b/wpull.db
+  size: 21443584
+  modified: '2020-01-18T10:38:33'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/mintrans.ru-2018-05-18-02ef216b/wpull.log
+  size: 31998106
+  modified: '2020-01-18T10:34:56'
+  type: wpull log
+  extension: .log

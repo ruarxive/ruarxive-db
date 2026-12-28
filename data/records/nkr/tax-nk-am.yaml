@@ -1,0 +1,40 @@
+id: tax-nk-am
+name: tax.nk.am (2023-09-23)
+url: https://www.tax.nk.am
+domain: tax.nk.am
+created: '2023-09-23T09:31:09'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: sitearchive-www.tax.nk.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.tax.nk.am/sitearchive-www.tax.nk.am.db
+  size: 1720320
+  modified: '2023-09-23T09:31:09'
+  type: wpull database
+  extension: .db
+- name: www.tax.nk.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.tax.nk.am/www.tax.nk.am.cdx
+  size: 288536
+  modified: '2023-09-23T09:31:09'
+  type: CDX
+  extension: .cdx
+- name: www.tax.nk.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.tax.nk.am/www.tax.nk.am.log
+  size: 4217927
+  modified: '2023-09-23T09:31:09'
+  type: wpull log
+  extension: .log
+- name: www.tax.nk.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.tax.nk.am/www.tax.nk.am.warc.gz
+  size: 345153013
+  modified: '2023-09-23T09:31:09'
+  type: WARC
+  extension: .warc.gz

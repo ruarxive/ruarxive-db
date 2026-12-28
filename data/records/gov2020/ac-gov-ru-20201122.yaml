@@ -1,0 +1,34 @@
+id: ac-gov-ru-20201122
+name: ac.gov.ru (2020-11-22)
+url: https://ac.gov.ru
+domain: ac.gov.ru
+created: '2020-11-22T19:41:13'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: ac.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/ac.gov.ru/ac.gov.ru.db
+  size: 221347840
+  modified: '2020-11-23T12:05:08'
+  type: ''
+  extension: .db
+- name: ac.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/ac.gov.ru/ac.gov.ru.log
+  size: 153089350
+  modified: '2020-11-23T12:05:07'
+  type: wpull log
+  extension: .log
+- name: ac.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/ac.gov.ru/ac.gov.ru.warc.gz
+  size: 14286035963
+  modified: '2020-11-22T19:41:13'
+  type: WARC
+  extension: .warc.gz

@@ -1,0 +1,52 @@
+id: open-gov-ru-2019-03-29-6afe88c5
+name: open.gov.ru (2019-03-29)
+url: https://open.gov.ru
+domain: open.gov.ru
+created: '2019-03-29'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: opengov2019
+  slug: opengov2019
+  name: Открытое правительство, 2019
+resources:
+- name: open.gov.ru-2019-03-29-6afe88c5-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2019/opengov2019/open.gov.ru-2019-03-29-6afe88c5/open.gov.ru-2019-03-29-6afe88c5-00000.warc.gz
+  size: 5369422911
+  modified: '2019-03-30T05:11:30'
+  type: WARC
+  extension: .warc.gz
+- name: open.gov.ru-2019-03-29-6afe88c5-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2019/opengov2019/open.gov.ru-2019-03-29-6afe88c5/open.gov.ru-2019-03-29-6afe88c5-00001.warc.gz
+  size: 2310237038
+  modified: '2019-03-30T19:21:24'
+  type: WARC
+  extension: .warc.gz
+- name: open.gov.ru-2019-03-29-6afe88c5-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2019/opengov2019/open.gov.ru-2019-03-29-6afe88c5/open.gov.ru-2019-03-29-6afe88c5-meta.warc.gz
+  size: 3512419
+  modified: '2019-03-30T19:21:27'
+  type: WARC
+  extension: .warc.gz
+- name: open.gov.ru-2019-03-29-6afe88c5.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2019/opengov2019/open.gov.ru-2019-03-29-6afe88c5/open.gov.ru-2019-03-29-6afe88c5.cdx
+  size: 23588254
+  modified: '2019-03-30T19:21:24'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2019/opengov2019/open.gov.ru-2019-03-29-6afe88c5/wpull.db
+  size: 30642176
+  modified: '2019-03-30T19:21:24'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2019/opengov2019/open.gov.ru-2019-03-29-6afe88c5/wpull.log
+  size: 50779888
+  modified: '2019-03-30T19:21:24'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,40 @@
+id: scientificartsakh-com
+name: scientificartsakh.com (2023-09-24)
+url: https://scientificartsakh.com
+domain: scientificartsakh.com
+created: '2023-09-24T09:42:16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: scientificartsakh.com.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/scientificartsakh.com/scientificartsakh.com.cdx
+  size: 56146
+  modified: '2023-09-24T09:42:16'
+  type: CDX
+  extension: .cdx
+- name: scientificartsakh.com.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/scientificartsakh.com/scientificartsakh.com.log
+  size: 638476
+  modified: '2023-09-24T09:42:16'
+  type: wpull log
+  extension: .log
+- name: scientificartsakh.com.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/scientificartsakh.com/scientificartsakh.com.warc.gz
+  size: 10784125
+  modified: '2023-09-24T09:42:16'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-scientificartsakh.com.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/scientificartsakh.com/sitearchive-scientificartsakh.com.db
+  size: 159744
+  modified: '2023-09-24T09:42:16'
+  type: wpull database
+  extension: .db

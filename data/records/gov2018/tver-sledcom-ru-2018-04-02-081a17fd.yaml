@@ -1,0 +1,76 @@
+id: tver-sledcom-ru-2018-04-02-081a17fd
+name: tver.sledcom.ru (2018-04-02)
+url: https://tver.sledcom.ru
+domain: tver.sledcom.ru
+created: '2018-04-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: tver.sledcom.ru-2018-04-02-081a17fd-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tver.sledcom.ru-2018-04-02-081a17fd/tver.sledcom.ru-2018-04-02-081a17fd-00000.warc.gz
+  size: 5485397270
+  modified: '2018-04-02T15:16:08'
+  type: WARC
+  extension: .warc.gz
+- name: tver.sledcom.ru-2018-04-02-081a17fd-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tver.sledcom.ru-2018-04-02-081a17fd/tver.sledcom.ru-2018-04-02-081a17fd-00001.warc.gz
+  size: 5382318905
+  modified: '2018-04-02T16:50:09'
+  type: WARC
+  extension: .warc.gz
+- name: tver.sledcom.ru-2018-04-02-081a17fd-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tver.sledcom.ru-2018-04-02-081a17fd/tver.sledcom.ru-2018-04-02-081a17fd-00002.warc.gz
+  size: 5404152741
+  modified: '2018-04-02T18:13:35'
+  type: WARC
+  extension: .warc.gz
+- name: tver.sledcom.ru-2018-04-02-081a17fd-00003.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tver.sledcom.ru-2018-04-02-081a17fd/tver.sledcom.ru-2018-04-02-081a17fd-00003.warc.gz
+  size: 5369795769
+  modified: '2018-04-02T19:31:13'
+  type: WARC
+  extension: .warc.gz
+- name: tver.sledcom.ru-2018-04-02-081a17fd-00004.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tver.sledcom.ru-2018-04-02-081a17fd/tver.sledcom.ru-2018-04-02-081a17fd-00004.warc.gz
+  size: 5368773605
+  modified: '2018-04-03T00:56:25'
+  type: WARC
+  extension: .warc.gz
+- name: tver.sledcom.ru-2018-04-02-081a17fd-00005.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tver.sledcom.ru-2018-04-02-081a17fd/tver.sledcom.ru-2018-04-02-081a17fd-00005.warc.gz
+  size: 676673781
+  modified: '2018-04-03T04:46:33'
+  type: WARC
+  extension: .warc.gz
+- name: tver.sledcom.ru-2018-04-02-081a17fd-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tver.sledcom.ru-2018-04-02-081a17fd/tver.sledcom.ru-2018-04-02-081a17fd-meta.warc.gz
+  size: 1028559
+  modified: '2018-04-03T04:46:35'
+  type: WARC
+  extension: .warc.gz
+- name: tver.sledcom.ru-2018-04-02-081a17fd.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tver.sledcom.ru-2018-04-02-081a17fd/tver.sledcom.ru-2018-04-02-081a17fd.cdx
+  size: 9626156
+  modified: '2018-04-03T04:46:33'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tver.sledcom.ru-2018-04-02-081a17fd/wpull.db
+  size: 9772032
+  modified: '2018-04-03T04:46:33'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/tver.sledcom.ru-2018-04-02-081a17fd/wpull.log
+  size: 13339058
+  modified: '2018-04-03T04:46:34'
+  type: wpull log
+  extension: .log

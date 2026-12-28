@@ -1,0 +1,58 @@
+id: nnovgorod-sledcom-ru-2018-04-02-8d552df4
+name: nnovgorod.sledcom.ru (2018-04-02)
+url: https://nnovgorod.sledcom.ru
+domain: nnovgorod.sledcom.ru
+created: '2018-04-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: nnovgorod.sledcom.ru-2018-04-02-8d552df4-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/nnovgorod.sledcom.ru-2018-04-02-8d552df4/nnovgorod.sledcom.ru-2018-04-02-8d552df4-00000.warc.gz
+  size: 5370070090
+  modified: '2018-04-02T17:20:32'
+  type: WARC
+  extension: .warc.gz
+- name: nnovgorod.sledcom.ru-2018-04-02-8d552df4-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/nnovgorod.sledcom.ru-2018-04-02-8d552df4/nnovgorod.sledcom.ru-2018-04-02-8d552df4-00001.warc.gz
+  size: 5441673717
+  modified: '2018-04-02T23:48:53'
+  type: WARC
+  extension: .warc.gz
+- name: nnovgorod.sledcom.ru-2018-04-02-8d552df4-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/nnovgorod.sledcom.ru-2018-04-02-8d552df4/nnovgorod.sledcom.ru-2018-04-02-8d552df4-00002.warc.gz
+  size: 1598447670
+  modified: '2018-04-03T05:46:25'
+  type: WARC
+  extension: .warc.gz
+- name: nnovgorod.sledcom.ru-2018-04-02-8d552df4-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/nnovgorod.sledcom.ru-2018-04-02-8d552df4/nnovgorod.sledcom.ru-2018-04-02-8d552df4-meta.warc.gz
+  size: 1325958
+  modified: '2018-04-03T05:46:26'
+  type: WARC
+  extension: .warc.gz
+- name: nnovgorod.sledcom.ru-2018-04-02-8d552df4.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/nnovgorod.sledcom.ru-2018-04-02-8d552df4/nnovgorod.sledcom.ru-2018-04-02-8d552df4.cdx
+  size: 13017367
+  modified: '2018-04-03T05:46:25'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/nnovgorod.sledcom.ru-2018-04-02-8d552df4/wpull.db
+  size: 13379584
+  modified: '2018-04-03T05:46:25'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/nnovgorod.sledcom.ru-2018-04-02-8d552df4/wpull.log
+  size: 17750444
+  modified: '2018-04-03T05:46:25'
+  type: wpull log
+  extension: .log

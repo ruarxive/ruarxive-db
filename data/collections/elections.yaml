@@ -3,7 +3,8 @@ slug: elections
 name: Выборы
 storage_paths:
 - webcollect/elections/
-num_records: 4
+- webcollect2019/mosgorizbirkom/
+num_records: 6
 records:
 - id: cikrf-ru
   name: cikrf.ru (2015-12-24)
@@ -26,6 +27,20 @@ records:
   status_id: collected
   created: '2015-12-25T05:52:49'
   domain: moscow-city.izbirkom.ru
+- id: mosgorizbirkom-ru-2019-08-18-6a373fa8
+  name: mosgorizbirkom.ru (2019-08-18)
+  url: https://mosgorizbirkom.ru
+  status: собран
+  status_id: collected
+  created: '2019-08-18'
+  domain: mosgorizbirkom.ru
+- id: mosgorizbirkom-ru-2019-08-21-9f08ff2a
+  name: mosgorizbirkom.ru (2019-08-21)
+  url: https://mosgorizbirkom.ru
+  status: собран
+  status_id: collected
+  created: '2019-08-21'
+  domain: mosgorizbirkom.ru
 - id: pr2004-cikrf-ru
   name: pr2004.cikrf.ru (2016-05-24)
   url: https://pr2004.cikrf.ru

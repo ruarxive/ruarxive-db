@@ -1,0 +1,40 @@
+id: veb-ru-20201207
+name: veb.ru (2020-12-07)
+url: https://veb.ru
+domain: veb.ru
+created: '2020-12-07T02:50:59'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: veb.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/veb.ru/veb.ru.cdx
+  size: 19468205
+  modified: '2020-12-07T02:50:59'
+  type: CDX
+  extension: .cdx
+- name: veb.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/veb.ru/veb.ru.db
+  size: 61935616
+  modified: '2020-12-07T03:35:51'
+  type: ''
+  extension: .db
+- name: veb.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/veb.ru/veb.ru.log
+  size: 41344604
+  modified: '2020-12-07T03:35:50'
+  type: wpull log
+  extension: .log
+- name: veb.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/veb.ru/veb.ru.warc.gz
+  size: 6691069327
+  modified: '2020-12-07T02:50:59'
+  type: WARC
+  extension: .warc.gz

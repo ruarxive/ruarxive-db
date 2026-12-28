@@ -1,0 +1,40 @@
+id: novayagazeta-ru-20220405
+name: novayagazeta.ru (2022-04-05)
+url: https://novayagazeta.ru
+domain: novayagazeta.ru
+created: '2022-04-05T08:53:05'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: media2022
+  slug: media2022
+  name: Онлайн медиа 2022
+resources:
+- name: novayagazeta.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/novayagazeta.ru/novayagazeta.ru.cdx
+  size: 104743489
+  modified: '2022-04-05T08:23:31'
+  type: CDX
+  extension: .cdx
+- name: novayagazeta.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/novayagazeta.ru/novayagazeta.ru.log
+  size: 1272543981
+  modified: '2022-04-05T08:53:05'
+  type: wpull log
+  extension: .log
+- name: novayagazeta.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/novayagazeta.ru/novayagazeta.ru.warc.gz
+  size: 21361581676
+  modified: '2022-04-05T08:53:05'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-novayagazeta.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/novayagazeta.ru/sitearchive-novayagazeta.ru.db
+  size: 406786048
+  modified: '2022-04-05T08:23:32'
+  type: wpull database
+  extension: .db

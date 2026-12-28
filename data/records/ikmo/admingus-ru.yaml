@@ -1,0 +1,46 @@
+id: admingus-ru
+name: admingus.ru (2023-03-14)
+url: https://admingus.ru
+domain: admingus.ru
+created: '2023-03-14T17:17:34'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: admingus.ru-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admingus.ru/admingus.ru-00000.warc.gz
+  size: 1732976510
+  modified: '2023-03-14T17:17:34'
+  type: WARC
+  extension: .warc.gz
+- name: admingus.ru-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admingus.ru/admingus.ru-meta.warc.gz
+  size: 427902
+  modified: '2023-03-14T17:17:26'
+  type: WARC
+  extension: .warc.gz
+- name: admingus.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admingus.ru/admingus.ru.cdx
+  size: 3638505
+  modified: '2023-03-14T17:17:26'
+  type: CDX
+  extension: .cdx
+- name: admingus.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admingus.ru/admingus.ru.log
+  size: 37630015
+  modified: '2023-03-14T17:17:36'
+  type: wpull log
+  extension: .log
+- name: sitearchive-admingus.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/admingus.ru/sitearchive-admingus.ru.db
+  size: 4497408
+  modified: '2023-03-14T17:17:26'
+  type: wpull database
+  extension: .db

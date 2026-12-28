@@ -1,0 +1,46 @@
+id: chita-gks-ru-2018-12-26-f6edcfd4
+name: chita.gks.ru (2018-12-26)
+url: https://chita.gks.ru
+domain: chita.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: chita.gks.ru-2018-12-26-f6edcfd4-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/chita.gks.ru-2018-12-26-f6edcfd4/chita.gks.ru-2018-12-26-f6edcfd4-00000.warc.gz
+  size: 864633938
+  modified: '2020-01-17T18:19:11'
+  type: WARC
+  extension: .warc.gz
+- name: chita.gks.ru-2018-12-26-f6edcfd4-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/chita.gks.ru-2018-12-26-f6edcfd4/chita.gks.ru-2018-12-26-f6edcfd4-meta.warc.gz
+  size: 633444
+  modified: '2020-01-17T18:19:13'
+  type: WARC
+  extension: .warc.gz
+- name: chita.gks.ru-2018-12-26-f6edcfd4.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/chita.gks.ru-2018-12-26-f6edcfd4/chita.gks.ru-2018-12-26-f6edcfd4.cdx
+  size: 4925884
+  modified: '2020-01-17T18:19:13'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/chita.gks.ru-2018-12-26-f6edcfd4/wpull.db
+  size: 7984128
+  modified: '2020-01-17T18:19:12'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/chita.gks.ru-2018-12-26-f6edcfd4/wpull.log
+  size: 7601093
+  modified: '2020-01-17T18:18:46'
+  type: wpull log
+  extension: .log

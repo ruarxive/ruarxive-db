@@ -1,0 +1,46 @@
+id: chukotka-sledcom-ru-2018-04-02-68b8c14f
+name: chukotka.sledcom.ru (2018-04-02)
+url: https://chukotka.sledcom.ru
+domain: chukotka.sledcom.ru
+created: '2018-04-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: chukotka.sledcom.ru-2018-04-02-68b8c14f-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/chukotka.sledcom.ru-2018-04-02-68b8c14f/chukotka.sledcom.ru-2018-04-02-68b8c14f-00000.warc.gz
+  size: 121361559
+  modified: '2018-04-02T13:37:28'
+  type: WARC
+  extension: .warc.gz
+- name: chukotka.sledcom.ru-2018-04-02-68b8c14f-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/chukotka.sledcom.ru-2018-04-02-68b8c14f/chukotka.sledcom.ru-2018-04-02-68b8c14f-meta.warc.gz
+  size: 48852
+  modified: '2018-04-02T13:37:29'
+  type: WARC
+  extension: .warc.gz
+- name: chukotka.sledcom.ru-2018-04-02-68b8c14f.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/chukotka.sledcom.ru-2018-04-02-68b8c14f/chukotka.sledcom.ru-2018-04-02-68b8c14f.cdx
+  size: 453515
+  modified: '2018-04-02T13:37:28'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/chukotka.sledcom.ru-2018-04-02-68b8c14f/wpull.db
+  size: 446464
+  modified: '2018-04-02T13:37:28'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/chukotka.sledcom.ru-2018-04-02-68b8c14f/wpull.log
+  size: 628537
+  modified: '2018-04-02T13:37:29'
+  type: wpull log
+  extension: .log

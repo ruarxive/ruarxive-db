@@ -1,0 +1,38 @@
+id: www-50plus-worldskills-ru-20221110
+name: www.50plus.worldskills.ru (2022-11-10)
+url: https://www.50plus.worldskills.ru
+domain: 50plus.worldskills.ru
+created: '2022-11-10T16:55:03'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: sitearchive-www.50plus.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/www.50plus.worldskills.ru/sitearchive-www.50plus.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T16:55:03'
+  type: wpull database
+  extension: .db
+- name: www.50plus.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/www.50plus.worldskills.ru/www.50plus.worldskills.ru.cdx
+  size: 563
+  modified: '2022-11-10T16:55:03'
+  type: CDX
+  extension: .cdx
+- name: www.50plus.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/www.50plus.worldskills.ru/www.50plus.worldskills.ru.log
+  size: 18608
+  modified: '2022-11-10T16:55:03'
+  type: wpull log
+  extension: .log
+- name: www.50plus.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/www.50plus.worldskills.ru/www.50plus.worldskills.ru.warc.gz
+  size: 5899
+  modified: '2022-11-10T16:55:03'
+  type: WARC
+  extension: .warc.gz

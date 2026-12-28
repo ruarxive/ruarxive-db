@@ -1,0 +1,40 @@
+id: staff-bilet-worldskills-ru
+name: staff.bilet.worldskills.ru (2022-11-10)
+url: https://staff.bilet.worldskills.ru
+domain: staff.bilet.worldskills.ru
+created: '2022-11-10T12:22:09'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: sitearchive-staff.bilet.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/staff.bilet.worldskills.ru/sitearchive-staff.bilet.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T12:22:09'
+  type: wpull database
+  extension: .db
+- name: staff.bilet.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/staff.bilet.worldskills.ru/staff.bilet.worldskills.ru.cdx
+  size: 3319
+  modified: '2022-11-10T12:22:07'
+  type: CDX
+  extension: .cdx
+- name: staff.bilet.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/staff.bilet.worldskills.ru/staff.bilet.worldskills.ru.log
+  size: 54162
+  modified: '2022-11-10T12:22:09'
+  type: wpull log
+  extension: .log
+- name: staff.bilet.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/staff.bilet.worldskills.ru/staff.bilet.worldskills.ru.warc.gz
+  size: 24062
+  modified: '2022-11-10T12:22:09'
+  type: WARC
+  extension: .warc.gz

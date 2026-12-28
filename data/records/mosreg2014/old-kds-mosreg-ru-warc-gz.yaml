@@ -14,5 +14,3 @@ resources:
   extension: .warc.gz
 url: https://old.kds.mosreg.ru.warc.gz
 created: '2017-05-06T10:07:59'
-status: собран
-status_id: collected

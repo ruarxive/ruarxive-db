@@ -3,7 +3,8 @@ slug: webcollect
 name: Зеркала сайтов (HTTrack), 2010–2013
 storage_paths:
 - mirrors/
-num_records: 117
+- mirrors2010/
+num_records: 118
 records:
 - id: 01112-ru
   name: 01112.ru.7z (2012-10-22)
@@ -208,6 +209,13 @@ records:
   status_id: collected
   created: '2013-12-21T09:39:31'
   domain: gks.ru.7z
+- id: gov-ru-20101105
+  name: gov.ru (2010-11-05)
+  url: https://www.gov.ru
+  status: собран
+  status_id: collected
+  created: '2010-11-05T13:39:00'
+  domain: gov.ru
 - id: gov-ru
   name: gov.ru.7z (2012-10-22)
   url: https://gov.ru.7z

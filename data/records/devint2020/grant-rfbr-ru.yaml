@@ -1,0 +1,38 @@
+id: grant-rfbr-ru
+name: grant.rfbr.ru (2020-12-04)
+url: https://grant.rfbr.ru
+domain: grant.rfbr.ru
+created: '2020-12-04T20:23:07'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: grant.rfbr.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/grant.rfbr.ru/grant.rfbr.ru.cdx
+  size: 492
+  modified: '2020-12-04T20:23:07'
+  type: CDX
+  extension: .cdx
+- name: grant.rfbr.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/grant.rfbr.ru/grant.rfbr.ru.db
+  size: 53248
+  modified: '2020-12-04T20:23:07'
+  type: ''
+  extension: .db
+- name: grant.rfbr.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/grant.rfbr.ru/grant.rfbr.ru.log
+  size: 976
+  modified: '2020-12-04T20:23:07'
+  type: wpull log
+  extension: .log
+- name: grant.rfbr.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/grant.rfbr.ru/grant.rfbr.ru.warc.gz
+  size: 6529
+  modified: '2020-12-04T20:23:07'
+  type: WARC
+  extension: .warc.gz

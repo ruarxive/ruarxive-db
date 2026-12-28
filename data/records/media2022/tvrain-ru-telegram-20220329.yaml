@@ -1,0 +1,18 @@
+id: tvrain-ru-telegram-20220329
+name: Телеграм канал Телеканала Дождь
+created: '2022-03-29'
+status: собран
+status_id: collected
+resource_type: телеграм канал
+resource_type_id: telegram
+collection:
+  id: media2022
+  slug: media2022
+  name: Онлайн медиа 2022
+resources:
+- name: tvrain.ru_telegram-2022-03-29.zip
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/tvrain_ru_telegram/tvrain.ru_telegram-2022-03-29.zip
+  size: 78643582554
+  modified: '2022-04-11T09:20:57'
+  type: ''
+  extension: .zip

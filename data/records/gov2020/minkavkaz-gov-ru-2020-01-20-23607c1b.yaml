@@ -1,0 +1,52 @@
+id: minkavkaz-gov-ru-2020-01-20-23607c1b
+name: minkavkaz.gov.ru (2020-01-20)
+url: https://minkavkaz.gov.ru
+domain: minkavkaz.gov.ru
+created: '2020-01-20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: minkavkaz.gov.ru-2020-01-20-23607c1b-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minkavkaz.gov.ru-2020-01-20-23607c1b/minkavkaz.gov.ru-2020-01-20-23607c1b-00000.warc.gz
+  size: 5392796661
+  modified: '2020-01-20T19:43:18'
+  type: WARC
+  extension: .warc.gz
+- name: minkavkaz.gov.ru-2020-01-20-23607c1b-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minkavkaz.gov.ru-2020-01-20-23607c1b/minkavkaz.gov.ru-2020-01-20-23607c1b-00001.warc.gz
+  size: 4143947968
+  modified: '2020-01-21T13:47:19'
+  type: WARC
+  extension: .warc.gz
+- name: minkavkaz.gov.ru-2020-01-20-23607c1b-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minkavkaz.gov.ru-2020-01-20-23607c1b/minkavkaz.gov.ru-2020-01-20-23607c1b-meta.warc.gz
+  size: 2038079
+  modified: '2020-01-21T13:48:24'
+  type: WARC
+  extension: .warc.gz
+- name: minkavkaz.gov.ru-2020-01-20-23607c1b.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minkavkaz.gov.ru-2020-01-20-23607c1b/minkavkaz.gov.ru-2020-01-20-23607c1b.cdx
+  size: 50942513
+  modified: '2020-01-21T13:47:18'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minkavkaz.gov.ru-2020-01-20-23607c1b/wpull.db
+  size: 110831616
+  modified: '2020-01-21T13:48:20'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/minkavkaz.gov.ru-2020-01-20-23607c1b/wpull.log
+  size: 95530825
+  modified: '2020-01-21T13:48:20'
+  type: wpull log
+  extension: .log

@@ -9,10 +9,18 @@ collection_date: '2022-03-14'
 reason: Высокая вероятность исчезновения связанная с блокировкой Роскомнадзором, решения
   авторов издания не продолжать их вести и тд.
 storage_paths:
+- webcollect2022/kudrin/
 - webcollect2022/media2022/
 - webcollect2023/media/
-num_records: 25
+num_records: 30
 records:
+- id: 2035-media
+  name: 2035.media (2022-02-28)
+  url: https://2035.media
+  status: собран
+  status_id: collected
+  created: '2022-02-28T16:23:13'
+  domain: 2035.media
 - id: agentura-ru
   name: Agentura.ru
   url: https://agentura.ru
@@ -48,6 +56,20 @@ records:
   status_id: not-collected
   created: '2022-04-11T16:18:40.000Z'
   domain: discours.io
+- id: echo-msk-ru-html
+  name: 'Сайт Эхо Москвы: только страницы HTML'
+  url: https://echo.msk.ru
+  status: собран
+  status_id: collected
+  created: '2022-04-05T08:02:09'
+  domain: echo.msk.ru
+- id: forbes-ru
+  name: forbes.ru (2022-06-01)
+  url: https://forbes.ru
+  status: собран
+  status_id: collected
+  created: '2022-06-01T07:01:18'
+  domain: forbes.ru
 - id: holod-media
   name: holod.media
   status: не собран
@@ -68,6 +90,13 @@ records:
   status_id: collected
   created: '2022-03-14T08:53:31.000Z'
   domain: news.doxajournal.ru
+- id: novayagazeta-ru-20220405
+  name: novayagazeta.ru (2022-04-05)
+  url: https://novayagazeta.ru
+  status: собран
+  status_id: collected
+  created: '2022-04-05T08:53:05'
+  domain: novayagazeta.ru
 - id: paperpaper-ru
   name: Газета Бумага
   url: https://paperpaper.ru
@@ -165,6 +194,11 @@ records:
   status_id: collecting
   created: '2022-03-25T07:18:31.000Z'
   domain: trv-science.ru
+- id: tvrain-ru-telegram-20220329
+  name: Телеграм канал Телеканала Дождь
+  status: собран
+  status_id: collected
+  created: '2022-03-29'
 - id: w-o-s-ru
   name: ВОС
   url: https://w-o-s.ru

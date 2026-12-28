@@ -1,0 +1,34 @@
+id: old-rosim-ru-20220222
+name: old.rosim.ru (2022-02-22)
+url: https://old.rosim.ru
+domain: old.rosim.ru
+created: '2022-02-22T19:49:19'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: old.rosim.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/old.rosim.ru/old.rosim.ru.log
+  size: 303214
+  modified: '2022-02-22T19:50:21'
+  type: wpull log
+  extension: .log
+- name: old.rosim.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/old.rosim.ru/old.rosim.ru.warc.gz
+  size: 18041931473
+  modified: '2022-02-22T19:49:19'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-old.rosim.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/old.rosim.ru/sitearchive-old.rosim.ru.db
+  size: 69996544
+  modified: '2022-02-22T19:50:21'
+  type: wpull database
+  extension: .db

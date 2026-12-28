@@ -1,0 +1,240 @@
+id: gov2020
+slug: gov2020
+name: Государственные сайты, 2020
+description: Сайты федеральных министерств и ведомств, большая часть собрана в январе
+  2020 года
+storage_paths:
+- webcollect2020/gov2020/
+num_records: 33
+records:
+- id: ac-gov-ru-20201122
+  name: ac.gov.ru (2020-11-22)
+  url: https://ac.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-11-22T19:41:13'
+  domain: ac.gov.ru
+- id: cbr-ru-20210101
+  name: cbr.ru (2021-01-01)
+  url: https://cbr.ru
+  status: собран
+  status_id: collected
+  created: '2021-01-01T20:26:59'
+  domain: cbr.ru
+- id: economy-gov-ru-2020-01-20-2a495fde
+  name: economy.gov.ru (2020-01-20)
+  url: https://www.economy.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-20'
+  domain: economy.gov.ru
+- id: edu-gov-ru-2020-01-20-80b68233
+  name: edu.gov.ru (2020-01-20)
+  url: https://edu.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-20'
+  domain: edu.gov.ru
+- id: fapmc-gov-ru
+  name: fapmc.gov.ru (2020-11-20)
+  url: https://fapmc.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-11-20T23:58:06'
+  domain: fapmc.gov.ru
+- id: futurerussia-gov-ru
+  name: futurerussia.gov.ru (2020-11-23)
+  url: https://futurerussia.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-11-23T10:27:36'
+  domain: futurerussia.gov.ru
+- id: gov-ru-20200315
+  name: gov.ru (2020-03-15)
+  url: https://www.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-03-15T07:15:54'
+  domain: gov.ru
+- id: government-ru-2020-01-16-6e3f0363
+  name: government.ru (2020-01-16)
+  url: https://government.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-16'
+  domain: government.ru
+- id: kids-kremlin-ru-20200315
+  name: kids.kremlin.ru (2020-03-15)
+  url: https://kids.kremlin.ru
+  status: собран
+  status_id: collected
+  created: '2020-03-15T07:40:19'
+  domain: kids.kremlin.ru
+- id: knd-ac-gov-ru-20200315
+  name: knd.ac.gov.ru (2020-03-15)
+  url: https://knd.ac.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-03-15T22:07:03'
+  domain: knd.ac.gov.ru
+- id: ksrf-ru-20200315
+  name: ksrf.ru (2020-03-15)
+  url: https://ksrf.ru
+  status: собран
+  status_id: collected
+  created: '2020-03-15T07:29:29'
+  domain: ksrf.ru
+- id: letters-kremlin-ru-20200315
+  name: letters.kremlin.ru (2020-03-15)
+  url: https://letters.kremlin.ru
+  status: собран
+  status_id: collected
+  created: '2020-03-15T07:43:36'
+  domain: letters.kremlin.ru
+- id: may9-ru
+  name: may9.ru (2020-03-15)
+  url: https://may9.ru
+  status: собран
+  status_id: collected
+  created: '2020-03-15T07:46:17'
+  domain: may9.ru
+- id: mchs-gov-ru-2020-01-17-7c98fdd5
+  name: mchs.gov.ru (2020-01-17)
+  url: https://mchs.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-17'
+  domain: mchs.gov.ru
+- id: mcx-ru-2020-01-20-71e5966c
+  name: mcx.ru (2020-01-20)
+  url: https://mcx.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-20'
+  domain: mcx.ru
+- id: minenergo-gov-ru-2020-01-20-fda5b88e
+  name: minenergo.gov.ru (2020-01-20)
+  url: https://minenergo.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-20'
+  domain: minenergo.gov.ru
+- id: minfin-ru-2020-01-20-2f4a3d5d
+  name: minfin.ru (2020-01-20)
+  url: https://www.minfin.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-20'
+  domain: minfin.ru
+- id: minjust-ru-2020-01-17-9edd59ce
+  name: minjust.ru (2020-01-17)
+  url: https://minjust.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-17'
+  domain: minjust.ru
+- id: minkavkaz-gov-ru-2020-01-20-23607c1b
+  name: minkavkaz.gov.ru (2020-01-20)
+  url: https://minkavkaz.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-20'
+  domain: minkavkaz.gov.ru
+- id: minobrnauki-gov-ru-2020-01-20-dabd022e
+  name: minobrnauki.gov.ru (2020-01-20)
+  url: https://www.minobrnauki.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-20'
+  domain: minobrnauki.gov.ru
+- id: minsport-gov-ru-2020-01-17-45a7ec3c
+  name: minsport.gov.ru (2020-01-17)
+  url: https://minsport.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-17'
+  domain: minsport.gov.ru
+- id: minstroyrf-ru-2020-01-20-c66f5d53
+  name: minstroyrf.ru (2020-01-20)
+  url: https://www.minstroyrf.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-20'
+  domain: minstroyrf.ru
+- id: minsvyaz-ru-2020-01-20-bf0f788d
+  name: minsvyaz.ru (2020-01-20)
+  url: https://www.minsvyaz.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-20'
+  domain: minsvyaz.ru
+- id: mintrans-ru-2020-01-20-a41e6342
+  name: mintrans.ru (2020-01-20)
+  url: https://www.mintrans.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-20'
+  domain: mintrans.ru
+- id: minvr-ru-2020-01-20-118ec37e
+  name: minvr.ru (2020-01-20)
+  url: https://minvr.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-20'
+  domain: minvr.ru
+- id: mkrf-ru-2020-01-17-db8b7735
+  name: mkrf.ru (2020-01-17)
+  url: https://www.mkrf.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-17'
+  domain: mkrf.ru
+- id: mnr-gov-ru-2020-01-20-e64de431
+  name: mnr.gov.ru (2020-01-20)
+  url: https://www.mnr.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-20'
+  domain: mnr.gov.ru
+- id: nalog-ru-2020-01-17-fb8c7090
+  name: nalog.ru (2020-01-17)
+  url: https://www.nalog.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-17'
+  domain: nalog.ru
+- id: nfap-eskigov-ru-2020-12-11-7790ea29
+  name: nfap.eskigov.ru (2020-12-11)
+  url: https://nfap.eskigov.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-11'
+  domain: nfap.eskigov.ru
+- id: portal-eskigov-ru-2020-12-11-fdc9927d
+  name: portal.eskigov.ru (2020-12-11)
+  url: https://portal.eskigov.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-11'
+  domain: portal.eskigov.ru
+- id: rosmintrud-ru-2020-01-20-f65bcb1c
+  name: rosmintrud.ru (2020-01-20)
+  url: https://www.rosmintrud.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-20'
+  domain: rosmintrud.ru
+- id: rosminzdrav-ru-2020-01-17-769a5a87
+  name: rosminzdrav.ru (2020-01-17)
+  url: https://rosminzdrav.ru
+  status: собран
+  status_id: collected
+  created: '2020-01-17'
+  domain: rosminzdrav.ru
+- id: xn--b1aew-xn--p1ai-2020-01-17-252e5ac0
+  name: мвд.рф (2020-01-17)
+  url: https://xn--b1aew.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2020-01-17'
+  domain: xn--b1aew.xn--p1ai

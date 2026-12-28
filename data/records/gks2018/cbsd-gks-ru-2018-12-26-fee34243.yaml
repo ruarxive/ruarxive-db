@@ -1,0 +1,46 @@
+id: cbsd-gks-ru-2018-12-26-fee34243
+name: cbsd.gks.ru (2018-12-26)
+url: https://cbsd.gks.ru
+domain: cbsd.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: cbsd.gks.ru-2018-12-26-fee34243-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/cbsd.gks.ru-2018-12-26-fee34243/cbsd.gks.ru-2018-12-26-fee34243-00000.warc.gz
+  size: 568147
+  modified: '2020-01-17T17:56:24'
+  type: WARC
+  extension: .warc.gz
+- name: cbsd.gks.ru-2018-12-26-fee34243-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/cbsd.gks.ru-2018-12-26-fee34243/cbsd.gks.ru-2018-12-26-fee34243-meta.warc.gz
+  size: 6251
+  modified: '2020-01-17T17:56:25'
+  type: WARC
+  extension: .warc.gz
+- name: cbsd.gks.ru-2018-12-26-fee34243.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/cbsd.gks.ru-2018-12-26-fee34243/cbsd.gks.ru-2018-12-26-fee34243.cdx
+  size: 19930
+  modified: '2020-01-17T17:56:24'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/cbsd.gks.ru-2018-12-26-fee34243/wpull.db
+  size: 27648
+  modified: '2020-01-17T17:56:27'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/cbsd.gks.ru-2018-12-26-fee34243/wpull.log
+  size: 28739
+  modified: '2020-01-17T17:56:25'
+  type: wpull log
+  extension: .log

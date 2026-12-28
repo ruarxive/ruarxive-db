@@ -1,0 +1,46 @@
+id: 2018-navalny-com-2018-01-16-c00cabf3
+name: 2018.navalny.com (2018-01-16)
+url: https://2018.navalny.com
+domain: 2018.navalny.com
+created: '2018-01-16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: prescamp2018
+  slug: prescamp2018
+  name: 'Выборы президента России: сайты кандидатов, 2017–2018'
+resources:
+- name: 2018.navalny.com-2018-01-16-c00cabf3-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/2018.navalny.com-2018-01-16-c00cabf3/2018.navalny.com-2018-01-16-c00cabf3-00000.warc.gz
+  size: 278571213
+  modified: '2018-01-16T12:29:52'
+  type: WARC
+  extension: .warc.gz
+- name: 2018.navalny.com-2018-01-16-c00cabf3-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/2018.navalny.com-2018-01-16-c00cabf3/2018.navalny.com-2018-01-16-c00cabf3-meta.warc.gz
+  size: 107034
+  modified: '2018-01-16T12:29:53'
+  type: WARC
+  extension: .warc.gz
+- name: 2018.navalny.com-2018-01-16-c00cabf3.cdx
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/2018.navalny.com-2018-01-16-c00cabf3/2018.navalny.com-2018-01-16-c00cabf3.cdx
+  size: 655817
+  modified: '2018-01-16T12:29:52'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/2018.navalny.com-2018-01-16-c00cabf3/wpull.db
+  size: 696320
+  modified: '2018-01-16T12:29:52'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/2018.navalny.com-2018-01-16-c00cabf3/wpull.log
+  size: 927763
+  modified: '2018-01-16T12:29:53'
+  type: wpull log
+  extension: .log

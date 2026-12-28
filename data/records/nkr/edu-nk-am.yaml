@@ -1,0 +1,40 @@
+id: edu-nk-am
+name: edu.nk.am (2023-09-23)
+url: https://edu.nk.am
+domain: edu.nk.am
+created: '2023-09-23T12:49:15'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: edu.nk.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/edu.nk.am/edu.nk.am.cdx
+  size: 8320695
+  modified: '2023-09-23T12:49:11'
+  type: CDX
+  extension: .cdx
+- name: edu.nk.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/edu.nk.am/edu.nk.am.log
+  size: 78089506
+  modified: '2023-09-23T12:49:12'
+  type: wpull log
+  extension: .log
+- name: edu.nk.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/edu.nk.am/edu.nk.am.warc.gz
+  size: 1834612501
+  modified: '2023-09-23T12:49:15'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-edu.nk.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/edu.nk.am/sitearchive-edu.nk.am.db
+  size: 12673024
+  modified: '2023-09-23T12:49:16'
+  type: wpull database
+  extension: .db

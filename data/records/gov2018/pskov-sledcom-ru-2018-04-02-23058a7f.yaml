@@ -1,0 +1,46 @@
+id: pskov-sledcom-ru-2018-04-02-23058a7f
+name: pskov.sledcom.ru (2018-04-02)
+url: https://pskov.sledcom.ru
+domain: pskov.sledcom.ru
+created: '2018-04-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: pskov.sledcom.ru-2018-04-02-23058a7f-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/pskov.sledcom.ru-2018-04-02-23058a7f/pskov.sledcom.ru-2018-04-02-23058a7f-00000.warc.gz
+  size: 2370419177
+  modified: '2018-04-02T20:02:53'
+  type: WARC
+  extension: .warc.gz
+- name: pskov.sledcom.ru-2018-04-02-23058a7f-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/pskov.sledcom.ru-2018-04-02-23058a7f/pskov.sledcom.ru-2018-04-02-23058a7f-meta.warc.gz
+  size: 494391
+  modified: '2018-04-02T20:02:54'
+  type: WARC
+  extension: .warc.gz
+- name: pskov.sledcom.ru-2018-04-02-23058a7f.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/pskov.sledcom.ru-2018-04-02-23058a7f/pskov.sledcom.ru-2018-04-02-23058a7f.cdx
+  size: 4859508
+  modified: '2018-04-02T20:02:53'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/pskov.sledcom.ru-2018-04-02-23058a7f/wpull.db
+  size: 4710400
+  modified: '2018-04-02T20:02:53'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/pskov.sledcom.ru-2018-04-02-23058a7f/wpull.log
+  size: 6688429
+  modified: '2018-04-02T20:02:53'
+  type: wpull log
+  extension: .log

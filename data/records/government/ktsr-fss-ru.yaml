@@ -1,0 +1,52 @@
+id: ktsr-fss-ru
+name: ktsr.fss.ru (2022-07-19)
+url: https://ktsr.fss.ru
+domain: ktsr.fss.ru
+created: '2022-07-19T17:36:41'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: ktsr.fss.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ktsr.fss.ru/ktsr.fss.ru.cdx
+  size: 1120578
+  modified: '2022-07-19T17:36:41'
+  type: CDX
+  extension: .cdx
+- name: ktsr.fss.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ktsr.fss.ru/ktsr.fss.ru.log
+  size: 16820697
+  modified: '2022-07-19T17:36:42'
+  type: wpull log
+  extension: .log
+- name: ktsr.fss.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ktsr.fss.ru/ktsr.fss.ru.warc.gz
+  size: 374433423
+  modified: '2022-07-19T17:36:41'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-ktsr.fss.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ktsr.fss.ru/sitearchive-ktsr.fss.ru.db
+  size: 5804032
+  modified: '2022-07-19T17:36:12'
+  type: wpull database
+  extension: .db
+- name: sitearchive-ktsr.fss.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ktsr.fss.ru/sitearchive-ktsr.fss.ru.db-shm
+  size: 32768
+  modified: '2022-07-19T17:36:42'
+  type: service
+  extension: .db-shm
+- name: sitearchive-ktsr.fss.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/ktsr.fss.ru/sitearchive-ktsr.fss.ru.db-wal
+  size: 4198312
+  modified: '2022-07-19T17:36:41'
+  type: service
+  extension: .db-wal

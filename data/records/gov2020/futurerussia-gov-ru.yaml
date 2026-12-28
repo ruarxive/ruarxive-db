@@ -1,0 +1,40 @@
+id: futurerussia-gov-ru
+name: futurerussia.gov.ru (2020-11-23)
+url: https://futurerussia.gov.ru
+domain: futurerussia.gov.ru
+created: '2020-11-23T10:27:36'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: futurerussia.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/futurerussia.gov.ru/futurerussia.gov.ru.cdx
+  size: 13871647
+  modified: '2020-11-23T10:27:36'
+  type: CDX
+  extension: .cdx
+- name: futurerussia.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/futurerussia.gov.ru/futurerussia.gov.ru.db
+  size: 202772480
+  modified: '2020-11-23T12:05:15'
+  type: ''
+  extension: .db
+- name: futurerussia.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/futurerussia.gov.ru/futurerussia.gov.ru.log
+  size: 22607250
+  modified: '2020-11-23T12:05:14'
+  type: wpull log
+  extension: .log
+- name: futurerussia.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/futurerussia.gov.ru/futurerussia.gov.ru.warc.gz
+  size: 8793083857
+  modified: '2020-11-23T10:27:36'
+  type: WARC
+  extension: .warc.gz

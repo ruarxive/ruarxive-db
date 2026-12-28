@@ -9,7 +9,7 @@ reason: Требование Генпрокуратуры РФ ликвидир�
 reason_url: https://www.memo.ru/ru-ru/memorial/departments/intermemorial/news/626
 storage_paths:
 - webcollect2021/memorial2021/
-num_records: 45
+num_records: 68
 records:
 - id: 1937-memo-ru
   name: 1937-год к 70 летию большого террора
@@ -67,6 +67,13 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: bulletin.memo.ru
+- id: cathol-memo-ru-20211113
+  name: cathol.memo.ru (2021-11-13)
+  url: https://cathol.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-13T09:07:35'
+  domain: cathol.memo.ru
 - id: dissident-memo-ru
   name: Диссиденты
   url: https://dissident.memo.ru
@@ -81,6 +88,13 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: donate.memo.ru
+- id: dostup-memo-ru-20211112
+  name: dostup.memo.ru (2021-11-12)
+  url: https://dostup.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-12T22:37:33'
+  domain: dostup.memo.ru
 - id: echr-memohrc-org
   name: Дела правозащитного центра Мемориал
   url: https://echr.memohrc.org
@@ -88,6 +102,13 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: echr.memohrc.org
+- id: ekmemorial-com-20211116
+  name: ekmemorial.com (2021-11-16)
+  url: https://ekmemorial.com
+  status: собран
+  status_id: collected
+  created: '2021-11-16T18:34:15'
+  domain: ekmemorial.com
 - id: fond21-memo-ru
   name: Фонд 21
   url: https://fond21.memo.ru
@@ -102,6 +123,13 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: foto-memorial.org
+- id: gulagmuseum-org-20211116
+  name: gulagmuseum.org (2021-11-16)
+  url: https://www.gulagmuseum.org
+  status: собран
+  status_id: collected
+  created: '2021-11-16T16:29:54'
+  domain: gulagmuseum.org
 - id: histor-ipt-kt-memo-ru
   name: Из истории гонений Истинно-Православной (Катакомбной) Церкви
   url: https://histor-ipt-kt.memo.ru
@@ -144,6 +172,20 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: legal.memohrc.org
+- id: lib-memo-ru-20211113
+  name: lib.memo.ru (2021-11-13)
+  url: https://lib.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-13T22:56:22'
+  domain: lib.memo.ru
+- id: lists-memo-ru-20211113
+  name: lists.memo.ru (2021-11-13)
+  url: https://lists.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-13T10:56:00'
+  domain: lists.memo.ru
 - id: martyrs-pstbi-ru
   name: Пострадавшие за Христа
   url: https://martyrs.pstbi.ru
@@ -151,6 +193,27 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: martyrs.pstbi.ru
+- id: memo-projects-livejournal-com-20211117
+  name: memo-projects.livejournal.com (2021-11-17)
+  url: https://memo-projects.livejournal.com
+  status: собран
+  status_id: collected
+  created: '2021-11-17T10:14:11'
+  domain: memo-projects.livejournal.com
+- id: memo-ru
+  name: memo.ru (2021-11-17)
+  url: https://www.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-17T08:47:55'
+  domain: memo.ru
+- id: memohrc-org-20211118
+  name: memohrc.org (2021-11-18)
+  url: https://memohrc.org
+  status: собран
+  status_id: collected
+  created: '2021-11-18T18:33:32'
+  domain: memohrc.org
 - id: memohrc-org
   name: Официальный сайт Правозащитного центра Мемориал
   url: https://www.memohrc.org
@@ -179,6 +242,20 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: memorial.yaroslavl.ru
+- id: memory-pvost-org-20211116
+  name: memory.pvost.org (2021-11-16)
+  url: https://memory.pvost.org
+  status: собран
+  status_id: collected
+  created: '2021-11-16T16:38:15'
+  domain: memory.pvost.org
+- id: mos-memo-ru-20211113
+  name: mos.memo.ru (2021-11-13)
+  url: https://mos.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-13T08:00:50'
+  domain: mos.memo.ru
 - id: museum-memo-ru
   name: Музей Международного Мемориала
   url: https://museum.memo.ru
@@ -200,6 +277,20 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: nkvd.memo.ru
+- id: notepad-memo-ru-20211116
+  name: notepad.memo.ru (2021-11-16)
+  url: https://notepad.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-16T16:29:51'
+  domain: notepad.memo.ru
+- id: october29-ru-20211116
+  name: october29.ru (2021-11-16)
+  url: https://october29.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-16T17:30:27'
+  domain: october29.ru
 - id: orlova100-memo-ru
   name: К 100-летию Раисы Орловой
   url: https://orlova100.memo.ru
@@ -221,6 +312,13 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: ost-west.memo.ru
+- id: penza-memo-ru-20211113
+  name: penza.memo.ru (2021-11-13)
+  url: https://penza.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-13T08:17:13'
+  domain: penza.memo.ru
 - id: perestroika-memo-ru
   name: Перестройка
   url: https://perestroika.memo.ru
@@ -235,6 +333,20 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: periodics.memo.ru
+- id: pkk-memo-ru-20211113
+  name: pkk.memo.ru (2021-11-13)
+  url: https://pkk.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-13T07:59:43'
+  domain: pkk.memo.ru
+- id: pmem-ru-20211117
+  name: pmem.ru (2021-11-17)
+  url: https://pmem.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-17T09:09:40'
+  domain: pmem.ru
 - id: poslednyadres-ru
   name: Последний адрес
   url: https://poslednyadres.ru
@@ -270,6 +382,20 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: project.memohrc.org
+- id: rarebooks-memo-ru-20211113
+  name: rarebooks.memo.ru (2021-11-13)
+  url: https://rarebooks.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-13T08:02:45'
+  domain: rarebooks.memo.ru
+- id: refugee-memo-ru-20211113
+  name: refugee.memo.ru (2021-11-13)
+  url: https://refugee.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-13T08:17:40'
+  domain: refugee.memo.ru
 - id: refugeez-memo-ru
   name: '-'
   url: https://refugeez.memo.ru
@@ -284,6 +410,13 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: report.memohrc.org
+- id: samizdat-memo-ru-20211113
+  name: samizdat.memo.ru (2021-11-13)
+  url: https://samizdat.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-13T07:53:48'
+  domain: samizdat.memo.ru
 - id: sandormokh-memo-ru
   name: Сандармох. Чтение имен
   url: https://sandormokh.memo.ru
@@ -298,6 +431,13 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: soc.memo.ru
+- id: socialist-memo-ru-20211113
+  name: socialist.memo.ru (2021-11-13)
+  url: https://socialist.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-13T09:10:01'
+  domain: socialist.memo.ru
 - id: socialist2-memo-ru
   name: Российские социалисты и анархисты после октября 1917 года
   url: https://socialist2.memo.ru
@@ -312,6 +452,13 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: spartak.memo.ru
+- id: stalin-memo-ru-20211114
+  name: stalin.memo.ru (2021-11-14)
+  url: https://stalin.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-14T05:41:57'
+  domain: stalin.memo.ru
 - id: titiev-info
   name: Дело Оюба Титиева
   url: https://titiev.info
@@ -319,6 +466,20 @@ records:
   status_id: collected
   created: '2021-11-22T14:19:53.000Z'
   domain: titiev.info
+- id: topos-memo-ru-20211112
+  name: topos.memo.ru (2021-11-12)
+  url: https://topos.memo.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-12T22:01:38'
+  domain: topos.memo.ru
+- id: urokiistorii-ru-20211117
+  name: urokiistorii.ru (2021-11-17)
+  url: https://urokiistorii.ru
+  status: собран
+  status_id: collected
+  created: '2021-11-17T15:04:23'
+  domain: urokiistorii.ru
 - id: webdoc-memo-ru
   name: Время Пересматривать
   url: https://webdoc.memo.ru

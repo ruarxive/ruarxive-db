@@ -1,0 +1,52 @@
+id: mosgorizbirkom-ru-2019-08-21-9f08ff2a
+name: mosgorizbirkom.ru (2019-08-21)
+url: https://mosgorizbirkom.ru
+domain: mosgorizbirkom.ru
+created: '2019-08-21'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: elections
+  slug: elections
+  name: Выборы
+resources:
+- name: mosgorizbirkom.ru-2019-08-21-9f08ff2a-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2019/mosgorizbirkom/mosgorizbirkom.ru-2019-08-21-9f08ff2a/mosgorizbirkom.ru-2019-08-21-9f08ff2a-00000.warc.gz
+  size: 4712343925
+  modified: '2019-08-21T10:47:42'
+  type: WARC
+  extension: .warc.gz
+- name: mosgorizbirkom.ru-2019-08-21-9f08ff2a.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2019/mosgorizbirkom/mosgorizbirkom.ru-2019-08-21-9f08ff2a/mosgorizbirkom.ru-2019-08-21-9f08ff2a.cdx
+  size: 2522926
+  modified: '2019-08-21T10:47:41'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2019/mosgorizbirkom/mosgorizbirkom.ru-2019-08-21-9f08ff2a/wpull.db
+  size: 9269248
+  modified: '2019-08-21T11:44:39'
+  type: wpull database
+  extension: .db
+- name: wpull.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2019/mosgorizbirkom/mosgorizbirkom.ru-2019-08-21-9f08ff2a/wpull.db-shm
+  size: 32768
+  modified: '2019-08-21T08:53:06'
+  type: service
+  extension: .db-shm
+- name: wpull.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2019/mosgorizbirkom/mosgorizbirkom.ru-2019-08-21-9f08ff2a/wpull.db-wal
+  size: 4239512
+  modified: '2019-08-21T11:47:13'
+  type: service
+  extension: .db-wal
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2019/mosgorizbirkom/mosgorizbirkom.ru-2019-08-21-9f08ff2a/wpull.log
+  size: 4153668
+  modified: '2019-08-21T11:47:13'
+  type: wpull log
+  extension: .log

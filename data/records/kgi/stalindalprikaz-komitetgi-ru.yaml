@@ -1,0 +1,40 @@
+id: stalindalprikaz-komitetgi-ru
+name: stalindalprikaz.komitetgi.ru (2020-12-14)
+url: https://stalindalprikaz.komitetgi.ru
+domain: stalindalprikaz.komitetgi.ru
+created: '2020-12-14T15:51:45'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: kgi
+  slug: kgi
+  name: Комитет гражданских инициатив, 2020
+resources:
+- name: stalindalprikaz.komitetgi.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/stalindalprikaz.komitetgi.ru/stalindalprikaz.komitetgi.ru.cdx
+  size: 20689
+  modified: '2020-12-14T15:51:45'
+  type: CDX
+  extension: .cdx
+- name: stalindalprikaz.komitetgi.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/stalindalprikaz.komitetgi.ru/stalindalprikaz.komitetgi.ru.db
+  size: 77824
+  modified: '2020-12-14T15:51:45'
+  type: ''
+  extension: .db
+- name: stalindalprikaz.komitetgi.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/stalindalprikaz.komitetgi.ru/stalindalprikaz.komitetgi.ru.log
+  size: 31435
+  modified: '2020-12-14T15:51:45'
+  type: wpull log
+  extension: .log
+- name: stalindalprikaz.komitetgi.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/stalindalprikaz.komitetgi.ru/stalindalprikaz.komitetgi.ru.warc.gz
+  size: 6272353
+  modified: '2020-12-14T15:51:45'
+  type: WARC
+  extension: .warc.gz

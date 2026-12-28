@@ -1,0 +1,38 @@
+id: api-worldskills-ru
+name: api.worldskills.ru (2022-11-10)
+url: https://api.worldskills.ru
+domain: api.worldskills.ru
+created: '2022-11-10T12:21:48'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: api.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/api.worldskills.ru/api.worldskills.ru.cdx
+  size: 1022
+  modified: '2022-11-10T12:21:47'
+  type: CDX
+  extension: .cdx
+- name: api.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/api.worldskills.ru/api.worldskills.ru.log
+  size: 22915
+  modified: '2022-11-10T12:21:48'
+  type: wpull log
+  extension: .log
+- name: api.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/api.worldskills.ru/api.worldskills.ru.warc.gz
+  size: 9087
+  modified: '2022-11-10T12:21:48'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-api.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/api.worldskills.ru/sitearchive-api.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T12:21:48'
+  type: wpull database
+  extension: .db

@@ -1,0 +1,46 @@
+id: ya-roditel-ru
+name: ya-roditel.ru (2022-02-20)
+url: https://www.ya-roditel.ru
+domain: ya-roditel.ru
+created: '2022-02-20T01:47:35'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: sitearchive-www.ya-roditel.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/www.ya-roditel.ru/sitearchive-www.ya-roditel.ru.db
+  size: 24997888
+  modified: '2022-02-20T01:45:11'
+  type: wpull database
+  extension: .db
+- name: sitearchive-www.ya-roditel.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/www.ya-roditel.ru/sitearchive-www.ya-roditel.ru.db-shm
+  size: 32768
+  modified: '2022-02-20T03:22:12'
+  type: service
+  extension: .db-shm
+- name: sitearchive-www.ya-roditel.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/www.ya-roditel.ru/sitearchive-www.ya-roditel.ru.db-wal
+  size: 4873992
+  modified: '2022-02-20T01:47:35'
+  type: service
+  extension: .db-wal
+- name: www.ya-roditel.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/www.ya-roditel.ru/www.ya-roditel.ru.log
+  size: 29005858
+  modified: '2022-02-20T03:22:12'
+  type: wpull log
+  extension: .log
+- name: www.ya-roditel.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/www.ya-roditel.ru/www.ya-roditel.ru.warc.gz
+  size: 3187190131
+  modified: '2022-02-20T01:47:35'
+  type: WARC
+  extension: .warc.gz

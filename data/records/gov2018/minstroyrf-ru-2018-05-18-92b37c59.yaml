@@ -1,0 +1,46 @@
+id: minstroyrf-ru-2018-05-18-92b37c59
+name: minstroyrf.ru (2018-05-18)
+url: https://minstroyrf.ru
+domain: minstroyrf.ru
+created: '2018-05-18'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: minstroyrf.ru-2018-05-18-92b37c59-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minstroyrf.ru-2018-05-18-92b37c59/minstroyrf.ru-2018-05-18-92b37c59-00000.warc.gz
+  size: 539199752
+  modified: '2020-01-17T19:29:40'
+  type: WARC
+  extension: .warc.gz
+- name: minstroyrf.ru-2018-05-18-92b37c59-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minstroyrf.ru-2018-05-18-92b37c59/minstroyrf.ru-2018-05-18-92b37c59-meta.warc.gz
+  size: 403546
+  modified: '2020-01-17T19:30:08'
+  type: WARC
+  extension: .warc.gz
+- name: minstroyrf.ru-2018-05-18-92b37c59.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minstroyrf.ru-2018-05-18-92b37c59/minstroyrf.ru-2018-05-18-92b37c59.cdx
+  size: 5764615
+  modified: '2020-01-17T19:30:40'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minstroyrf.ru-2018-05-18-92b37c59/wpull.db
+  size: 8411136
+  modified: '2020-01-17T19:29:58'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/minstroyrf.ru-2018-05-18-92b37c59/wpull.log
+  size: 10315873
+  modified: '2020-01-17T19:29:51'
+  type: wpull log
+  extension: .log

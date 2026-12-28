@@ -1,0 +1,40 @@
+id: minjustnkr-am
+name: minjustnkr.am (2023-09-25)
+url: https://minjustnkr.am
+domain: minjustnkr.am
+created: '2023-09-25T19:29:28'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: minjustnkr.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/minjustnkr.am/minjustnkr.am.cdx
+  size: 317755
+  modified: '2023-09-25T19:29:28'
+  type: CDX
+  extension: .cdx
+- name: minjustnkr.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/minjustnkr.am/minjustnkr.am.log
+  size: 3390974
+  modified: '2023-09-25T19:29:28'
+  type: wpull log
+  extension: .log
+- name: minjustnkr.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/minjustnkr.am/minjustnkr.am.warc.gz
+  size: 1214228269
+  modified: '2023-09-25T19:29:28'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-minjustnkr.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/minjustnkr.am/sitearchive-minjustnkr.am.db
+  size: 303104
+  modified: '2023-09-25T19:29:29'
+  type: wpull database
+  extension: .db

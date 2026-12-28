@@ -1,0 +1,34 @@
+id: gulagmuseum-org-20211116
+name: gulagmuseum.org (2021-11-16)
+url: https://www.gulagmuseum.org
+domain: gulagmuseum.org
+created: '2021-11-16T16:29:54'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: memorial2021
+  slug: memorial2021
+  name: «Мемориал», 2021
+resources:
+- name: sitearchive-www.gulagmuseum.org.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/www.gulagmuseum.org/sitearchive-www.gulagmuseum.org.db
+  size: 38891520
+  modified: '2021-11-16T16:34:32'
+  type: wpull database
+  extension: .db
+- name: www.gulagmuseum.org.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/www.gulagmuseum.org/www.gulagmuseum.org.log
+  size: 8839076
+  modified: '2021-11-16T16:34:31'
+  type: wpull log
+  extension: .log
+- name: www.gulagmuseum.org.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/www.gulagmuseum.org/www.gulagmuseum.org.warc.gz
+  size: 2258959713
+  modified: '2021-11-16T16:29:54'
+  type: WARC
+  extension: .warc.gz

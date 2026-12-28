@@ -1,0 +1,378 @@
+id: devint2020
+slug: devint2020
+name: Институты развития, 2020
+description: 'Сайты институтов развития и научных фондов, собранные в марте–декабре
+  2020 года: ВЭБ.РФ, РФПИ, РВК, РНФ, РФФИ, Корпорация МСП'
+storage_paths:
+- webcollect2020/devint2020/
+num_records: 53
+records:
+- id: aid-corpmsp-ru
+  name: aid.corpmsp.ru (2020-12-04)
+  url: https://aid.corpmsp.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T20:27:27'
+  domain: aid.corpmsp.ru
+- id: animals-rscf-ru
+  name: animals.rscf.ru (2020-12-04)
+  url: https://animals.rscf.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T20:19:07'
+  domain: animals.rscf.ru
+- id: atr-gov-ru
+  name: atr.gov.ru (2020-12-03)
+  url: https://atr.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-03T16:38:18'
+  domain: atr.gov.ru
+- id: brics-rfbr-ru
+  name: brics.rfbr.ru (2020-12-04)
+  url: https://brics.rfbr.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T20:24:08'
+  domain: brics.rfbr.ru
+- id: corpmsp-ru
+  name: corpmsp.ru (2020-11-24)
+  url: https://corpmsp.ru
+  status: собран
+  status_id: collected
+  created: '2020-11-24T16:38:00'
+  domain: corpmsp.ru
+- id: csr2013-veb-ru-20201206
+  name: csr2013.veb.ru (2020-12-06)
+  url: https://csr2013.veb.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-06T22:37:25'
+  domain: csr2013.veb.ru
+- id: csr2014-veb-ru-20201206
+  name: csr2014.veb.ru (2020-12-06)
+  url: https://csr2014.veb.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-06T22:37:52'
+  domain: csr2014.veb.ru
+- id: education-gkh-ru
+  name: education-gkh.ru (2020-12-04)
+  url: https://education-gkh.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T13:47:31'
+  domain: education-gkh.ru
+- id: energodoma-ru
+  name: energodoma.ru (2020-12-04)
+  url: https://energodoma.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T22:29:44'
+  domain: energodoma.ru
+- id: exiar-ru
+  name: exiar.ru (2020-11-29)
+  url: https://exiar.ru
+  status: собран
+  status_id: collected
+  created: '2020-11-29T15:55:27'
+  domain: exiar.ru
+- id: eximbank-ru
+  name: eximbank.ru (2020-12-09)
+  url: https://eximbank.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-09T15:22:14'
+  domain: eximbank.ru
+- id: exportcenter-ru
+  name: exportcenter.ru (2020-12-04)
+  url: https://exportcenter.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T15:58:01'
+  domain: exportcenter.ru
+- id: fasie-ru
+  name: fasie.ru (2020-11-27)
+  url: https://fasie.ru
+  status: собран
+  status_id: collected
+  created: '2020-11-27T09:13:21'
+  domain: fasie.ru
+- id: fiop-site-20201202
+  name: fiop.site (2020-12-02)
+  url: https://fiop.site
+  status: собран
+  status_id: collected
+  created: '2020-12-02T22:37:45'
+  domain: fiop.site
+- id: fondgkh-ru
+  name: fondgkh.ru (2020-12-05)
+  url: https://fondgkh.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-05T03:23:44'
+  domain: fondgkh.ru
+- id: fondvostok-ru
+  name: fondvostok.ru (2020-12-03)
+  url: https://fondvostok.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-03T16:40:03'
+  domain: fondvostok.ru
+- id: fpi-gov-ru
+  name: fpi.gov.ru (2020-12-04)
+  url: https://fpi.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T22:03:28'
+  domain: fpi.gov.ru
+- id: frprf-ru
+  name: frprf.ru (2020-12-04)
+  url: https://frprf.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T13:52:09'
+  domain: frprf.ru
+- id: grant-rfbr-ru
+  name: grant.rfbr.ru (2020-12-04)
+  url: https://grant.rfbr.ru
+  created: '2020-12-04T20:23:07'
+  domain: grant.rfbr.ru
+- id: grc-rfbr-ru
+  name: grc.rfbr.ru (2020-12-04)
+  url: https://grc.rfbr.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T20:22:01'
+  domain: grc.rfbr.ru
+- id: hcfe-ru
+  name: hcfe.ru (2020-12-03)
+  url: https://hcfe.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-03T21:08:45'
+  domain: hcfe.ru
+- id: investvostok-ru
+  name: investvostok.ru (2020-12-04)
+  url: https://investvostok.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T15:58:12'
+  domain: investvostok.ru
+- id: kias-rfbr-ru
+  name: kias.rfbr.ru (2020-12-04)
+  url: https://kias.rfbr.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T20:19:58'
+  domain: kias.rfbr.ru
+- id: madeinrussia-com
+  name: madeinrussia.com (2020-12-03)
+  url: https://madeinrussia.com
+  status: собран
+  status_id: collected
+  created: '2020-12-03T05:05:25'
+  domain: madeinrussia.com
+- id: media-fondgkh-ru
+  name: media.fondgkh.ru (2020-12-04)
+  url: https://media.fondgkh.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T20:59:43'
+  domain: media.fondgkh.ru
+- id: monitoring-corpmsp-ru
+  name: monitoring.corpmsp.ru (2020-12-04)
+  url: https://monitoring.corpmsp.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T21:45:19'
+  domain: monitoring.corpmsp.ru
+- id: monitoring-russez-ru
+  name: monitoring.russez.ru (2020-12-04)
+  url: https://monitoring.russez.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T20:23:59'
+  domain: monitoring.russez.ru
+- id: mspbank-ru
+  name: mspbank.ru (2020-12-09)
+  url: https://mspbank.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-09T16:04:19'
+  domain: mspbank.ru
+- id: ogon-rfbr-ru
+  name: ogon.rfbr.ru (2020-12-04)
+  url: https://ogon.rfbr.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T20:20:42'
+  domain: ogon.rfbr.ru
+- id: old-cikrf-ru
+  name: old.cikrf.ru (2020-03-14)
+  url: https://old.cikrf.ru
+  status: собран
+  status_id: collected
+  created: '2020-03-14T21:42:45'
+  domain: old.cikrf.ru
+- id: online-fasie-ru
+  name: online.fasie.ru (2020-11-29)
+  url: https://online.fasie.ru
+  status: собран
+  status_id: collected
+  created: '2020-11-29T15:48:56'
+  domain: online.fasie.ru
+- id: pensiya-veb-ru
+  name: pensiya.veb.ru (2020-12-06)
+  url: https://pensiya.veb.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-06T22:56:43'
+  domain: pensiya.veb.ru
+- id: podpiska-rfbr-ru
+  name: podpiska.rfbr.ru (2020-12-04)
+  url: https://podpiska.rfbr.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T21:29:27'
+  domain: podpiska.rfbr.ru
+- id: pprgm-ru
+  name: pprgm.ru (2020-12-02)
+  url: https://pprgm.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-02T18:14:09'
+  domain: pprgm.ru
+- id: president-sovet-ru
+  name: president-sovet.ru (2020-03-15)
+  url: https://president-sovet.ru
+  status: собран
+  status_id: collected
+  created: '2020-03-15T08:34:38'
+  domain: president-sovet.ru
+- id: rdif-ru
+  name: rdif.ru (2020-12-05)
+  url: https://rdif.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-05T03:15:20'
+  domain: rdif.ru
+- id: reformagkh-ru
+  name: reformagkh.ru (2020-12-04)
+  url: https://reformagkh.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-04T23:55:19'
+  domain: reformagkh.ru
+- id: rfbr-ru
+  name: rfbr.ru (2020-12-02)
+  url: https://www.rfbr.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-02T10:53:03'
+  domain: rfbr.ru
+- id: rfrit-ru
+  name: rfrit.ru (2020-12-02)
+  url: https://rfrit.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-02T22:54:12'
+  domain: rfrit.ru
+- id: rossvyaz-gov-ru
+  name: rossvyaz.gov.ru (2020-11-21)
+  url: https://rossvyaz.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-11-21T09:41:15'
+  domain: rossvyaz.gov.ru
+- id: rscf-ru
+  name: rscf.ru (2020-12-02)
+  url: https://rscf.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-02T10:53:03'
+  domain: rscf.ru
+- id: ruexport-org
+  name: ruexport.org (2020-11-30)
+  url: https://ruexport.org
+  status: собран
+  status_id: collected
+  created: '2020-11-30T10:20:36'
+  domain: ruexport.org
+- id: russez-ru
+  name: russez.ru (2020-12-03)
+  url: https://www.russez.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-03T06:44:57'
+  domain: russez.ru
+- id: rvc-ru
+  name: rvc.ru (2020-11-25)
+  url: https://rvc.ru
+  status: собран
+  status_id: collected
+  created: '2020-11-25T18:53:30'
+  domain: rvc.ru
+- id: sprgm-ru
+  name: sprgm.ru (2020-12-02)
+  url: https://sprgm.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-02T16:59:21'
+  domain: sprgm.ru
+- id: transport-veb-ru
+  name: transport.veb.ru (2020-12-07)
+  url: https://transport.veb.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-07T02:23:29'
+  domain: transport.veb.ru
+- id: veb-ru-20201207
+  name: veb.ru (2020-12-07)
+  url: https://veb.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-07T02:50:59'
+  domain: veb.ru
+- id: ved-gov-ru
+  name: ved.gov.ru (2020-11-30)
+  url: https://ved.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-11-30T10:20:37'
+  domain: ved.gov.ru
+- id: xn--214-mdd8bf5b-xn--p1ai
+  name: фонд214.рф (2020-12-05)
+  url: https://xn--214-mdd8bf5b.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2020-12-05T03:23:40'
+  domain: xn--214-mdd8bf5b.xn--p1ai
+- id: xn--80aafaxhj3c-xn--p1ai
+  name: развивай.рф (2020-12-07)
+  url: https://xn--80aafaxhj3c.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2020-12-07T02:03:03'
+  domain: xn--80aafaxhj3c.xn--p1ai
+- id: xn--80afd4affbbat-xn--p1ai
+  name: моногорода.рф (2020-12-02)
+  url: https://xn--80afd4affbbat.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2020-12-02T23:48:50'
+  domain: xn--80afd4affbbat.xn--p1ai
+- id: xn--80ahaefyxhn-xn--90ab5f-xn--p1ai
+  name: поддержка.вэб.рф (2020-12-07)
+  url: https://xn--80ahaefyxhn.xn--90ab5f.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2020-12-07T01:56:44'
+  domain: xn--80ahaefyxhn.xn--90ab5f.xn--p1ai
+- id: xn--90an0a-xn--90ab5f-xn--p1ai
+  name: сиб.вэб.рф (2020-12-07)
+  url: https://xn--90an0a.xn--90ab5f.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2020-12-07T01:52:35'
+  domain: xn--90an0a.xn--90ab5f.xn--p1ai

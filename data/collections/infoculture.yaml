@@ -3,8 +3,16 @@ slug: infoculture
 name: Инфокультура
 storage_paths:
 - webcollect2017/infoculture/
-num_records: 6
+- webcollect2020/infoculture/
+num_records: 7
 records:
+- id: covid19faq-ru-2020-12-11-dfc07e74
+  name: covid19faq.ru (2020-12-11)
+  url: https://covid19faq.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-11'
+  domain: covid19faq.ru
 - id: domains-txt-20180221
   name: domains.txt (2018-02-21)
   url: https://domains.txt

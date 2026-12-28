@@ -1,0 +1,16 @@
+id: ege-stats
+name: Статистика ЕГЭ
+created: '2013-08-14T20:42:31'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: data.zip
+  url: https://cdn.ruarxive.org/public/OGDHub/egestats/data.zip
+  size: 607770
+  modified: '2013-08-14T19:33:54'
+  type: ''
+  extension: .zip

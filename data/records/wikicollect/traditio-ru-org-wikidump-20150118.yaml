@@ -1,0 +1,18 @@
+id: traditio-ru-org-wikidump-20150118
+name: 'traditio-ru.org: дамп вики (2015-01-18)'
+url: https://traditio-ru.org
+domain: traditio-ru.org
+created: '2015-01-18'
+status: собран
+status_id: collected
+collection:
+  id: wikicollect
+  slug: wikicollect
+  name: Дампы вики-сайтов, 2015–2017
+resources:
+- name: traditio_ruorg_w-20150118-wikidump.7z
+  url: https://cdn.ruarxive.org/public/wikicollect/traditio_ruorg_w-20150118-wikidump.7z
+  size: 2298510
+  modified: '2017-04-28T11:43:29'
+  type: ''
+  extension: .7z

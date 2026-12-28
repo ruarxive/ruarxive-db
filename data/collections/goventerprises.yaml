@@ -3,7 +3,8 @@ slug: goventerprises
 name: Государственные предприятия
 storage_paths:
 - webcollect2017/goventerprises/
-num_records: 4
+- webcollect2022/energy/
+num_records: 5
 records:
 - id: fpi-gov-ru-2017-06-28-39b49495
   name: fpi.gov.ru (2017-06-28)
@@ -26,6 +27,13 @@ records:
   status_id: collected
   created: '2017-06-28'
   domain: rfbr.ru
+- id: so-ups-ru
+  name: so-ups.ru (2022-06-30)
+  url: https://so-ups.ru
+  status: собран
+  status_id: collected
+  created: '2022-06-30T00:40:43'
+  domain: so-ups.ru
 - id: xn--m1afn-xn--p1ai-2017-06-28-26607f99
   name: xn--m1afn.xn--p1ai (2017-06-28)
   url: https://xn--m1afn.xn--p1ai

@@ -1,0 +1,46 @@
+id: hotline-inv-info
+name: hotline-inv.info (2022-02-18)
+url: https://www.hotline-inv.info
+domain: hotline-inv.info
+created: '2022-02-18T23:39:30'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: sitearchive-www.hotline-inv.info.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/www.hotline-inv.info/sitearchive-www.hotline-inv.info.db
+  size: 8974336
+  modified: '2022-02-18T23:39:47'
+  type: wpull database
+  extension: .db
+- name: sitearchive-www.hotline-inv.info.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/www.hotline-inv.info/sitearchive-www.hotline-inv.info.db-shm
+  size: 32768
+  modified: '2022-02-18T23:39:55'
+  type: service
+  extension: .db-shm
+- name: sitearchive-www.hotline-inv.info.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/www.hotline-inv.info/sitearchive-www.hotline-inv.info.db-wal
+  size: 4309552
+  modified: '2022-02-18T23:39:30'
+  type: service
+  extension: .db-wal
+- name: www.hotline-inv.info.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/www.hotline-inv.info/www.hotline-inv.info.log
+  size: 2139502
+  modified: '2022-02-18T23:39:46'
+  type: wpull log
+  extension: .log
+- name: www.hotline-inv.info.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/www.hotline-inv.info/www.hotline-inv.info.warc.gz
+  size: 753274181
+  modified: '2022-02-18T23:39:30'
+  type: WARC
+  extension: .warc.gz

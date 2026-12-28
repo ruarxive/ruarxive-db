@@ -1,0 +1,18 @@
+id: fom-ru
+name: 'Фонд «Общественное мнение»: данные опросов'
+url: https://fom.ru
+domain: fom.ru
+created: '2013-12-29T01:44:22'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: datz.zip
+  url: https://cdn.ruarxive.org/public/OGDHub/fom.ru/data/datz.zip
+  size: 22573854
+  modified: '2013-12-29T01:34:31'
+  type: ''
+  extension: .zip

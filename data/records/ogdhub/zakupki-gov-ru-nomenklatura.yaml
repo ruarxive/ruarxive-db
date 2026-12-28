@@ -1,0 +1,54 @@
+id: zakupki-gov-ru-nomenklatura
+name: 'Госзакупки: номенклатура (zakupki.gov.ru)'
+url: https://zakupki.gov.ru
+domain: zakupki.gov.ru
+created: '2013-08-17T15:34:12'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: opendata.tmpl
+  url: https://cdn.ruarxive.org/public/OGDHub/zakupki.gov.ru/Nomenklatura/opendata.tmpl
+  size: 2730
+  modified: '2013-08-17T15:34:12'
+  type: ''
+  extension: .tmpl
+- name: opendata.xml
+  url: https://cdn.ruarxive.org/public/OGDHub/zakupki.gov.ru/Nomenklatura/opendata.xml
+  size: 3781
+  modified: '2013-08-17T14:34:12'
+  type: ''
+  extension: .xml
+- name: opendatatable.tmpl
+  url: https://cdn.ruarxive.org/public/OGDHub/zakupki.gov.ru/Nomenklatura/opendatatable.tmpl
+  size: 240
+  modified: '2013-08-17T14:34:11'
+  type: ''
+  extension: .tmpl
+- name: snomen.csv
+  url: https://cdn.ruarxive.org/public/OGDHub/zakupki.gov.ru/Nomenklatura/raw/snomen.csv
+  size: 882639
+  modified: '2013-08-17T15:34:10'
+  type: ''
+  extension: .csv
+- name: zakupki_gov_ru_Nomenklatura.csv
+  url: https://cdn.ruarxive.org/public/OGDHub/zakupki.gov.ru/Nomenklatura/zakupki_gov_ru_Nomenklatura.csv
+  size: 1626382
+  modified: '2013-08-17T14:34:09'
+  type: ''
+  extension: .csv
+- name: zakupki_gov_ru_Nomenklatura.tsv
+  url: https://cdn.ruarxive.org/public/OGDHub/zakupki.gov.ru/Nomenklatura/zakupki_gov_ru_Nomenklatura.tsv
+  size: 1626382
+  modified: '2013-08-17T14:34:05'
+  type: ''
+  extension: .tsv
+- name: zakupki_gov_ru_Nomenklatura.xml
+  url: https://cdn.ruarxive.org/public/OGDHub/zakupki.gov.ru/Nomenklatura/zakupki_gov_ru_Nomenklatura.xml
+  size: 3922474
+  modified: '2013-08-17T14:34:01'
+  type: ''
+  extension: .xml

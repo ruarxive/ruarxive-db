@@ -1,0 +1,40 @@
+id: ruexport-org
+name: ruexport.org (2020-11-30)
+url: https://ruexport.org
+domain: ruexport.org
+created: '2020-11-30T10:20:36'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: ruexport.org.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/ruexport.org/ruexport.org.cdx
+  size: 6949956
+  modified: '2020-11-30T09:44:24'
+  type: CDX
+  extension: .cdx
+- name: ruexport.org.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/ruexport.org/ruexport.org.db
+  size: 42446848
+  modified: '2020-11-30T12:44:32'
+  type: ''
+  extension: .db
+- name: ruexport.org.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/ruexport.org/ruexport.org.log
+  size: 11688810
+  modified: '2020-11-30T12:44:31'
+  type: wpull log
+  extension: .log
+- name: ruexport.org.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/ruexport.org/ruexport.org.warc.gz
+  size: 1409802585
+  modified: '2020-11-30T10:20:36'
+  type: WARC
+  extension: .warc.gz

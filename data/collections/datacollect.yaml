@@ -1,0 +1,208 @@
+id: datacollect
+slug: datacollect
+name: Наборы и выгрузки данных, 2013–2025
+description: Наборы данных и выгрузки из баз, собранные отдельно от копий сайтов
+storage_paths:
+- datacollect/4square/
+- datacollect/artefact/
+- datacollect/budget2023/
+- datacollect/cbr.ru/
+- datacollect/chats/
+- datacollect/crafter/
+- datacollect/crimestat.ru/
+- datacollect/crldata/
+- datacollect/data.mos.ru/
+- datacollect/declarator.org/
+- datacollect/dspace.spbu.ru/
+- datacollect/export.opengovdata.ru/
+- datacollect/fedstat.ru/
+- datacollect/gasu.gov.ru/
+- datacollect/goskatalog/
+- datacollect/gzcontracts2007_2011/
+- datacollect/memo.ru/
+- datacollect/mvd.ru/
+- datacollect/opendata.mkrf.ru/
+- datacollect/opendatamkrf_parquet/
+- datacollect/opengovdata.ru/
+- datacollect/rgb/
+- datacollect/roskazna.ru/
+- datacollect/rospravosudie.com/
+- datacollect/stat.customs.ru/
+- datacollect/vk.com/
+num_records: 27
+records:
+- id: artefact
+  name: 'artefact: набор данных'
+  status: собран
+  status_id: collected
+  created: '2021-10-18T18:54:58'
+- id: budget2023
+  name: 'budget2023: файлы и набор данных'
+  status: собран
+  status_id: collected
+  created: '2022-10-03T23:53:34'
+- id: cbr-ru-20130606
+  name: 'Банк России: значения показателей (indvalues)'
+  url: https://cbr.ru
+  status: собран
+  status_id: collected
+  created: '2013-06-06'
+  domain: cbr.ru
+- id: cbr-ru-bankbenef
+  name: 'Банк России: бенефициары кредитных организаций (creditorgs_benef)'
+  url: https://cbr.ru
+  status: собран
+  status_id: collected
+  created: '2021-04-14T08:31:36'
+  domain: cbr.ru
+- id: crimestat-ru-social
+  name: 'crimestat.ru: набор данных crimestatsocial'
+  url: https://crimestat.ru
+  status: собран
+  status_id: collected
+  created: '2018-02-22T19:10:09'
+  domain: crimestat.ru
+- id: crl-revoked
+  name: Отозванные сертификаты электронной подписи (crldata)
+  status: собран
+  status_id: collected
+  created: '2024-03-18T14:12:34'
+- id: data-mos-ru-datamosru
+  name: 'Открытые данные Москвы: выгрузка'
+  url: https://data.mos.ru
+  status: собран
+  status_id: collected
+  created: '2021-07-01T17:11:03'
+  domain: data.mos.ru
+- id: datacollect-chats
+  name: 'chats: архив без описания'
+  status: собран
+  status_id: collected
+  created: '2021-07-01T09:01:05'
+- id: declarator-org
+  name: 'declarator.org: выгрузка declarator_latest'
+  url: https://declarator.org
+  status: собран
+  status_id: collected
+  created: '2018-02-23T20:21:44'
+  domain: declarator.org
+- id: dspace-spbu-ru
+  name: Репозиторий СПбГУ (dspace.spbu.ru)
+  url: https://dspace.spbu.ru
+  status: собран
+  status_id: collected
+  created: '2025-03-20T20:34:07'
+  domain: dspace.spbu.ru
+- id: export-opengovdata-ru
+  name: 'export.opengovdata.ru: копия сайта с наборами данных'
+  url: https://export.opengovdata.ru
+  status: собран
+  status_id: collected
+  created: '2017-04-29T18:25:46'
+  domain: export.opengovdata.ru
+- id: fedstat-ru-20130805
+  name: 'ЕМИСС (fedstat.ru): дамп показателей'
+  url: https://fedstat.ru
+  status: собран
+  status_id: collected
+  created: '2013-08-05'
+  domain: fedstat.ru
+- id: foursquare-ru
+  name: 'Foursquare: места в России (RU.parquet)'
+  status: собран
+  status_id: collected
+  created: '2024-11-22T11:57:09'
+- id: gasu-gov-ru-splan
+  name: 'ГАС «Управление»: выгрузки splan'
+  url: https://gasu.gov.ru
+  status: собран
+  status_id: collected
+  created: '2020-12-18T02:20:24'
+  domain: gasu.gov.ru
+- id: goskatalog
+  name: Государственный каталог Музейного фонда
+  url: https://goskatalog.ru
+  status: собран
+  status_id: collected
+  created: '2021-07-09T10:10:03'
+  domain: goskatalog.ru
+- id: gzcontracts-2007-2011
+  name: Реестр государственных контрактов, 2007–2011
+  status: собран
+  status_id: collected
+  created: '2018-10-06T09:28:03'
+- id: memo-ru-data
+  name: '«Мемориал»: базы и списки жертв террора'
+  url: https://www.memo.ru
+  status: собран
+  status_id: collected
+  created: '2017-07-18T21:39:08'
+  domain: memo.ru
+- id: mvd-ru-districts
+  name: 'МВД России: districts'
+  url: https://mvd.ru
+  status: собран
+  status_id: collected
+  created: '2021-02-12T08:49:32'
+  domain: mvd.ru
+- id: opendata-mkrf-ru-packages
+  name: 'Открытые данные Минкультуры России: пакеты'
+  url: https://opendata.mkrf.ru
+  status: собран
+  status_id: collected
+  created: '2021-06-25T21:45:26'
+  domain: opendata.mkrf.ru
+- id: opendata-mkrf-ru-parquet
+  name: Открытые данные Минкультуры России в формате Parquet
+  url: https://opendata.mkrf.ru
+  status: собран
+  status_id: collected
+  created: '2025-01-16T16:55:33'
+  domain: opendata.mkrf.ru
+- id: opengovdata-ru
+  name: 'opengovdata.ru: справочники и реестры контрактов'
+  url: https://opengovdata.ru
+  status: собран
+  status_id: collected
+  created: '2013-05-12T20:29:49'
+  domain: opengovdata.ru
+- id: rgb
+  name: 'Каталог РГБ: записи MARC (rgb1)'
+  url: https://www.rsl.ru
+  status: собран
+  status_id: collected
+  created: '2025-03-20T09:58:22'
+  domain: rsl.ru
+- id: rkn-operators-pd
+  name: 'Роскомнадзор: реестр операторов персональных данных (rknoperpd)'
+  status: собран
+  status_id: collected
+  created: '2021-07-10T20:56:01'
+- id: roskazna-ru-regbudgets
+  name: 'Казначейство России: бюджеты регионов, 2014–2020'
+  url: https://roskazna.ru
+  status: собран
+  status_id: collected
+  created: '2022-10-11T17:14:31'
+  domain: roskazna.ru
+- id: rospravosudie-com
+  name: 'Росправосудие: судебные решения'
+  url: https://rospravosudie.com
+  status: собран
+  status_id: collected
+  created: '2017-03-25T21:27:57'
+  domain: rospravosudie.com
+- id: stat-customs-ru-20171011
+  name: Таможенная статистика внешней торговли (stat.customs.ru)
+  url: https://stat.customs.ru
+  status: собран
+  status_id: collected
+  created: '2017-10-11'
+  domain: stat.customs.ru
+- id: vk-com-2017
+  name: 'ВКонтакте: набор данных vk'
+  url: https://vk.com
+  status: собран
+  status_id: collected
+  created: '2017-07-17T15:32:21'
+  domain: vk.com

@@ -1,0 +1,46 @@
+id: kalugastat-gks-ru-2018-12-26-727fabde
+name: kalugastat.gks.ru (2018-12-26)
+url: https://kalugastat.gks.ru
+domain: kalugastat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: kalugastat.gks.ru-2018-12-26-727fabde-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kalugastat.gks.ru-2018-12-26-727fabde/kalugastat.gks.ru-2018-12-26-727fabde-00000.warc.gz
+  size: 2410677844
+  modified: '2020-01-17T17:33:25'
+  type: WARC
+  extension: .warc.gz
+- name: kalugastat.gks.ru-2018-12-26-727fabde-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kalugastat.gks.ru-2018-12-26-727fabde/kalugastat.gks.ru-2018-12-26-727fabde-meta.warc.gz
+  size: 692295
+  modified: '2020-01-17T17:33:27'
+  type: WARC
+  extension: .warc.gz
+- name: kalugastat.gks.ru-2018-12-26-727fabde.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kalugastat.gks.ru-2018-12-26-727fabde/kalugastat.gks.ru-2018-12-26-727fabde.cdx
+  size: 6668417
+  modified: '2020-01-17T17:33:28'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kalugastat.gks.ru-2018-12-26-727fabde/wpull.db
+  size: 10068992
+  modified: '2020-01-17T17:33:26'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kalugastat.gks.ru-2018-12-26-727fabde/wpull.log
+  size: 10164488
+  modified: '2020-01-17T17:32:10'
+  type: wpull log
+  extension: .log

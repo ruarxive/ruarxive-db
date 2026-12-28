@@ -1,0 +1,46 @@
+id: espdmon-minsvyaz-ru-2018-04-01-9d1c2797
+name: espdmon.minsvyaz.ru (2018-04-01)
+url: https://espdmon.minsvyaz.ru
+domain: espdmon.minsvyaz.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: espdmon.minsvyaz.ru-2018-04-01-9d1c2797-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/espdmon.minsvyaz.ru-2018-04-01-9d1c2797/espdmon.minsvyaz.ru-2018-04-01-9d1c2797-00000.warc.gz
+  size: 736254
+  modified: '2018-04-01T22:43:11'
+  type: WARC
+  extension: .warc.gz
+- name: espdmon.minsvyaz.ru-2018-04-01-9d1c2797-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/espdmon.minsvyaz.ru-2018-04-01-9d1c2797/espdmon.minsvyaz.ru-2018-04-01-9d1c2797-meta.warc.gz
+  size: 6327
+  modified: '2018-04-01T22:43:12'
+  type: WARC
+  extension: .warc.gz
+- name: espdmon.minsvyaz.ru-2018-04-01-9d1c2797.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/espdmon.minsvyaz.ru-2018-04-01-9d1c2797/espdmon.minsvyaz.ru-2018-04-01-9d1c2797.cdx
+  size: 25751
+  modified: '2018-04-01T22:43:11'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/espdmon.minsvyaz.ru-2018-04-01-9d1c2797/wpull.db
+  size: 34816
+  modified: '2018-04-01T22:43:11'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/espdmon.minsvyaz.ru-2018-04-01-9d1c2797/wpull.log
+  size: 37670
+  modified: '2018-04-01T22:43:12'
+  type: wpull log
+  extension: .log

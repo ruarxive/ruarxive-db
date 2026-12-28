@@ -1,0 +1,40 @@
+id: docs-iso-worldskills-ru
+name: docs.iso.worldskills.ru (2022-11-10)
+url: https://docs.iso.worldskills.ru
+domain: docs.iso.worldskills.ru
+created: '2022-11-10T16:55:13'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: docs.iso.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/docs.iso.worldskills.ru/docs.iso.worldskills.ru.cdx
+  size: 3642
+  modified: '2022-11-10T16:55:12'
+  type: CDX
+  extension: .cdx
+- name: docs.iso.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/docs.iso.worldskills.ru/docs.iso.worldskills.ru.log
+  size: 66452
+  modified: '2022-11-10T16:55:13'
+  type: wpull log
+  extension: .log
+- name: docs.iso.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/docs.iso.worldskills.ru/docs.iso.worldskills.ru.warc.gz
+  size: 194218
+  modified: '2022-11-10T16:55:13'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-docs.iso.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/docs.iso.worldskills.ru/sitearchive-docs.iso.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T16:55:13'
+  type: wpull database
+  extension: .db

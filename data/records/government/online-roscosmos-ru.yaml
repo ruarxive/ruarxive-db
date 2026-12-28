@@ -1,0 +1,40 @@
+id: online-roscosmos-ru
+name: online.roscosmos.ru (2022-07-17)
+url: https://online.roscosmos.ru
+domain: online.roscosmos.ru
+created: '2022-07-17T13:41:54'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: online.roscosmos.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/online.roscosmos.ru/online.roscosmos.ru.cdx
+  size: 8663
+  modified: '2022-07-17T13:41:54'
+  type: CDX
+  extension: .cdx
+- name: online.roscosmos.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/online.roscosmos.ru/online.roscosmos.ru.log
+  size: 123788
+  modified: '2022-07-17T13:41:54'
+  type: wpull log
+  extension: .log
+- name: online.roscosmos.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/online.roscosmos.ru/online.roscosmos.ru.warc.gz
+  size: 194575
+  modified: '2022-07-17T13:41:54'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-online.roscosmos.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/online.roscosmos.ru/sitearchive-online.roscosmos.ru.db
+  size: 53248
+  modified: '2022-07-17T13:41:54'
+  type: wpull database
+  extension: .db

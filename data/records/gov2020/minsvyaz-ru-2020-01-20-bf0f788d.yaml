@@ -1,0 +1,46 @@
+id: minsvyaz-ru-2020-01-20-bf0f788d
+name: minsvyaz.ru (2020-01-20)
+url: https://www.minsvyaz.ru
+domain: minsvyaz.ru
+created: '2020-01-20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minsvyaz.ru-2020-01-20-bf0f788d/wpull.db
+  size: 76800
+  modified: '2020-01-20T13:15:16'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minsvyaz.ru-2020-01-20-bf0f788d/wpull.log
+  size: 120584
+  modified: '2020-01-20T13:15:16'
+  type: wpull log
+  extension: .log
+- name: www.minsvyaz.ru-2020-01-20-bf0f788d-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minsvyaz.ru-2020-01-20-bf0f788d/www.minsvyaz.ru-2020-01-20-bf0f788d-00000.warc.gz
+  size: 20480687
+  modified: '2020-01-20T13:15:16'
+  type: WARC
+  extension: .warc.gz
+- name: www.minsvyaz.ru-2020-01-20-bf0f788d-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minsvyaz.ru-2020-01-20-bf0f788d/www.minsvyaz.ru-2020-01-20-bf0f788d-meta.warc.gz
+  size: 14047
+  modified: '2020-01-20T13:15:16'
+  type: WARC
+  extension: .warc.gz
+- name: www.minsvyaz.ru-2020-01-20-bf0f788d.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.minsvyaz.ru-2020-01-20-bf0f788d/www.minsvyaz.ru-2020-01-20-bf0f788d.cdx
+  size: 85395
+  modified: '2020-01-20T13:15:16'
+  type: CDX
+  extension: .cdx

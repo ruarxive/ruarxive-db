@@ -1,0 +1,40 @@
+id: vgmik-ru
+name: vgmik.ru (2023-04-19)
+url: https://vgmik.ru
+domain: vgmik.ru
+created: '2023-04-19T20:20:11'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: ikmo
+  slug: ikmo
+  name: Избирательные комиссии муниципальных образований, 2023
+resources:
+- name: sitearchive-vgmik.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/vgmik.ru/sitearchive-vgmik.ru.db
+  size: 1437696
+  modified: '2023-04-19T20:19:54'
+  type: wpull database
+  extension: .db
+- name: vgmik.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/vgmik.ru/vgmik.ru.cdx
+  size: 1258554
+  modified: '2023-04-19T20:19:55'
+  type: CDX
+  extension: .cdx
+- name: vgmik.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/vgmik.ru/vgmik.ru.log
+  size: 22982065
+  modified: '2023-04-19T20:19:54'
+  type: wpull log
+  extension: .log
+- name: vgmik.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/ikmo/vgmik.ru/vgmik.ru.warc.gz
+  size: 485794019
+  modified: '2023-04-19T20:20:11'
+  type: WARC
+  extension: .warc.gz

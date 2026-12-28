@@ -1,0 +1,40 @@
+id: artsakhradio-am
+name: artsakhradio.am (2023-09-23)
+url: https://artsakhradio.am
+domain: artsakhradio.am
+created: '2023-09-23T21:23:30'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: artsakhradio.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhradio.am/artsakhradio.am.cdx
+  size: 10500631
+  modified: '2023-09-23T21:23:28'
+  type: CDX
+  extension: .cdx
+- name: artsakhradio.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhradio.am/artsakhradio.am.log
+  size: 117215260
+  modified: '2023-09-23T21:23:28'
+  type: wpull log
+  extension: .log
+- name: artsakhradio.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhradio.am/artsakhradio.am.warc.gz
+  size: 2810329502
+  modified: '2023-09-23T21:23:30'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-artsakhradio.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/artsakhradio.am/sitearchive-artsakhradio.am.db
+  size: 14442496
+  modified: '2023-09-23T21:23:30'
+  type: wpull database
+  extension: .db

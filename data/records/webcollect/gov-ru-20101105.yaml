@@ -1,0 +1,18 @@
+id: gov-ru-20101105
+name: gov.ru (2010-11-05)
+url: https://www.gov.ru
+domain: gov.ru
+created: '2010-11-05T13:39:00'
+status: собран
+status_id: collected
+collection:
+  id: webcollect
+  slug: webcollect
+  name: Зеркала сайтов (HTTrack), 2010–2013
+resources:
+- name: www.gov.ru.7z
+  url: https://cdn.ruarxive.org/public/mirrors2010/www.gov.ru.7z
+  size: 45030005
+  modified: '2010-11-05T13:39:00'
+  type: ''
+  extension: .7z

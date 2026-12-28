@@ -1,0 +1,40 @@
+id: tourism-gov-ru
+name: tourism.gov.ru (2023-03-29)
+url: https://tourism.gov.ru
+domain: tourism.gov.ru
+created: '2023-03-29T15:30:44'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov
+  slug: gov
+  name: Государственные сайты
+resources:
+- name: sitearchive-tourism.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/tourism.gov.ru/sitearchive-tourism.gov.ru.db
+  size: 28114944
+  modified: '2023-03-29T13:18:08'
+  type: wpull database
+  extension: .db
+- name: tourism.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/tourism.gov.ru/tourism.gov.ru.cdx
+  size: 20578340
+  modified: '2023-03-29T13:17:07'
+  type: CDX
+  extension: .cdx
+- name: tourism.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/tourism.gov.ru/tourism.gov.ru.log
+  size: 419434654
+  modified: '2023-03-29T13:32:47'
+  type: wpull log
+  extension: .log
+- name: tourism.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/tourism.gov.ru/tourism.gov.ru.warc.gz
+  size: 4619893550
+  modified: '2023-03-29T15:30:44'
+  type: WARC
+  extension: .warc.gz

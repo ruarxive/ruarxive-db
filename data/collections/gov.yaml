@@ -5,7 +5,8 @@ storage_paths:
 - webarchive/gov/
 - webcollect/gov/
 - webcollect2017/gov/
-num_records: 197
+- webcollect2023/gov/
+num_records: 205
 records:
 - id: 2020strategy-ru
   name: 2020strategy.ru (2016-08-21)
@@ -252,6 +253,13 @@ records:
   status_id: collected
   created: '2013-11-05T14:01:01'
   domain: edu.crowdexpert.ru
+- id: efrta-tourism-gov-ru
+  name: efrta.tourism.gov.ru (2023-03-29)
+  url: https://efrta.tourism.gov.ru
+  status: собран
+  status_id: collected
+  created: '2023-03-29T15:32:00'
+  domain: efrta.tourism.gov.ru
 - id: eng-mon-gov-ru
   name: eng.mon.gov.ru (2013-09-23)
   url: https://eng.mon.gov.ru
@@ -259,6 +267,13 @@ records:
   status_id: collected
   created: '2013-09-23T00:05:06'
   domain: eng.mon.gov.ru
+- id: ev-tourism-gov-ru
+  name: ev.tourism.gov.ru (2023-03-29)
+  url: https://ev.tourism.gov.ru
+  status: собран
+  status_id: collected
+  created: '2023-03-29T15:31:53'
+  domain: ev.tourism.gov.ru
 - id: fadn-gov-ru-2017-04-04-c415bf27
   name: fadn.gov.ru (2017-04-04)
   url: https://fadn.gov.ru
@@ -504,6 +519,13 @@ records:
   status_id: collected
   created: '2013-10-14T17:44:11'
   domain: gas-u.ru
+- id: gasu-gov-ru-20230303
+  name: gasu.gov.ru (2023-03-03)
+  url: https://gasu.gov.ru
+  status: собран
+  status_id: collected
+  created: '2023-03-03T00:02:29'
+  domain: gasu.gov.ru
 - id: gasu-gov-ru
   name: gasu.gov.ru (2015-12-07)
   url: https://gasu.gov.ru
@@ -560,6 +582,13 @@ records:
   status_id: collected
   created: '2016-08-08T00:54:39'
   domain: gosbook.ru
+- id: gosmonitor-ru
+  name: gosmonitor.ru (2023-03-14)
+  url: https://gosmonitor.ru
+  status: собран
+  status_id: collected
+  created: '2023-03-14T13:44:13'
+  domain: gosmonitor.ru
 - id: gosnadzor-ru-2017-04-04-28d83f9b
   name: gosnadzor.ru (2017-04-04)
   url: https://gosnadzor.ru
@@ -581,6 +610,13 @@ records:
   status_id: collected
   created: '2017-05-01'
   domain: government.ru
+- id: grant-tourism-gov-ru
+  name: grant.tourism.gov.ru (2023-03-29)
+  url: https://grant.tourism.gov.ru
+  status: собран
+  status_id: collected
+  created: '2023-03-29T13:16:07'
+  domain: grant.tourism.gov.ru
 - id: grants-oprf-ru
   name: grants.oprf.ru (2013-09-23)
   url: https://grants.oprf.ru
@@ -829,15 +865,11 @@ records:
 - id: mintrans-ru-2017-04-05-ae10aa6f
   name: mintrans.ru (2017-04-05)
   url: https://mintrans.ru
-  status: собран
-  status_id: collected
   created: '2017-04-05'
   domain: mintrans.ru
 - id: mintrans-ru-2017-04-05-ffb619e2
   name: mintrans.ru (2017-04-05)
   url: https://mintrans.ru
-  status: собран
-  status_id: collected
   created: '2017-04-05'
   domain: mintrans.ru
 - id: minvostokrazvitia-ru-2017-04-06-6be3eccc
@@ -987,6 +1019,13 @@ records:
   status_id: collected
   created: '2017-05-11'
   domain: ombudsmanrf.org
+- id: opendata-russiatourism-ru
+  name: opendata.russiatourism.ru (2023-03-29)
+  url: https://opendata.russiatourism.ru
+  status: собран
+  status_id: collected
+  created: '2023-03-29T15:37:25'
+  domain: opendata.russiatourism.ru
 - id: opendatasummit-ru-20151220
   name: opendatasummit.ru (2015-12-20)
   url: https://opendatasummit.ru
@@ -1008,6 +1047,13 @@ records:
   status_id: collected
   created: '2017-04-30'
   domain: premier.gov.ru
+- id: programs-gov-ru-20230916
+  name: programs.gov.ru (2023-09-16)
+  url: https://programs.gov.ru
+  status: собран
+  status_id: collected
+  created: '2023-09-16T11:38:17'
+  domain: programs.gov.ru
 - id: reestr-fas-gov-ru
   name: reestr.fas.gov.ru (2017-03-22)
   url: https://reestr.fas.gov.ru
@@ -1309,6 +1355,13 @@ records:
   status_id: collected
   created: '2017-03-22T06:34:40'
   domain: tochkarosta.fas.gov.ru
+- id: tourism-gov-ru
+  name: tourism.gov.ru (2023-03-29)
+  url: https://tourism.gov.ru
+  status: собран
+  status_id: collected
+  created: '2023-03-29T15:30:44'
+  domain: tourism.gov.ru
 - id: u-gai-ru
   name: u-gai.ru (2013-11-22)
   url: https://u-gai.ru

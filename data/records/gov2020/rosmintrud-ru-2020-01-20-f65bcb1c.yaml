@@ -1,0 +1,46 @@
+id: rosmintrud-ru-2020-01-20-f65bcb1c
+name: rosmintrud.ru (2020-01-20)
+url: https://www.rosmintrud.ru
+domain: rosmintrud.ru
+created: '2020-01-20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.rosmintrud.ru-2020-01-20-f65bcb1c/wpull.db
+  size: 43008
+  modified: '2020-01-20T13:12:38'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.rosmintrud.ru-2020-01-20-f65bcb1c/wpull.log
+  size: 48008
+  modified: '2020-01-20T13:12:39'
+  type: wpull log
+  extension: .log
+- name: www.rosmintrud.ru-2020-01-20-f65bcb1c-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.rosmintrud.ru-2020-01-20-f65bcb1c/www.rosmintrud.ru-2020-01-20-f65bcb1c-00000.warc.gz
+  size: 4001058
+  modified: '2020-01-20T13:12:38'
+  type: WARC
+  extension: .warc.gz
+- name: www.rosmintrud.ru-2020-01-20-f65bcb1c-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.rosmintrud.ru-2020-01-20-f65bcb1c/www.rosmintrud.ru-2020-01-20-f65bcb1c-meta.warc.gz
+  size: 7651
+  modified: '2020-01-20T13:12:39'
+  type: WARC
+  extension: .warc.gz
+- name: www.rosmintrud.ru-2020-01-20-f65bcb1c.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.rosmintrud.ru-2020-01-20-f65bcb1c/www.rosmintrud.ru-2020-01-20-f65bcb1c.cdx
+  size: 34175
+  modified: '2020-01-20T13:12:38'
+  type: CDX
+  extension: .cdx

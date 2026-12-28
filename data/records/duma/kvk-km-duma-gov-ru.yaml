@@ -1,0 +1,40 @@
+id: kvk-km-duma-gov-ru
+name: kvk.km.duma.gov.ru (2022-04-09)
+url: https://kvk.km.duma.gov.ru
+domain: kvk.km.duma.gov.ru
+created: '2022-04-09T14:03:15'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: duma
+  slug: duma
+  name: Государственная Дума
+resources:
+- name: kvk.km.duma.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/kvk.km.duma.gov.ru/kvk.km.duma.gov.ru.cdx
+  size: 17157
+  modified: '2022-04-09T14:03:15'
+  type: CDX
+  extension: .cdx
+- name: kvk.km.duma.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/kvk.km.duma.gov.ru/kvk.km.duma.gov.ru.log
+  size: 216289
+  modified: '2022-04-09T14:03:15'
+  type: wpull log
+  extension: .log
+- name: kvk.km.duma.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/kvk.km.duma.gov.ru/kvk.km.duma.gov.ru.warc.gz
+  size: 3093700
+  modified: '2022-04-09T14:03:15'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-kvk.km.duma.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/kvk.km.duma.gov.ru/sitearchive-kvk.km.duma.gov.ru.db
+  size: 69632
+  modified: '2022-04-09T14:03:15'
+  type: wpull database
+  extension: .db

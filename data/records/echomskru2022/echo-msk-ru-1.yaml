@@ -31,3 +31,9 @@ resources:
   - https://cdn.ruarxive.org/public/webcollect2022/echomskru2022/echo.msk.ru/echo.msk.ru.warc.gz
   size: 186234035346
   extension: .warc.gz
+- type: CDX
+  name: echo.msk.ru.cdx.zip
+  url: https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2022/echomskru2022/echo.msk.ru/echo.msk.ru.cdx.zip
+  size: 2749923
+  modified: '2022-03-05T09:34:28'
+  extension: .zip

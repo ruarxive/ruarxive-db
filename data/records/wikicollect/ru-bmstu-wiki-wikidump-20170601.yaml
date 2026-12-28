@@ -1,0 +1,18 @@
+id: ru-bmstu-wiki-wikidump-20170601
+name: 'ru.bmstu.wiki: дамп вики (2017-06-01)'
+url: https://ru.bmstu.wiki
+domain: ru.bmstu.wiki
+created: '2017-06-01'
+status: собран
+status_id: collected
+collection:
+  id: wikicollect
+  slug: wikicollect
+  name: Дампы вики-сайтов, 2015–2017
+resources:
+- name: rubmstuwiki-20170601-wikidump.7z
+  url: https://cdn.ruarxive.org/public/wikicollect/rubmstuwiki-20170601-wikidump.7z
+  size: 3766188
+  modified: '2017-06-01T20:55:39'
+  type: ''
+  extension: .7z

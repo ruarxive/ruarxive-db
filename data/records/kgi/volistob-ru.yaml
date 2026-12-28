@@ -1,0 +1,40 @@
+id: volistob-ru
+name: volistob.ru (2020-12-14)
+url: https://volistob.ru
+domain: volistob.ru
+created: '2020-12-14T16:16:46'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: kgi
+  slug: kgi
+  name: Комитет гражданских инициатив, 2020
+resources:
+- name: volistob.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/volistob.ru/volistob.ru.cdx
+  size: 535442
+  modified: '2020-12-14T16:16:42'
+  type: CDX
+  extension: .cdx
+- name: volistob.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/volistob.ru/volistob.ru.db
+  size: 1126400
+  modified: '2020-12-14T16:16:46'
+  type: ''
+  extension: .db
+- name: volistob.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/volistob.ru/volistob.ru.log
+  size: 908177
+  modified: '2020-12-14T16:16:46'
+  type: wpull log
+  extension: .log
+- name: volistob.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/volistob.ru/volistob.ru.warc.gz
+  size: 45902855
+  modified: '2020-12-14T16:16:46'
+  type: WARC
+  extension: .warc.gz

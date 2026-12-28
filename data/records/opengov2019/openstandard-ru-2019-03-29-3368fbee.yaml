@@ -1,0 +1,46 @@
+id: openstandard-ru-2019-03-29-3368fbee
+name: openstandard.ru (2019-03-29)
+url: https://openstandard.ru
+domain: openstandard.ru
+created: '2019-03-29'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: opengov2019
+  slug: opengov2019
+  name: Открытое правительство, 2019
+resources:
+- name: openstandard.ru-2019-03-29-3368fbee-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2019/opengov2019/openstandard.ru-2019-03-29-3368fbee/openstandard.ru-2019-03-29-3368fbee-00000.warc.gz
+  size: 5568926
+  modified: '2019-03-29T14:24:44'
+  type: WARC
+  extension: .warc.gz
+- name: openstandard.ru-2019-03-29-3368fbee-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2019/opengov2019/openstandard.ru-2019-03-29-3368fbee/openstandard.ru-2019-03-29-3368fbee-meta.warc.gz
+  size: 6524
+  modified: '2019-03-29T14:24:44'
+  type: WARC
+  extension: .warc.gz
+- name: openstandard.ru-2019-03-29-3368fbee.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2019/opengov2019/openstandard.ru-2019-03-29-3368fbee/openstandard.ru-2019-03-29-3368fbee.cdx
+  size: 27717
+  modified: '2019-03-29T14:24:44'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2019/opengov2019/openstandard.ru-2019-03-29-3368fbee/wpull.db
+  size: 37888
+  modified: '2019-03-29T14:24:44'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2019/opengov2019/openstandard.ru-2019-03-29-3368fbee/wpull.log
+  size: 38128
+  modified: '2019-03-29T14:24:44'
+  type: wpull log
+  extension: .log

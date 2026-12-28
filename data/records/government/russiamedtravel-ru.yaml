@@ -1,0 +1,34 @@
+id: russiamedtravel-ru
+name: russiamedtravel.ru (2022-02-18)
+url: https://russiamedtravel.ru
+domain: russiamedtravel.ru
+created: '2022-02-18T10:55:40'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: russiamedtravel.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/russiamedtravel.ru/russiamedtravel.ru.log
+  size: 1491279
+  modified: '2022-02-18T10:55:39'
+  type: wpull log
+  extension: .log
+- name: russiamedtravel.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/russiamedtravel.ru/russiamedtravel.ru.warc.gz
+  size: 498376699
+  modified: '2022-02-18T10:55:40'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-russiamedtravel.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/russiamedtravel.ru/sitearchive-russiamedtravel.ru.db
+  size: 1183744
+  modified: '2022-02-18T10:55:40'
+  type: wpull database
+  extension: .db

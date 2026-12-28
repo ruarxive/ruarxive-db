@@ -1,0 +1,52 @@
+id: komitetgi-ru
+name: komitetgi.ru (2020-12-14)
+url: https://komitetgi.ru
+domain: komitetgi.ru
+created: '2020-12-14T19:16:28'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: kgi
+  slug: kgi
+  name: Комитет гражданских инициатив, 2020
+resources:
+- name: komitetgi.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/komitetgi.ru/komitetgi.ru.cdx
+  size: 2720236
+  modified: '2020-12-14T19:16:27'
+  type: CDX
+  extension: .cdx
+- name: komitetgi.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/komitetgi.ru/komitetgi.ru.db
+  size: 925962240
+  modified: '2020-12-14T19:16:25'
+  type: ''
+  extension: .db
+- name: komitetgi.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/komitetgi.ru/komitetgi.ru.db-shm
+  size: 32768
+  modified: '2020-12-14T15:51:20'
+  type: service
+  extension: .db-shm
+- name: komitetgi.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/komitetgi.ru/komitetgi.ru.db-wal
+  size: 8800352
+  modified: '2020-12-14T19:16:25'
+  type: service
+  extension: .db-wal
+- name: komitetgi.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/komitetgi.ru/komitetgi.ru.log
+  size: 5627194
+  modified: '2020-12-14T19:16:25'
+  type: wpull log
+  extension: .log
+- name: komitetgi.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/kgi/komitetgi.ru/komitetgi.ru.warc.gz
+  size: 323744818
+  modified: '2020-12-14T19:16:28'
+  type: WARC
+  extension: .warc.gz

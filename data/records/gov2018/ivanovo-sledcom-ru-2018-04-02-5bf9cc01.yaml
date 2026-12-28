@@ -1,0 +1,46 @@
+id: ivanovo-sledcom-ru-2018-04-02-5bf9cc01
+name: ivanovo.sledcom.ru (2018-04-02)
+url: https://ivanovo.sledcom.ru
+domain: ivanovo.sledcom.ru
+created: '2018-04-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: ivanovo.sledcom.ru-2018-04-02-5bf9cc01-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ivanovo.sledcom.ru-2018-04-02-5bf9cc01/ivanovo.sledcom.ru-2018-04-02-5bf9cc01-00000.warc.gz
+  size: 4053052932
+  modified: '2018-04-02T22:18:00'
+  type: WARC
+  extension: .warc.gz
+- name: ivanovo.sledcom.ru-2018-04-02-5bf9cc01-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ivanovo.sledcom.ru-2018-04-02-5bf9cc01/ivanovo.sledcom.ru-2018-04-02-5bf9cc01-meta.warc.gz
+  size: 616564
+  modified: '2018-04-02T22:18:01'
+  type: WARC
+  extension: .warc.gz
+- name: ivanovo.sledcom.ru-2018-04-02-5bf9cc01.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ivanovo.sledcom.ru-2018-04-02-5bf9cc01/ivanovo.sledcom.ru-2018-04-02-5bf9cc01.cdx
+  size: 6251754
+  modified: '2018-04-02T22:18:00'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ivanovo.sledcom.ru-2018-04-02-5bf9cc01/wpull.db
+  size: 6172672
+  modified: '2018-04-02T22:18:00'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ivanovo.sledcom.ru-2018-04-02-5bf9cc01/wpull.log
+  size: 8592421
+  modified: '2018-04-02T22:18:00'
+  type: wpull log
+  extension: .log

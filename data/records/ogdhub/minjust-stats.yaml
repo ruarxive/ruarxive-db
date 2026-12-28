@@ -1,0 +1,16 @@
+id: minjust-stats
+name: 'Минюст России: статистические сборники'
+created: '2013-08-15T11:45:37'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: data.zip
+  url: https://cdn.ruarxive.org/public/OGDHub/minjust_stats/data.zip
+  size: 1224490
+  modified: '2013-08-15T11:43:09'
+  type: ''
+  extension: .zip

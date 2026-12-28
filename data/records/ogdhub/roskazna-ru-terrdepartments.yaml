@@ -1,0 +1,54 @@
+id: roskazna-ru-terrdepartments
+name: 'Казначейство России: территориальные органы'
+url: https://roskazna.ru
+domain: roskazna.ru
+created: '2013-08-17T15:33:56'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: opendata.tmpl
+  url: https://cdn.ruarxive.org/public/OGDHub/roskazna.ru/TerrDepartments/opendata.tmpl
+  size: 3454
+  modified: '2013-08-17T14:33:58'
+  type: ''
+  extension: .tmpl
+- name: opendata.xml
+  url: https://cdn.ruarxive.org/public/OGDHub/roskazna.ru/TerrDepartments/opendata.xml
+  size: 4503
+  modified: '2013-08-17T14:33:58'
+  type: ''
+  extension: .xml
+- name: opendatatable.tmpl
+  url: https://cdn.ruarxive.org/public/OGDHub/roskazna.ru/TerrDepartments/opendatatable.tmpl
+  size: 240
+  modified: '2013-08-17T14:33:57'
+  type: ''
+  extension: .tmpl
+- name: ter.xls
+  url: https://cdn.ruarxive.org/public/OGDHub/roskazna.ru/TerrDepartments/raw/ter.xls
+  size: 54272
+  modified: '2013-08-17T15:33:56'
+  type: ''
+  extension: .xls
+- name: roskazna_ru_TerrDepartments.csv
+  url: https://cdn.ruarxive.org/public/OGDHub/roskazna.ru/TerrDepartments/roskazna_ru_TerrDepartments.csv
+  size: 22729
+  modified: '2013-08-17T14:33:55'
+  type: ''
+  extension: .csv
+- name: roskazna_ru_TerrDepartments.tsv
+  url: https://cdn.ruarxive.org/public/OGDHub/roskazna.ru/TerrDepartments/roskazna_ru_TerrDepartments.tsv
+  size: 22729
+  modified: '2013-08-17T14:33:55'
+  type: ''
+  extension: .tsv
+- name: roskazna_ru_TerrDepartments.xml
+  url: https://cdn.ruarxive.org/public/OGDHub/roskazna.ru/TerrDepartments/roskazna_ru_TerrDepartments.xml
+  size: 41445
+  modified: '2013-08-17T14:33:54'
+  type: ''
+  extension: .xml

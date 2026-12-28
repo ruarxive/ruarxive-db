@@ -1,0 +1,40 @@
+id: xn--80ahaefyxhn-xn--90ab5f-xn--p1ai
+name: поддержка.вэб.рф (2020-12-07)
+url: https://xn--80ahaefyxhn.xn--90ab5f.xn--p1ai
+domain: xn--80ahaefyxhn.xn--90ab5f.xn--p1ai
+created: '2020-12-07T01:56:44'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: xn--80ahaefyxhn.xn--90ab5f.xn--p1ai.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/xn--80ahaefyxhn.xn--90ab5f.xn--p1ai/xn--80ahaefyxhn.xn--90ab5f.xn--p1ai.cdx
+  size: 117777
+  modified: '2020-12-07T01:56:44'
+  type: CDX
+  extension: .cdx
+- name: xn--80ahaefyxhn.xn--90ab5f.xn--p1ai.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/xn--80ahaefyxhn.xn--90ab5f.xn--p1ai/xn--80ahaefyxhn.xn--90ab5f.xn--p1ai.db
+  size: 217088
+  modified: '2020-12-07T01:56:44'
+  type: ''
+  extension: .db
+- name: xn--80ahaefyxhn.xn--90ab5f.xn--p1ai.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/xn--80ahaefyxhn.xn--90ab5f.xn--p1ai/xn--80ahaefyxhn.xn--90ab5f.xn--p1ai.log
+  size: 187934
+  modified: '2020-12-07T01:56:44'
+  type: wpull log
+  extension: .log
+- name: xn--80ahaefyxhn.xn--90ab5f.xn--p1ai.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/xn--80ahaefyxhn.xn--90ab5f.xn--p1ai/xn--80ahaefyxhn.xn--90ab5f.xn--p1ai.warc.gz
+  size: 4938280
+  modified: '2020-12-07T01:56:44'
+  type: WARC
+  extension: .warc.gz

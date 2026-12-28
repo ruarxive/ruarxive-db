@@ -1,0 +1,38 @@
+id: fz122-fss-ru
+name: fz122.fss.ru (2022-07-15)
+url: https://fz122.fss.ru
+domain: fz122.fss.ru
+created: '2022-07-15T15:58:43'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: fz122.fss.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/fz122.fss.ru/fz122.fss.ru.cdx
+  size: 486
+  modified: '2022-07-15T15:58:43'
+  type: CDX
+  extension: .cdx
+- name: fz122.fss.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/fz122.fss.ru/fz122.fss.ru.log
+  size: 18780
+  modified: '2022-07-15T15:58:43'
+  type: wpull log
+  extension: .log
+- name: fz122.fss.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/fz122.fss.ru/fz122.fss.ru.warc.gz
+  size: 8733
+  modified: '2022-07-15T15:58:43'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-fz122.fss.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/fz122.fss.ru/sitearchive-fz122.fss.ru.db
+  size: 53248
+  modified: '2022-07-15T15:58:43'
+  type: wpull database
+  extension: .db

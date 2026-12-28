@@ -1,0 +1,40 @@
+id: docs-forums-worldskills-ru
+name: docs-forums.worldskills.ru (2022-11-10)
+url: https://docs-forums.worldskills.ru
+domain: docs-forums.worldskills.ru
+created: '2022-11-10T12:28:34'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: docs-forums.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/docs-forums.worldskills.ru/docs-forums.worldskills.ru.cdx
+  size: 273785
+  modified: '2022-11-10T12:28:32'
+  type: CDX
+  extension: .cdx
+- name: docs-forums.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/docs-forums.worldskills.ru/docs-forums.worldskills.ru.log
+  size: 2835785
+  modified: '2022-11-10T12:28:34'
+  type: wpull log
+  extension: .log
+- name: docs-forums.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/docs-forums.worldskills.ru/docs-forums.worldskills.ru.warc.gz
+  size: 3319549
+  modified: '2022-11-10T12:28:34'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-docs-forums.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/docs-forums.worldskills.ru/sitearchive-docs-forums.worldskills.ru.db
+  size: 356352
+  modified: '2022-11-10T12:28:34'
+  type: wpull database
+  extension: .db

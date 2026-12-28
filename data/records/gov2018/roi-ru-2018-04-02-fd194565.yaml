@@ -1,0 +1,46 @@
+id: roi-ru-2018-04-02-fd194565
+name: roi.ru (2018-04-02)
+url: https://www.roi.ru
+domain: roi.ru
+created: '2018-04-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.roi.ru-2018-04-02-fd194565/wpull.db
+  size: 1118208
+  modified: '2018-04-02T13:55:15'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.roi.ru-2018-04-02-fd194565/wpull.log
+  size: 3053220
+  modified: '2018-04-02T13:55:16'
+  type: wpull log
+  extension: .log
+- name: www.roi.ru-2018-04-02-fd194565-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.roi.ru-2018-04-02-fd194565/www.roi.ru-2018-04-02-fd194565-00000.warc.gz
+  size: 249711121
+  modified: '2018-04-02T13:55:15'
+  type: WARC
+  extension: .warc.gz
+- name: www.roi.ru-2018-04-02-fd194565-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.roi.ru-2018-04-02-fd194565/www.roi.ru-2018-04-02-fd194565-meta.warc.gz
+  size: 230145
+  modified: '2018-04-02T13:55:16'
+  type: WARC
+  extension: .warc.gz
+- name: www.roi.ru-2018-04-02-fd194565.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.roi.ru-2018-04-02-fd194565/www.roi.ru-2018-04-02-fd194565.cdx
+  size: 1739641
+  modified: '2018-04-02T13:55:15'
+  type: CDX
+  extension: .cdx

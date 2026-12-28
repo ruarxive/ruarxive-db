@@ -1,0 +1,46 @@
+id: ias-mon-gov-ru-2018-04-01-4ddbf190
+name: ias.mon.gov.ru (2018-04-01)
+url: https://ias.mon.gov.ru
+domain: ias.mon.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: ias.mon.gov.ru-2018-04-01-4ddbf190-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ias.mon.gov.ru-2018-04-01-4ddbf190/ias.mon.gov.ru-2018-04-01-4ddbf190-00000.warc.gz
+  size: 129481437
+  modified: '2018-04-01T23:55:52'
+  type: WARC
+  extension: .warc.gz
+- name: ias.mon.gov.ru-2018-04-01-4ddbf190-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ias.mon.gov.ru-2018-04-01-4ddbf190/ias.mon.gov.ru-2018-04-01-4ddbf190-meta.warc.gz
+  size: 19658
+  modified: '2018-04-01T23:55:53'
+  type: WARC
+  extension: .warc.gz
+- name: ias.mon.gov.ru-2018-04-01-4ddbf190.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ias.mon.gov.ru-2018-04-01-4ddbf190/ias.mon.gov.ru-2018-04-01-4ddbf190.cdx
+  size: 121985
+  modified: '2018-04-01T23:55:52'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ias.mon.gov.ru-2018-04-01-4ddbf190/wpull.db
+  size: 140288
+  modified: '2018-04-01T23:55:52'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/ias.mon.gov.ru-2018-04-01-4ddbf190/wpull.log
+  size: 180519
+  modified: '2018-04-01T23:55:53'
+  type: wpull log
+  extension: .log

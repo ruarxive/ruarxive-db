@@ -2,8 +2,8 @@ id: kkbbd-com
 name: кимкибабадук
 created: '2022-03-29T15:43:19.000Z'
 date: '2022-04-05T13:53:00.000Z'
-status: ожидает загрузки в хранилище
-status_id: awaiting-storage
+status: собран
+status_id: collected
 resource_type: сайт проекта
 resource_type_id: project-site
 reason: Ключевой сайт начала 20-х о российском кино и культуре с феминистких и деколониальных
@@ -22,3 +22,24 @@ source:
   id: sygma
   name: Syg.ma
 priority: высокий
+resources:
+- name: kkbbd.com.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/kkbbd.com/kkbbd.com.cdx
+  size: 3276701
+  modified: '2022-05-06T13:23:19'
+  type: CDX
+  extension: .cdx
+- name: kkbbd.com.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/kkbbd.com/kkbbd.com.log
+  size: 5681443
+  modified: '2022-05-06T13:23:21'
+  type: wpull log
+  extension: .log
+- name: kkbbd.com.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/kkbbd.com/kkbbd.com.warc.gz
+  size: 2065381941
+  modified: '2022-05-06T13:33:05'
+  type: WARC
+  extension: .warc.gz
+url: https://kkbbd.com
+domain: kkbbd.com

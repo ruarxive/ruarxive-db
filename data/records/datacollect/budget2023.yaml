@@ -1,0 +1,34 @@
+id: budget2023
+name: 'budget2023: файлы и набор данных'
+created: '2022-10-03T23:53:34'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: allfiles.csv
+  url: https://cdn.ruarxive.org/public/datacollect/budget2023/allfiles.csv
+  size: 57792
+  modified: '2022-10-03T23:43:54'
+  type: ''
+  extension: .csv
+- name: dataset.csv
+  url: https://cdn.ruarxive.org/public/datacollect/budget2023/dataset.csv
+  size: 800687
+  modified: '2022-10-03T23:42:11'
+  type: ''
+  extension: .csv
+- name: files.zip
+  url: https://cdn.ruarxive.org/public/datacollect/budget2023/files.zip
+  size: 365357885
+  modified: '2022-10-03T23:53:34'
+  type: ''
+  extension: .zip
+- name: processed.csv
+  url: https://cdn.ruarxive.org/public/datacollect/budget2023/processed.csv
+  size: 148102
+  modified: '2022-10-03T23:53:34'
+  type: ''
+  extension: .csv

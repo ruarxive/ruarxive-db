@@ -1,0 +1,40 @@
+id: storage-psi-express-worldskills-ru
+name: storage.psi.express.worldskills.ru (2022-11-10)
+url: https://storage.psi.express.worldskills.ru
+domain: storage.psi.express.worldskills.ru
+created: '2022-11-10T13:48:56'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: sitearchive-storage.psi.express.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/storage.psi.express.worldskills.ru/sitearchive-storage.psi.express.worldskills.ru.db
+  size: 53248
+  modified: '2022-11-10T13:48:57'
+  type: wpull database
+  extension: .db
+- name: storage.psi.express.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/storage.psi.express.worldskills.ru/storage.psi.express.worldskills.ru.cdx
+  size: 3607
+  modified: '2022-11-10T13:48:55'
+  type: CDX
+  extension: .cdx
+- name: storage.psi.express.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/storage.psi.express.worldskills.ru/storage.psi.express.worldskills.ru.log
+  size: 48981
+  modified: '2022-11-10T13:48:56'
+  type: wpull log
+  extension: .log
+- name: storage.psi.express.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/storage.psi.express.worldskills.ru/storage.psi.express.worldskills.ru.warc.gz
+  size: 23531
+  modified: '2022-11-10T13:48:56'
+  type: WARC
+  extension: .warc.gz

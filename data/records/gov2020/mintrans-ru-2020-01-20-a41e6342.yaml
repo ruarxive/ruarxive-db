@@ -1,0 +1,46 @@
+id: mintrans-ru-2020-01-20-a41e6342
+name: mintrans.ru (2020-01-20)
+url: https://www.mintrans.ru
+domain: mintrans.ru
+created: '2020-01-20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.mintrans.ru-2020-01-20-a41e6342/wpull.db
+  size: 10240
+  modified: '2020-01-20T13:11:10'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.mintrans.ru-2020-01-20-a41e6342/wpull.log
+  size: 6170
+  modified: '2020-01-20T13:11:10'
+  type: wpull log
+  extension: .log
+- name: www.mintrans.ru-2020-01-20-a41e6342-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.mintrans.ru-2020-01-20-a41e6342/www.mintrans.ru-2020-01-20-a41e6342-00000.warc.gz
+  size: 25283
+  modified: '2020-01-20T13:11:09'
+  type: WARC
+  extension: .warc.gz
+- name: www.mintrans.ru-2020-01-20-a41e6342-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.mintrans.ru-2020-01-20-a41e6342/www.mintrans.ru-2020-01-20-a41e6342-meta.warc.gz
+  size: 3266
+  modified: '2020-01-20T13:11:10'
+  type: WARC
+  extension: .warc.gz
+- name: www.mintrans.ru-2020-01-20-a41e6342.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/www.mintrans.ru-2020-01-20-a41e6342/www.mintrans.ru-2020-01-20-a41e6342.cdx
+  size: 3392
+  modified: '2020-01-20T13:11:09'
+  type: CDX
+  extension: .cdx

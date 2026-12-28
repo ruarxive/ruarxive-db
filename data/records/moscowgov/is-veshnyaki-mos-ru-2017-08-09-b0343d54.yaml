@@ -38,5 +38,3 @@ resources:
   extension: .warc.gz
 url: https://is-veshnyaki.mos.ru
 created: '2017-08-09'
-status: собран
-status_id: collected

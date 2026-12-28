@@ -6,6 +6,7 @@ dataportals
 ftpmirrors
 mirrors
 mirrors2010
+nkr
 webarchive
 webcollect
 webcollect2017

@@ -1,0 +1,42 @@
+id: rgb
+name: 'Каталог РГБ: записи MARC (rgb1)'
+url: https://www.rsl.ru
+domain: rsl.ru
+created: '2025-03-20T09:58:22'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: README.md
+  url: https://cdn.ruarxive.org/public/datacollect/rgb/README.md
+  size: 402
+  modified: '2025-03-20T09:58:22'
+  type: ''
+  extension: .md
+- name: convert.py
+  url: https://cdn.ruarxive.org/public/datacollect/rgb/convert.py
+  size: 643
+  modified: '2025-03-19T19:08:55'
+  type: ''
+  extension: .py
+- name: rgb1.mrc.mrc.zst
+  url: https://cdn.ruarxive.org/public/datacollect/rgb/rgb1.mrc.mrc.zst
+  size: 1842885898
+  modified: '2025-03-19T15:08:04'
+  type: ''
+  extension: .zst
+- name: rgb1_f.jsonl.zst
+  url: https://cdn.ruarxive.org/public/datacollect/rgb/rgb1_f.jsonl.zst
+  size: 1567569128
+  modified: '2025-03-20T09:08:07'
+  type: ''
+  extension: .zst
+- name: rgb1_f.parquet
+  url: https://cdn.ruarxive.org/public/datacollect/rgb/rgb1_f.parquet
+  size: 1518018815
+  modified: '2025-03-19T22:58:35'
+  type: ''
+  extension: .parquet

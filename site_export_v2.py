@@ -44,6 +44,8 @@ KINDS = [
 ]
 OTHER_KIND = ('other', 'Прочее')
 KIND_LABELS = {**{key: label for key, label, _ in KINDS}, OTHER_KIND[0]: OTHER_KIND[1]}
+# Top folders with a folder per data set, not per crawl and site.
+DATASET_FOLDERS = {'apibackuper', 'datacollect', 'OGDHub'}
 MAIN_KINDS = ['warc', 'archive', 'data', 'media', 'document']
 # Control files that grab-site keeps in a crawl folder.
 CONTROL_FILES = {
@@ -79,6 +81,13 @@ def folder_of(path: str) -> str:
     return '/'.join(path.split('/')[:-1][:2]) + '/'
 
 
+def capture_folders(path: str) -> List[str]:
+    """Folders that a record may own, the deepest first: a folder of a site or, in DATASET_FOLDERS, of a data set."""
+    folders = path.split('/')[:-1]
+    top = 2 if folders and folders[0] in DATASET_FOLDERS else 3
+    return ['/'.join(folders[:depth]) for depth in range(len(folders), top - 1, -1)]
+
+
 class Catalog:
     """Finds the record and the collection of a storage path."""
 
@@ -86,6 +95,7 @@ class Catalog:
         self.names = catalog['names']
         self.record_of_file: Dict[str, Dict] = {}
         self.resource_of_file: Dict[str, Dict] = {}
+        self.record_of_copy: Dict[str, Dict] = {}
         folders = defaultdict(dict)
         for record in catalog['records']:
             for resource in record.get('resources') or []:
@@ -94,9 +104,11 @@ class Catalog:
                     continue
                 self.record_of_file[path] = record
                 self.resource_of_file[path] = resource
-                parts = path.split('/')
-                if len(parts) >= 4:
-                    folders['/'.join(parts[:3])][record['id']] = record
+                # A copy in another folder of the storage belongs to the record too.
+                copies = {storage_path(url) for url in resource.get('mirrors') or []} - {path, None}
+                self.record_of_copy.update({copy: record for copy in copies})
+                for folder in capture_folders(path):
+                    folders[folder][record['id']] = record
         # The other files of a capture lie next to the listed ones, unless several records share the folder.
         self.record_of_folder = {f: next(iter(rs.values())) for f, rs in folders.items() if len(rs) == 1}
         self.claims = defaultdict(set)
@@ -105,7 +117,8 @@ class Catalog:
                 self.claims[prefix].add(collection['slug'])
 
     def record(self, path: str) -> Optional[Dict]:
-        return self.record_of_file.get(path) or self.record_of_folder.get('/'.join(path.split('/')[:3]))
+        folders = (self.record_of_folder.get(folder) for folder in capture_folders(path))
+        return self.record_of_file.get(path) or self.record_of_copy.get(path) or next(filter(None, folders), None)
 
     def collection(self, path: str, derived: str) -> Optional[str]:
         record = self.record(path)

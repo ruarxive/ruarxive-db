@@ -14,5 +14,3 @@ resources:
   extension: .warc.gz
 url: https://old.gumovfo.mosreg.ru.warc.gz
 created: '2017-05-06T10:07:11'
-status: собран
-status_id: collected

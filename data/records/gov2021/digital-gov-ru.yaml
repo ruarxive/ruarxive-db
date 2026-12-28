@@ -1,0 +1,52 @@
+id: digital-gov-ru
+name: digital.gov.ru (2021-08-18)
+url: https://digital.gov.ru
+domain: digital.gov.ru
+created: '2021-08-18T07:55:43'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2021
+  slug: gov2021
+  name: Государственные сайты, 2021
+resources:
+- name: digital.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/digital.gov.ru/digital.gov.ru.log
+  size: 27996297
+  modified: '2021-08-18T07:55:43'
+  type: wpull log
+  extension: .log
+- name: digital.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/digital.gov.ru/digital.gov.ru.warc.gz
+  size: 52500298237
+  modified: '2021-08-18T07:55:43'
+  type: WARC
+  extension: .warc.gz
+- name: metadata.jsonl
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/digital.gov.ru/metadata.jsonl
+  size: 742844
+  modified: '2021-08-16T22:14:37'
+  type: ''
+  extension: .jsonl
+- name: report.txt
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/digital.gov.ru/report.txt
+  size: 3528
+  modified: '2021-08-17T19:25:43'
+  type: ''
+  extension: .txt
+- name: sitearchive-digital.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/digital.gov.ru/sitearchive-digital.gov.ru.db
+  size: 109629440
+  modified: '2021-08-18T07:55:14'
+  type: wpull database
+  extension: .db
+- name: sitearchive-digital.gov.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/digital.gov.ru/sitearchive-digital.gov.ru.db-shm
+  size: 32768
+  modified: '2021-08-17T21:09:41'
+  type: service
+  extension: .db-shm

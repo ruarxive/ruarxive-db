@@ -1,0 +1,40 @@
+id: csc-nk-am
+name: csc.nk.am (2023-09-23)
+url: https://www.csc.nk.am
+domain: csc.nk.am
+created: '2023-09-23T10:52:45'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: sitearchive-www.csc.nk.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.csc.nk.am/sitearchive-www.csc.nk.am.db
+  size: 233472
+  modified: '2023-09-23T10:52:45'
+  type: wpull database
+  extension: .db
+- name: www.csc.nk.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.csc.nk.am/www.csc.nk.am.cdx
+  size: 154846
+  modified: '2023-09-23T10:52:45'
+  type: CDX
+  extension: .cdx
+- name: www.csc.nk.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.csc.nk.am/www.csc.nk.am.log
+  size: 1788430
+  modified: '2023-09-23T10:52:45'
+  type: wpull log
+  extension: .log
+- name: www.csc.nk.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.csc.nk.am/www.csc.nk.am.warc.gz
+  size: 10147526
+  modified: '2023-09-23T10:52:45'
+  type: WARC
+  extension: .warc.gz

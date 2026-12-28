@@ -1,0 +1,36 @@
+id: kremlin-ru-kadryreserv
+name: Кадровый резерв Президента России
+url: https://kremlin.ru
+domain: kremlin.ru
+created: '2013-08-17T14:33:49'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: opendata.xml
+  url: https://cdn.ruarxive.org/public/OGDHub/kremlin.ru/KadryReserv/opendata.xml
+  size: 3970
+  modified: '2013-08-17T14:33:49'
+  type: ''
+  extension: .xml
+- name: ru_KremlinKadry.csv
+  url: https://cdn.ruarxive.org/public/OGDHub/kremlin.ru/KadryReserv/ru_KremlinKadry.csv
+  size: 22617
+  modified: '2013-08-17T14:33:48'
+  type: ''
+  extension: .csv
+- name: ru_KremlinKadry.tsv
+  url: https://cdn.ruarxive.org/public/OGDHub/kremlin.ru/KadryReserv/ru_KremlinKadry.tsv
+  size: 22617
+  modified: '2013-08-17T14:33:43'
+  type: ''
+  extension: .tsv
+- name: ru_KremlinKadry.xml
+  url: https://cdn.ruarxive.org/public/OGDHub/kremlin.ru/KadryReserv/ru_KremlinKadry.xml
+  size: 45199
+  modified: '2013-08-17T14:33:43'
+  type: ''
+  extension: .xml

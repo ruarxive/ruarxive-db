@@ -1,0 +1,40 @@
+id: docs-fss-ru
+name: docs.fss.ru (2022-07-15)
+url: https://docs.fss.ru
+domain: docs.fss.ru
+created: '2022-07-15T16:00:58'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: docs.fss.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/docs.fss.ru/docs.fss.ru.cdx
+  size: 7281
+  modified: '2022-07-15T16:00:56'
+  type: CDX
+  extension: .cdx
+- name: docs.fss.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/docs.fss.ru/docs.fss.ru.log
+  size: 121497
+  modified: '2022-07-15T16:00:58'
+  type: wpull log
+  extension: .log
+- name: docs.fss.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/docs.fss.ru/docs.fss.ru.warc.gz
+  size: 256975
+  modified: '2022-07-15T16:00:58'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-docs.fss.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/docs.fss.ru/sitearchive-docs.fss.ru.db
+  size: 69632
+  modified: '2022-07-15T16:00:58'
+  type: wpull database
+  extension: .db

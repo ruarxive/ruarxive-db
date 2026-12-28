@@ -1,0 +1,52 @@
+id: sova-center-ru
+name: sova-center.ru (2023-09-02)
+url: https://sova-center.ru
+domain: sova-center.ru
+created: '2023-09-02T01:52:33'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: deathwatch
+  slug: deathwatch
+  name: Мониторинг закрытия сайтов
+resources:
+- name: sitearchive-sova-center.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/deathwatch/sova-center.ru/sitearchive-sova-center.ru.db
+  size: 779464065024
+  modified: '2023-09-02T12:01:57'
+  type: wpull database
+  extension: .db
+- name: sitearchive-sova-center.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2023/deathwatch/sova-center.ru/sitearchive-sova-center.ru.db-shm
+  size: 32768
+  modified: '2023-09-02T12:01:57'
+  type: service
+  extension: .db-shm
+- name: sitearchive-sova-center.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2023/deathwatch/sova-center.ru/sitearchive-sova-center.ru.db-wal
+  size: 5409592
+  modified: '2023-09-02T12:01:57'
+  type: service
+  extension: .db-wal
+- name: sova-center.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/deathwatch/sova-center.ru/sova-center.ru.cdx
+  size: 6685948061
+  modified: '2023-09-02T12:06:50'
+  type: CDX
+  extension: .cdx
+- name: sova-center.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/deathwatch/sova-center.ru/sova-center.ru.log
+  size: 123193477299
+  modified: '2023-09-01T15:38:48'
+  type: wpull log
+  extension: .log
+- name: sova-center.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/deathwatch/sova-center.ru/sova-center.ru.warc.gz
+  size: 782946623484
+  modified: '2023-09-02T01:52:33'
+  type: WARC
+  extension: .warc.gz

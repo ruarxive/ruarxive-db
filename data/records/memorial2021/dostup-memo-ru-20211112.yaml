@@ -1,0 +1,34 @@
+id: dostup-memo-ru-20211112
+name: dostup.memo.ru (2021-11-12)
+url: https://dostup.memo.ru
+domain: dostup.memo.ru
+created: '2021-11-12T22:37:33'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: memorial2021
+  slug: memorial2021
+  name: «Мемориал», 2021
+resources:
+- name: dostup.memo.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/dostup.memo.ru/dostup.memo.ru.log
+  size: 213451
+  modified: '2021-11-12T22:37:33'
+  type: wpull log
+  extension: .log
+- name: dostup.memo.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/dostup.memo.ru/dostup.memo.ru.warc.gz
+  size: 64121228
+  modified: '2021-11-12T22:37:33'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-dostup.memo.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/dostup.memo.ru/sitearchive-dostup.memo.ru.db
+  size: 323584
+  modified: '2021-11-12T22:37:34'
+  type: wpull database
+  extension: .db

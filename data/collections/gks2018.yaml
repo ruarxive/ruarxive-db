@@ -1,0 +1,787 @@
+id: gks2018
+slug: gks2018
+name: Росстат и его территориальные органы, 2018
+description: Сайт Росстата и сайты его территориальных органов на gks.ru, собранные
+  26 декабря 2018 года
+storage_paths:
+- webcollect2018/gks2018/
+num_records: 114
+records:
+- id: adg-gks-ru-2018-12-26-9bf6502a
+  name: adg.gks.ru (2018-12-26)
+  url: https://adg.gks.ru
+  created: '2018-12-26'
+  domain: adg.gks.ru
+- id: ak-gks-ru-2018-12-26-3bf229c9
+  name: ak.gks.ru (2018-12-26)
+  url: https://ak.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: ak.gks.ru
+- id: akstat-gks-ru-2018-12-26-f48a191e
+  name: akstat.gks.ru (2018-12-26)
+  url: https://akstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: akstat.gks.ru
+- id: amurstat-gks-ru-2018-12-26-99b6b8ec
+  name: amurstat.gks.ru (2018-12-26)
+  url: https://amurstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: amurstat.gks.ru
+- id: apkrcforum-gks-ru-2018-12-26-36f41b0f
+  name: apkrcforum.gks.ru (2018-12-26)
+  url: https://apkrcforum.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: apkrcforum.gks.ru
+- id: arhangelskstat-gks-ru-2018-12-26-94e015d4
+  name: arhangelskstat.gks.ru (2018-12-26)
+  url: https://arhangelskstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: arhangelskstat.gks.ru
+- id: asgs-ofsn-gks-ru-2018-12-26-145b8fc2
+  name: asgs-ofsn.gks.ru (2018-12-26)
+  url: https://asgs-ofsn.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: asgs-ofsn.gks.ru
+- id: astrastat-gks-ru-2018-12-26-c7b2e46c
+  name: astrastat.gks.ru (2018-12-26)
+  url: https://astrastat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: astrastat.gks.ru
+- id: bashstat-gks-ru-2018-12-26-22e4af78
+  name: bashstat.gks.ru (2018-12-26)
+  url: https://bashstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: bashstat.gks.ru
+- id: belg-gks-ru-2018-12-26-ba78f7cc
+  name: belg.gks.ru (2018-12-26)
+  url: https://belg.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: belg.gks.ru
+- id: bi-gks-ru-2018-12-26-c51b3a24
+  name: bi.gks.ru (2018-12-26)
+  url: https://bi.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: bi.gks.ru
+- id: bryansk-gks-ru-2018-12-26-4e1ab45b
+  name: bryansk.gks.ru (2018-12-26)
+  url: https://bryansk.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: bryansk.gks.ru
+- id: burstat-gks-ru-2018-12-26-f8a1211b
+  name: burstat.gks.ru (2018-12-26)
+  url: https://burstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: burstat.gks.ru
+- id: cbsd-gks-ru-2018-12-26-fee34243
+  name: cbsd.gks.ru (2018-12-26)
+  url: https://cbsd.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: cbsd.gks.ru
+- id: chechenstat-gks-ru-2018-12-26-b95e9148
+  name: chechenstat.gks.ru (2018-12-26)
+  url: https://chechenstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: chechenstat.gks.ru
+- id: chelstat-gks-ru-2018-12-26-80252ce4
+  name: chelstat.gks.ru (2018-12-26)
+  url: https://chelstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: chelstat.gks.ru
+- id: chita-gks-ru-2018-12-26-f6edcfd4
+  name: chita.gks.ru (2018-12-26)
+  url: https://chita.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: chita.gks.ru
+- id: chuvash-gks-ru-2018-12-26-d53732f1
+  name: chuvash.gks.ru (2018-12-26)
+  url: https://chuvash.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: chuvash.gks.ru
+- id: crimea-gks-ru-2018-12-26-c72b12fd
+  name: crimea.gks.ru (2018-12-26)
+  url: https://crimea.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: crimea.gks.ru
+- id: csod-gks-ru-2018-12-26-a76e2784
+  name: csod.gks.ru (2018-12-26)
+  url: https://csod.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: csod.gks.ru
+- id: dagstat-gks-ru-2018-12-26-2ef74837
+  name: dagstat.gks.ru (2018-12-26)
+  url: https://dagstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: dagstat.gks.ru
+- id: esso-gks-ru-2018-12-26-245f5636
+  name: esso.gks.ru (2018-12-26)
+  url: https://esso.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: esso.gks.ru
+- id: fois-gks-ru-2018-12-26-a52f03bc
+  name: fois.gks.ru (2018-12-26)
+  url: https://fois.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: fois.gks.ru
+- id: gis-gks-ru-2018-12-26-af3c2003
+  name: gis.gks.ru (2018-12-26)
+  url: https://www.gis.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: gis.gks.ru
+- id: gks-ru-2018-12-26-971c6eb1
+  name: gks.ru (2018-12-26)
+  url: https://www.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: gks.ru
+- id: habstat-gks-ru-2018-12-26-0ff42450
+  name: habstat.gks.ru (2018-12-26)
+  url: https://habstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: habstat.gks.ru
+- id: hakasstat-gks-ru-2018-12-26-6f9784ce
+  name: hakasstat.gks.ru (2018-12-26)
+  url: https://hakasstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: hakasstat.gks.ru
+- id: ingstat-gks-ru-2018-12-26-06993171
+  name: ingstat.gks.ru (2018-12-26)
+  url: https://ingstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: ingstat.gks.ru
+- id: irkutskstat-gks-ru-2018-12-26-fc79eb2b
+  name: irkutskstat.gks.ru (2018-12-26)
+  url: https://irkutskstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: irkutskstat.gks.ru
+- id: ivanovo-gks-ru-2018-12-26-70d5244a
+  name: ivanovo.gks.ru (2018-12-26)
+  url: https://ivanovo.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: ivanovo.gks.ru
+- id: kaliningrad-gks-ru-2018-12-26-f8923a08
+  name: kaliningrad.gks.ru (2018-12-26)
+  url: https://kaliningrad.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: kaliningrad.gks.ru
+- id: kalugastat-gks-ru-2018-12-26-727fabde
+  name: kalugastat.gks.ru (2018-12-26)
+  url: https://kalugastat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: kalugastat.gks.ru
+- id: kamstat-gks-ru-2018-12-26-7c5e1b69
+  name: kamstat.gks.ru (2018-12-26)
+  url: https://kamstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: kamstat.gks.ru
+- id: kbr-gks-ru-2018-12-26-45b78e71
+  name: kbr.gks.ru (2018-12-26)
+  url: https://kbr.gks.ru
+  created: '2018-12-26'
+  domain: kbr.gks.ru
+- id: kemerovostat-gks-ru-2018-12-26-59b91bc5
+  name: kemerovostat.gks.ru (2018-12-26)
+  url: https://kemerovostat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: kemerovostat.gks.ru
+- id: khmstat-gks-ru-2018-12-26-936c2db9
+  name: khmstat.gks.ru (2018-12-26)
+  url: https://khmstat.gks.ru
+  created: '2018-12-26'
+  domain: khmstat.gks.ru
+- id: kirovstat-gks-ru-2018-12-26-b6c48996
+  name: kirovstat.gks.ru (2018-12-26)
+  url: https://kirovstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: kirovstat.gks.ru
+- id: komi-gks-ru-2018-12-26-8f9c0412
+  name: komi.gks.ru (2018-12-26)
+  url: https://komi.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: komi.gks.ru
+- id: kostroma-gks-ru-2018-12-26-7940dd38
+  name: kostroma.gks.ru (2018-12-26)
+  url: https://kostroma.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: kostroma.gks.ru
+- id: krasstat-gks-ru-2018-12-26-75d7e47c
+  name: krasstat.gks.ru (2018-12-26)
+  url: https://krasstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: krasstat.gks.ru
+- id: krl-gks-ru-2018-12-26-0a4f0d46
+  name: krl.gks.ru (2018-12-26)
+  url: https://krl.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: krl.gks.ru
+- id: krsdstat-gks-ru-2018-12-26-766b16b0
+  name: krsdstat.gks.ru (2018-12-26)
+  url: https://krsdstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: krsdstat.gks.ru
+- id: kurganstat-gks-ru-2018-12-26-d14abfa0
+  name: kurganstat.gks.ru (2018-12-26)
+  url: https://kurganstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: kurganstat.gks.ru
+- id: kurskstat-gks-ru-2018-12-26-a59ed330
+  name: kurskstat.gks.ru (2018-12-26)
+  url: https://kurskstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: kurskstat.gks.ru
+- id: lipstat-gks-ru-2018-12-26-069579ed
+  name: lipstat.gks.ru (2018-12-26)
+  url: https://lipstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: lipstat.gks.ru
+- id: maristat-gks-ru-2018-12-26-a481a8c1
+  name: maristat.gks.ru (2018-12-26)
+  url: https://maristat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: maristat.gks.ru
+- id: moscow-gks-ru-2018-12-26-f84987be
+  name: moscow.gks.ru (2018-12-26)
+  url: https://moscow.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: moscow.gks.ru
+- id: mrd-gks-ru-2018-12-26-b4f562c0
+  name: mrd.gks.ru (2018-12-26)
+  url: https://mrd.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: mrd.gks.ru
+- id: msko-gks-ru-2018-12-26-5a798efb
+  name: msko.gks.ru (2018-12-26)
+  url: https://msko.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: msko.gks.ru
+- id: murmanskstat-gks-ru-2018-12-26-e552e967
+  name: murmanskstat.gks.ru (2018-12-26)
+  url: https://murmanskstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: murmanskstat.gks.ru
+- id: nizhstat-gks-ru-2018-12-26-280ad904
+  name: nizhstat.gks.ru (2018-12-26)
+  url: https://nizhstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: nizhstat.gks.ru
+- id: novgorodstat-gks-ru-2018-12-26-301962b6
+  name: novgorodstat.gks.ru (2018-12-26)
+  url: https://novgorodstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: novgorodstat.gks.ru
+- id: novosibstat-gks-ru-2018-12-26-838e5f96
+  name: novosibstat.gks.ru (2018-12-26)
+  url: https://novosibstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: novosibstat.gks.ru
+- id: obdx-gks-ru-2018-12-26-a2a84220
+  name: obdx.gks.ru (2018-12-26)
+  url: https://obdx.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: obdx.gks.ru
+- id: omsk-gks-ru-2018-12-26-b164d7fc
+  name: omsk.gks.ru (2018-12-26)
+  url: https://omsk.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: omsk.gks.ru
+- id: online-gks-ru-2018-12-26-8b74601f
+  name: online.gks.ru (2018-12-26)
+  url: https://online.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: online.gks.ru
+- id: orel-gks-ru-2018-12-26-ce8a9f8b
+  name: orel.gks.ru (2018-12-26)
+  url: https://orel.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: orel.gks.ru
+- id: orenstat-gks-ru-2018-12-26-212f4963
+  name: orenstat.gks.ru (2018-12-26)
+  url: https://orenstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: orenstat.gks.ru
+- id: otkr-gks-ru-2018-12-26-7a200fa9
+  name: otkr.gks.ru (2018-12-26)
+  url: https://otkr.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: otkr.gks.ru
+- id: permstat-gks-ru-2018-12-26-f9f83181
+  name: permstat.gks.ru (2018-12-26)
+  url: https://permstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: permstat.gks.ru
+- id: petrostat-gks-ru-2018-12-26-8605725e
+  name: petrostat.gks.ru (2018-12-26)
+  url: https://petrostat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: petrostat.gks.ru
+- id: pnz-gks-ru-2018-12-26-d2d557f1
+  name: pnz.gks.ru (2018-12-26)
+  url: https://pnz.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: pnz.gks.ru
+- id: primstat-gks-ru-2018-12-26-0f44f503
+  name: primstat.gks.ru (2018-12-26)
+  url: https://primstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: primstat.gks.ru
+- id: pskovstat-gks-ru-2018-12-26-10c4df13
+  name: pskovstat.gks.ru (2018-12-26)
+  url: https://pskovstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: pskovstat.gks.ru
+- id: reginfo-srtv-gks-ru-2018-12-26-e32c04f8
+  name: reginfo.srtv.gks.ru (2018-12-26)
+  url: https://reginfo.srtv.gks.ru
+  created: '2018-12-26'
+  domain: reginfo.srtv.gks.ru
+- id: rostov-gks-ru-2018-12-26-5b799309
+  name: rostov.gks.ru (2018-12-26)
+  url: https://rostov.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: rostov.gks.ru
+- id: ryazan-gks-ru-2018-12-26-0ee1ea0c
+  name: ryazan.gks.ru (2018-12-26)
+  url: https://ryazan.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: ryazan.gks.ru
+- id: sakha-gks-ru-2018-12-26-08254f6f
+  name: sakha.gks.ru (2018-12-26)
+  url: https://sakha.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: sakha.gks.ru
+- id: sakha-websbor-gks-ru-2018-12-26-a1c435e7
+  name: sakha-websbor.gks.ru (2018-12-26)
+  url: https://sakha-websbor.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: sakha-websbor.gks.ru
+- id: sakhalinstat-gks-ru-2018-12-26-adc0ccb7
+  name: sakhalinstat.gks.ru (2018-12-26)
+  url: https://sakhalinstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: sakhalinstat.gks.ru
+- id: samarastat-gks-ru-2018-12-26-fa9dbb59
+  name: samarastat.gks.ru (2018-12-26)
+  url: https://samarastat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: samarastat.gks.ru
+- id: sdp-gks-ru-2018-12-26-5a896280
+  name: sdp.gks.ru (2018-12-26)
+  url: https://sdp.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: sdp.gks.ru
+- id: service-kemerovostat-gks-ru-2018-12-26-b5e89e1a
+  name: service.kemerovostat.gks.ru (2018-12-26)
+  url: https://service.kemerovostat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: service.kemerovostat.gks.ru
+- id: service-kostroma-gks-ru-2018-12-26-edd921ff
+  name: service.kostroma.gks.ru (2018-12-26)
+  url: https://service.kostroma.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: service.kostroma.gks.ru
+- id: sevastopol-gks-ru-2018-12-26-93b252cb
+  name: sevastopol.gks.ru (2018-12-26)
+  url: https://sevastopol.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: sevastopol.gks.ru
+- id: sml-gks-ru-2018-12-26-952031b7
+  name: sml.gks.ru (2018-12-26)
+  url: https://sml.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: sml.gks.ru
+- id: srtv-gks-ru-2018-12-26-a584d214
+  name: srtv.gks.ru (2018-12-26)
+  url: https://srtv.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: srtv.gks.ru
+- id: sso-kostroma-gks-ru-2018-12-26-0b8b4e52
+  name: sso.kostroma.gks.ru (2018-12-26)
+  url: https://sso.kostroma.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: sso.kostroma.gks.ru
+- id: stat-sakha-gks-ru-2018-12-26-fd13d1e5
+  name: stat.sakha.gks.ru (2018-12-26)
+  url: https://stat.sakha.gks.ru
+  created: '2018-12-26'
+  domain: stat.sakha.gks.ru
+- id: statra-gks-ru-2018-12-26-bd396a84
+  name: statra.gks.ru (2018-12-26)
+  url: https://statra.gks.ru
+  created: '2018-12-26'
+  domain: statra.gks.ru
+- id: statreg-gks-ru-2018-12-26-b4ed6c4d
+  name: statreg.gks.ru (2018-12-26)
+  url: https://statreg.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: statreg.gks.ru
+- id: statrk-gks-ru-2018-12-26-22ac75a7
+  name: statrk.gks.ru (2018-12-26)
+  url: https://statrk.gks.ru
+  created: '2018-12-26'
+  domain: statrk.gks.ru
+- id: stavstat-gks-ru-2018-12-26-2acae8c6
+  name: stavstat.gks.ru (2018-12-26)
+  url: https://stavstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: stavstat.gks.ru
+- id: sverdl-gks-ru-2018-12-26-6bc9648c
+  name: sverdl.gks.ru (2018-12-26)
+  url: https://sverdl.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: sverdl.gks.ru
+- id: tatstat-gks-ru-2018-12-26-6be70164
+  name: tatstat.gks.ru (2018-12-26)
+  url: https://tatstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: tatstat.gks.ru
+- id: tmb-gks-ru-2018-12-26-d1fd74f8
+  name: tmb.gks.ru (2018-12-26)
+  url: https://tmb.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: tmb.gks.ru
+- id: tmsk-gks-ru-2018-12-26-35e20e0a
+  name: tmsk.gks.ru (2018-12-26)
+  url: https://tmsk.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: tmsk.gks.ru
+- id: tulastat-gks-ru-2018-12-26-bb5ff2b3
+  name: tulastat.gks.ru (2018-12-26)
+  url: https://tulastat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: tulastat.gks.ru
+- id: tumstat-gks-ru-2018-12-26-2fcfb259
+  name: tumstat.gks.ru (2018-12-26)
+  url: https://tumstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: tumstat.gks.ru
+- id: tuvastat-gks-ru-2018-12-26-ac1bb464
+  name: tuvastat.gks.ru (2018-12-26)
+  url: https://tuvastat.gks.ru
+  created: '2018-12-26'
+  domain: tuvastat.gks.ru
+- id: tverstat-gks-ru-2018-12-26-63b8ffb1
+  name: tverstat.gks.ru (2018-12-26)
+  url: https://tverstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: tverstat.gks.ru
+- id: udmstat-gks-ru-2018-12-26-3b2950b0
+  name: udmstat.gks.ru (2018-12-26)
+  url: https://udmstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: udmstat.gks.ru
+- id: uln-gks-ru-2018-12-26-cd0316b5
+  name: uln.gks.ru (2018-12-26)
+  url: https://uln.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: uln.gks.ru
+- id: vladimirstat-gks-ru-2018-12-26-79d10766
+  name: vladimirstat.gks.ru (2018-12-26)
+  url: https://vladimirstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: vladimirstat.gks.ru
+- id: volgastat-gks-ru-2018-12-26-0569dda1
+  name: volgastat.gks.ru (2018-12-26)
+  url: https://volgastat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: volgastat.gks.ru
+- id: vologdastat-gks-ru-2018-12-26-5aeac944
+  name: vologdastat.gks.ru (2018-12-26)
+  url: https://vologdastat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: vologdastat.gks.ru
+- id: voronezhstat-gks-ru-2018-12-26-4eef5e1e
+  name: voronezhstat.gks.ru (2018-12-26)
+  url: https://voronezhstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: voronezhstat.gks.ru
+- id: vpn2010portal-gks-ru-2018-12-26-8d104961
+  name: vpn2010portal.gks.ru (2018-12-26)
+  url: https://vpn2010portal.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: vpn2010portal.gks.ru
+- id: vpnmicrodata-gks-ru-2018-12-26-d9ffd152
+  name: vpnmicrodata.gks.ru (2018-12-26)
+  url: https://vpnmicrodata.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: vpnmicrodata.gks.ru
+- id: vshp2016-gks-ru-2018-12-26-e8fdc804
+  name: vshp2016.gks.ru (2018-12-26)
+  url: https://vshp2016.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: vshp2016.gks.ru
+- id: web-kchrstat-gks-ru-2018-12-26-b71ee59a
+  name: web.kchrstat.gks.ru (2018-12-26)
+  url: https://web.kchrstat.gks.ru
+  created: '2018-12-26'
+  domain: web.kchrstat.gks.ru
+- id: web-krasstat-gks-ru-2018-12-26-942099e4
+  name: web.krasstat.gks.ru (2018-12-26)
+  url: https://web.krasstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: web.krasstat.gks.ru
+- id: websbor-gks-ru-2018-12-26-24c043b2
+  name: websbor.gks.ru (2018-12-26)
+  url: https://websbor.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: websbor.gks.ru
+- id: websbor-kaliningrad-gks-ru-2018-12-26-1a9ea2cc
+  name: websbor.kaliningrad.gks.ru (2018-12-26)
+  url: https://websbor.kaliningrad.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: websbor.kaliningrad.gks.ru
+- id: websbor-samarastat-gks-ru-2018-12-26-ae5f8788
+  name: websbor.samarastat.gks.ru (2018-12-26)
+  url: https://websbor.samarastat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: websbor.samarastat.gks.ru
+- id: webstat-esso-gks-ru-2018-12-26-ba5d0c1f
+  name: webstat-esso.gks.ru (2018-12-26)
+  url: https://webstat-esso.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: webstat-esso.gks.ru
+- id: webstat-gks-ru-2018-12-26-020c482e
+  name: webstat.gks.ru (2018-12-26)
+  url: https://webstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: webstat.gks.ru
+- id: www-chuvash-gks-ru-2018-12-26-cf0f8156
+  name: www.chuvash.gks.ru (2018-12-26)
+  url: https://www.chuvash.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: chuvash.gks.ru
+- id: www-krasstat-gks-ru-2018-12-26-8924d04c
+  name: www.krasstat.gks.ru (2018-12-26)
+  url: https://www.krasstat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: krasstat.gks.ru
+- id: www-msko-gks-ru-2018-12-26-c8aecc10
+  name: www.msko.gks.ru (2018-12-26)
+  url: https://www.msko.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: msko.gks.ru
+- id: www-tulastat-gks-ru-2018-12-26-dbf8930b
+  name: www.tulastat.gks.ru (2018-12-26)
+  url: https://www.tulastat.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: tulastat.gks.ru
+- id: yamalstat-gks-ru-2018-12-26-b10c2ca5
+  name: yamalstat.gks.ru (2018-12-26)
+  url: https://yamalstat.gks.ru
+  created: '2018-12-26'
+  domain: yamalstat.gks.ru
+- id: yar-gks-ru-2018-12-26-57068340
+  name: yar.gks.ru (2018-12-26)
+  url: https://yar.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: yar.gks.ru
+- id: zatraty-vypusk-gks-ru-2018-12-26-5e138301
+  name: zatraty-vypusk.gks.ru (2018-12-26)
+  url: https://zatraty-vypusk.gks.ru
+  status: собран
+  status_id: collected
+  created: '2018-12-26'
+  domain: zatraty-vypusk.gks.ru

@@ -1,0 +1,60 @@
+id: memo-ru-data
+name: '«Мемориал»: базы и списки жертв террора'
+url: https://www.memo.ru
+domain: memo.ru
+created: '2017-07-18T21:39:08'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: lists_memo_ru_4ed.zip
+  url: https://cdn.ruarxive.org/public/datacollect/memo.ru/lists_memo_ru_4ed.zip
+  size: 83139073
+  modified: '2014-07-12T18:58:02'
+  type: ''
+  extension: .zip
+- name: memo_bson.7z
+  url: https://cdn.ruarxive.org/public/datacollect/memo.ru/memo_bson.7z
+  size: 118960525
+  modified: '2013-04-29T10:46:39'
+  type: ''
+  extension: .7z
+- name: memo_cd.zip
+  url: https://cdn.ruarxive.org/public/datacollect/memo.ru/memo_cd.zip
+  size: 326152022
+  modified: '2014-07-12T19:00:23'
+  type: ''
+  extension: .zip
+- name: memo_data_json.zip
+  url: https://cdn.ruarxive.org/public/datacollect/memo.ru/memo_data_json.zip
+  size: 308473206
+  modified: '2013-04-29T10:34:20'
+  type: ''
+  extension: .zip
+- name: memo_json.7z
+  url: https://cdn.ruarxive.org/public/datacollect/memo.ru/memo_json.7z
+  size: 108575682
+  modified: '2013-04-29T10:51:00'
+  type: ''
+  extension: .7z
+- name: memo_refined.zip
+  url: https://cdn.ruarxive.org/public/datacollect/memo.ru/memo_refined.zip
+  size: 146442628
+  modified: '2013-04-29T10:28:43'
+  type: ''
+  extension: .zip
+- name: memo_ru.7z
+  url: https://cdn.ruarxive.org/public/datacollect/memo.ru/memo_ru.7z
+  size: 663881442
+  modified: '2014-07-13T11:26:41'
+  type: ''
+  extension: .7z
+- name: stalinlists.iso
+  url: https://cdn.ruarxive.org/public/datacollect/memo.ru/stalinlists.iso
+  size: 1850310656
+  modified: '2017-07-18T21:39:08'
+  type: ''
+  extension: .iso

@@ -1,0 +1,46 @@
+id: smirnov2018-ru-2018-01-16-c4f1ec59
+name: smirnov2018.ru (2018-01-16)
+url: https://smirnov2018.ru
+domain: smirnov2018.ru
+created: '2018-01-16'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: prescamp2018
+  slug: prescamp2018
+  name: 'Выборы президента России: сайты кандидатов, 2017–2018'
+resources:
+- name: smirnov2018.ru-2018-01-16-c4f1ec59-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/smirnov2018.ru-2018-01-16-c4f1ec59/smirnov2018.ru-2018-01-16-c4f1ec59-00000.warc.gz
+  size: 153714266
+  modified: '2018-01-16T12:35:13'
+  type: WARC
+  extension: .warc.gz
+- name: smirnov2018.ru-2018-01-16-c4f1ec59-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/smirnov2018.ru-2018-01-16-c4f1ec59/smirnov2018.ru-2018-01-16-c4f1ec59-meta.warc.gz
+  size: 72509
+  modified: '2018-01-16T12:35:13'
+  type: WARC
+  extension: .warc.gz
+- name: smirnov2018.ru-2018-01-16-c4f1ec59.cdx
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/smirnov2018.ru-2018-01-16-c4f1ec59/smirnov2018.ru-2018-01-16-c4f1ec59.cdx
+  size: 554589
+  modified: '2018-01-16T12:35:13'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/smirnov2018.ru-2018-01-16-c4f1ec59/wpull.db
+  size: 565248
+  modified: '2018-01-16T12:35:13'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webtimedcoll/prescamp2018/20180115/smirnov2018.ru-2018-01-16-c4f1ec59/wpull.log
+  size: 803825
+  modified: '2018-01-16T12:35:13'
+  type: wpull log
+  extension: .log

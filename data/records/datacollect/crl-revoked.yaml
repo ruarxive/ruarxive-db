@@ -1,0 +1,28 @@
+id: crl-revoked
+name: Отозванные сертификаты электронной подписи (crldata)
+created: '2024-03-18T14:12:34'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: issuers.list
+  url: https://cdn.ruarxive.org/public/datacollect/crldata/data/issuers.list
+  size: 30757
+  modified: '2024-03-18T13:34:14'
+  type: ''
+  extension: .list
+- name: revoked_uniq.tsv
+  url: https://cdn.ruarxive.org/public/datacollect/crldata/data/revoked_uniq.tsv
+  size: 223074829
+  modified: '2024-03-18T13:49:40'
+  type: ''
+  extension: .tsv
+- name: revoked_uniq.zip
+  url: https://cdn.ruarxive.org/public/datacollect/crldata/data/revoked_uniq.zip
+  size: 34523860
+  modified: '2024-03-18T14:12:34'
+  type: ''
+  extension: .zip

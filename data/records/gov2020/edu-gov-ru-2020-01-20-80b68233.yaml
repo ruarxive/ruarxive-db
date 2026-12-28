@@ -1,0 +1,64 @@
+id: edu-gov-ru-2020-01-20-80b68233
+name: edu.gov.ru (2020-01-20)
+url: https://edu.gov.ru
+domain: edu.gov.ru
+created: '2020-01-20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2020
+  slug: gov2020
+  name: Государственные сайты, 2020
+resources:
+- name: edu.gov.ru-2020-01-20-80b68233-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/edu.gov.ru-2020-01-20-80b68233/edu.gov.ru-2020-01-20-80b68233-00000.warc.gz
+  size: 5369342371
+  modified: '2020-01-20T13:56:37'
+  type: WARC
+  extension: .warc.gz
+- name: edu.gov.ru-2020-01-20-80b68233-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/edu.gov.ru-2020-01-20-80b68233/edu.gov.ru-2020-01-20-80b68233-00001.warc.gz
+  size: 5901144614
+  modified: '2020-01-20T14:24:24'
+  type: WARC
+  extension: .warc.gz
+- name: edu.gov.ru-2020-01-20-80b68233-00002.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/edu.gov.ru-2020-01-20-80b68233/edu.gov.ru-2020-01-20-80b68233-00002.warc.gz
+  size: 5370788134
+  modified: '2020-01-20T17:14:22'
+  type: WARC
+  extension: .warc.gz
+- name: edu.gov.ru-2020-01-20-80b68233-00003.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/edu.gov.ru-2020-01-20-80b68233/edu.gov.ru-2020-01-20-80b68233-00003.warc.gz
+  size: 5369331237
+  modified: '2020-01-20T19:37:18'
+  type: WARC
+  extension: .warc.gz
+- name: edu.gov.ru-2020-01-20-80b68233-00004.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/edu.gov.ru-2020-01-20-80b68233/edu.gov.ru-2020-01-20-80b68233-00004.warc.gz
+  size: 1181189992
+  modified: '2020-01-21T14:29:35'
+  type: WARC
+  extension: .warc.gz
+- name: edu.gov.ru-2020-01-20-80b68233.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/edu.gov.ru-2020-01-20-80b68233/edu.gov.ru-2020-01-20-80b68233.cdx
+  size: 104062019
+  modified: '2020-01-21T14:29:35'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/edu.gov.ru-2020-01-20-80b68233/wpull.db
+  size: 388783104
+  modified: '2020-01-21T14:29:35'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/gov2020/edu.gov.ru-2020-01-20-80b68233/wpull.log
+  size: 196724540
+  modified: '2020-01-21T14:29:35'
+  type: wpull log
+  extension: .log

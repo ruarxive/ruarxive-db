@@ -1,0 +1,40 @@
+id: supervision-nk-am
+name: supervision.nk.am (2023-09-23)
+url: https://www.supervision.nk.am
+domain: supervision.nk.am
+created: '2023-09-23T10:55:00'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: sitearchive-www.supervision.nk.am.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.supervision.nk.am/sitearchive-www.supervision.nk.am.db
+  size: 221184
+  modified: '2023-09-23T10:55:01'
+  type: wpull database
+  extension: .db
+- name: www.supervision.nk.am.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.supervision.nk.am/www.supervision.nk.am.cdx
+  size: 159965
+  modified: '2023-09-23T10:55:00'
+  type: CDX
+  extension: .cdx
+- name: www.supervision.nk.am.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.supervision.nk.am/www.supervision.nk.am.log
+  size: 1721679
+  modified: '2023-09-23T10:55:00'
+  type: wpull log
+  extension: .log
+- name: www.supervision.nk.am.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.supervision.nk.am/www.supervision.nk.am.warc.gz
+  size: 11695882
+  modified: '2023-09-23T10:55:00'
+  type: WARC
+  extension: .warc.gz

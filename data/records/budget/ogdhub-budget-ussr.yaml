@@ -1,0 +1,28 @@
+id: ogdhub-budget-ussr
+name: Государственный бюджет СССР, 1981–1989
+created: '2012-12-27T19:40:17'
+status: собран
+status_id: collected
+collection:
+  id: budget
+  slug: budget
+  name: Бюджет
+resources:
+- name: gosudarstvennyy_byudzhet_sssr_1981-1985.pdf
+  url: https://cdn.ruarxive.org/public/OGDHub/budget/ussr/gosudarstvennyy_byudzhet_sssr_1981-1985.pdf
+  size: 16477113
+  modified: '2012-12-27T18:17:03'
+  type: ''
+  extension: .pdf
+- name: gosudarstvennyy_byudzhet_sssr_1988.pdf
+  url: https://cdn.ruarxive.org/public/OGDHub/budget/ussr/gosudarstvennyy_byudzhet_sssr_1988.pdf
+  size: 7053736
+  modified: '2012-12-27T19:40:17'
+  type: ''
+  extension: .pdf
+- name: gosudarstvennyy_byudzhet_sssr_1989.pdf
+  url: https://cdn.ruarxive.org/public/OGDHub/budget/ussr/gosudarstvennyy_byudzhet_sssr_1989.pdf
+  size: 7236242
+  modified: '2012-12-27T18:15:04'
+  type: ''
+  extension: .pdf

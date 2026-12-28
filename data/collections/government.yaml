@@ -1,0 +1,472 @@
+id: government
+slug: government
+name: Государственные сайты, 2022
+description: Сайты федеральных органов власти, государственных фондов и проектов,
+  собранные в 2022 году
+storage_paths:
+- webcollect2022/government/
+num_records: 67
+records:
+- id: ar-gov-ru-20220219
+  name: ar.gov.ru (2022-02-19)
+  url: https://ar.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T10:46:46'
+  domain: ar.gov.ru
+- id: arctic-children-com
+  name: arctic-children.com (2022-02-19)
+  url: https://arctic-children.com
+  status: собран
+  status_id: collected
+  created: '2022-02-19T09:56:41'
+  domain: arctic-children.com
+- id: arhiv-vologda-ru
+  name: arhiv-vologda.ru (2022-12-01)
+  url: https://arhiv-vologda.ru
+  status: собран
+  status_id: collected
+  created: '2022-12-01T20:05:44'
+  domain: arhiv-vologda.ru
+- id: arm-fss-ru
+  name: arm.fss.ru (2022-07-15)
+  url: https://arm.fss.ru
+  created: '2022-07-15T16:01:04'
+  domain: arm.fss.ru
+- id: auto-projects-mintrans-ru
+  name: auto.projects.mintrans.ru (2022-02-19)
+  url: https://auto.projects.mintrans.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T18:02:38'
+  domain: auto.projects.mintrans.ru
+- id: bkdrf-ru-20220218
+  name: bkdrf.ru (2022-02-18)
+  url: https://bkdrf.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-18T22:38:08'
+  domain: bkdrf.ru
+- id: covid-economy-gov-ru
+  name: covid.economy.gov.ru (2022-02-20)
+  url: https://covid.economy.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T09:37:16'
+  domain: covid.economy.gov.ru
+- id: data-fss-ru
+  name: data.fss.ru (2022-07-15)
+  url: https://data.fss.ru
+  status: собран
+  status_id: collected
+  created: '2022-07-15T15:03:40'
+  domain: data.fss.ru
+- id: dga-projects-mintrans-ru
+  name: dga.projects.mintrans.ru (2022-02-19)
+  url: https://dga.projects.mintrans.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T18:03:10'
+  domain: dga.projects.mintrans.ru
+- id: digit-d-russia-ru
+  name: digit.d-russia.ru (2022-02-19)
+  url: https://digit.d-russia.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T09:11:08'
+  domain: digit.d-russia.ru
+- id: docs-fss-ru
+  name: docs.fss.ru (2022-07-15)
+  url: https://docs.fss.ru
+  status: собран
+  status_id: collected
+  created: '2022-07-15T16:00:58'
+  domain: docs.fss.ru
+- id: dorogi-onf-ru
+  name: dorogi-onf.ru (2022-02-20)
+  url: https://dorogi-onf.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T05:19:23'
+  domain: dorogi-onf.ru
+- id: egais-ru
+  name: egais.ru (2022-02-20)
+  url: https://egais.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T10:05:28'
+  domain: egais.ru
+- id: egisso-ru
+  name: egisso.ru (2022-02-18)
+  url: https://egisso.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-18T18:34:24'
+  domain: egisso.ru
+- id: erdc-ru
+  name: erdc.ru (2022-02-19)
+  url: https://erdc.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T15:56:09'
+  domain: erdc.ru
+- id: f4-fss-ru
+  name: f4.fss.ru (2022-07-15)
+  url: https://f4.fss.ru
+  status: собран
+  status_id: collected
+  created: '2022-07-15T15:59:13'
+  domain: f4.fss.ru
+- id: favt-gov-ru
+  name: favt.gov.ru (2022-04-01)
+  url: https://favt.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-04-01T17:04:43'
+  domain: favt.gov.ru
+- id: flot-projects-mintrans-ru
+  name: flot.projects.mintrans.ru (2022-02-19)
+  url: https://flot.projects.mintrans.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T17:45:05'
+  domain: flot.projects.mintrans.ru
+- id: forma4-fss-ru
+  name: forma4.fss.ru (2022-07-15)
+  url: https://forma4.fss.ru
+  status: собран
+  status_id: collected
+  created: '2022-07-15T15:58:58'
+  domain: forma4.fss.ru
+- id: fz122-fss-ru
+  name: fz122.fss.ru (2022-07-15)
+  url: https://fz122.fss.ru
+  created: '2022-07-15T15:58:43'
+  domain: fz122.fss.ru
+- id: gis-tek-ru
+  name: gis-tek.ru (2022-02-20)
+  url: https://gis-tek.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T09:59:18'
+  domain: gis-tek.ru
+- id: gossluzhba-gov-ru-20220219
+  name: gossluzhba.gov.ru (2022-02-19)
+  url: https://gossluzhba.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T03:44:34'
+  domain: gossluzhba.gov.ru
+- id: heroes-projects-mintrans-ru
+  name: heroes.projects.mintrans.ru (2022-02-19)
+  url: https://heroes.projects.mintrans.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T17:11:38'
+  domain: heroes.projects.mintrans.ru
+- id: history-mintrans-ru
+  name: history.mintrans.ru (2022-02-19)
+  url: https://history.mintrans.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T17:15:21'
+  domain: history.mintrans.ru
+- id: hotline-inv-info
+  name: hotline-inv.info (2022-02-18)
+  url: https://www.hotline-inv.info
+  status: собран
+  status_id: collected
+  created: '2022-02-18T23:39:30'
+  domain: hotline-inv.info
+- id: knd-ac-gov-ru-20220219
+  name: knd.ac.gov.ru (2022-02-19)
+  url: https://knd.ac.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T03:35:08'
+  domain: knd.ac.gov.ru
+- id: ksrf-ru-20220220
+  name: ksrf.ru (2022-02-20)
+  url: https://ksrf.ru
+  created: '2022-02-20T11:29:18'
+  domain: ksrf.ru
+- id: ktsr-fss-ru
+  name: ktsr.fss.ru (2022-07-19)
+  url: https://ktsr.fss.ru
+  status: собран
+  status_id: collected
+  created: '2022-07-19T17:36:41'
+  domain: ktsr.fss.ru
+- id: mff-minfin-ru
+  name: mff.minfin.ru (2022-02-20)
+  url: https://mff.minfin.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T11:22:26'
+  domain: mff.minfin.ru
+- id: museum-mintrans-ru
+  name: museum.mintrans.ru (2022-02-19)
+  url: https://museum.mintrans.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T17:31:39'
+  domain: museum.mintrans.ru
+- id: ncmu-ru
+  name: ncmu.ru (2022-02-20)
+  url: https://ncmu.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T04:23:00'
+  domain: ncmu.ru
+- id: nko-economy-gov-ru
+  name: nko.economy.gov.ru (2022-02-20)
+  url: https://nko.economy.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T10:15:00'
+  domain: nko.economy.gov.ru
+- id: norma-sport
+  name: norma.sport (2022-02-18)
+  url: https://norma.sport
+  status: собран
+  status_id: collected
+  created: '2022-02-18T14:12:53'
+  domain: norma.sport
+- id: ntk-roscosmos-ru
+  name: ntk.roscosmos.ru (2022-07-17)
+  url: https://ntk.roscosmos.ru
+  status: собран
+  status_id: collected
+  created: '2022-07-17T10:51:19'
+  domain: ntk.roscosmos.ru
+- id: old-mintrans-ru
+  name: old.mintrans.ru (2022-02-20)
+  url: https://old.mintrans.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T03:21:58'
+  domain: old.mintrans.ru
+- id: old-rosim-ru-20220222
+  name: old.rosim.ru (2022-02-22)
+  url: https://old.rosim.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-22T19:49:19'
+  domain: old.rosim.ru
+- id: onco-life-ru
+  name: onco-life.ru (2022-02-18)
+  url: https://onco-life.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-18T09:32:36'
+  domain: onco-life.ru
+- id: online-roscosmos-ru
+  name: online.roscosmos.ru (2022-07-17)
+  url: https://online.roscosmos.ru
+  status: собран
+  status_id: collected
+  created: '2022-07-17T13:41:54'
+  domain: online.roscosmos.ru
+- id: orv-gov-ru
+  name: orv.gov.ru (2022-02-20)
+  url: https://orv.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T09:58:49'
+  domain: orv.gov.ru
+- id: ot-gov-ru
+  name: ot.gov.ru (2022-02-19)
+  url: https://ot.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T02:49:11'
+  domain: ot.gov.ru
+- id: partarhiv35-ru
+  name: partarhiv35.ru (2022-12-01)
+  url: https://partarhiv35.ru
+  status: собран
+  status_id: collected
+  created: '2022-12-01T22:21:14'
+  domain: partarhiv35.ru
+- id: pfr-gov-ru
+  name: pfr.gov.ru (2022-07-19)
+  url: https://pfr.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-07-19T17:36:44'
+  domain: pfr.gov.ru
+- id: portal-fss-ru
+  name: portal.fss.ru (2022-07-15)
+  url: https://portal.fss.ru
+  status: собран
+  status_id: collected
+  created: '2022-07-15T15:56:08'
+  domain: portal.fss.ru
+- id: probpalata-ru
+  name: probpalata.ru (2022-02-20)
+  url: https://probpalata.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T10:14:46'
+  domain: probpalata.ru
+- id: programs-gov-ru-20220219
+  name: programs.gov.ru (2022-02-19)
+  url: https://programs.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T07:18:17'
+  domain: programs.gov.ru
+- id: promote-budget-gov-ru
+  name: promote.budget.gov.ru (2022-02-20)
+  url: https://promote.budget.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T10:20:26'
+  domain: promote.budget.gov.ru
+- id: public-fsrar-ru
+  name: public.fsrar.ru (2022-02-20)
+  url: https://public.fsrar.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T14:25:09'
+  domain: public.fsrar.ru
+- id: railways-projects-mintrans-ru
+  name: railways.projects.mintrans.ru (2022-02-19)
+  url: https://railways.projects.mintrans.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T17:48:05'
+  domain: railways.projects.mintrans.ru
+- id: regulation-gov-ru
+  name: regulation.gov.ru (2022-02-20)
+  url: https://regulation.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T09:36:03'
+  domain: regulation.gov.ru
+- id: rnnt-ru
+  name: rnnt.ru (2022-02-19)
+  url: https://rnnt.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T16:17:50'
+  domain: rnnt.ru
+- id: road-projects-mintrans-ru
+  name: road.projects.mintrans.ru (2022-02-19)
+  url: https://road.projects.mintrans.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T18:03:45'
+  domain: road.projects.mintrans.ru
+- id: rosim-gov-ru
+  name: rosim.gov.ru (2022-02-22)
+  url: https://rosim.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-22T19:49:17'
+  domain: rosim.gov.ru
+- id: rosreestr-gov-ru
+  name: rosreestr.gov.ru (2022-02-22)
+  url: https://rosreestr.gov.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-22T19:49:18'
+  domain: rosreestr.gov.ru
+- id: russiamedtravel-ru
+  name: russiamedtravel.ru (2022-02-18)
+  url: https://russiamedtravel.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-18T10:55:40'
+  domain: russiamedtravel.ru
+- id: service-fsrar-ru
+  name: service.fsrar.ru (2022-02-20)
+  url: https://service.fsrar.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T10:05:15'
+  domain: service.fsrar.ru
+- id: sn-fss-ru
+  name: sn.fss.ru (2022-07-15)
+  url: https://sn.fss.ru
+  status: собран
+  status_id: collected
+  created: '2022-07-15T15:57:50'
+  domain: sn.fss.ru
+- id: sport-premia-ru
+  name: sport-premia.ru (2022-02-19)
+  url: https://sport-premia.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T09:12:58'
+  domain: sport-premia.ru
+- id: tvroscosmos-ru
+  name: tvroscosmos.ru (2022-07-17)
+  url: https://tvroscosmos.ru
+  status: собран
+  status_id: collected
+  created: '2022-07-17T10:27:03'
+  domain: tvroscosmos.ru
+- id: usynovite-ru
+  name: usynovite.ru (2022-02-19)
+  url: https://www.usynovite.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T17:10:13'
+  domain: usynovite.ru
+- id: vyzov-roscosmos-ru
+  name: vyzov.roscosmos.ru (2022-07-17)
+  url: https://vyzov.roscosmos.ru
+  status: собран
+  status_id: collected
+  created: '2022-07-17T11:08:54'
+  domain: vyzov.roscosmos.ru
+- id: xn--80aapampemcchfmo7a3c9ehj-xn--p1ai
+  name: национальныепроекты.рф (2022-02-18)
+  url: https://xn--80aapampemcchfmo7a3c9ehj.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2022-02-18T18:18:36'
+  domain: xn--80aapampemcchfmo7a3c9ehj.xn--p1ai
+- id: xn--80aesfpebagmfblc0a-xn--p1ai-20220220
+  name: стопкоронавирус.рф (2022-02-20)
+  url: https://xn--80aesfpebagmfblc0a.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2022-02-20T04:24:27'
+  domain: xn--80aesfpebagmfblc0a.xn--p1ai
+- id: xn--l1agf-xn--p1ai
+  name: мсп.рф (2022-02-20)
+  url: https://xn--l1agf.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2022-02-20T10:03:58'
+  domain: xn--l1agf.xn--p1ai
+- id: xn--m1acy-xn--p1ai
+  name: ноц.рф (2022-02-20)
+  url: https://xn--m1acy.xn--p1ai
+  status: собран
+  status_id: collected
+  created: '2022-02-20T05:07:41'
+  domain: xn--m1acy.xn--p1ai
+- id: ya-roditel-ru
+  name: ya-roditel.ru (2022-02-20)
+  url: https://www.ya-roditel.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-20T01:47:35'
+  domain: ya-roditel.ru
+- id: zachestnyezakupki-onf-ru
+  name: zachestnyezakupki.onf.ru (2022-02-19)
+  url: https://zachestnyezakupki.onf.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T10:01:47'
+  domain: zachestnyezakupki.onf.ru
+- id: zhit-vmeste-ru
+  name: zhit-vmeste.ru (2022-02-19)
+  url: https://zhit-vmeste.ru
+  status: собран
+  status_id: collected
+  created: '2022-02-19T09:11:41'
+  domain: zhit-vmeste.ru

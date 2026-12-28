@@ -1,0 +1,52 @@
+id: komitet2-2-km-duma-gov-ru
+name: komitet2-2.km.duma.gov.ru (2022-04-10)
+url: https://komitet2-2.km.duma.gov.ru
+domain: komitet2-2.km.duma.gov.ru
+created: '2022-04-10T17:11:17'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: duma
+  slug: duma
+  name: Государственная Дума
+resources:
+- name: komitet2-2.km.duma.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet2-2.km.duma.gov.ru/komitet2-2.km.duma.gov.ru.cdx
+  size: 1660687
+  modified: '2022-04-10T17:11:17'
+  type: CDX
+  extension: .cdx
+- name: komitet2-2.km.duma.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet2-2.km.duma.gov.ru/komitet2-2.km.duma.gov.ru.log
+  size: 19317234
+  modified: '2022-04-10T17:11:17'
+  type: wpull log
+  extension: .log
+- name: komitet2-2.km.duma.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet2-2.km.duma.gov.ru/komitet2-2.km.duma.gov.ru.warc.gz
+  size: 48266805373
+  modified: '2022-04-10T17:11:17'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-komitet2-2.km.duma.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet2-2.km.duma.gov.ru/sitearchive-komitet2-2.km.duma.gov.ru.db
+  size: 3325952
+  modified: '2022-04-10T16:46:05'
+  type: wpull database
+  extension: .db
+- name: sitearchive-komitet2-2.km.duma.gov.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet2-2.km.duma.gov.ru/sitearchive-komitet2-2.km.duma.gov.ru.db-shm
+  size: 32768
+  modified: '2022-04-10T17:11:17'
+  type: service
+  extension: .db-shm
+- name: sitearchive-komitet2-2.km.duma.gov.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2022/duma/komitet2-2.km.duma.gov.ru/sitearchive-komitet2-2.km.duma.gov.ru.db-wal
+  size: 4214792
+  modified: '2022-04-10T17:11:17'
+  type: service
+  extension: .db-wal

@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Statuses**: 29 records with an empty WARC are no longer `collected`. Stage 1 of the audit had set the status by mistake: its size limit was below the header of a WARC.
+- **Files of a record** in schema 2 and on the website: files in nested folders, unpacked files of a data set and copies in another storage folder belong to the record too.
+- **Addresses `/folders/<folder>/`** redirect to the record when the folder has only one, otherwise to the collection.
 - **Collection names**: 27 names that were wrong, repeated or too general are corrected, e.g. `newtimes2022` is The New Times, not The Moscow Times. Slugs are unchanged.
 - **Links to files**: 8 links to storage folders are replaced with links to their files, and 30 records without files got theirs. `t-me-6` pointed to a file that does not exist and now links the one in the same folder.
 - **Mirrors**: a copy in Backblaze B2 is listed in `mirrors` of the resource, not as a second resource. The `resources` dataset has a new column `mirrors` and one row per file.
@@ -21,6 +24,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **18 collections and 792 records** for storage folders that had no description, among them government websites of 2018–2022, Rosstat, WorldSkills, Nagorno-Karabakh, `datacollect` and `OGDHub`. Files without a record went down from 84,202 (5.65 TB) to 49,631 (0.075 TB). Made by `dev/migrations/audit_2026_12_stage5.py`.
+- `nkr` in `data/reference/dirlist.txt`: the collectors skipped this folder.
 - **Website of the database (`website/`)** for `db.ruarxive.org`: a search by address and title, pages of collections, records and sites with links to files, instructions for opening the archives and importing them into maruvan, downloads and a JSON API. Described in `docs/WEBSITE.md`.
 - **Permanent pages of storage folders** that are not catalogued, `/folders/<folder>/`. When a folder gets a collection, its address redirects there.
 - **Workflow `website.yml`**: builds the website on pull requests and publishes it from `main` once GitHub Pages is on.

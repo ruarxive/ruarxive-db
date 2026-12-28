@@ -1,0 +1,52 @@
+id: ulgrad-ru-2018-10-01-0eb7e2f5
+name: ulgrad.ru (2018-10-01)
+url: https://ulgrad.ru
+domain: ulgrad.ru
+created: '2018-10-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: media
+  slug: media
+  name: Онлайн СМИ
+resources:
+- name: ulgrad.ru-2018-10-01-0eb7e2f5-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/media/ulgrad.ru-2018-10-01-0eb7e2f5/ulgrad.ru-2018-10-01-0eb7e2f5-00000.warc.gz
+  size: 5368715182
+  modified: '2020-01-16T09:02:30'
+  type: WARC
+  extension: .warc.gz
+- name: ulgrad.ru-2018-10-01-0eb7e2f5-00001.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/media/ulgrad.ru-2018-10-01-0eb7e2f5/ulgrad.ru-2018-10-01-0eb7e2f5-00001.warc.gz
+  size: 2904767113
+  modified: '2020-01-16T08:58:40'
+  type: WARC
+  extension: .warc.gz
+- name: ulgrad.ru-2018-10-01-0eb7e2f5-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/media/ulgrad.ru-2018-10-01-0eb7e2f5/ulgrad.ru-2018-10-01-0eb7e2f5-meta.warc.gz
+  size: 12733228
+  modified: '2020-01-16T08:55:51'
+  type: WARC
+  extension: .warc.gz
+- name: ulgrad.ru-2018-10-01-0eb7e2f5.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/media/ulgrad.ru-2018-10-01-0eb7e2f5/ulgrad.ru-2018-10-01-0eb7e2f5.cdx
+  size: 130214716
+  modified: '2020-01-16T08:55:33'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/media/ulgrad.ru-2018-10-01-0eb7e2f5/wpull.db
+  size: 141973504
+  modified: '2020-01-16T08:54:43'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/media/ulgrad.ru-2018-10-01-0eb7e2f5/wpull.log
+  size: 206134251
+  modified: '2020-01-16T08:55:20'
+  type: wpull log
+  extension: .log

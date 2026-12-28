@@ -56,7 +56,7 @@ Registry rows keep their own `collection` and `domain`; an empty `domain` is der
 
 ### Record and catalog collection of a file (schema 2)
 
-A file belongs to the record that lists it. Other files of the same capture folder (`<top>/<a>/<b>/`) belong to that record too, unless several records share the folder.
+A file belongs to the record that lists it, as a resource or as a copy in `mirrors`. Other files of the same capture folder (`<top>/<a>/<b>/`, or a deeper one) belong to that record too, unless several records share the folder; the deepest folder with a single record decides. In `datacollect/`, `OGDHub/` and `apibackuper/` a folder holds a data set, so `<top>/<a>/` is enough there (`DATASET_FOLDERS` in `site_export_v2.py`). A record can therefore list only the main archives of a data set with thousands of files.
 
 The collection is the first that applies:
 

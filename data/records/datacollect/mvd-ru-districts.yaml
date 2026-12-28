@@ -1,0 +1,18 @@
+id: mvd-ru-districts
+name: 'МВД России: districts'
+url: https://mvd.ru
+domain: mvd.ru
+created: '2021-02-12T08:49:32'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: files.zip
+  url: https://cdn.ruarxive.org/public/datacollect/mvd.ru/districts/files.zip
+  size: 1998698558
+  modified: '2021-02-12T08:49:32'
+  type: ''
+  extension: .zip

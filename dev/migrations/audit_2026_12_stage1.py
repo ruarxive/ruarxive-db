@@ -10,7 +10,8 @@ Stage 1 of the audit of 2026-12-28 (docs/AUDIT-2026-12-28.md): fix names, links 
 - service files of the crawlers get `type: service`;
 - records with archived content and without a status get the status `collected`.
 
-Needs the storage file lists. Applying it again changes nothing. Afterwards run
+Needs the storage file lists. Do not apply it after stage 5: it would call empty archives 'collected' again,
+because MIN_CONTENT_SIZE is below the size of the header of a WARC. Afterwards run
 scripts/update_record_collections.py and scripts/update_collections_from_records.py.
 
 Usage: python3 dev/migrations/audit_2026_12_stage1.py --filelists data/filelists [--dry-run]

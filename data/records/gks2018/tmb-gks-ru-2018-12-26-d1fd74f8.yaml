@@ -1,0 +1,46 @@
+id: tmb-gks-ru-2018-12-26-d1fd74f8
+name: tmb.gks.ru (2018-12-26)
+url: https://tmb.gks.ru
+domain: tmb.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: tmb.gks.ru-2018-12-26-d1fd74f8-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tmb.gks.ru-2018-12-26-d1fd74f8/tmb.gks.ru-2018-12-26-d1fd74f8-00000.warc.gz
+  size: 2285260558
+  modified: '2020-01-17T17:03:45'
+  type: WARC
+  extension: .warc.gz
+- name: tmb.gks.ru-2018-12-26-d1fd74f8-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tmb.gks.ru-2018-12-26-d1fd74f8/tmb.gks.ru-2018-12-26-d1fd74f8-meta.warc.gz
+  size: 574349
+  modified: '2020-01-17T17:03:48'
+  type: WARC
+  extension: .warc.gz
+- name: tmb.gks.ru-2018-12-26-d1fd74f8.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tmb.gks.ru-2018-12-26-d1fd74f8/tmb.gks.ru-2018-12-26-d1fd74f8.cdx
+  size: 4017532
+  modified: '2020-01-17T17:03:48'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tmb.gks.ru-2018-12-26-d1fd74f8/wpull.db
+  size: 5372928
+  modified: '2020-01-17T17:03:47'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/tmb.gks.ru-2018-12-26-d1fd74f8/wpull.log
+  size: 6051922
+  modified: '2020-01-17T17:03:46'
+  type: wpull log
+  extension: .log

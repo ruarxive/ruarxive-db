@@ -1,0 +1,88 @@
+id: government-ru
+name: government.ru (2021-08-16)
+url: https://government.ru
+domain: government.ru
+created: '2021-08-16T00:37:13'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2021
+  slug: gov2021
+  name: Государственные сайты, 2021
+resources:
+- name: government.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/government.ru/government.ru.log
+  size: 139448
+  modified: '2021-08-16T00:34:34'
+  type: wpull log
+  extension: .log
+- name: government.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/government.ru/government.ru.warc.gz
+  size: 22357761702
+  modified: '2021-08-16T00:37:13'
+  type: WARC
+  extension: .warc.gz
+- name: government.ru.warc.gz-wpullinc
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/government.ru/government.ru.warc.gz-wpullinc
+  size: 43
+  modified: '2021-08-16T00:37:08'
+  type: service
+  extension: .gz-wpullinc
+- name: runwpull.sh
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/government.ru/runwpull.sh
+  size: 563
+  modified: '2021-08-15T23:38:54'
+  type: ''
+  extension: .sh
+- name: sitearchive-government.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/government.ru/sitearchive-government.ru.db
+  size: 10764288
+  modified: '2021-08-16T00:22:50'
+  type: wpull database
+  extension: .db
+- name: sitearchive-government.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/government.ru/sitearchive-government.ru.db-shm
+  size: 32768
+  modified: '2021-08-15T23:38:42'
+  type: service
+  extension: .db-shm
+- name: sitearchive-government.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/government.ru/sitearchive-government.ru.db-wal
+  size: 4136512
+  modified: '2021-08-16T00:34:34'
+  type: service
+  extension: .db-wal
+- name: tmp-wpull-resp_cb-di8zdijt.tmp
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/government.ru/tmp-wpull-resp_cb-di8zdijt.tmp
+  size: 440098361
+  modified: '2021-08-16T00:37:06'
+  type: service
+  extension: .tmp
+- name: tmp-wpull-warc-gkew55hs.log.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/government.ru/tmp-wpull-warc-gkew55hs.log.gz
+  size: 1026779
+  modified: '2021-08-15T23:38:38'
+  type: ''
+  extension: .gz
+- name: tmp-wpull-warc-wv5xrqcx.log.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/government.ru/tmp-wpull-warc-wv5xrqcx.log.gz
+  size: 26545
+  modified: '2021-08-16T00:34:34'
+  type: ''
+  extension: .gz
+- name: tmp-wpull-warcsesreq-x0f298ox.tmp
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/government.ru/tmp-wpull-warcsesreq-x0f298ox.tmp
+  size: 243
+  modified: '2021-08-16T00:34:34'
+  type: service
+  extension: .tmp
+- name: tmp-wpull-warcsesrsp-t1f4r5ge.tmp
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/government.ru/tmp-wpull-warcsesrsp-t1f4r5ge.tmp
+  size: 440098785
+  modified: '2021-08-16T00:37:06'
+  type: service
+  extension: .tmp

@@ -1,0 +1,40 @@
+id: rdif-ru
+name: rdif.ru (2020-12-05)
+url: https://rdif.ru
+domain: rdif.ru
+created: '2020-12-05T03:15:20'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: rdif.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rdif.ru/rdif.ru.cdx
+  size: 2432991
+  modified: '2020-12-05T03:15:20'
+  type: CDX
+  extension: .cdx
+- name: rdif.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rdif.ru/rdif.ru.db
+  size: 2875392
+  modified: '2020-12-05T10:26:59'
+  type: ''
+  extension: .db
+- name: rdif.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rdif.ru/rdif.ru.log
+  size: 3968361
+  modified: '2020-12-05T10:26:59'
+  type: wpull log
+  extension: .log
+- name: rdif.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/rdif.ru/rdif.ru.warc.gz
+  size: 43322692513
+  modified: '2020-12-05T03:15:20'
+  type: WARC
+  extension: .warc.gz

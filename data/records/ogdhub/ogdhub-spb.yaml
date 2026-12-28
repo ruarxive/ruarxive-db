@@ -1,0 +1,16 @@
+id: ogdhub-spb
+name: 'Санкт-Петербург: historyaddr, tel-sprav.pdf'
+created: '2012-12-28T09:26:30'
+status: собран
+status_id: collected
+collection:
+  id: ogdhub
+  slug: ogdhub
+  name: 'OGDHub: наборы данных, 2011–2017'
+resources:
+- name: tel-sprav.pdf
+  url: https://cdn.ruarxive.org/public/OGDHub/spb/historyaddr/tel-sprav.pdf
+  size: 274757462
+  modified: '2012-12-28T09:26:30'
+  type: ''
+  extension: .pdf

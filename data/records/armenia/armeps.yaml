@@ -1,0 +1,22 @@
+id: armeps
+name: 'ARMEPS: выгрузка'
+created: '2024-03-14T15:22:46'
+status: собран
+status_id: collected
+collection:
+  id: armenia
+  slug: armenia
+  name: Армения
+resources:
+- name: armeps.zip
+  url: https://cdn.ruarxive.org/public/armenia2024/armeps/armeps.zip
+  size: 46499771
+  modified: '2024-03-13T17:35:59'
+  type: ''
+  extension: .zip
+- name: armeps_jsonl.zip
+  url: https://cdn.ruarxive.org/public/armenia2024/armeps/armeps_jsonl.zip
+  size: 58616238
+  modified: '2024-03-14T15:22:46'
+  type: ''
+  extension: .zip

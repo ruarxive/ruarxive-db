@@ -1,0 +1,44 @@
+id: services-government-ru-2018-03-26-9c0bf097
+name: services.government.ru (2018-03-26)
+url: https://services.government.ru
+domain: services.government.ru
+created: '2018-03-26'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: services.government.ru-2018-03-26-9c0bf097-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/services.government.ru-2018-03-26-9c0bf097/services.government.ru-2018-03-26-9c0bf097-00000.warc.gz
+  size: 8763
+  modified: '2018-03-26T18:03:22'
+  type: WARC
+  extension: .warc.gz
+- name: services.government.ru-2018-03-26-9c0bf097-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/services.government.ru-2018-03-26-9c0bf097/services.government.ru-2018-03-26-9c0bf097-meta.warc.gz
+  size: 2956
+  modified: '2018-03-26T18:03:22'
+  type: WARC
+  extension: .warc.gz
+- name: services.government.ru-2018-03-26-9c0bf097.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/services.government.ru-2018-03-26-9c0bf097/services.government.ru-2018-03-26-9c0bf097.cdx
+  size: 1030
+  modified: '2018-03-26T18:03:22'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/services.government.ru-2018-03-26-9c0bf097/wpull.db
+  size: 10240
+  modified: '2018-03-26T18:03:22'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/services.government.ru-2018-03-26-9c0bf097/wpull.log
+  size: 1770
+  modified: '2018-03-26T18:03:22'
+  type: wpull log
+  extension: .log

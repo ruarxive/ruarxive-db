@@ -1,0 +1,46 @@
+id: websbor-kaliningrad-gks-ru-2018-12-26-1a9ea2cc
+name: websbor.kaliningrad.gks.ru (2018-12-26)
+url: https://websbor.kaliningrad.gks.ru
+domain: websbor.kaliningrad.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: websbor.kaliningrad.gks.ru-2018-12-26-1a9ea2cc-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/websbor.kaliningrad.gks.ru-2018-12-26-1a9ea2cc/websbor.kaliningrad.gks.ru-2018-12-26-1a9ea2cc-00000.warc.gz
+  size: 12395
+  modified: '2020-01-17T17:51:18'
+  type: WARC
+  extension: .warc.gz
+- name: websbor.kaliningrad.gks.ru-2018-12-26-1a9ea2cc-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/websbor.kaliningrad.gks.ru-2018-12-26-1a9ea2cc/websbor.kaliningrad.gks.ru-2018-12-26-1a9ea2cc-meta.warc.gz
+  size: 3021
+  modified: '2020-01-17T17:51:18'
+  type: WARC
+  extension: .warc.gz
+- name: websbor.kaliningrad.gks.ru-2018-12-26-1a9ea2cc.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/websbor.kaliningrad.gks.ru-2018-12-26-1a9ea2cc/websbor.kaliningrad.gks.ru-2018-12-26-1a9ea2cc.cdx
+  size: 1897
+  modified: '2020-01-17T17:42:29'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/websbor.kaliningrad.gks.ru-2018-12-26-1a9ea2cc/wpull.db
+  size: 10240
+  modified: '2020-01-17T17:51:17'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/websbor.kaliningrad.gks.ru-2018-12-26-1a9ea2cc/wpull.log
+  size: 2885
+  modified: '2020-01-17T17:42:29'
+  type: wpull log
+  extension: .log

@@ -1,0 +1,40 @@
+id: grant-tourism-gov-ru
+name: grant.tourism.gov.ru (2023-03-29)
+url: https://grant.tourism.gov.ru
+domain: grant.tourism.gov.ru
+created: '2023-03-29T13:16:07'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov
+  slug: gov
+  name: Государственные сайты
+resources:
+- name: grant.tourism.gov.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/grant.tourism.gov.ru/grant.tourism.gov.ru.cdx
+  size: 1278516
+  modified: '2023-03-29T13:05:13'
+  type: CDX
+  extension: .cdx
+- name: grant.tourism.gov.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/grant.tourism.gov.ru/grant.tourism.gov.ru.log
+  size: 21516493
+  modified: '2023-03-29T13:05:05'
+  type: wpull log
+  extension: .log
+- name: grant.tourism.gov.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/grant.tourism.gov.ru/grant.tourism.gov.ru.warc.gz
+  size: 305299668
+  modified: '2023-03-29T13:16:07'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-grant.tourism.gov.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/gov/grant.tourism.gov.ru/sitearchive-grant.tourism.gov.ru.db
+  size: 1437696
+  modified: '2023-03-29T13:05:09'
+  type: wpull database
+  extension: .db

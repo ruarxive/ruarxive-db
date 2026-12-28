@@ -1,0 +1,40 @@
+id: vyzov-roscosmos-ru
+name: vyzov.roscosmos.ru (2022-07-17)
+url: https://vyzov.roscosmos.ru
+domain: vyzov.roscosmos.ru
+created: '2022-07-17T11:08:54'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: sitearchive-vyzov.roscosmos.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/vyzov.roscosmos.ru/sitearchive-vyzov.roscosmos.ru.db
+  size: 516096
+  modified: '2022-07-17T11:08:54'
+  type: wpull database
+  extension: .db
+- name: vyzov.roscosmos.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/vyzov.roscosmos.ru/vyzov.roscosmos.ru.cdx
+  size: 427026
+  modified: '2022-07-17T11:08:54'
+  type: CDX
+  extension: .cdx
+- name: vyzov.roscosmos.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/vyzov.roscosmos.ru/vyzov.roscosmos.ru.log
+  size: 4853170
+  modified: '2022-07-17T11:08:54'
+  type: wpull log
+  extension: .log
+- name: vyzov.roscosmos.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/vyzov.roscosmos.ru/vyzov.roscosmos.ru.warc.gz
+  size: 1592495416
+  modified: '2022-07-17T11:08:54'
+  type: WARC
+  extension: .warc.gz

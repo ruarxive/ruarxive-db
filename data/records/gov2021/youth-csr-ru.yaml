@@ -1,0 +1,22 @@
+id: youth-csr-ru
+name: youth.csr.ru (2021-04-04)
+url: https://youth.csr.ru
+domain: youth.csr.ru
+created: '2021-04-04T01:34:50'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2021
+  slug: gov2021
+  name: Государственные сайты, 2021
+resources:
+- name: youth.csr.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2021/gov2021/youth.csr.ru/youth.csr.ru.warc.gz
+  size: 6651219
+  modified: '2021-04-04T01:34:50'
+  type: WARC
+  extension: .warc.gz

@@ -1,0 +1,40 @@
+id: ratio-worldskills-ru
+name: ratio.worldskills.ru (2022-11-10)
+url: https://ratio.worldskills.ru
+domain: ratio.worldskills.ru
+created: '2022-11-10T13:49:06'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: ratio.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/ratio.worldskills.ru/ratio.worldskills.ru.cdx
+  size: 11568
+  modified: '2022-11-10T13:49:06'
+  type: CDX
+  extension: .cdx
+- name: ratio.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/ratio.worldskills.ru/ratio.worldskills.ru.log
+  size: 152984
+  modified: '2022-11-10T13:49:06'
+  type: wpull log
+  extension: .log
+- name: ratio.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/ratio.worldskills.ru/ratio.worldskills.ru.warc.gz
+  size: 3210004
+  modified: '2022-11-10T13:49:06'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-ratio.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/ratio.worldskills.ru/sitearchive-ratio.worldskills.ru.db
+  size: 69632
+  modified: '2022-11-10T13:49:06'
+  type: wpull database
+  extension: .db

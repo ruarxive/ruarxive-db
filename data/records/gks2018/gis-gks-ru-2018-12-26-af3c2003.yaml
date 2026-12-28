@@ -1,0 +1,46 @@
+id: gis-gks-ru-2018-12-26-af3c2003
+name: gis.gks.ru (2018-12-26)
+url: https://www.gis.gks.ru
+domain: gis.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.gis.gks.ru-2018-12-26-af3c2003/wpull.db
+  size: 10240
+  modified: '2020-01-17T18:22:09'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.gis.gks.ru-2018-12-26-af3c2003/wpull.log
+  size: 1389
+  modified: '2020-01-17T18:22:08'
+  type: wpull log
+  extension: .log
+- name: www.gis.gks.ru-2018-12-26-af3c2003-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.gis.gks.ru-2018-12-26-af3c2003/www.gis.gks.ru-2018-12-26-af3c2003-00000.warc.gz
+  size: 193656
+  modified: '2020-01-17T18:22:09'
+  type: WARC
+  extension: .warc.gz
+- name: www.gis.gks.ru-2018-12-26-af3c2003-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.gis.gks.ru-2018-12-26-af3c2003/www.gis.gks.ru-2018-12-26-af3c2003-meta.warc.gz
+  size: 2937
+  modified: '2020-01-17T18:22:09'
+  type: WARC
+  extension: .warc.gz
+- name: www.gis.gks.ru-2018-12-26-af3c2003.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/www.gis.gks.ru-2018-12-26-af3c2003/www.gis.gks.ru-2018-12-26-af3c2003.cdx
+  size: 768
+  modified: '2020-01-17T18:22:08'
+  type: CDX
+  extension: .cdx

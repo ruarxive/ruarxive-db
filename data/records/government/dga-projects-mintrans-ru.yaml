@@ -1,0 +1,34 @@
+id: dga-projects-mintrans-ru
+name: dga.projects.mintrans.ru (2022-02-19)
+url: https://dga.projects.mintrans.ru
+domain: dga.projects.mintrans.ru
+created: '2022-02-19T18:03:10'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: government
+  slug: government
+  name: Государственные сайты, 2022
+resources:
+- name: dga.projects.mintrans.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/dga.projects.mintrans.ru/dga.projects.mintrans.ru.log
+  size: 13653
+  modified: '2022-02-19T18:03:10'
+  type: wpull log
+  extension: .log
+- name: dga.projects.mintrans.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/dga.projects.mintrans.ru/dga.projects.mintrans.ru.warc.gz
+  size: 5744730
+  modified: '2022-02-19T18:03:10'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-dga.projects.mintrans.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/government/dga.projects.mintrans.ru/sitearchive-dga.projects.mintrans.ru.db
+  size: 69632
+  modified: '2022-02-19T18:03:10'
+  type: wpull database
+  extension: .db

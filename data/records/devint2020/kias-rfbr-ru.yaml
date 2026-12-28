@@ -1,0 +1,40 @@
+id: kias-rfbr-ru
+name: kias.rfbr.ru (2020-12-04)
+url: https://kias.rfbr.ru
+domain: kias.rfbr.ru
+created: '2020-12-04T20:19:58'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: devint2020
+  slug: devint2020
+  name: Институты развития, 2020
+resources:
+- name: kias.rfbr.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/kias.rfbr.ru/kias.rfbr.ru.cdx
+  size: 14300
+  modified: '2020-12-04T20:19:58'
+  type: CDX
+  extension: .cdx
+- name: kias.rfbr.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/kias.rfbr.ru/kias.rfbr.ru.db
+  size: 69632
+  modified: '2020-12-04T20:19:58'
+  type: ''
+  extension: .db
+- name: kias.rfbr.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/kias.rfbr.ru/kias.rfbr.ru.log
+  size: 23816
+  modified: '2020-12-04T20:19:58'
+  type: wpull log
+  extension: .log
+- name: kias.rfbr.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2020/devint2020/kias.rfbr.ru/kias.rfbr.ru.warc.gz
+  size: 3314330
+  modified: '2020-12-04T20:19:58'
+  type: WARC
+  extension: .warc.gz

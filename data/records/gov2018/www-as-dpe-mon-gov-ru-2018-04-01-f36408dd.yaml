@@ -1,0 +1,46 @@
+id: www-as-dpe-mon-gov-ru-2018-04-01-f36408dd
+name: www.as-dpe.mon.gov.ru (2018-04-01)
+url: https://www.as-dpe.mon.gov.ru
+domain: as-dpe.mon.gov.ru
+created: '2018-04-01'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.as-dpe.mon.gov.ru-2018-04-01-f36408dd/wpull.db
+  size: 35840
+  modified: '2018-04-01T23:45:34'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.as-dpe.mon.gov.ru-2018-04-01-f36408dd/wpull.log
+  size: 34346
+  modified: '2018-04-01T23:45:34'
+  type: wpull log
+  extension: .log
+- name: www.as-dpe.mon.gov.ru-2018-04-01-f36408dd-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.as-dpe.mon.gov.ru-2018-04-01-f36408dd/www.as-dpe.mon.gov.ru-2018-04-01-f36408dd-00000.warc.gz
+  size: 133228177
+  modified: '2018-04-01T23:45:33'
+  type: WARC
+  extension: .warc.gz
+- name: www.as-dpe.mon.gov.ru-2018-04-01-f36408dd-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.as-dpe.mon.gov.ru-2018-04-01-f36408dd/www.as-dpe.mon.gov.ru-2018-04-01-f36408dd-meta.warc.gz
+  size: 6242
+  modified: '2018-04-01T23:45:34'
+  type: WARC
+  extension: .warc.gz
+- name: www.as-dpe.mon.gov.ru-2018-04-01-f36408dd.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/www.as-dpe.mon.gov.ru-2018-04-01-f36408dd/www.as-dpe.mon.gov.ru-2018-04-01-f36408dd.cdx
+  size: 24857
+  modified: '2018-04-01T23:45:34'
+  type: CDX
+  extension: .cdx

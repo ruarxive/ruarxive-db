@@ -1,0 +1,46 @@
+id: report-open-gov-ru-2018-06-02-b29c7b7d
+name: report.open.gov.ru (2018-06-02)
+url: https://report.open.gov.ru
+domain: report.open.gov.ru
+created: '2018-06-02'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gov2018
+  slug: gov2018
+  name: Государственные сайты, 2018
+resources:
+- name: report.open.gov.ru-2018-06-02-b29c7b7d-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/report.open.gov.ru-2018-06-02-b29c7b7d/report.open.gov.ru-2018-06-02-b29c7b7d-00000.warc.gz
+  size: 9801811
+  modified: '2020-01-17T00:13:39'
+  type: WARC
+  extension: .warc.gz
+- name: report.open.gov.ru-2018-06-02-b29c7b7d-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/report.open.gov.ru-2018-06-02-b29c7b7d/report.open.gov.ru-2018-06-02-b29c7b7d-meta.warc.gz
+  size: 5923
+  modified: '2020-01-17T00:10:51'
+  type: WARC
+  extension: .warc.gz
+- name: report.open.gov.ru-2018-06-02-b29c7b7d.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/report.open.gov.ru-2018-06-02-b29c7b7d/report.open.gov.ru-2018-06-02-b29c7b7d.cdx
+  size: 22213
+  modified: '2020-01-17T00:13:19'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/report.open.gov.ru-2018-06-02-b29c7b7d/wpull.db
+  size: 32768
+  modified: '2020-01-17T00:09:58'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gov2018/report.open.gov.ru-2018-06-02-b29c7b7d/wpull.log
+  size: 31034
+  modified: '2020-01-17T00:09:01'
+  type: wpull log
+  extension: .log

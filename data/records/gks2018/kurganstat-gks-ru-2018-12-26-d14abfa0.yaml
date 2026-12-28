@@ -1,0 +1,46 @@
+id: kurganstat-gks-ru-2018-12-26-d14abfa0
+name: kurganstat.gks.ru (2018-12-26)
+url: https://kurganstat.gks.ru
+domain: kurganstat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: kurganstat.gks.ru-2018-12-26-d14abfa0-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kurganstat.gks.ru-2018-12-26-d14abfa0/kurganstat.gks.ru-2018-12-26-d14abfa0-00000.warc.gz
+  size: 1846834
+  modified: '2020-01-17T17:23:00'
+  type: WARC
+  extension: .warc.gz
+- name: kurganstat.gks.ru-2018-12-26-d14abfa0-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kurganstat.gks.ru-2018-12-26-d14abfa0/kurganstat.gks.ru-2018-12-26-d14abfa0-meta.warc.gz
+  size: 17835
+  modified: '2020-01-17T17:22:58'
+  type: WARC
+  extension: .warc.gz
+- name: kurganstat.gks.ru-2018-12-26-d14abfa0.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kurganstat.gks.ru-2018-12-26-d14abfa0/kurganstat.gks.ru-2018-12-26-d14abfa0.cdx
+  size: 112773
+  modified: '2020-01-17T17:22:59'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kurganstat.gks.ru-2018-12-26-d14abfa0/wpull.db
+  size: 138240
+  modified: '2020-01-17T17:22:51'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/kurganstat.gks.ru-2018-12-26-d14abfa0/wpull.log
+  size: 163928
+  modified: '2020-01-17T17:22:49'
+  type: wpull log
+  extension: .log

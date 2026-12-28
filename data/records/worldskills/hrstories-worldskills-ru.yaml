@@ -1,0 +1,40 @@
+id: hrstories-worldskills-ru
+name: hrstories.worldskills.ru (2022-11-10)
+url: https://hrstories.worldskills.ru
+domain: hrstories.worldskills.ru
+created: '2022-11-10T12:24:57'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: worldskills
+  slug: worldskills
+  name: WorldSkills Россия, 2022
+resources:
+- name: hrstories.worldskills.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/hrstories.worldskills.ru/hrstories.worldskills.ru.cdx
+  size: 58351
+  modified: '2022-11-10T12:24:56'
+  type: CDX
+  extension: .cdx
+- name: hrstories.worldskills.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/hrstories.worldskills.ru/hrstories.worldskills.ru.log
+  size: 651086
+  modified: '2022-11-10T12:24:57'
+  type: wpull log
+  extension: .log
+- name: hrstories.worldskills.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/hrstories.worldskills.ru/hrstories.worldskills.ru.warc.gz
+  size: 27162031
+  modified: '2022-11-10T12:24:57'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-hrstories.worldskills.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/worldskills/hrstories.worldskills.ru/sitearchive-hrstories.worldskills.ru.db
+  size: 114688
+  modified: '2022-11-10T12:24:57'
+  type: wpull database
+  extension: .db

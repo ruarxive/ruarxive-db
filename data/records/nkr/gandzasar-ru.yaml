@@ -1,0 +1,40 @@
+id: gandzasar-ru
+name: gandzasar.ru (2023-09-24)
+url: https://www.gandzasar.ru
+domain: gandzasar.ru
+created: '2023-09-24T09:30:21'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: nkr
+  slug: nkr
+  name: Нагорный Карабах (Арцах), 2023
+resources:
+- name: sitearchive-www.gandzasar.ru.db
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.gandzasar.ru/sitearchive-www.gandzasar.ru.db
+  size: 126976
+  modified: '2023-09-24T09:30:21'
+  type: wpull database
+  extension: .db
+- name: www.gandzasar.ru.cdx
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.gandzasar.ru/www.gandzasar.ru.cdx
+  size: 56385
+  modified: '2023-09-24T09:30:21'
+  type: CDX
+  extension: .cdx
+- name: www.gandzasar.ru.log
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.gandzasar.ru/www.gandzasar.ru.log
+  size: 642770
+  modified: '2023-09-24T09:30:21'
+  type: wpull log
+  extension: .log
+- name: www.gandzasar.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/nkr/webarchive/www.gandzasar.ru/www.gandzasar.ru.warc.gz
+  size: 6789231
+  modified: '2023-09-24T09:30:21'
+  type: WARC
+  extension: .warc.gz

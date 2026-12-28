@@ -1,0 +1,21 @@
+id: opengov2019
+slug: opengov2019
+name: Открытое правительство, 2019
+storage_paths:
+- webcollect2019/opengov2019/
+num_records: 2
+records:
+- id: open-gov-ru-2019-03-29-6afe88c5
+  name: open.gov.ru (2019-03-29)
+  url: https://open.gov.ru
+  status: собран
+  status_id: collected
+  created: '2019-03-29'
+  domain: open.gov.ru
+- id: openstandard-ru-2019-03-29-3368fbee
+  name: openstandard.ru (2019-03-29)
+  url: https://openstandard.ru
+  status: собран
+  status_id: collected
+  created: '2019-03-29'
+  domain: openstandard.ru

@@ -1,0 +1,46 @@
+id: volgastat-gks-ru-2018-12-26-0569dda1
+name: volgastat.gks.ru (2018-12-26)
+url: https://volgastat.gks.ru
+domain: volgastat.gks.ru
+created: '2018-12-26'
+status: собран
+status_id: collected
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: gks2018
+  slug: gks2018
+  name: Росстат и его территориальные органы, 2018
+resources:
+- name: volgastat.gks.ru-2018-12-26-0569dda1-00000.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/volgastat.gks.ru-2018-12-26-0569dda1/volgastat.gks.ru-2018-12-26-0569dda1-00000.warc.gz
+  size: 2098016448
+  modified: '2020-01-17T15:35:34'
+  type: WARC
+  extension: .warc.gz
+- name: volgastat.gks.ru-2018-12-26-0569dda1-meta.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/volgastat.gks.ru-2018-12-26-0569dda1/volgastat.gks.ru-2018-12-26-0569dda1-meta.warc.gz
+  size: 494689
+  modified: '2020-01-17T15:33:13'
+  type: WARC
+  extension: .warc.gz
+- name: volgastat.gks.ru-2018-12-26-0569dda1.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/volgastat.gks.ru-2018-12-26-0569dda1/volgastat.gks.ru-2018-12-26-0569dda1.cdx
+  size: 3590760
+  modified: '2020-01-17T15:35:43'
+  type: CDX
+  extension: .cdx
+- name: wpull.db
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/volgastat.gks.ru-2018-12-26-0569dda1/wpull.db
+  size: 5587968
+  modified: '2020-01-17T15:33:12'
+  type: wpull database
+  extension: .db
+- name: wpull.log
+  url: https://cdn.ruarxive.org/public/webcollect2018/gks2018/volgastat.gks.ru-2018-12-26-0569dda1/wpull.log
+  size: 5464685
+  modified: '2020-01-17T15:33:08'
+  type: wpull log
+  extension: .log

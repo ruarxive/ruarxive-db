@@ -1,0 +1,32 @@
+id: cba-am
+name: cba.am (2023-11-30)
+url: https://cba.am
+domain: cba.am
+created: '2023-11-30T08:16:32'
+tools:
+- wpull
+format: warc
+format_id: warc
+collection:
+  id: armenia
+  slug: armenia
+  name: Армения
+resources:
+- name: cba.am.cdx
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/cba.am/cba.am.cdx
+  size: 11806327
+  modified: '2023-11-30T08:16:32'
+  type: CDX
+  extension: .cdx
+- name: cba.am.log
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/cba.am/cba.am.log
+  size: 130067124
+  modified: '2023-11-30T08:16:33'
+  type: wpull log
+  extension: .log
+- name: cba.am.warc.gz.filepart
+  url: https://cdn.ruarxive.org/public/armenia2024/webarchive/cba.am/cba.am.warc.gz.filepart
+  size: 60043326
+  modified: '2024-03-28T13:59:09'
+  type: ''
+  extension: .filepart

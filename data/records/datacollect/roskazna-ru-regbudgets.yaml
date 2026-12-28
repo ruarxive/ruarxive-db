@@ -1,0 +1,18 @@
+id: roskazna-ru-regbudgets
+name: 'Казначейство России: бюджеты регионов, 2014–2020'
+url: https://roskazna.ru
+domain: roskazna.ru
+created: '2022-10-11T17:14:31'
+status: собран
+status_id: collected
+collection:
+  id: datacollect
+  slug: datacollect
+  name: Наборы и выгрузки данных, 2013–2025
+resources:
+- name: regbudgets_2014_2020.zip
+  url: https://cdn.ruarxive.org/public/datacollect/roskazna.ru/regbudgets_2014_2020.zip
+  size: 187618592
+  modified: '2022-10-11T17:14:31'
+  type: ''
+  extension: .zip
