@@ -67,14 +67,14 @@ Output files are written to `data/datasets/` by default. Use `--output-dir` to s
 
 ### Build the Website Export
 
-Build the statistics and search index used by [ruarxive.org](https://ruarxive.org):
+Build the statistics and the index of resources used by [db.ruarxive.org](https://db.ruarxive.org) and [ruarxive.org](https://ruarxive.org):
 
 ```bash
 python3 site_export.py   # or: python3 builder.py site
 ```
 
 This writes from the storage file lists in `data/filelists/`:
-- `data/datasets/site/` - statistics and search index, schema 1 (links to folders, used by ruarxive.org) and `v2/` (links to files)
+- `data/datasets/site/` - statistics and search index, schema 1 (links to folders, until ruarxive.org switches) and `v2/` (links to files)
 - `data/datasets/files.jsonl.zst` - every known file with its address, size, type, collection and record
 
 See [docs/SITE_EXPORT.md](docs/SITE_EXPORT.md) for sources, merge rules and the schema.

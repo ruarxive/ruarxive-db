@@ -22,6 +22,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - **Website of the database (`website/`)** for `db.ruarxive.org`: a search by address and title, pages of collections, records and sites with links to files, instructions for opening the archives and importing them into maruvan, downloads and a JSON API. Described in `docs/WEBSITE.md`.
+- **Permanent pages of storage folders** that are not catalogued, `/folders/<folder>/`. When a folder gets a collection, its address redirects there.
 - **Workflow `website.yml`**: builds the website on pull requests and publishes it from `main` once GitHub Pages is on.
 - **Website export, schema 2**: `data/datasets/site/v2/` links to files instead of folders and assigns them to records and collections of the catalog. `data/datasets/files.jsonl.zst` lists every known file. Schema 1 is still built for ruarxive.org. `site_export.py --check` validates both.
 - **`storage_paths`** in collections and in the `collections` dataset: storage folders with the files of the collection, kept in sync by `scripts/update_collections_from_records.py`.

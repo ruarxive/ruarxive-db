@@ -94,6 +94,22 @@ class BuildTest(SmallProject):
         self.assertIn('%D0%9E%D1%82%D1%87%D1%91%D1%82%2050%25%3F.pdf', self.page('sites/other.org'))
         self.assertIn('/sites/other.org/', self.page('collections/gov'))
 
+    def test_folders_have_permanent_addresses(self):
+        self.build()
+        page = self.page('folders/webcollect2020/gov2020')
+        self.assertIn('new.example.warc.gz', page)
+        self.assertIn('/folders/webcollect2020/gov2020/', self.page('collections'))
+        self.assertIn('url=/collections/gov/', self.page('folders/webcollect2017/gov'))
+        sitemap = (self.out / 'sitemap.xml').read_text()
+        self.assertIn('/folders/webcollect2020/gov2020/', sitemap)
+        self.assertNotIn('/folders/webcollect2017/gov/', sitemap)
+
+        self.write('data/collections/gov2020.yaml', {
+            'id': 'gov2020', 'slug': 'gov2020', 'name': 'Government 2020', 'storage_paths': ['webcollect2020/gov2020/'],
+        })
+        self.build()
+        self.assertIn('url=/collections/gov2020/', self.page('folders/webcollect2020/gov2020'))
+
     def test_text_from_the_catalog_is_escaped(self):
         self.write('data/records/gov/script.yaml', {
             'id': 'script', 'name': '<script>alert(1)</script>', 'url': 'javascript:alert(1)',

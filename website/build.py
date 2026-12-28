@@ -17,7 +17,7 @@ import re
 import shlex
 import shutil
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from html import unescape
 from pathlib import Path
 from typing import Dict, List, Optional
@@ -284,8 +284,16 @@ class Website:
         """Storage folders that belong to no collection of the catalog."""
         folders = []
         for name, own in v2.group([f for f in self.files if not f['catalogued']], lambda f: f['collection']).items():
-            folders.append({'name': name, 'files': len(own), 'size': v2.total(own), 'sites': self.loose_sites(own)})
+            folders.append({'name': name, 'files': len(own), 'size': v2.total(own), 'sites': self.loose_sites(own),
+                            'listed': file_groups(own)})
         return sorted(folders, key=lambda f: -f['size'])
+
+    def moved_folders(self) -> Dict[str, str]:
+        """Folders of the catalog with their collections: a link made before a folder was described must still work."""
+        own = {f['name'] for f in self.folders}
+        files = v2.group([f for f in self.files if f['catalogued']], lambda f: v2.folder_of(f['path']))
+        return {folder: Counter(f['collection'] for f in found).most_common(1)[0][0]
+                for folder, found in files.items() if folder not in own}
 
     def search_index(self) -> Dict:
         """Rows [site, slug or '', record ID, name, collection, date, bytes, address when it is not a home page]."""
@@ -367,11 +375,12 @@ def build(project_root: Path, output_dir: Path, base_url: str = BASE_URL) -> Web
     shutil.copytree(Path(__file__).resolve().parent / 'static', output_dir / 'static')
     paths = []
 
-    def page(path: str, template: str, **context) -> None:
+    def page(path: str, template: str, listed: bool = True, **context) -> None:
         target = output_dir / path.lstrip('/')
         if path.endswith('/'):
             target /= 'index.html'
-            paths.append(path)
+            if listed:
+                paths.append(path)
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(env.get_template(template).render(path=path, **context), encoding='utf-8')
 
@@ -380,6 +389,10 @@ def build(project_root: Path, output_dir: Path, base_url: str = BASE_URL) -> Web
     page('/collections/', 'collections.html', website=website)
     for c in website.collections:
         page(f"/collections/{c['slug']}/", 'collection.html', collection=c, sites=website.sites)
+    for folder in website.folders:
+        page(f"/folders/{folder['name']}", 'folder.html', folder=folder, max_files=MAX_FILES)
+    for folder, slug in website.moved_folders().items():
+        page(f'/folders/{folder}', 'moved.html', listed=False, target=f'/collections/{slug}/')
     for r in website.records:
         site = website.sites.get(r['site'])
         page(f"/records/{r['id']}/", 'record.html', record=r, site=site, files=file_groups(r['files']),

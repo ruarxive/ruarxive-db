@@ -22,7 +22,8 @@ All of them are committed. Rebuild the datasets (`builder.py build`, `site_expor
 | Address | Contents |
 |---|---|
 | `/`, `/?q=<query>` | Search, totals, the largest collections |
-| `/collections/`, `/collections/<slug>/` | Collections and their records; files without records; folders that are not catalogued |
+| `/collections/`, `/collections/<slug>/` | Collections and their records; files without records; the list of folders that are not catalogued |
+| `/folders/<folder>/` | Files of a storage folder that is not catalogued, e.g. `/folders/webcollect2020/gov2020/`; for a folder of the catalog, a redirect to its collection |
 | `/records/<id>/` | One capture: facts, files with sizes and copies, how to open and import them |
 | `/sites/<site>/` | All captures of a site, including files without records |
 | `/data/` | Datasets and a description of the API |
@@ -32,7 +33,7 @@ All of them are committed. Rebuild the datasets (`builder.py build`, `site_expor
 | `/api/v1/summary.json`, `/api/v1/resources.json` | Schema 2 of the export |
 | `/search.json` | Search index of the home page; internal, its structure may change |
 
-Addresses of records contain their IDs, so **do not rename records that are already published**.
+Addresses of records contain their IDs, so **do not rename records that are already published**. Folders need no such care: when a folder gets a collection, its address starts to redirect there. The knowledge base of ruarxive.org links to both.
 
 A site is the `domain` of the record, or the resource name of a file without a record. `site_name` brings different spellings together: it drops `www.`, file extensions and dates such as `_04012015`, and turns Punycode into Cyrillic. The address of a Cyrillic site is in Punycode: `/sites/xn--b1aew.xn--p1ai/`.
 
