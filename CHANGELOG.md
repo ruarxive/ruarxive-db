@@ -15,9 +15,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Resource types**: temporary and control files of the crawlers have `type: service`; a folder with unknown files has `type: folder`.
 - **Statuses**: 2,350 records with archived content and no status, and 14 that waited for an upload that has happened, are `collected`.
 - 126 missing file sizes are filled from the storage file lists.
+- **Website export**: uncompressed file lists are read too, which adds 46,399 files of `apibackuper`. The export no longer counts 8,746 repeated rows and 5,679 folders that the 2023 registry lists as files, so the archive volume is 14.50 TB instead of 14.54 TB. `.warc.xz` files are counted as WARC, not as other archives.
+- **`catalog.uncatalogued`** counts only collections with files outside the catalog: 74 instead of 109.
+- **Validator** checks links against `data/datasets/files.jsonl.zst` when there are no file lists, so CI checks them too.
 
 ### Added
 
+- **Website export, schema 2**: `data/datasets/site/v2/` links to files instead of folders and assigns them to records and collections of the catalog. `data/datasets/files.jsonl.zst` lists every known file. Schema 1 is still built for ruarxive.org. `site_export.py --check` validates both.
 - **`storage_paths`** in collections and in the `collections` dataset: storage folders with the files of the collection, kept in sync by `scripts/update_collections_from_records.py`.
 - **Validator rules**: repeated collection names, links to folders, copies listed as separate resources and `storage_paths` out of sync are errors; a status that contradicts the files is a warning.
 - **Audit** of the repository: `docs/AUDIT-2026-12-28.md`. The data changes above were made by `dev/migrations/audit_2026_12_stage1.py`.

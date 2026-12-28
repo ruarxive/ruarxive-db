@@ -73,7 +73,11 @@ Build the statistics and search index used by [ruarxive.org](https://ruarxive.or
 python3 site_export.py   # or: python3 builder.py site
 ```
 
-This writes `data/datasets/site/summary.json` and `data/datasets/site/resources.json` from the storage file lists in `data/filelists/`. See [docs/SITE_EXPORT.md](docs/SITE_EXPORT.md) for sources, merge rules and the schema.
+This writes from the storage file lists in `data/filelists/`:
+- `data/datasets/site/` - statistics and search index, schema 1 (links to folders, used by ruarxive.org) and `v2/` (links to files)
+- `data/datasets/files.jsonl.zst` - every known file with its address, size, type, collection and record
+
+See [docs/SITE_EXPORT.md](docs/SITE_EXPORT.md) for sources, merge rules and the schema.
 
 ## Documentation
 
@@ -88,7 +92,7 @@ See [docs/YAML_DATABASE.md](docs/YAML_DATABASE.md) for detailed documentation on
 ### Main Scripts
 
 - `builder.py` - Build datasets in multiple formats (JSONL, Parquet, DuckDB) from YAML database
-- `site_export.py` - Build the website export (`data/datasets/site/`)
+- `site_export.py` - Build the website export (`data/datasets/site/`); `site_export_v2.py` is its part with links to files
 - `scripts/validate_yaml.py` - Validate YAML database structure
 - `scripts/update_collections_from_records.py` - Rebuild record lists, counts and storage folders in collection files
 - `scripts/update_record_collections.py` - Sync collection names into record files
@@ -98,7 +102,7 @@ See [docs/YAML_DATABASE.md](docs/YAML_DATABASE.md) for detailed documentation on
 
 `collect_cdn.py` needs no credentials. The listing rounds sizes, so exact sizes are reused from earlier file lists when a file is unchanged and requested with `HEAD` otherwise. Digitised document libraries (`neb`, `istmat`, `minfin` and other PDF/DjVu collections) and technical folders are skipped; see `EXCLUDED_DIRS` in the script. If the server answers with its bot protection page, the script exits with code 1 and writes no list; use the SFTP collector or run `collect_files_local.py` on the server instead.
 
-`collect_files.py` reads the connection settings from the environment: `SFTP_HOST`, `SFTP_PORT` (default 22), `SFTP_USERNAME` and either `SFTP_PASSWORD` or `SFTP_KEY_FILE`. Use `--dirs webcollect2024 webcollect2025` to collect only some top-level folders. If the connection is lost, it stops with exit code 1 and writes only the folders completed before that. It writes uncompressed `files_YYYYMMDD_HHMMSS.jsonl`; compress it with `zstd` before running `site_export.py`, which reads `*.jsonl.zst`.
+`collect_files.py` reads the connection settings from the environment: `SFTP_HOST`, `SFTP_PORT` (default 22), `SFTP_USERNAME` and either `SFTP_PASSWORD` or `SFTP_KEY_FILE`. Use `--dirs webcollect2024 webcollect2025` to collect only some top-level folders. If the connection is lost, it stops with exit code 1 and writes only the folders completed before that. It writes uncompressed `files_YYYYMMDD_HHMMSS.jsonl`; `site_export.py` reads it as is or compressed with `zstd`.
 
 ### Historical Scripts
 

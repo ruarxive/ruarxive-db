@@ -10,8 +10,8 @@ Errors (exit code 1):
   malformed resources, links to folders, a copy of a file listed as a resource of its own.
 
 Warnings: empty collections, collection names out of sync, folders whose files are unknown
-(type: folder), a status that contradicts the files, and, when data/filelists/ is present,
-URLs on cdn.ruarxive.org that are not found in any storage listing.
+(type: folder), a status that contradicts the files, and URLs on cdn.ruarxive.org that are not found
+in any storage listing: data/filelists/ or, where it is missing (as in CI), data/datasets/files.jsonl.zst.
 """
 
 import argparse
@@ -205,17 +205,21 @@ def validate_records(records: Dict[Path, Dict], collections_by_slug: Dict[str, D
             report.error(paths[0], f"duplicate id '{record_id}', also in {others}")
 
 
-def load_storage_paths(filelists_dir: Path) -> Optional[Set[str]]:
+def load_storage_paths(data_dir: Path) -> Optional[Set[str]]:
     """Paths under PUBLIC_PREFIX from all storage listings, or None if there are none."""
-    if not filelists_dir.is_dir():
-        return None
     sys.path.insert(0, str(PROJECT_ROOT))
     import site_export
-    try:
-        listings = site_export.load_listings(filelists_dir)
-    except FileNotFoundError:
-        return None
-    return {r['dir'] + r['filename'] for listing in listings for r in listing['rows']}
+    import site_export_v2
+    if (data_dir / 'filelists').is_dir():
+        try:
+            listings = site_export.load_listings(data_dir / 'filelists')
+            return {r['path'] for listing in listings for r in listing['rows']}
+        except FileNotFoundError:
+            pass
+    exported = data_dir / 'datasets' / site_export_v2.FILES_NAME
+    if exported.is_file():
+        return {f['path'] for f in site_export_v2.read_files(exported) if f['listed']}
+    return None
 
 
 def validate_storage_links(records: Dict[Path, Dict], known_paths: Set[str], report: Report) -> None:
@@ -231,7 +235,7 @@ def validate_storage_links(records: Dict[Path, Dict], known_paths: Set[str], rep
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(description='Validate the YAML database')
     parser.add_argument('--skip-storage', action='store_true',
-                        help='Do not check resource URLs against data/filelists/')
+                        help='Do not check resource URLs against the storage listings')
     parser.add_argument('--max-warnings', type=int, default=20,
                         help='Number of warnings to print (default: 20, all errors are always printed)')
     args = parser.parse_args(argv)
@@ -256,9 +260,9 @@ def main(argv: Optional[List[str]] = None) -> int:
     validate_collections(collections, records_by_slug, records, report)
     validate_records(records, collections_by_slug, metadata, report)
 
-    known_paths = None if args.skip_storage else load_storage_paths(data_dir / 'filelists')
+    known_paths = None if args.skip_storage else load_storage_paths(data_dir)
     if known_paths is None:
-        print('  Storage check: skipped (no file lists in data/filelists/)')
+        print('  Storage check: skipped (no storage listings)')
     else:
         print(f'  Storage check: {len(known_paths)} files in listings')
         validate_storage_links(records, known_paths, report)

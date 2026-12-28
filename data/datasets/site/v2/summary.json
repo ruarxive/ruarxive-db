@@ -1,0 +1,2298 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28",
+  "publicPrefix": "https://cdn.ruarxive.org/public/",
+  "sources": [
+    {
+      "kind": "snapshot",
+      "file": "files_20261228_123229.jsonl.zst",
+      "url": "https://github.com/ruarxive/ruarxive-db",
+      "date": "2026-12-28",
+      "dirs": [
+        "armenia2024",
+        "mirrors2010",
+        "webcollect2024",
+        "webcollect2025"
+      ],
+      "files": 2726,
+      "bytes": 596400808983,
+      "skippedRows": 0
+    },
+    {
+      "kind": "snapshot",
+      "file": "files_20261013_172211.jsonl",
+      "url": "https://github.com/ruarxive/ruarxive-db",
+      "date": "2026-10-13",
+      "dirs": [
+        "OGDHub",
+        "apibackuper"
+      ],
+      "files": 49998,
+      "bytes": 87890940374,
+      "skippedRows": 0
+    },
+    {
+      "kind": "snapshot",
+      "file": "files_20251213_174144.jsonl.zst",
+      "url": "https://github.com/ruarxive/ruarxive-db",
+      "date": "2025-12-13",
+      "dirs": [
+        "datacollect",
+        "ftpmirrors",
+        "mirrors",
+        "webarchive",
+        "webcollect",
+        "webcollect2017",
+        "wikicollect"
+      ],
+      "files": 59040,
+      "bytes": 8004541604357,
+      "skippedRows": 0
+    },
+    {
+      "kind": "registry",
+      "file": "allarchives_20231212.csv.zst",
+      "url": "https://cdn.ruarxive.org/public/allarchives.csv",
+      "date": "2023-12-12",
+      "dirs": [
+        "dataportals",
+        "nkr",
+        "webcollect2018",
+        "webcollect2019",
+        "webcollect2020",
+        "webcollect2021",
+        "webcollect2022",
+        "webcollect2023",
+        "webtimedcoll"
+      ],
+      "files": 11534,
+      "bytes": 5814503027013,
+      "skippedRows": 18
+    },
+    {
+      "kind": "catalog",
+      "file": "data/records",
+      "url": "https://github.com/ruarxive/ruarxive-db",
+      "date": "2026-12-28",
+      "dirs": [
+        "dataportals",
+        "webcollect2022"
+      ],
+      "files": 13,
+      "bytes": 186539423443,
+      "skippedRows": 0
+    }
+  ],
+  "unknownDirs": [],
+  "catalog": {
+    "url": "https://github.com/ruarxive/ruarxive-db",
+    "collections": 97,
+    "records": 2754,
+    "files": 39109,
+    "bytes": 9036550617743,
+    "uncatalogued": 75
+  },
+  "totals": {
+    "bytes": 14689875804170,
+    "files": 123311,
+    "resources": 3454,
+    "collections": 165
+  },
+  "byYear": [
+    {
+      "year": "2008",
+      "bytes": 246784,
+      "files": 1
+    },
+    {
+      "year": "2009",
+      "bytes": 179712,
+      "files": 3
+    },
+    {
+      "year": "2010",
+      "bytes": 1589370457,
+      "files": 10
+    },
+    {
+      "year": "2011",
+      "bytes": 3301376,
+      "files": 15
+    },
+    {
+      "year": "2012",
+      "bytes": 7808475972,
+      "files": 103
+    },
+    {
+      "year": "2013",
+      "bytes": 117086851661,
+      "files": 12444
+    },
+    {
+      "year": "2014",
+      "bytes": 655390550188,
+      "files": 3318
+    },
+    {
+      "year": "2015",
+      "bytes": 324974232138,
+      "files": 16530
+    },
+    {
+      "year": "2016",
+      "bytes": 812443438157,
+      "files": 2168
+    },
+    {
+      "year": "2017",
+      "bytes": 6022088040279,
+      "files": 27315
+    },
+    {
+      "year": "2018",
+      "bytes": 710115050391,
+      "files": 6283
+    },
+    {
+      "year": "2019",
+      "bytes": 13742390700,
+      "files": 79
+    },
+    {
+      "year": "2020",
+      "bytes": 1540505370585,
+      "files": 49886
+    },
+    {
+      "year": "2021",
+      "bytes": 387161758421,
+      "files": 431
+    },
+    {
+      "year": "2022",
+      "bytes": 1167368893637,
+      "files": 1671
+    },
+    {
+      "year": "2023",
+      "bytes": 2383907679216,
+      "files": 375
+    },
+    {
+      "year": "2024",
+      "bytes": 159540939252,
+      "files": 195
+    },
+    {
+      "year": "2025",
+      "bytes": 386149035244,
+      "files": 2484
+    }
+  ],
+  "kinds": [
+    {
+      "key": "service",
+      "label": "Служебные файлы краулера",
+      "bytes": 17849304061,
+      "files": 27823
+    },
+    {
+      "key": "log",
+      "label": "Журналы сбора",
+      "bytes": 323103563029,
+      "files": 5226
+    },
+    {
+      "key": "warc",
+      "label": "WARC",
+      "bytes": 11767707996881,
+      "files": 4459
+    },
+    {
+      "key": "index",
+      "label": "Индексы CDX",
+      "bytes": 47324782502,
+      "files": 3170
+    },
+    {
+      "key": "crawl-db",
+      "label": "Базы краулеров",
+      "bytes": 917182385152,
+      "files": 2377
+    },
+    {
+      "key": "data",
+      "label": "Данные",
+      "bytes": 25734132962,
+      "files": 19334
+    },
+    {
+      "key": "document",
+      "label": "Документы",
+      "bytes": 1345738670,
+      "files": 3719
+    },
+    {
+      "key": "media",
+      "label": "Аудио, видео, изображения",
+      "bytes": 14792965425,
+      "files": 335
+    },
+    {
+      "key": "archive",
+      "label": "Архивы (7z, xz, zip и др.)",
+      "bytes": 1497737059435,
+      "files": 9381
+    },
+    {
+      "key": "other",
+      "label": "Прочее",
+      "bytes": 77097876053,
+      "files": 47487
+    }
+  ],
+  "collections": [
+    {
+      "id": "gov",
+      "title": "Государственные сайты",
+      "catalogued": true,
+      "folders": [
+        "webarchive/gov/",
+        "webcollect/gov/",
+        "webcollect2017/gov/",
+        "webcollect2023/gov/"
+      ],
+      "files": 7154,
+      "bytes": 2559466445839,
+      "resources": 196,
+      "records": 197
+    },
+    {
+      "id": "deathwatch",
+      "title": "Мониторинг закрытия сайтов",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/deathwatch/",
+        "webcollect2023/deathwatch/",
+        "webcollect2024/deathwatch/"
+      ],
+      "files": 58,
+      "bytes": 1744492302547,
+      "resources": 7,
+      "records": 5
+    },
+    {
+      "id": "moscowgov",
+      "title": "Сайты правительства Москвы",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/moscowgov/"
+      ],
+      "files": 4019,
+      "bytes": 1051305639500,
+      "resources": 183,
+      "records": 184
+    },
+    {
+      "id": "webcollect2020/gov2020/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2020/gov2020/"
+      ],
+      "files": 554,
+      "bytes": 821846805184,
+      "resources": 33,
+      "records": 0
+    },
+    {
+      "id": "webcollect2018/gov2018/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2018/gov2018/"
+      ],
+      "files": 5167,
+      "bytes": 795626698150,
+      "resources": 253,
+      "records": 0
+    },
+    {
+      "id": "mvd",
+      "title": "МВД",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/mvd/"
+      ],
+      "files": 306,
+      "bytes": 631628961126,
+      "resources": 9,
+      "records": 9
+    },
+    {
+      "id": "webcollect2023/ikmo/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2023/ikmo/"
+      ],
+      "files": 113,
+      "bytes": 581849475042,
+      "resources": 19,
+      "records": 0
+    },
+    {
+      "id": "ras",
+      "title": "Российская академия наук",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/ras/"
+      ],
+      "files": 698,
+      "bytes": 396389570004,
+      "resources": 32,
+      "records": 32
+    },
+    {
+      "id": "kremlin",
+      "title": "Администрация Президента РФ",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/kremlin/"
+      ],
+      "files": 236,
+      "bytes": 383917902183,
+      "resources": 9,
+      "records": 8
+    },
+    {
+      "id": "duma",
+      "title": "Государственная Дума",
+      "catalogued": true,
+      "folders": [
+        "OGDHub/duma/",
+        "webcollect2017/duma/",
+        "webcollect2022/duma/"
+      ],
+      "files": 1116,
+      "bytes": 365802493470,
+      "resources": 61,
+      "records": 43
+    },
+    {
+      "id": "media2022",
+      "title": "Онлайн медиа 2022",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/media2022/"
+      ],
+      "files": 96,
+      "bytes": 343281870829,
+      "resources": 23,
+      "records": 22
+    },
+    {
+      "id": "rosstat",
+      "title": "Росстат",
+      "catalogued": true,
+      "folders": [
+        "webcollect2025/rosstat/"
+      ],
+      "files": 2015,
+      "bytes": 339885530129,
+      "resources": 86,
+      "records": 68
+    },
+    {
+      "id": "webcollect2020/devint2020/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2020/devint2020/"
+      ],
+      "files": 211,
+      "bytes": 257377351622,
+      "resources": 46,
+      "records": 0
+    },
+    {
+      "id": "heritage",
+      "title": "Наследие",
+      "catalogued": true,
+      "folders": [
+        "webcollect/heritage/",
+        "webcollect2020/heritage/"
+      ],
+      "files": 133,
+      "bytes": 243218872051,
+      "resources": 31,
+      "records": 30
+    },
+    {
+      "id": "webcollect2021/gov2021/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2021/gov2021/"
+      ],
+      "files": 90,
+      "bytes": 233797429015,
+      "resources": 23,
+      "records": 0
+    },
+    {
+      "id": "cultureheritage",
+      "title": "Культурное наследие",
+      "catalogued": true,
+      "folders": [
+        "webarchive/cultureheritage/",
+        "webcollect2017/cultureheritage/"
+      ],
+      "files": 371,
+      "bytes": 211220671588,
+      "resources": 17,
+      "records": 17
+    },
+    {
+      "id": "echomskru2022",
+      "title": "Эхо Москвы 2022",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/echomskru2022/"
+      ],
+      "files": 6,
+      "bytes": 206698835706,
+      "resources": 4,
+      "records": 3
+    },
+    {
+      "id": "webcollect2022/government/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2022/government/"
+      ],
+      "files": 228,
+      "bytes": 188085126859,
+      "resources": 53,
+      "records": 0
+    },
+    {
+      "id": "rospotrebnadzor",
+      "title": "Роспотребнадзор",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/rospotrebnadzor/"
+      ],
+      "files": 3604,
+      "bytes": 185778034471,
+      "resources": 176,
+      "records": 170
+    },
+    {
+      "id": "webcollect2018/gks2018/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2018/gks2018/"
+      ],
+      "files": 2305,
+      "bytes": 178594483643,
+      "resources": 119,
+      "records": 0
+    },
+    {
+      "id": "datacollect/rospravosudie.com/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/rospravosudie.com/"
+      ],
+      "files": 14799,
+      "bytes": 162780097454,
+      "resources": 21,
+      "records": 0
+    },
+    {
+      "id": "banks",
+      "title": "Банки",
+      "catalogued": true,
+      "folders": [
+        "webcollect/banks/",
+        "webcollect2017/banks/"
+      ],
+      "files": 1667,
+      "bytes": 147809268972,
+      "resources": 332,
+      "records": 321
+    },
+    {
+      "id": "prok",
+      "title": "Прокуратура РФ",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/prok/",
+        "webcollect2020/prok/"
+      ],
+      "files": 2583,
+      "bytes": 128978011071,
+      "resources": 122,
+      "records": 120
+    },
+    {
+      "id": "govprojects",
+      "title": "Государственные проекты",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/govprojects/"
+      ],
+      "files": 346,
+      "bytes": 126682870113,
+      "resources": 19,
+      "records": 15
+    },
+    {
+      "id": "customs",
+      "title": "Федеральная таможенная служба, 2017",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/customs/"
+      ],
+      "files": 821,
+      "bytes": 113230126151,
+      "resources": 41,
+      "records": 38
+    },
+    {
+      "id": "bigenc",
+      "title": "Большая российская энциклопедия",
+      "catalogued": true,
+      "folders": [
+        "webcollect2024/bigenc/"
+      ],
+      "files": 17,
+      "bytes": 106915913227,
+      "resources": 2,
+      "records": 2
+    },
+    {
+      "id": "science",
+      "title": "Наука",
+      "catalogued": true,
+      "folders": [
+        "webcollect/science/",
+        "webcollect2017/science/",
+        "webcollect2022/science/",
+        "webcollect2023/science/"
+      ],
+      "files": 136,
+      "bytes": 87945653764,
+      "resources": 19,
+      "records": 19
+    },
+    {
+      "id": "fcp",
+      "title": "Федеральные целевые программы",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/fcp/"
+      ],
+      "files": 354,
+      "bytes": 87559341092,
+      "resources": 19,
+      "records": 16
+    },
+    {
+      "id": "ria",
+      "title": "РИА Новости",
+      "catalogued": true,
+      "folders": [
+        "webcollect/ria/"
+      ],
+      "files": 281,
+      "bytes": 85076552009,
+      "resources": 55,
+      "records": 52
+    },
+    {
+      "id": "fskn",
+      "title": "ФСКН",
+      "catalogued": true,
+      "folders": [
+        "webcollect/fskn/"
+      ],
+      "files": 239,
+      "bytes": 82479891114,
+      "resources": 49,
+      "records": 48
+    },
+    {
+      "id": "media",
+      "title": "Онлайн СМИ",
+      "catalogued": true,
+      "folders": [
+        "webarchive/media/",
+        "webcollect/media/",
+        "webcollect2017/media/",
+        "webcollect2018/media/",
+        "webcollect2020/media/",
+        "webcollect2024/media/"
+      ],
+      "files": 146,
+      "bytes": 80719053205,
+      "resources": 12,
+      "records": 7
+    },
+    {
+      "id": "fedmineconom",
+      "title": "Минэкономразвития России, 2017",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/fedmineconom/"
+      ],
+      "files": 415,
+      "bytes": 77930394603,
+      "resources": 22,
+      "records": 19
+    },
+    {
+      "id": "education",
+      "title": "Образование",
+      "catalogued": true,
+      "folders": [
+        "webcollect/education/",
+        "webcollect2017/education/"
+      ],
+      "files": 297,
+      "bytes": 74513824106,
+      "resources": 18,
+      "records": 15
+    },
+    {
+      "id": "apibackuper/domgoslic/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "apibackuper/domgoslic/"
+      ],
+      "files": 46399,
+      "bytes": 69852318956,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "memorial2021",
+      "title": "«Мемориал», 2021",
+      "catalogued": true,
+      "folders": [
+        "webcollect2021/memorial2021/"
+      ],
+      "files": 210,
+      "bytes": 67714201260,
+      "resources": 65,
+      "records": 45
+    },
+    {
+      "id": "lawenf",
+      "title": "Правоохранительные органы",
+      "catalogued": true,
+      "folders": [
+        "webcollect/lawenf/"
+      ],
+      "files": 115,
+      "bytes": 55825718958,
+      "resources": 26,
+      "records": 23
+    },
+    {
+      "id": "grants",
+      "title": "Гранты",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/grants/"
+      ],
+      "files": 334,
+      "bytes": 54491863213,
+      "resources": 18,
+      "records": 17
+    },
+    {
+      "id": "arbitr",
+      "title": "Арбитражный суд",
+      "catalogued": true,
+      "folders": [
+        "webcollect/arbitr/"
+      ],
+      "files": 331,
+      "bytes": 53651390071,
+      "resources": 65,
+      "records": 64
+    },
+    {
+      "id": "dataportals",
+      "title": "Порталы открытых данных: выгрузки, 2013–2025",
+      "catalogued": true,
+      "folders": [
+        "datacollect/fias.nalog.ru/",
+        "dataportals/data.admhmao.ru/",
+        "dataportals/data.ekburg.ru/",
+        "dataportals/data.gov.ru/",
+        "dataportals/data.kzn.ru/",
+        "dataportals/data.mos-gorsud.ru/",
+        "dataportals/data.mos.ru/",
+        "dataportals/data.n-vartovsk.ru/",
+        "dataportals/data.sakhalin.gov.ru/",
+        "dataportals/data.yanao.ru/",
+        "dataportals/fedstat.ru/",
+        "dataportals/niron.inion.ru/",
+        "dataportals/old.od.kbr.ru/",
+        "dataportals/open.midural.ru/",
+        "dataportals/opendata.49gov.ru/",
+        "dataportals/opendata.adm-ussuriisk.ru/",
+        "dataportals/opendata.admomsk.ru/",
+        "dataportals/opendata.admrzn.ru/",
+        "dataportals/opendata.barnaul.org/",
+        "dataportals/opendata.belregion.ru/",
+        "dataportals/opendata.cap.ru/",
+        "dataportals/opendata.cheladmin.ru/",
+        "dataportals/opendata.krasnodar.ru/",
+        "dataportals/opendata.krd.ru/",
+        "dataportals/opendata.mkrf.ru/",
+        "dataportals/opendata.novo-sibirsk.ru/",
+        "dataportals/opendata.perm.ru/",
+        "dataportals/opendata.permkrai.ru/",
+        "dataportals/opendata.rkomi.ru/",
+        "dataportals/opendata.rostov-gorod.ru/",
+        "dataportals/opendata.samregion.ru/",
+        "dataportals/opendata.tver.ru/",
+        "dataportals/opendata.ulgov.ru/",
+        "dataportals/opendata.yarcloud.ru/",
+        "dataportals/rosstat.gov.ru/",
+        "dataportals/showdata.gks.ru/",
+        "dataportals/stat.customs.ru/",
+        "dataportals/www.opendata71.ru/"
+      ],
+      "files": 147,
+      "bytes": 50553764528,
+      "resources": 38,
+      "records": 40
+    },
+    {
+      "id": "armenia2024/webarchive/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "armenia2024/webarchive/"
+      ],
+      "files": 24,
+      "bytes": 50538454149,
+      "resources": 4,
+      "records": 0
+    },
+    {
+      "id": "artculturemedia_garage",
+      "title": "Медиа об искусстве и культуре (список музея «Гараж»)",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/culture2022/"
+      ],
+      "files": 124,
+      "bytes": 47309002680,
+      "resources": 12,
+      "records": 12
+    },
+    {
+      "id": "webcollect",
+      "title": "Зеркала сайтов (HTTrack), 2010–2013",
+      "catalogued": true,
+      "folders": [
+        "mirrors/"
+      ],
+      "files": 117,
+      "bytes": 42851780347,
+      "resources": 117,
+      "records": 117
+    },
+    {
+      "id": "regionalmedia_garage",
+      "title": "Региональные медиа",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/culture2022/"
+      ],
+      "files": 4,
+      "bytes": 42743811970,
+      "resources": 1,
+      "records": 1
+    },
+    {
+      "id": "webcollect2019/gov2019/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2019/gov2019/"
+      ],
+      "files": 90,
+      "bytes": 41114761494,
+      "resources": 5,
+      "records": 0
+    },
+    {
+      "id": "nkr/webarchive/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "nkr/webarchive/"
+      ],
+      "files": 139,
+      "bytes": 39540131426,
+      "resources": 31,
+      "records": 0
+    },
+    {
+      "id": "datacollect/gasu.gov.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/gasu.gov.ru/"
+      ],
+      "files": 13,
+      "bytes": 38246014446,
+      "resources": 6,
+      "records": 0
+    },
+    {
+      "id": "oprf",
+      "title": "Общественная палата РФ",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/oprf/"
+      ],
+      "files": 366,
+      "bytes": 37570609230,
+      "resources": 20,
+      "records": 17
+    },
+    {
+      "id": "rosfinnadzor",
+      "title": "Росфиннадзор",
+      "catalogued": true,
+      "folders": [
+        "webcollect/rosfinnadzor/"
+      ],
+      "files": 430,
+      "bytes": 35720386696,
+      "resources": 90,
+      "records": 90
+    },
+    {
+      "id": "memorial",
+      "title": "«Мемориал», 2013–2017",
+      "catalogued": true,
+      "folders": [
+        "webcollect/memorial/",
+        "webcollect2017/memorial/"
+      ],
+      "files": 522,
+      "bytes": 35609041500,
+      "resources": 55,
+      "records": 56
+    },
+    {
+      "id": "sputnik",
+      "title": "Портал Спутник",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/sputnik/"
+      ],
+      "files": 549,
+      "bytes": 34222060053,
+      "resources": 26,
+      "records": 26
+    },
+    {
+      "id": "aizhk",
+      "title": "АИЖК",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/aizhk/"
+      ],
+      "files": 428,
+      "bytes": 33964437075,
+      "resources": 23,
+      "records": 20
+    },
+    {
+      "id": "govcouncils",
+      "title": "Государственные советы",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/govcouncils/"
+      ],
+      "files": 136,
+      "bytes": 33193133104,
+      "resources": 9,
+      "records": 6
+    },
+    {
+      "id": "elections",
+      "title": "Выборы",
+      "catalogued": true,
+      "folders": [
+        "webcollect/elections/"
+      ],
+      "files": 31,
+      "bytes": 32923222308,
+      "resources": 5,
+      "records": 4
+    },
+    {
+      "id": "mosreg2014",
+      "title": "Правительство Московской области: старые сайты ведомств",
+      "catalogued": true,
+      "folders": [
+        "webcollect/mosreg2014/"
+      ],
+      "files": 70,
+      "bytes": 32549256548,
+      "resources": 70,
+      "records": 70
+    },
+    {
+      "id": "webcollect2022/worldskills/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2022/worldskills/"
+      ],
+      "files": 567,
+      "bytes": 30414020561,
+      "resources": 135,
+      "records": 0
+    },
+    {
+      "id": "opengov2017",
+      "title": "Открытое правительство, 2017",
+      "catalogued": true,
+      "folders": [
+        "webcollect/opengov2017/"
+      ],
+      "files": 156,
+      "bytes": 29913295939,
+      "resources": 32,
+      "records": 32
+    },
+    {
+      "id": "bannedrus",
+      "title": "Заблокированные сайты",
+      "catalogued": true,
+      "folders": [
+        "webcollect/bannedrus/"
+      ],
+      "files": 36,
+      "bytes": 29831044420,
+      "resources": 10,
+      "records": 9
+    },
+    {
+      "id": "usaid",
+      "title": "Программа DHS (USAID), 2025",
+      "catalogued": true,
+      "folders": [
+        "webcollect2025/usaid/"
+      ],
+      "files": 4,
+      "bytes": 29219832076,
+      "resources": 1,
+      "records": 1
+    },
+    {
+      "id": "events",
+      "title": "События",
+      "catalogued": true,
+      "folders": [
+        "webcollect/events/"
+      ],
+      "files": 45,
+      "bytes": 28656537808,
+      "resources": 9,
+      "records": 9
+    },
+    {
+      "id": "sochi",
+      "title": "Олимпиада в Сочи 2014",
+      "catalogued": true,
+      "folders": [
+        "webcollect/sochi/"
+      ],
+      "files": 76,
+      "bytes": 25477805907,
+      "resources": 19,
+      "records": 19
+    },
+    {
+      "id": "ngo2022",
+      "title": "НКО 2022",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/ngo2022/"
+      ],
+      "files": 31,
+      "bytes": 25439366639,
+      "resources": 8,
+      "records": 9
+    },
+    {
+      "id": "fsrar",
+      "title": "ФСРАР",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/fsrar/"
+      ],
+      "files": 378,
+      "bytes": 25237043915,
+      "resources": 18,
+      "records": 18
+    },
+    {
+      "id": "minfin",
+      "title": "Минфин России, 2017",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/minfin/"
+      ],
+      "files": 198,
+      "bytes": 24970133344,
+      "resources": 12,
+      "records": 9
+    },
+    {
+      "id": "novayagazeta2022",
+      "title": "Новая Газета 2022",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/novayagazeta2022/"
+      ],
+      "files": 73,
+      "bytes": 21454477568,
+      "resources": 24,
+      "records": 25
+    },
+    {
+      "id": "artculturemedia_sygma",
+      "title": "Медиа об искусстве и культуре (список syg.ma)",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/culture2022/"
+      ],
+      "files": 98,
+      "bytes": 21244855581,
+      "resources": 25,
+      "records": 25
+    },
+    {
+      "id": "goventerprises",
+      "title": "Государственные предприятия",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/goventerprises/"
+      ],
+      "files": 89,
+      "bytes": 20217415691,
+      "resources": 4,
+      "records": 4
+    },
+    {
+      "id": "webcollect2020/kgi/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2020/kgi/"
+      ],
+      "files": 40,
+      "bytes": 19021996232,
+      "resources": 7,
+      "records": 0
+    },
+    {
+      "id": "politics",
+      "title": "Политические партии и движения",
+      "catalogued": true,
+      "folders": [
+        "webcollect/politics/",
+        "webcollect2022/deathwatch/"
+      ],
+      "files": 108,
+      "bytes": 17098781535,
+      "resources": 5,
+      "records": 5
+    },
+    {
+      "id": "data",
+      "title": "Порталы открытых данных, 2014",
+      "catalogued": true,
+      "folders": [
+        "webcollect/data/"
+      ],
+      "files": 9,
+      "bytes": 16968254500,
+      "resources": 2,
+      "records": 2
+    },
+    {
+      "id": "rostrud",
+      "title": "Роструд",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/rostrud/"
+      ],
+      "files": 1810,
+      "bytes": 15924795382,
+      "resources": 89,
+      "records": 86
+    },
+    {
+      "id": "datacollect/opendata.mkrf.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/opendata.mkrf.ru/"
+      ],
+      "files": 65,
+      "bytes": 15892226631,
+      "resources": 2,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/youtube/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/youtube/"
+      ],
+      "files": 358,
+      "bytes": 14803307823,
+      "resources": 2,
+      "records": 0
+    },
+    {
+      "id": "gov2024",
+      "title": "Государственные сайты 2024",
+      "catalogued": true,
+      "folders": [
+        "webcollect2024/gov2024/"
+      ],
+      "files": 424,
+      "bytes": 12758545417,
+      "resources": 8,
+      "records": 8
+    },
+    {
+      "id": "datacollect/vk.com/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/vk.com/"
+      ],
+      "files": 3,
+      "bytes": 11451415092,
+      "resources": 2,
+      "records": 0
+    },
+    {
+      "id": "mosmunelect",
+      "title": "Муниципальные выборы в Москве",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/mosmunelect/"
+      ],
+      "files": 1156,
+      "bytes": 11216868189,
+      "resources": 53,
+      "records": 55
+    },
+    {
+      "id": "rusnano2021",
+      "title": "Роснано 2021",
+      "catalogued": true,
+      "folders": [
+        "webcollect2021/rusnano2021/"
+      ],
+      "files": 29,
+      "bytes": 11195328469,
+      "resources": 8,
+      "records": 9
+    },
+    {
+      "id": "minsvyaz",
+      "title": "Министерство связи и массовых коммуникаций РФ",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/minsvyaz/"
+      ],
+      "files": 341,
+      "bytes": 10562908588,
+      "resources": 17,
+      "records": 17
+    },
+    {
+      "id": "webcollect2018/muni/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2018/muni/"
+      ],
+      "files": 18,
+      "bytes": 8614753610,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "webtimedcoll/prescamp2018/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webtimedcoll/prescamp2018/"
+      ],
+      "files": 663,
+      "bytes": 8582464741,
+      "resources": 14,
+      "records": 0
+    },
+    {
+      "id": "newtimes2022",
+      "title": "The New Times, 2022",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/newtimes2022/"
+      ],
+      "files": 3,
+      "bytes": 8497611913,
+      "resources": 1,
+      "records": 1
+    },
+    {
+      "id": "corpmsp",
+      "title": "Корпорация \"МСП\"",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/corpmsp/"
+      ],
+      "files": 151,
+      "bytes": 7795662157,
+      "resources": 10,
+      "records": 7
+    },
+    {
+      "id": "webcollect2019/opengov2019/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2019/opengov2019/"
+      ],
+      "files": 39,
+      "bytes": 7793864373,
+      "resources": 2,
+      "records": 0
+    },
+    {
+      "id": "armenia",
+      "title": "Армения",
+      "catalogued": true,
+      "folders": [
+        "webcollect2025/armenia/"
+      ],
+      "files": 54,
+      "bytes": 7669123652,
+      "resources": 2,
+      "records": 2
+    },
+    {
+      "id": "sovfed",
+      "title": "Совет Федерации",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/sovfed/"
+      ],
+      "files": 445,
+      "bytes": 7632705535,
+      "resources": 24,
+      "records": 21
+    },
+    {
+      "id": "opendata",
+      "title": "Порталы открытых данных, март 2024",
+      "catalogued": true,
+      "folders": [
+        "webcollect2024/opendata/"
+      ],
+      "files": 34,
+      "bytes": 7304712014,
+      "resources": 8,
+      "records": 7
+    },
+    {
+      "id": "opengov",
+      "title": "Открытое правительство, 2015",
+      "catalogued": true,
+      "folders": [
+        "webcollect/opengov/"
+      ],
+      "files": 40,
+      "bytes": 7233681908,
+      "resources": 7,
+      "records": 7
+    },
+    {
+      "id": "webcollect2022/energy/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2022/energy/"
+      ],
+      "files": 9,
+      "bytes": 6894424930,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "datacollect/fedstat.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/fedstat.ru/"
+      ],
+      "files": 7007,
+      "bytes": 6842215012,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "fifa2018",
+      "title": "FIFA 2018",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/fifa2018/"
+      ],
+      "files": 252,
+      "bytes": 6793127885,
+      "resources": 12,
+      "records": 12
+    },
+    {
+      "id": "mosreg",
+      "title": "Правительство Московской области, 2014",
+      "catalogued": true,
+      "folders": [
+        "webcollect/mosreg/"
+      ],
+      "files": 18,
+      "bytes": 6116951186,
+      "resources": 5,
+      "records": 5
+    },
+    {
+      "id": "datacollect/data.mos.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/data.mos.ru/"
+      ],
+      "files": 6,
+      "bytes": 6046570896,
+      "resources": 6,
+      "records": 0
+    },
+    {
+      "id": "webcollect2019/mosgorizbirkom/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2019/mosgorizbirkom/"
+      ],
+      "files": 41,
+      "bytes": 5948518603,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "bakunin",
+      "title": "Борис Акунин",
+      "catalogued": true,
+      "folders": [
+        "webcollect2024/bakunin/"
+      ],
+      "files": 22,
+      "bytes": 5741398489,
+      "resources": 5,
+      "records": 5
+    },
+    {
+      "id": "datacollect/artefact/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/artefact/"
+      ],
+      "files": 2,
+      "bytes": 5561906716,
+      "resources": 2,
+      "records": 0
+    },
+    {
+      "id": "datacollect/rgb/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/rgb/"
+      ],
+      "files": 5,
+      "bytes": 4928474886,
+      "resources": 5,
+      "records": 0
+    },
+    {
+      "id": "psychology",
+      "title": "Психология",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/deathwatch/"
+      ],
+      "files": 6,
+      "bytes": 4673350268,
+      "resources": 1,
+      "records": 1
+    },
+    {
+      "id": "ngofunds",
+      "title": "Рыбаков Фонд и Комитет гражданских инициатив, 2017",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/ngofunds/"
+      ],
+      "files": 194,
+      "bytes": 4486193259,
+      "resources": 12,
+      "records": 9
+    },
+    {
+      "id": "webcollect2022/reggov/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2022/reggov/"
+      ],
+      "files": 8,
+      "bytes": 4451822915,
+      "resources": 2,
+      "records": 0
+    },
+    {
+      "id": "nuzhnapomosh",
+      "title": "Нужна помощь",
+      "catalogued": true,
+      "folders": [
+        "webcollect2024/nuzhnapomosh/"
+      ],
+      "files": 60,
+      "bytes": 4308095895,
+      "resources": 15,
+      "records": 14
+    },
+    {
+      "id": "spbgov",
+      "title": "Комитет финансов Санкт-Петербурга, 2017",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/spbgov/"
+      ],
+      "files": 21,
+      "bytes": 4217935108,
+      "resources": 1,
+      "records": 1
+    },
+    {
+      "id": "sud",
+      "title": "Квалификационные коллегии судей, 2017",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/sud/"
+      ],
+      "files": 1988,
+      "bytes": 4159627680,
+      "resources": 98,
+      "records": 95
+    },
+    {
+      "id": "datacollect/memo.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/memo.ru/"
+      ],
+      "files": 8,
+      "bytes": 3605935234,
+      "resources": 8,
+      "records": 0
+    },
+    {
+      "id": "ftpmirrors/lib.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "ftpmirrors/lib.ru/"
+      ],
+      "files": 2,
+      "bytes": 3351099016,
+      "resources": 2,
+      "records": 0
+    },
+    {
+      "id": "webcollect2022/culture2022/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2022/culture2022/"
+      ],
+      "files": 53,
+      "bytes": 3306842810,
+      "resources": 3,
+      "records": 0
+    },
+    {
+      "id": "ukraine",
+      "title": "Государственные органы Украины, 2014",
+      "catalogued": true,
+      "folders": [
+        "webcollect/ukraine/"
+      ],
+      "files": 8,
+      "bytes": 3295347447,
+      "resources": 2,
+      "records": 2
+    },
+    {
+      "id": "goszakaz",
+      "title": "Государственные закупки",
+      "catalogued": true,
+      "folders": [
+        "webcollect/goszakaz/"
+      ],
+      "files": 10,
+      "bytes": 3269458093,
+      "resources": 2,
+      "records": 2
+    },
+    {
+      "id": "datacollect/goskatalog/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/goskatalog/"
+      ],
+      "files": 18,
+      "bytes": 3168658469,
+      "resources": 18,
+      "records": 0
+    },
+    {
+      "id": "datacollect/opendatamkrf_parquet/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/opendatamkrf_parquet/"
+      ],
+      "files": 1,
+      "bytes": 2858122786,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "mmm",
+      "title": "МММ",
+      "catalogued": true,
+      "folders": [
+        "webcollect/mmm/"
+      ],
+      "files": 108,
+      "bytes": 2798364217,
+      "resources": 28,
+      "records": 28
+    },
+    {
+      "id": "webcollect2018/space/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2018/space/"
+      ],
+      "files": 17,
+      "bytes": 2442126419,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "datacollect/cbr.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/cbr.ru/"
+      ],
+      "files": 702,
+      "bytes": 2437390431,
+      "resources": 2,
+      "records": 0
+    },
+    {
+      "id": "institutions_garage",
+      "title": "Институции современного искусства",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/culture2022/"
+      ],
+      "files": 4,
+      "bytes": 2188420725,
+      "resources": 1,
+      "records": 1
+    },
+    {
+      "id": "datacollect/mvd.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/mvd.ru/"
+      ],
+      "files": 1,
+      "bytes": 1998698558,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "budget",
+      "title": "Бюджет",
+      "catalogued": true,
+      "folders": [
+        "OGDHub/budget/",
+        "webcollect2017/budget/"
+      ],
+      "files": 24,
+      "bytes": 1513821927,
+      "resources": 2,
+      "records": 1
+    },
+    {
+      "id": "informika",
+      "title": "Информика",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/informika/"
+      ],
+      "files": 101,
+      "bytes": 1496540722,
+      "resources": 6,
+      "records": 5
+    },
+    {
+      "id": "wikicollect/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "wikicollect/"
+      ],
+      "files": 14,
+      "bytes": 1366713100,
+      "resources": 14,
+      "records": 0
+    },
+    {
+      "id": "lidros",
+      "title": "Лидеры России",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/lidros/"
+      ],
+      "files": 21,
+      "bytes": 1320718916,
+      "resources": 1,
+      "records": 1
+    },
+    {
+      "id": "webcollect2023/ikmo_done/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2023/ikmo_done/"
+      ],
+      "files": 4,
+      "bytes": 1061671565,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "history",
+      "title": "История",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/history/"
+      ],
+      "files": 4,
+      "bytes": 1050610965,
+      "resources": 1,
+      "records": 1
+    },
+    {
+      "id": "infoculture",
+      "title": "Инфокультура",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/infoculture/",
+        "webcollect2020/infoculture/"
+      ],
+      "files": 123,
+      "bytes": 979098836,
+      "resources": 7,
+      "records": 6
+    },
+    {
+      "id": "OGDHub/gzt.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/gzt.ru/"
+      ],
+      "files": 1,
+      "bytes": 977616440,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "datacollect/export.opengovdata.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/export.opengovdata.ru/"
+      ],
+      "files": 52,
+      "bytes": 868027734,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "webcollect2022/kudrin/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2022/kudrin/"
+      ],
+      "files": 3,
+      "bytes": 854189851,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "jwru",
+      "title": "Свидетели Иеговы",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/jwru/"
+      ],
+      "files": 81,
+      "bytes": 823848573,
+      "resources": 5,
+      "records": 4
+    },
+    {
+      "id": "civildata",
+      "title": "Общественная интернет-статистика",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/civildata/"
+      ],
+      "files": 24,
+      "bytes": 800978572,
+      "resources": 4,
+      "records": 1
+    },
+    {
+      "id": "datacollect/gzcontracts2007_2011/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/gzcontracts2007_2011/"
+      ],
+      "files": 3,
+      "bytes": 744620965,
+      "resources": 3,
+      "records": 0
+    },
+    {
+      "id": "datacollect/stat.customs.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/stat.customs.ru/"
+      ],
+      "files": 27,
+      "bytes": 729738337,
+      "resources": 7,
+      "records": 0
+    },
+    {
+      "id": "antiscience",
+      "title": "Антинаука",
+      "catalogued": true,
+      "folders": [
+        "webcollect/antiscience/"
+      ],
+      "files": 8,
+      "bytes": 688249584,
+      "resources": 2,
+      "records": 2
+    },
+    {
+      "id": "OGDHub/census2010/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/census2010/"
+      ],
+      "files": 1,
+      "bytes": 660425229,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "reforms",
+      "title": "ЦСР и «Стратегия-2035», 2017",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/reforms/"
+      ],
+      "files": 63,
+      "bytes": 648988927,
+      "resources": 3,
+      "records": 3
+    },
+    {
+      "id": "OGDHub/cikrf/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/cikrf/"
+      ],
+      "files": 274,
+      "bytes": 394370731,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "datacollect/crafter/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/crafter/"
+      ],
+      "files": 1,
+      "bytes": 388770696,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "datacollect/budget2023/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/budget2023/"
+      ],
+      "files": 4,
+      "bytes": 366364466,
+      "resources": 4,
+      "records": 0
+    },
+    {
+      "id": "forums2022",
+      "title": "Интернет Форумы в 2022 г",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/forums2022/"
+      ],
+      "files": 3,
+      "bytes": 361605782,
+      "resources": 1,
+      "records": 1
+    },
+    {
+      "id": "datacollect/4square/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/4square/"
+      ],
+      "files": 1,
+      "bytes": 323995453,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "datacollect/opengovdata.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/opengovdata.ru/"
+      ],
+      "files": 157,
+      "bytes": 293362386,
+      "resources": 2,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/spb/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/spb/"
+      ],
+      "files": 1,
+      "bytes": 274757462,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/rsp/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/rsp/"
+      ],
+      "files": 1,
+      "bytes": 267767910,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "datacollect/crldata/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/crldata/"
+      ],
+      "files": 3,
+      "bytes": 257629446,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/esimo/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/esimo/"
+      ],
+      "files": 970,
+      "bytes": 227633402,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "datacollect/roskazna.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/roskazna.ru/"
+      ],
+      "files": 1,
+      "bytes": 187618592,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/blog.kremlin.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/blog.kremlin.ru/"
+      ],
+      "files": 10,
+      "bytes": 185648756,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "researchers2022",
+      "title": "Исследователи и ученые",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/researchers2022/"
+      ],
+      "files": 4,
+      "bytes": 123626731,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/fom.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/fom.ru/"
+      ],
+      "files": 1707,
+      "bytes": 121972588,
+      "resources": 3,
+      "records": 0
+    },
+    {
+      "id": "datacollect/chats/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/chats/"
+      ],
+      "files": 1,
+      "bytes": 114764573,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "armenia2024/armeps/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "armenia2024/armeps/"
+      ],
+      "files": 2,
+      "bytes": 105116009,
+      "resources": 2,
+      "records": 0
+    },
+    {
+      "id": "datacollect/dspace.spbu.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/dspace.spbu.ru/"
+      ],
+      "files": 2,
+      "bytes": 64678848,
+      "resources": 2,
+      "records": 0
+    },
+    {
+      "id": "datacollect/declarator.org/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/declarator.org/"
+      ],
+      "files": 1,
+      "bytes": 57906995,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "mirrors2010/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "mirrors2010/"
+      ],
+      "files": 1,
+      "bytes": 45030005,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/gtwitter/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/gtwitter/"
+      ],
+      "files": 53,
+      "bytes": 24842540,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "datacollect/crimestat.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "datacollect/crimestat.ru/"
+      ],
+      "files": 1,
+      "bytes": 13177106,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/zakupki.gov.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/zakupki.gov.ru/"
+      ],
+      "files": 7,
+      "bytes": 8064628,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/minjust_stats/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/minjust_stats/"
+      ],
+      "files": 84,
+      "bytes": 6811563,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/science_common/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/science_common/"
+      ],
+      "files": 9,
+      "bytes": 6341013,
+      "resources": 2,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/egestats/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/egestats/"
+      ],
+      "files": 47,
+      "bytes": 3409856,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/gosuslugi.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/gosuslugi.ru/"
+      ],
+      "files": 5,
+      "bytes": 3213025,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/cbr.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/cbr.ru/"
+      ],
+      "files": 27,
+      "bytes": 2204436,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/ege/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/ege/"
+      ],
+      "files": 20,
+      "bytes": 1193695,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "webcollect/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect/"
+      ],
+      "files": 4,
+      "bytes": 866512,
+      "resources": 3,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/roskazna.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/roskazna.ru/"
+      ],
+      "files": 7,
+      "bytes": 149372,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "hse",
+      "title": "Курсы Python матфака НИУ ВШЭ, 2018",
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/hse/"
+      ],
+      "files": 64,
+      "bytes": 100028,
+      "resources": 1,
+      "records": 3
+    },
+    {
+      "id": "OGDHub/kremlin.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/kremlin.ru/"
+      ],
+      "files": 4,
+      "bytes": 94403,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "webcollect2017/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "webcollect2017/"
+      ],
+      "files": 4,
+      "bytes": 42315,
+      "resources": 4,
+      "records": 0
+    },
+    {
+      "id": "OGDHub/gibdd.ru/",
+      "title": null,
+      "catalogued": false,
+      "folders": [
+        "OGDHub/gibdd.ru/"
+      ],
+      "files": 4,
+      "bytes": 41610,
+      "resources": 1,
+      "records": 0
+    },
+    {
+      "id": "govinst2022",
+      "title": "Госаккаунты в Инстаграм",
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/govinst2022/"
+      ],
+      "files": 1,
+      "bytes": 0,
+      "resources": 1,
+      "records": 1
+    }
+  ]
+}
