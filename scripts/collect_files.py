@@ -2,6 +2,10 @@
 """
 SFTP file collector script for Ruarxive database.
 Connects to SFTP server and collects file information from specified directories.
+
+If the connection is lost, the collector stops with exit code 1. The directories completed before
+that are still written; the interrupted one is left out entirely, so that site_export.py does not
+take its partial listing for a complete one.
 """
 
 import paramiko
@@ -17,6 +21,10 @@ import time
 from collections import defaultdict
 
 
+class ConnectionLost(Exception):
+    pass
+
+
 class SFTPFileCollector:
     def __init__(self, host: str, port: int, username: Optional[str] = None, 
                  password: Optional[str] = None, key_file: Optional[str] = None,
@@ -29,6 +37,7 @@ class SFTPFileCollector:
         self.client = None
         self.sftp = None
         self.logger = logger or logging.getLogger(__name__)
+        self.not_collected: List[str] = []  # directories left out after a lost connection
         self.stats = {
             'files_processed': 0,
             'dirs_processed': 0,
@@ -123,6 +132,13 @@ class SFTPFileCollector:
                 self.logger.warning(f"Error closing SSH client: {e}")
         self.logger.info("Disconnected from SFTP server")
     
+    def raise_if_disconnected(self, error: Exception) -> None:
+        """Raise ConnectionLost if the error means that no further request can succeed."""
+        transport = self.client.get_transport()
+        if (isinstance(error, (EOFError, paramiko.SSHException))
+                or transport is None or not transport.is_active() or self.sftp.get_channel().closed):
+            raise ConnectionLost(str(error).strip(' :') or type(error).__name__) from error
+    
     def list_files_recursive(self, remote_path: str) -> List[Dict]:
         """
         Recursively list all files in a directory and collect their information.
@@ -170,6 +186,7 @@ class SFTPFileCollector:
                             stat = self.sftp.stat(full_path)
                             is_dir = (stat.st_mode & 0o040000) != 0
                         except Exception as e:
+                            self.raise_if_disconnected(e)
                             self.logger.debug(f"{indent}  Could not stat {full_path}: {e}")
                             is_dir = False
                     
@@ -224,6 +241,7 @@ class SFTPFileCollector:
                             self.stats['files_skipped'] += 1
                             self.logger.warning(f"{indent}  File not found (may have been deleted): {full_path}")
                         except Exception as e:
+                            self.raise_if_disconnected(e)
                             error_count += 1
                             self.stats['errors'] += 1
                             self.logger.warning(f"{indent}  Error getting file info for {full_path}: {e}")
@@ -239,11 +257,14 @@ class SFTPFileCollector:
                                 'error': str(e)
                             })
                             
+            except ConnectionLost:
+                raise
             except PermissionError as e:
                 error_count += 1
                 self.stats['errors'] += 1
                 self.logger.error(f"{indent}Permission denied accessing directory {path}: {e}")
             except Exception as e:
+                self.raise_if_disconnected(e)
                 error_count += 1
                 self.stats['errors'] += 1
                 self.logger.error(f"{indent}Error listing directory {path}: {e}", exc_info=True)
@@ -287,7 +308,11 @@ class SFTPFileCollector:
                 # Check if directory exists
                 self.logger.debug(f"Checking if directory exists: {remote_path}")
                 stat_start = time.time()
-                dir_stat = self.sftp.stat(remote_path)
+                try:
+                    dir_stat = self.sftp.stat(remote_path)
+                except Exception as e:
+                    self.raise_if_disconnected(e)
+                    raise
                 stat_time = time.time() - stat_start
                 
                 if stat_time > 1.0:
@@ -321,6 +346,11 @@ class SFTPFileCollector:
                                     f"{len(all_files)} total files, "
                                     f"ETA: {eta/60:.1f} minutes")
                     
+            except ConnectionLost as e:
+                self.stats['errors'] += 1
+                self.not_collected = directories[dir_idx - 1:]
+                self.logger.error(f"  ✗ Connection lost while processing {remote_path}: {e}")
+                break
             except FileNotFoundError:
                 self.logger.warning(f"  ✗ Directory {remote_path} not found, skipping")
                 dir_stats[directory] = 0
@@ -494,7 +524,15 @@ def main():
                        help='Enable verbose/debug logging')
     parser.add_argument('--log-file', type=str, default=None,
                        help='Save detailed logs to file')
+    parser.add_argument('--dirs', nargs='+',
+                       help='Only these top-level directories (default: all from data/reference/dirlist.txt)')
     args = parser.parse_args()
+    if args.dirs:
+        args.dirs = [d.strip('/') for d in args.dirs]
+        # site_export.py replaces a top-level directory as a whole, so a listing of a part of it would hide the rest.
+        nested = [d for d in args.dirs if '/' in d or d in ('', '.', '..')]
+        if nested:
+            parser.error(f"--dirs takes top-level directory names, not paths: {', '.join(nested)}")
     
     # Setup logging
     logger = setup_logging(verbose=args.verbose, log_file=args.log_file)
@@ -516,7 +554,7 @@ def main():
     logger.info(f"Configuration:")
     logger.info(f"  Host: {SFTP_HOST}:{SFTP_PORT}")
     logger.info(f"  Base path: {BASE_PATH}")
-    logger.info(f"  Directory list: {DIRLIST_FILE}")
+    logger.info(f"  Directories: {', '.join(args.dirs) if args.dirs else DIRLIST_FILE}")
     logger.info(f"  Output directory: {OUTPUT_DIR}")
     logger.info("=" * 60)
     
@@ -526,7 +564,7 @@ def main():
     
     # Load directory list
     try:
-        directories = load_directory_list(DIRLIST_FILE, logger)
+        directories = args.dirs or load_directory_list(DIRLIST_FILE, logger)
         logger.info(f"Found {len(directories)} directories to process")
     except Exception as e:
         logger.error(f"Failed to load directory list: {e}")
@@ -578,6 +616,9 @@ def main():
         logger.info(f"\nStarting file collection from {BASE_PATH}")
         files = collector.collect_files_from_directories(BASE_PATH, directories)
         logger.info(f"\nTotal files collected: {len(files)}")
+        if not files:
+            logger.error("No files collected, no file list written")
+            sys.exit(1)
         
         # Generate output filenames with timestamp
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
@@ -603,6 +644,10 @@ def main():
         logger.info(f"  Total files: {len(files)}")
         logger.info(f"  Total errors: {collector.stats['errors']}")
         logger.info("=" * 60)
+        
+        if collector.not_collected:
+            logger.error(f"Connection lost, not collected: {', '.join(collector.not_collected)}")
+            sys.exit(1)
         
     except KeyboardInterrupt:
         logger.warning("\n\nCollection interrupted by user")
