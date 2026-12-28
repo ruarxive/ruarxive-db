@@ -1,0 +1,69 @@
+{% macro crumbs(items) %}
+<nav class="crumbs" aria-label="Путь">
+  {% for address, title in items %}<a href="{{ link(address) }}">{{ title }}</a>{% endfor %}
+</nav>
+{% endmacro %}
+
+{% macro search_form(autofocus=false) %}
+<form class="search" action="{{ link('/') }}" method="get" role="search">
+  <label for="q">Адрес сайта, название или организация</label>
+  <div class="search-row">
+    <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="memo.ru"{% if autofocus %} autofocus{% endif %}>
+    <button type="submit">Найти</button>
+  </div>
+</form>
+{% endmacro %}
+
+{% macro status(record) %}<span class="status status-{{ record.status_id }}">{{ record.status }}</span>{% endmacro %}
+
+{% macro file_table(files) %}
+<div class="scroll">
+<table class="files">
+  <thead><tr><th>Файл</th><th>Тип</th><th>Дата файла</th><th class="num">Размер</th></tr></thead>
+  <tbody>
+  {% for f in files %}
+  <tr>
+    <td><a href="{{ f.url }}" rel="nofollow">{{ f.label }}</a>{% for copy in f.mirrors %} <a class="copy" href="{{ copy }}" rel="nofollow">копия{% if f.mirrors|length > 1 %} {{ loop.index }}{% endif %}</a>{% endfor %}</td>
+    <td>{{ kind_names[f.kind] }}</td>
+    <td class="date">{{ f.modified|date }}</td>
+    <td class="num">{{ f.size|size }}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endmacro %}
+
+{% macro file_list(files, max_files, more) %}
+{{ file_table(files.main) }}
+{% if files.main_total > max_files %}
+<p class="note">Показаны {{ max_files }} самых важных файлов из {{ files.main_total|number }}. Остальные перечислены {{ more }}.</p>
+{% endif %}
+{% if files.extra %}
+<details>
+  <summary>Журналы, индексы и служебные данные: {{ plural(files.extra_total, 'файл', 'файла', 'файлов') }}, {{ files.extra_size|size }}</summary>
+  {{ file_table(files.extra) }}
+  {% if files.extra_total > max_files %}
+  <p class="note">Показаны {{ max_files }} файлов. Остальные перечислены {{ more }}.</p>
+  {% endif %}
+</details>
+{% endif %}
+{% endmacro %}
+
+{% macro loose_table(sites) %}
+<div class="scroll">
+<table>
+  <thead><tr><th>Сайт или набор файлов</th><th>Годы</th><th class="num">Файлов</th><th class="num">Объём</th></tr></thead>
+  <tbody>
+  {% for s in sites %}
+  <tr>
+    <td><a href="{{ link('/sites/' ~ s.site.slug ~ '/') }}">{{ s.site.name }}</a></td>
+    <td class="date">{{ s.years }}</td>
+    <td class="num">{{ s.files|number }}</td>
+    <td class="num">{{ s.size|size }}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endmacro %}

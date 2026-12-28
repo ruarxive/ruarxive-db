@@ -1,0 +1,150 @@
+import json
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'website'))
+
+import build as website
+from small_project import B2, CDN, CRAWL, SmallProject
+
+
+class NamesTest(unittest.TestCase):
+    def test_site_name(self):
+        cases = {
+            'www.Example.org': 'example.org',
+            'old.example.org.warc.gz': 'old.example.org',
+            'trust.ru_04012015': 'trust.ru',
+            'xn--b1aew.xn--p1ai': 'мвд.рф',
+            '28.fskn.gov.ru\ufeff': '28.fskn.gov.ru',
+            'xn--broken-.ru': 'xn--broken-.ru',
+        }
+        for name, expected in cases.items():
+            with self.subTest(name=name):
+                self.assertEqual(website.site_name(name), expected)
+
+    def test_site_slug(self):
+        cases = {
+            'example.org': 'example.org', 'мвд.рф': 'xn--b1aew.xn--p1ai', '.hidden': 'hidden', 'a b:c': 'a-b-c',
+            '.---.--': 'site',
+        }
+        for name, expected in cases.items():
+            with self.subTest(name=name):
+                self.assertEqual(website.site_slug(name), expected)
+
+
+class FormatTest(unittest.TestCase):
+    def test_size(self):
+        cases = {None: 'неизвестен', 0: '0 байт', 999: '999 байт', 1500: '1,5 КБ', 999_960: '1,0 МБ',
+                 186_234_035_346: '186 ГБ', 14_689_875_804_170: '14,69 ТБ'}
+        for size, expected in cases.items():
+            with self.subTest(size=size):
+                self.assertEqual(website.format_size(size).replace('\u00a0', ' '), expected)
+
+    def test_plural(self):
+        words = [website.plural(n, 'запись', 'записи', 'записей').split('\u00a0')[1] for n in (1, 2, 5, 11, 12, 21, 111)]
+        self.assertEqual(words, ['запись', 'записи', 'записей', 'записей', 'записей', 'запись', 'записей'])
+
+    def test_date(self):
+        self.assertEqual(website.format_date('2022-03-04T05:27:00').replace('\u00a0', ' '), '4 марта 2022')
+        self.assertEqual(website.format_date(None), '')
+
+
+class BuildTest(SmallProject):
+    def setUp(self):
+        super().setUp()
+        for name, _ in website.DOWNLOADS:
+            path = self.root / 'data' / 'datasets' / name
+            if not path.exists():
+                path.write_bytes(b'')
+        self.out = self.root / 'build'
+
+    def build(self, base_url=website.BASE_URL):
+        return website.build(self.root, self.out, base_url)
+
+    def page(self, path):
+        return (self.out / path / 'index.html').read_text(encoding='utf-8')
+
+    def test_pages(self):
+        self.build()
+        for path in ('', 'collections', 'collections/gov', 'records/example-org', 'records/only-in-catalog',
+                     'sites/example.org', 'sites/news.example', 'sites/data.example', 'data', 'help'):
+            with self.subTest(path=path):
+                self.assertIn('</html>', self.page(path))
+        self.assertTrue((self.out / '404.html').is_file())
+
+    def test_record_links_files_and_not_folders(self):
+        self.record('gov', 'only-folder', [{'url': f'{CDN}{CRAWL}unknown/', 'type': 'folder'}])
+        self.build()
+        page = self.page('records/example-org')
+        self.assertIn(f'href="{CDN}{CRAWL}example.org-00000.warc.gz"', page)
+        self.assertNotIn(f'href="{CDN}{CRAWL}"', page)
+        self.assertIn('список файлов неизвестен', self.page('records/only-folder'))
+
+    def test_instructions_depend_on_the_storage(self):
+        self.build()
+        address = f'{B2}webcollect2022/news/news.example/news.example.warc.gz'
+        self.assertIn(f'maruvan project new {address} -o project.yaml', self.page('records/only-in-catalog'))
+        self.assertNotIn('maruvan project new', self.page('records/example-org'))
+
+    def test_files_without_a_record_have_a_page(self):
+        self.build()
+        self.assertIn('webcollect2020/gov2020/', self.page('sites/new.example'))
+        self.assertIn('%D0%9E%D1%82%D1%87%D1%91%D1%82%2050%25%3F.pdf', self.page('sites/other.org'))
+        self.assertIn('/sites/other.org/', self.page('collections/gov'))
+
+    def test_text_from_the_catalog_is_escaped(self):
+        self.write('data/records/gov/script.yaml', {
+            'id': 'script', 'name': '<script>alert(1)</script>', 'url': 'javascript:alert(1)',
+            'collection': {'id': 'gov', 'slug': 'gov'},
+        })
+        self.build()
+        page = self.page('records/script')
+        self.assertNotIn('<script>', page)
+        self.assertNotIn('javascript:', page)
+
+    def test_records_changed_after_the_export(self):
+        (self.root / 'data/records/gov/example-org.yaml').unlink()
+        self.build()
+        self.assertFalse((self.out / 'records/example-org').exists())
+        self.assertIn('example.org-00000.warc.gz', self.page('sites/example.org'))
+
+    def test_search_index(self):
+        self.build()
+        index = json.loads((self.out / 'search.json').read_text(encoding='utf-8'))
+        rows = {(row[0], row[2]): row for row in index['rows']}
+        self.assertEqual(rows['new.example', ''][4:7], [index['collections'].index(['', 'webcollect2020/gov2020/']),
+                                                        '2020-05-01', 2004])
+        self.assertIn(('example.org', 'example-org'), rows)
+
+    def test_api(self):
+        self.build()
+        record = json.loads((self.out / 'api/v1/records/only-in-catalog.json').read_text(encoding='utf-8'))
+        self.assertEqual([(f['url'], f['size']) for f in record['files']],
+                         [(f'{B2}webcollect2022/news/news.example/news.example.warc.gz', 700)])
+        collection = json.loads((self.out / 'api/v1/collections/gov.json').read_text(encoding='utf-8'))
+        self.assertEqual([r['id'] for r in collection['records']], ['example-org', 'only-in-catalog'])
+
+    def test_website_in_a_subfolder(self):
+        self.build('https://example.net/db/')
+        self.assertIn('href="/db/collections/"', self.page(''))
+        self.assertIn('https://example.net/db/records/example-org/', (self.out / 'sitemap.xml').read_text())
+
+    def test_broken_links_are_found(self):
+        self.build()
+        (self.out / 'records/example-org/index.html').unlink()
+        self.assertTrue(any('/records/example-org/' in link for link in website.broken_links(self.out)))
+
+    def test_foreign_folder_is_not_replaced(self):
+        self.write('build/notes.txt', 'mine')
+        with self.assertRaises(ValueError):
+            self.build()
+        self.assertTrue((self.out / 'notes.txt').is_file())
+        (self.out / 'notes.txt').unlink()
+        self.build()
+        self.build()
+
+
+if __name__ == '__main__':
+    unittest.main()

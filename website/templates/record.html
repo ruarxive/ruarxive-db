@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+{% import 'macros.html' as m with context %}
+{% set data = record.data %}
+{% block title %}{{ record.name }}{% endblock %}
+{% block description %}{{ record.name }}{% if record.site and record.site != record.name %}, {{ record.site }}{% endif %}: запись в базе архивов Ruarxive, {{ plural(record.files|length, 'файл', 'файла', 'файлов') }}, {{ record.size|size }}.{% endblock %}
+{% block head %}<link rel="alternate" type="application/json" href="{{ link('/api/v1/records/' ~ record.id ~ '.json') }}">{% endblock %}
+{% block main %}
+{{ m.crumbs([('/', 'Поиск'), ('/collections/', 'Коллекции'), ('/collections/' ~ record.collection ~ '/', collection_names[record.collection])]) }}
+<h1>{{ record.name }}</h1>
+<dl class="facts">
+  <div><dt>Статус</dt><dd>{{ m.status(record) }}</dd></div>
+  {% if record.url %}<div><dt>Адрес сайта</dt><dd><a href="{{ record.url }}" rel="nofollow noopener noreferrer">{{ record.url }}</a></dd></div>{% endif %}
+  {% if record.captured %}<div><dt>Дата съёмки</dt><dd>{{ record.captured|date }}</dd></div>
+  {% elif record.created %}<div><dt>Запись создана</dt><dd>{{ record.created|date }}</dd></div>{% endif %}
+  {% if data.resource_type %}<div><dt>Что это</dt><dd>{{ data.resource_type }}</dd></div>{% endif %}
+  {% if data.reason %}<div><dt>Причина сбора</dt><dd>{{ data.reason }}{% if data.reason_url %} (<a href="{{ data.reason_url }}" rel="nofollow noopener">источник</a>){% endif %}</dd></div>{% endif %}
+  {% if data.source and data.source.name %}<div><dt>Кто предложил</dt><dd>{{ data.source.name }}</dd></div>{% endif %}
+  {% if data.tools %}<div><dt>Инструменты</dt><dd>{{ data.tools|join(', ') }}</dd></div>{% endif %}
+  {% if site and (site.records|length > 1 or site.files) %}<div><dt>Другие съёмки</dt><dd><a href="{{ link('/sites/' ~ site.slug ~ '/') }}">Всё о {{ site.name }}</a></dd></div>{% endif %}
+</dl>
+
+<h2>Файлы</h2>
+{% if files.main %}
+{% set more %}в <a href="{{ link('/api/v1/records/' ~ record.id ~ '.json') }}">JSON этой записи</a>{% endset %}
+{{ m.file_list(files, max_files, more) }}
+{% elif not record.folders %}
+<p>Файлов этой записи в хранилище нет.</p>
+{% endif %}
+{% for folder in record.folders %}
+<p>Точный список файлов неизвестен, они лежат в папке <a href="{{ folder }}" rel="nofollow">{{ folder }}</a>.</p>
+{% endfor %}
+
+{% if how.warc or how.warc_xz or how.archive or how.direct %}
+<h2>Как открыть</h2>
+<ol class="steps">
+  <li>Скачайте файл по ссылке выше. Хранилище сначала проверяет браузер, поэтому curl и wget для ссылок на cdn.ruarxive.org не подходят.
+  {% if how.direct %}Копия в Backblaze скачивается и программой:<pre><code>curl -LO {{ how.direct }}</code></pre>{% endif %}</li>
+  {% if how.warc_xz %}
+  <li>Распакуйте веб-архив, сжатый xz:<pre><code>xz -dk {{ how.warc_xz.name }}</code></pre></li>
+  {% endif %}
+  {% if how.archive %}
+  <li>Распакуйте архив программой <a href="https://www.7-zip.org/">7-Zip</a>:<pre><code>7z x {{ how.archive.name }}</code></pre></li>
+  {% endif %}
+  {% if how.warc and how.in_browser %}
+  <li>Откройте файл <code>{{ how.warc.name }}</code> на <a href="https://replayweb.page/">replayweb.page</a>. Он не покидает компьютер.</li>
+  {% elif how.warc %}
+  <li>Файл {{ how.warc.name }} занимает {{ how.warc.size|size }}, в браузере он не откроется. Используйте pywb:<pre><code>pip install pywb
+wb-manager init ruarxive
+wb-manager add ruarxive {{ how.warc.name }}
+wayback</code></pre>Сайт откроется по адресу <code>http://localhost:8080/ruarxive/</code>.</li>
+  {% endif %}
+</ol>
+<h2>Импорт в maruvan</h2>
+{% if how.direct %}
+<p>Команды сохранят файл в хранилище maruvan вместе с контрольной суммой SHA-256:</p>
+<pre><code>maruvan project new {{ how.direct }} -o project.yaml
+maruvan run project.yaml</code></pre>
+<p>Просматривать WARC как сайт maruvan пока не умеет. <a href="{{ link('/help/#maruvan') }}">Подробнее об импорте</a>.</p>
+{% else %}
+<p>Файлы этой записи maruvan пока не скачает: хранилище не пропускает программы. <a href="{{ link('/help/#maruvan') }}">Что можно сделать сейчас</a>.</p>
+{% endif %}
+{% endif %}
+<p class="note">Постоянный адрес: <a href="{{ base_url }}{{ path }}">{{ base_url }}{{ path }}</a>. Эта запись в <a href="{{ link('/api/v1/records/' ~ record.id ~ '.json') }}">JSON</a> и <a href="{{ repo_url }}/blob/main/data/records/{{ record.collection }}/{{ record.id }}.yaml">YAML</a>.</p>
+{% endblock %}
