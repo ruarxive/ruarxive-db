@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% import 'macros.html' as m with context %}
+{% block title %}Папка {{ folder.name }}{% endblock %}
+{% block description %}Файлы папки {{ folder.name }} в хранилище Ruarxive: {{ plural(folder.files, 'файл', 'файла', 'файлов') }}, {{ folder.size|size }}.{% endblock %}
+{% block main %}
+{{ m.crumbs([('/', 'Поиск'), ('/collections/', 'Коллекции')]) }}
+<h1>Папка <code>{{ folder.name }}</code></h1>
+<p class="lead">{{ plural(folder.files, 'файл', 'файла', 'файлов') }}, {{ folder.size|size }}. В каталоге эта папка ещё не описана.</p>
+{% if folder.sites|length > 1 %}
+<h2>Сайты и наборы файлов</h2>
+{{ m.loose_table(folder.sites) }}
+{% endif %}
+{% if folder.sites|length <= 1 or folder.files <= max_files %}
+<h2>Файлы</h2>
+{% set more %}в <a href="{{ link('/data/') }}">полном списке файлов</a>{% endset %}
+{{ m.file_list(folder.listed, max_files, more) }}
+{% endif %}
+<p><a href="{{ link('/help/') }}">Как скачать и открыть файлы</a></p>
+{% endblock %}

@@ -26,7 +26,7 @@
 </div>
 {% endif %}
 {% for part in loose %}
-<h2>Файлы без записи: {% if part.catalogued %}<a href="{{ link('/collections/' ~ part.collection ~ '/') }}">{{ collection_names[part.collection] }}</a>{% else %}папка <code>{{ part.collection }}</code>{% endif %}</h2>
+<h2>Файлы без записи: {% if part.catalogued %}<a href="{{ link('/collections/' ~ part.collection ~ '/') }}">{{ collection_names[part.collection] }}</a>{% else %}папка <a href="{{ link('/folders/' ~ part.collection) }}">{{ part.collection }}</a>{% endif %}</h2>
 {% set more %}в <a href="{{ link('/data/') }}">полном списке файлов</a>{% endset %}
 {{ m.file_list(part.files, max_files, more) }}
 {% endfor %}

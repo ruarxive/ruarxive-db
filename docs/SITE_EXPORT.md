@@ -1,6 +1,6 @@
 # Website export
 
-`site_export.py` builds the data shown on [ruarxive.org](https://ruarxive.org): archive statistics on the homepage and the index behind the search "Is the site in the archive?". The website copies these files as is (`npm run data:archive` in [ruarxive.github.io](https://github.com/ruarxive/ruarxive.github.io)).
+`site_export.py` builds the data shown on [ruarxive.org](https://ruarxive.org): archive statistics on the homepage and the index of resources with links to files, also published on [db.ruarxive.org](https://db.ruarxive.org) ([WEBSITE.md](WEBSITE.md)). ruarxive.org copies the statistics (`npm run data:archive` in [ruarxive.github.io](https://github.com/ruarxive/ruarxive.github.io)).
 
 ```bash
 python3 site_export.py          # or: python3 builder.py site
@@ -18,7 +18,7 @@ Requires `pyyaml` and `zstandard`. Output:
 
 All files are committed, so the website can fetch them from `https://raw.githubusercontent.com/ruarxive/ruarxive-db/main/data/datasets/site/`.
 
-ruarxive.org reads schema 1 and refuses other versions. Schema 2 is built next to it (`site_export_v2.py`) for db.ruarxive.org and for ruarxive.org once it switches; then schema 1 can be removed.
+Schema 2 (`site_export_v2.py`) is for db.ruarxive.org and for the statistics on ruarxive.org. Schema 1 is kept only until the version of ruarxive.org that reads schema 2 is published: the older one refuses other versions. After that schema 1 can be removed.
 
 ## Sources
 
@@ -50,7 +50,7 @@ Snapshots contain only paths, so the collection and resource are derived from th
 | `<top>/<a>/<file>` | `<a>` | file name without the last extension |
 | `<top>/<a>/<b>/...` | `<a>` | `<b>` without a crawl suffix `-YYYY-MM-DD-<8 hex>`; `<a>` when `<b>` is a date, as in `dataportals/<portal>/<date>/` |
 
-When `<b>` is not a resource (e.g. `webcollect2024/bigenc/filedumps/old.bigenc/`), add the folder and its resource to `RESOURCE_DIRS` in `site_export.py`; otherwise the website search does not find it.
+When `<b>` is not a resource (e.g. `webcollect2024/bigenc/filedumps/old.bigenc/`), add the folder and its resource to `RESOURCE_DIRS` in `site_export.py`; otherwise the search does not find it.
 
 Registry rows keep their own `collection` and `domain`; an empty `domain` is derived from the path the same way.
 
