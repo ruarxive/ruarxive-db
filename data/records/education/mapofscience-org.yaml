@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://mapofscience.org
 created: '2013-12-10T07:59:34'
+status: собран
+status_id: collected

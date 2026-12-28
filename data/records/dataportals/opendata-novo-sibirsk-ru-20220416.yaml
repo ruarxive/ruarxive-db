@@ -7,7 +7,7 @@ date: '2022-04-16'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: opendata.novo-sibirsk.ru.cdx
   url: https://cdn.ruarxive.org/public/dataportals/opendata.novo-sibirsk.ru/2022-04-16/opendata.novo-sibirsk.ru.cdx
@@ -33,3 +33,5 @@ resources:
   modified: '2022-04-16T13:30:04'
   type: ''
   extension: .db
+status: собран
+status_id: collected

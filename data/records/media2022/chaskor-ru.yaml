@@ -27,3 +27,6 @@ resources:
 - type: WARC
   name: chaskor.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/media2022/chaskor.ru/chaskor.ru.warc.gz
+  size: 5747523529
+  modified: '2022-03-27T20:38:06'
+  extension: .warc.gz

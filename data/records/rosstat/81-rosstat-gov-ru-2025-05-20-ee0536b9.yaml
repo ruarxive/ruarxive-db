@@ -36,7 +36,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/81.rosstat.gov.ru-2025-05-20-ee0536b9/wpull.db-shm
   size: 32768
   modified: '2025-05-20T20:20:02'
-  type: ''
+  type: service
   extension: .db-shm
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/81.rosstat.gov.ru-2025-05-20-ee0536b9/wpull.db
@@ -48,7 +48,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/81.rosstat.gov.ru-2025-05-20-ee0536b9/wpull.db-wal
   size: 4214792
   modified: '2025-05-20T20:20:02'
-  type: ''
+  type: service
   extension: .db-wal
 - name: 81.rosstat.gov.ru-2025-05-20-ee0536b9.cdx
   url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/81.rosstat.gov.ru-2025-05-20-ee0536b9/81.rosstat.gov.ru-2025-05-20-ee0536b9.cdx

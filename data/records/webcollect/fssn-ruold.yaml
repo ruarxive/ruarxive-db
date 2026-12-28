@@ -4,7 +4,7 @@ domain: fssn.ru
 collection:
   id: webcollect
   slug: webcollect
-  name: Архивные коллекции файлов (httrack)
+  name: Зеркала сайтов (HTTrack), 2010–2013
 resources:
 - name: fssn.ru_old.7z
   url: https://cdn.ruarxive.org/public/mirrors/fssn.ru_old.7z
@@ -14,3 +14,5 @@ resources:
   extension: .7z
 url: https://fssn.ru
 created: '2013-01-05T19:26:52'
+status: собран
+status_id: collected

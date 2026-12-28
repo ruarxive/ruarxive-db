@@ -4,7 +4,7 @@ domain: urokiistorii.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: urokiistorii.ru.cdx.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/urokiistorii.ru/urokiistorii.ru.cdx.xz
@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://urokiistorii.ru
 created: '2015-04-12T09:48:52'
+status: собран
+status_id: collected

@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://coins.1mbank.ru
 created: '2014-05-11T00:05:46'
+status: собран
+status_id: collected

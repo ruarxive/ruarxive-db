@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://1aas.arbitr.ru
 created: '2014-07-31T23:33:57'
+status: собран
+status_id: collected

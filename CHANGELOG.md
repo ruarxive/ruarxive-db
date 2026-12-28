@@ -7,8 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Collection names**: 27 names that were wrong, repeated or too general are corrected, e.g. `newtimes2022` is The New Times, not The Moscow Times. Slugs are unchanged.
+- **Links to files**: 8 links to storage folders are replaced with links to their files, and 30 records without files got theirs. `t-me-6` pointed to a file that does not exist and now links the one in the same folder.
+- **Mirrors**: a copy in Backblaze B2 is listed in `mirrors` of the resource, not as a second resource. The `resources` dataset has a new column `mirrors` and one row per file.
+- **Resource types**: temporary and control files of the crawlers have `type: service`; a folder with unknown files has `type: folder`.
+- **Statuses**: 2,350 records with archived content and no status, and 14 that waited for an upload that has happened, are `collected`.
+- 126 missing file sizes are filled from the storage file lists.
+
 ### Added
 
+- **`storage_paths`** in collections and in the `collections` dataset: storage folders with the files of the collection, kept in sync by `scripts/update_collections_from_records.py`.
+- **Validator rules**: repeated collection names, links to folders, copies listed as separate resources and `storage_paths` out of sync are errors; a status that contradicts the files is a warning.
+- **Audit** of the repository: `docs/AUDIT-2026-12-28.md`. The data changes above were made by `dev/migrations/audit_2026_12_stage1.py`.
 - **Website export (`site_export.py`, `builder.py site`)**: builds `data/datasets/site/summary.json` and `resources.json` for ruarxive.org from the storage file lists. Each top-level storage folder is taken from the newest listing that contains it (SFTP snapshot or a copy of `allarchives.csv`); snapshot duplicates are removed; collection names come from the catalog. Schema in `docs/SITE_EXPORT.md`. `site_export.py --check` validates an existing export without the source file lists.
 - **Workflow `site-export.yml`**: validates `data/datasets/site/` on pushes and pull requests and notifies the website repository via `repository_dispatch` (needs the `SITE_DISPATCH_TOKEN` secret).
 - **Dataset Builder (`builder.py`)**: New script to build datasets in multiple formats from the YAML database

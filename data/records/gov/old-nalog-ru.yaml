@@ -38,3 +38,5 @@ resources:
   extension: '.003'
 url: https://old.nalog.ru
 created: '2014-01-07T14:17:52'
+status: собран
+status_id: collected

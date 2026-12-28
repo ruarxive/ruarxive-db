@@ -32,3 +32,5 @@ resources:
   extension: .log
 url: https://51.fskn.gov.ru
 created: '2016-06-06T00:20:19'
+status: собран
+status_id: collected

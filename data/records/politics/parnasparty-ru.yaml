@@ -4,7 +4,7 @@ domain: parnasparty.ru
 collection:
   id: politics
   slug: politics
-  name: Политика
+  name: Политические партии и движения
 resources:
 - name: udmurtia.parnasparty.ru.7z
   url: https://cdn.ruarxive.org/public/webcollect/politics/parnasparty.ru/udmurtia.parnasparty.ru.7z
@@ -494,3 +494,5 @@ resources:
   extension: .7z
 url: https://parnasparty.ru
 created: '2016-12-19T18:29:02'
+status: собран
+status_id: collected

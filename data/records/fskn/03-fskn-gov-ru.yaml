@@ -26,3 +26,5 @@ resources:
   extension: .warc.gz
 url: https://03.fskn.gov.ru
 created: '2016-06-07T17:55:08'
+status: собран
+status_id: collected

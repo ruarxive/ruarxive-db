@@ -88,7 +88,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/gorod.mos.ru-2017-05-13-a179b743/stop
   size: 0
   modified: '2017-06-27T15:07:05'
-  type: ''
+  type: service
 - name: gorod.mos.ru-2017-05-13-a179b743-00007.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/gorod.mos.ru-2017-05-13-a179b743/gorod.mos.ru-2017-05-13-a179b743-00007.warc.gz
   size: 5368726141
@@ -105,19 +105,19 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/gorod.mos.ru-2017-05-13-a179b743/temp/tmp-wpull-warcsesreq-corxd9.tmp
   size: 866
   modified: '2017-06-28T15:20:16'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-1sxfal.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/gorod.mos.ru-2017-05-13-a179b743/temp/tmp-wpull-resp_cb-1sxfal.tmp
   size: 109322
   modified: '2017-06-28T15:23:20'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesrsp-kp2hc1.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/gorod.mos.ru-2017-05-13-a179b743/temp/tmp-wpull-warcsesrsp-kp2hc1.tmp
   size: 0
   modified: '2017-06-28T15:23:16'
-  type: ''
+  type: service
   extension: .tmp
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/gorod.mos.ru-2017-05-13-a179b743/wpull.db
@@ -163,3 +163,5 @@ resources:
   extension: .warc.gz
 url: https://gorod.mos.ru
 created: '2017-05-13'
+status: собран
+status_id: collected

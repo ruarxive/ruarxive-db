@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://ca.fsrar.ru
 created: '2017-05-31'
+status: собран
+status_id: collected

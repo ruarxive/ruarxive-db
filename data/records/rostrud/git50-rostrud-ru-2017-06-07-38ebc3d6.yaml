@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://git50.rostrud.ru
 created: '2017-06-07'
+status: собран
+status_id: collected

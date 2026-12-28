@@ -4,7 +4,7 @@ domain: visz.nlr.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: visz.nlr.ru.log.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/visz.nlr.ru/visz.nlr.ru.log.xz
@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://visz.nlr.ru
 created: '2013-12-31T09:09:11'
+status: собран
+status_id: collected

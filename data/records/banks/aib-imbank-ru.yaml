@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://aib-imbank.ru
 created: '2014-01-21T06:57:43'
+status: собран
+status_id: collected

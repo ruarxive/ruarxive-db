@@ -38,3 +38,5 @@ resources:
   extension: .xz
 url: https://pibank.ru
 created: '2013-12-18T15:28:05'
+status: собран
+status_id: collected

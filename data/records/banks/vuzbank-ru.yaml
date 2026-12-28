@@ -56,3 +56,5 @@ resources:
   extension: .xz
 url: https://vuzbank.ru
 created: '2014-05-15T08:55:43'
+status: собран
+status_id: collected

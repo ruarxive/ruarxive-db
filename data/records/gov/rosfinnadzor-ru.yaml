@@ -32,3 +32,5 @@ resources:
   extension: .warc.gz
 url: https://rosfinnadzor.ru
 created: '2016-02-29T16:17:55'
+status: собран
+status_id: collected

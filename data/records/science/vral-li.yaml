@@ -23,3 +23,28 @@ source:
   id: community
   name: Сообщество
 priority: низкий
+resources:
+- name: sitearchive-vral.li.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/vral.li/sitearchive-vral.li.db
+  size: 1114112
+  modified: '2022-04-05T07:34:43'
+  type: wpull database
+  extension: .db
+- name: vral.li.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/vral.li/vral.li.cdx
+  size: 744453
+  modified: '2022-04-05T07:34:40'
+  type: CDX
+  extension: .cdx
+- name: vral.li.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/vral.li/vral.li.log
+  size: 8366755
+  modified: '2022-04-05T07:34:42'
+  type: wpull log
+  extension: .log
+- name: vral.li.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/vral.li/vral.li.warc.gz
+  size: 71321290
+  modified: '2022-04-05T07:34:42'
+  type: WARC
+  extension: .warc.gz

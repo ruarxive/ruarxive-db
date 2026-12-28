@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://yurin.moscow
 created: '2017-09-07'
+status: собран
+status_id: collected

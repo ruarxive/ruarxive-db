@@ -4,7 +4,7 @@ domain: krs.vkks.ru
 collection:
   id: sud
   slug: sud
-  name: Суды в РФ
+  name: Квалификационные коллегии судей, 2017
 resources:
 - name: krs.vkks.ru-2017-05-29-4cce8783.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/sud/krs.vkks.ru-2017-05-29-4cce8783/krs.vkks.ru-2017-05-29-4cce8783.cdx
@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://krs.vkks.ru
 created: '2017-05-29'
+status: собран
+status_id: collected

@@ -38,3 +38,5 @@ resources:
   extension: .xz
 url: https://snb.ru
 created: '2013-12-18T15:29:17'
+status: собран
+status_id: collected

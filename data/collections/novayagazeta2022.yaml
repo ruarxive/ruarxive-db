@@ -7,6 +7,8 @@ collection_type: единовременная
 collection_date: '2022-03-04'
 reason: Высокая вероятность блокировки в России и иных мер после предупреждения Роскомнадзора
   в начале марта 2022 года.
+storage_paths:
+- webcollect2022/novayagazeta2022/
 num_records: 25
 records:
 - id: 228-novayagazeta-ru

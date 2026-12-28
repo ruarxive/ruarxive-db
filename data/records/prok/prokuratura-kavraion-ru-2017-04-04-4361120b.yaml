@@ -16,19 +16,19 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/www.prokuratura-kavraion.ru-2017-04-04-4361120b/temp/tmp-wpull-warcsesreq-88st15_r.tmp
   size: 391
   modified: '2017-04-04T12:23:37'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-0bgqpnps.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/www.prokuratura-kavraion.ru-2017-04-04-4361120b/temp/tmp-wpull-resp_cb-0bgqpnps.tmp
   size: 15906
   modified: '2017-04-04T12:23:37'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesrsp-a730jjbo.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/www.prokuratura-kavraion.ru-2017-04-04-4361120b/temp/tmp-wpull-warcsesrsp-a730jjbo.tmp
   size: 0
   modified: '2017-04-04T12:23:37'
-  type: ''
+  type: service
   extension: .tmp
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/www.prokuratura-kavraion.ru-2017-04-04-4361120b/wpull.db
@@ -40,7 +40,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/www.prokuratura-kavraion.ru-2017-04-04-4361120b/stop
   size: 0
   modified: '2017-04-04T12:23:36'
-  type: ''
+  type: service
 - name: www.prokuratura-kavraion.ru-2017-04-04-4361120b.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/www.prokuratura-kavraion.ru-2017-04-04-4361120b/www.prokuratura-kavraion.ru-2017-04-04-4361120b.cdx
   size: 16186394
@@ -61,3 +61,5 @@ resources:
   extension: .warc.gz
 url: https://prokuratura-kavraion.ru
 created: '2017-04-04'
+status: собран
+status_id: collected

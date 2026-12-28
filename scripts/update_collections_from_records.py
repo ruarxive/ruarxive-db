@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Update all collection YAML files with proper records from data/records directory.
+Update all collection YAML files with proper records from data/records directory:
+records, num_records and storage_paths (the storage folders that hold the files).
 """
 
 import yaml
@@ -15,6 +16,26 @@ logging.basicConfig(
     format='%(asctime)s - %(levelname)s - %(message)s'
 )
 logger = logging.getLogger(__name__)
+
+STORAGE_PREFIXES = (
+    'https://cdn.ruarxive.org/public/',
+    'https://f001.backblazeb2.com/file/IKPUBLIC/',
+)
+# Top-level folders with a folder per site: a collection holds the whole folder.
+WHOLE_FOLDERS = {'dataportals'}
+
+
+def storage_paths(records: List[Dict]) -> List[str]:
+    """Storage folders with the files of the records, relative to /public/, e.g. webcollect2017/gov/."""
+    paths = set()
+    for record in records:
+        for resource in record.get('resources') or []:
+            for prefix in STORAGE_PREFIXES:
+                if resource['url'].startswith(prefix):
+                    folders = resource['url'][len(prefix):].split('/')[:-1]
+                    depth = 1 if folders[:1] and folders[0] in WHOLE_FOLDERS else 2
+                    paths.add('/'.join(folders[:depth]) + '/')
+    return sorted(paths)
 
 
 def load_yaml_file(file_path: Path) -> Dict:
@@ -82,7 +103,7 @@ def load_records_from_collection(records_dir: Path, collection_slug: str) -> Lis
     return records
 
 
-def update_collection(collection_file: Path, records: List[Dict]) -> bool:
+def update_collection(collection_file: Path, records: List[Dict], paths: List[str]) -> bool:
     """Update a collection file with the provided records."""
     collection_data = load_yaml_file(collection_file)
     if not collection_data:
@@ -94,6 +115,15 @@ def update_collection(collection_file: Path, records: List[Dict]) -> bool:
     
     # Update num_records
     collection_data['num_records'] = len(records)
+    
+    # Update storage_paths, kept right before num_records
+    collection_data.pop('storage_paths', None)
+    if paths:
+        collection_data = {
+            key: value
+            for field, content in collection_data.items()
+            for key, value in ([('storage_paths', paths)] if field == 'num_records' else []) + [(field, content)]
+        }
     
     # Save updated collection
     if save_yaml_file(collection_file, collection_data):
@@ -144,7 +174,8 @@ def main():
             continue
         
         # Update collection
-        if update_collection(collection_file, records):
+        paths = storage_paths([load_yaml_file(f) for f in sorted(collection_dir.glob('*.yaml'))])
+        if update_collection(collection_file, records, paths):
             updated_count += 1
         else:
             skipped_count += 1

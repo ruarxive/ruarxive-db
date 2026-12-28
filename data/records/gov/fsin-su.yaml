@@ -2240,3 +2240,5 @@ resources:
   extension: .7z
 url: https://fsin.su
 created: '2016-07-01T09:27:01'
+status: собран
+status_id: collected

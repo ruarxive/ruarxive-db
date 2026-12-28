@@ -4,7 +4,7 @@ domain: nko.economy.gov.ru
 collection:
   id: fedmineconom
   slug: fedmineconom
-  name: Министерство экономического развития РФ
+  name: Минэкономразвития России, 2017
 resources:
 - name: www.nko.economy.gov.ru-2017-08-09-dcf2d67f-00003.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/fedmineconom/www.nko.economy.gov.ru-2017-08-09-dcf2d67f/www.nko.economy.gov.ru-2017-08-09-dcf2d67f-00003.warc.gz
@@ -40,13 +40,13 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/fedmineconom/www.nko.economy.gov.ru-2017-08-09-dcf2d67f/temp/tmp-wpull-resp_cb-7557s6.tmp
   size: 256330
   modified: '2017-08-20T10:43:14'
-  type: ''
+  type: service
   extension: .tmp
 - name: stop
   url: https://cdn.ruarxive.org/public/webcollect2017/fedmineconom/www.nko.economy.gov.ru-2017-08-09-dcf2d67f/stop
   size: 0
   modified: '2017-08-20T10:43:13'
-  type: ''
+  type: service
 - name: www.nko.economy.gov.ru-2017-08-09-dcf2d67f.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/fedmineconom/www.nko.economy.gov.ru-2017-08-09-dcf2d67f/www.nko.economy.gov.ru-2017-08-09-dcf2d67f.cdx
   size: 149772663
@@ -67,3 +67,5 @@ resources:
   extension: .warc.gz
 url: https://nko.economy.gov.ru
 created: '2017-08-09'
+status: собран
+status_id: collected

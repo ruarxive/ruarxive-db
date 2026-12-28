@@ -38,3 +38,5 @@ resources:
   extension: .7z
 url: https://92.fms.gov.ru
 created: '2016-05-03T22:15:19'
+status: собран
+status_id: collected

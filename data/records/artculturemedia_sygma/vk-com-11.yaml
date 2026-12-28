@@ -10,8 +10,8 @@ reason: Архив интеллектуальных мероприятий мо�
 reason_id: archive-request
 collection:
   id: artculturemedia_sygma
-  name: Искусство и культура
   slug: artculturemedia_sygma
+  name: Медиа об искусстве и культуре (список syg.ma)
 source:
   id: sygma
   name: Syg.ma

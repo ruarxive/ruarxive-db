@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://fcsm.spb.ru
 created: '2013-09-28T10:59:29'
+status: собран
+status_id: collected

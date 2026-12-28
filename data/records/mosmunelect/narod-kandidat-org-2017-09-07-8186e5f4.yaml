@@ -38,3 +38,5 @@ resources:
   extension: .db
 url: https://narod-kandidat.org
 created: '2017-09-07'
+status: собран
+status_id: collected

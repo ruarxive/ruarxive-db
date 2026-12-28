@@ -32,3 +32,5 @@ resources:
   extension: .warc.gz
 url: https://gnknn.ru
 created: '2016-06-07T10:14:19'
+status: собран
+status_id: collected

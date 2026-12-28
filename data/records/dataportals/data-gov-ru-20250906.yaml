@@ -7,7 +7,7 @@ date: '2025-09-06'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: apibackuper.cfg
   url: https://cdn.ruarxive.org/public/dataportals/data.gov.ru/2025-09-06/apibackuper.cfg
@@ -27,3 +27,5 @@ resources:
   modified: '2025-09-09T06:25:51'
   type: ''
   extension: .zip
+status: собран
+status_id: collected

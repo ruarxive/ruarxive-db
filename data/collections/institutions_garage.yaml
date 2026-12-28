@@ -1,7 +1,9 @@
 id: institutions_garage
 slug: institutions_garage
-name: Институты
+name: Институции современного искусства
 created: '2022-03-29T16:19:40.000Z'
+storage_paths:
+- webcollect2022/culture2022/
 num_records: 21
 records:
 - id: archive-tvgallery-org
@@ -109,8 +111,8 @@ records:
 - id: typography-online-ru
   name: ЦСИ Типография (Краснодар)
   url: http://typography-online.ru/
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T16:16:48.000Z'
   domain: typography-online.ru
 - id: vk-com-2

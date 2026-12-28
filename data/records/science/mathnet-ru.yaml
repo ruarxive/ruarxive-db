@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://mathnet.ru
 created: '2014-08-09T10:55:47'
+status: собран
+status_id: collected

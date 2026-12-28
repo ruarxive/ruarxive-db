@@ -4,8 +4,8 @@ url: http://typography-online.ru/
 domain: typography-online.ru
 created: '2022-03-29T16:16:48.000Z'
 date: '2022-05-17T09:46:00.000Z'
-status: ожидает загрузки в хранилище
-status_id: awaiting-storage
+status: собран
+status_id: collected
 resource_type: официальный сайт организации
 resource_type_id: official-site
 reason: Сохранение культурного наследия
@@ -18,9 +18,34 @@ format: warc
 format_id: warc
 collection:
   id: institutions_garage
-  name: Институты
   slug: institutions_garage
+  name: Институции современного искусства
 source:
   id: garage-museum
   name: Garage Museum
 priority: высокий
+resources:
+- name: sitearchive-typography-online.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/typography-online.ru/sitearchive-typography-online.ru.db
+  size: 7655424
+  modified: '2022-06-24T21:53:45.584538'
+  type: wpull database
+  extension: .db
+- name: typography-online.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/typography-online.ru/typography-online.ru.cdx
+  size: 6114320
+  modified: '2022-06-24T21:53:44.532322'
+  type: CDX
+  extension: .cdx
+- name: typography-online.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/typography-online.ru/typography-online.ru.log
+  size: 60399667
+  modified: '2022-06-24T21:53:51.616835'
+  type: wpull log
+  extension: .log
+- name: typography-online.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/typography-online.ru/typography-online.ru.warc.gz
+  size: 2114251314
+  modified: '2022-06-24T21:57:59.313570'
+  type: WARC
+  extension: .warc.gz

@@ -122,3 +122,5 @@ resources:
   extension: .xz
 url: https://upb.ru
 created: '2014-05-09T15:03:09'
+status: собран
+status_id: collected

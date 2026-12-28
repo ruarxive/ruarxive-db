@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://timeline.mn.ru
 created: '2013-12-10T08:07:25'
+status: собран
+status_id: collected

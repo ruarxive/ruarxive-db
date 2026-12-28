@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://venets-bank.ru
 created: '2014-05-10T23:40:50'
+status: собран
+status_id: collected

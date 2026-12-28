@@ -4,8 +4,8 @@ url: https://spectate.ru/
 domain: spectate.ru
 created: '2022-03-29T16:16:48.000Z'
 date: '2022-06-10T08:24:00.000Z'
-status: ожидает загрузки в хранилище
-status_id: awaiting-storage
+status: собран
+status_id: collected
 resource_type: сайт проекта
 resource_type_id: project-site
 reason: Сохранение культурного наследия
@@ -17,9 +17,34 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_garage
-  name: Искусство и культура
   slug: artculturemedia_garage
+  name: Медиа об искусстве и культуре (список музея «Гараж»)
 source:
   id: garage-museum
   name: Garage Museum
 priority: средний
+resources:
+- name: sitearchive-spectate.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/spectate.ru/sitearchive-spectate.ru.db
+  size: 19996672
+  modified: '2022-06-24T22:14:12.621715'
+  type: wpull database
+  extension: .db
+- name: spectate.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/spectate.ru/spectate.ru.cdx
+  size: 14396082
+  modified: '2022-06-24T22:18:19.938203'
+  type: CDX
+  extension: .cdx
+- name: spectate.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/spectate.ru/spectate.ru.log
+  size: 146805021
+  modified: '2022-06-24T22:19:05.423347'
+  type: wpull log
+  extension: .log
+- name: spectate.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/spectate.ru/spectate.ru.warc.gz
+  size: 2582396974
+  modified: '2022-06-24T22:24:09.765379'
+  type: WARC
+  extension: .warc.gz

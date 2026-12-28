@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://os.mvd.ru
 created: '2014-01-21T19:46:32'
+status: собран
+status_id: collected

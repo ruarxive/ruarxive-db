@@ -50,3 +50,5 @@ resources:
   extension: .xz
 url: https://1mbank.ru
 created: '2013-12-18T15:32:13'
+status: собран
+status_id: collected

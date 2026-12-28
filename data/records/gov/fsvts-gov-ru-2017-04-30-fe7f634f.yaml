@@ -34,13 +34,13 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fsvts.gov.ru-2017-04-30-fe7f634f/temp/tmp-wpull-resp_cb-pu71k3.tmp
   size: 622592
   modified: '2017-04-30T08:45:44'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesreq-on87rh.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fsvts.gov.ru-2017-04-30-fe7f634f/temp/tmp-wpull-warcsesreq-on87rh.tmp
   size: 455
   modified: '2017-04-30T08:45:43'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warc-q4tmwn.log.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fsvts.gov.ru-2017-04-30-fe7f634f/temp/tmp-wpull-warc-q4tmwn.log.gz
@@ -52,7 +52,9 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fsvts.gov.ru-2017-04-30-fe7f634f/temp/tmp-wpull-warcsesrsp-0_sj43.tmp
   size: 622971
   modified: '2017-04-30T08:45:44'
-  type: ''
+  type: service
   extension: .tmp
 url: https://fsvts.gov.ru
 created: '2017-04-30'
+status: собран
+status_id: collected

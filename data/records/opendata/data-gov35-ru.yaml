@@ -12,7 +12,7 @@ format_id: warc
 collection:
   id: opendata
   slug: opendata
-  name: Порталы открытых данных 2024
+  name: Порталы открытых данных, март 2024
 resources:
 - name: data.gov35.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2024/opendata/data.gov35.ru/data.gov35.ru.warc.gz

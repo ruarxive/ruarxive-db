@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://eng.mon.gov.ru
 created: '2013-09-23T00:05:06'
+status: собран
+status_id: collected

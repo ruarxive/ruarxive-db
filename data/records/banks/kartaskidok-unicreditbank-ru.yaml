@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://kartaskidok.unicreditbank.ru
 created: '2014-05-08T19:33:39'
+status: собран
+status_id: collected

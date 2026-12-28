@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://opengovdataru.pbworks.com
 created: '2018-02-21'
+status: собран
+status_id: collected

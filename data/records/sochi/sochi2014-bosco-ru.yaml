@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://sochi2014.bosco.ru
 created: '2014-01-31T21:30:51'
+status: собран
+status_id: collected

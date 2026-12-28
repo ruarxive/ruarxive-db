@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://fizvosp.ru
 created: '2013-11-03T23:22:48'
+status: собран
+status_id: collected

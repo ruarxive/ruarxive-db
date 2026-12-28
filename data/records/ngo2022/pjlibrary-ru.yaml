@@ -27,3 +27,6 @@ resources:
 - type: WARC
   name: www.pjlibrary.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/ngo2022/www.pjlibrary.ru/www.pjlibrary.ru.warc.gz
+  size: 4894090141
+  modified: '2022-03-26T09:04:19'
+  extension: .warc.gz

@@ -56,3 +56,5 @@ resources:
   extension: .xz
 url: https://unicreditbank.ru
 created: '2014-05-09T09:35:48'
+status: собран
+status_id: collected

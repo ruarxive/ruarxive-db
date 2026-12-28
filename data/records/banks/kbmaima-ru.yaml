@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://kbmaima.ru
 created: '2013-12-18T09:54:07'
+status: собран
+status_id: collected

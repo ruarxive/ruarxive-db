@@ -16,7 +16,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.meteorf.ru-2017-04-30-d357dfb4/wpull.db-journal
   size: 512
   modified: '2017-04-30T08:45:44'
-  type: ''
+  type: service
   extension: .db-journal
 - name: data.mdb
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.meteorf.ru-2017-04-30-d357dfb4/dupes_db/data.mdb
@@ -34,25 +34,25 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.meteorf.ru-2017-04-30-d357dfb4/temp/tmp-wpull-warcsesreq-0n7pu_.tmp
   size: 466
   modified: '2017-04-30T08:45:43'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-4qbisq.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.meteorf.ru-2017-04-30-d357dfb4/temp/tmp-wpull-resp_cb-4qbisq.tmp
   size: 11814
   modified: '2017-04-30T08:45:43'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-k8378_.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.meteorf.ru-2017-04-30-d357dfb4/temp/tmp-wpull-resp_cb-k8378_.tmp
   size: 71278
   modified: '2017-04-30T08:45:43'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesrsp-zs4ve2.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.meteorf.ru-2017-04-30-d357dfb4/temp/tmp-wpull-warcsesrsp-zs4ve2.tmp
   size: 12330
   modified: '2017-04-30T08:45:43'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warc-6aj3be.log.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.meteorf.ru-2017-04-30-d357dfb4/temp/tmp-wpull-warc-6aj3be.log.gz
@@ -68,3 +68,5 @@ resources:
   extension: .cdx
 url: https://meteorf.ru
 created: '2017-04-30'
+status: собран
+status_id: collected

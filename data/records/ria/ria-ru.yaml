@@ -458,3 +458,5 @@ resources:
   extension: .7z
 url: https://ria.ru
 created: '2014-03-31T20:19:43'
+status: собран
+status_id: collected

@@ -2,6 +2,8 @@ id: nuzhnapomosh
 slug: nuzhnapomosh
 name: Нужна помощь
 description: Сайты фонда «Нужна помощь» и его проектов
+storage_paths:
+- webcollect2024/nuzhnapomosh/
 num_records: 14
 records:
 - id: 2019-nuzhnapomosh-ru

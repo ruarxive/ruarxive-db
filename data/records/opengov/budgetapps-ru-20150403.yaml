@@ -4,7 +4,7 @@ domain: budgetapps.ru
 collection:
   id: opengov
   slug: opengov
-  name: Открытое правительство РФ
+  name: Открытое правительство, 2015
 resources:
 - name: www.budgetapps.ru.7z
   url: https://cdn.ruarxive.org/public/webcollect/opengov/www.budgetapps.ru/www.budgetapps.ru.7z
@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://budgetapps.ru
 created: '2015-04-03T13:53:10'
+status: собран
+status_id: collected

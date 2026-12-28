@@ -143,6 +143,8 @@ def normalize_collections(collections: List[Dict]) -> List[Dict]:
             normalized_coll['reason'] = coll['reason']
         if 'reason_url' in coll:
             normalized_coll['reason_url'] = coll['reason_url']
+        if 'storage_paths' in coll:
+            normalized_coll['storage_paths'] = coll['storage_paths']
         
         # Flatten files structure
         if 'files' in coll and isinstance(coll['files'], dict):
@@ -253,6 +255,8 @@ def normalize_records(records: List[Dict]) -> tuple[List[Dict], List[Dict]]:
                         normalized_resource['type'] = resource['type']
                     if 'extension' in resource:
                         normalized_resource['extension'] = resource['extension']
+                    if 'mirrors' in resource:
+                        normalized_resource['mirrors'] = resource['mirrors']
                     
                     all_resources.append(normalized_resource)
     

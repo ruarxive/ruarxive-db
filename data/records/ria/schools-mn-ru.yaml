@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://schools.mn.ru
 created: '2013-12-11T04:26:37'
+status: собран
+status_id: collected

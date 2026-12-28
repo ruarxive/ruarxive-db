@@ -28,13 +28,13 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/rospotrebnadzor/51.rospotrebnadzor.ru-2017-05-11-dbde0e06/temp/tmp-wpull-resp_cb-9c3acf.tmp
   size: 901670
   modified: '2017-05-13T04:54:15'
-  type: ''
+  type: service
   extension: .tmp
 - name: stop
   url: https://cdn.ruarxive.org/public/webcollect2017/rospotrebnadzor/51.rospotrebnadzor.ru-2017-05-11-dbde0e06/stop
   size: 0
   modified: '2017-05-13T04:54:28'
-  type: ''
+  type: service
 - name: data.mdb
   url: https://cdn.ruarxive.org/public/webcollect2017/rospotrebnadzor/51.rospotrebnadzor.ru-2017-05-11-dbde0e06/dupes_db/data.mdb
   size: 9490432
@@ -49,3 +49,5 @@ resources:
   extension: .warc.gz
 url: https://51.rospotrebnadzor.ru
 created: '2017-05-11'
+status: собран
+status_id: collected

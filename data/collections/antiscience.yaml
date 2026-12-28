@@ -1,16 +1,22 @@
 id: antiscience
 slug: antiscience
 name: Антинаука
+storage_paths:
+- webcollect/antiscience/
 num_records: 2
 records:
 - id: grigori-grabovoi-ru
   name: grigori-grabovoi.ru (2013-12-14)
   url: https://grigori-grabovoi.ru
+  status: собран
+  status_id: collected
   created: '2013-12-14T07:35:44'
   domain: grigori-grabovoi.ru
 - id: shipov-com
   name: shipov.com (2013-12-14)
   url: https://shipov.com
+  status: собран
+  status_id: collected
   created: '2013-12-14T07:40:06'
   domain: shipov.com
 files:

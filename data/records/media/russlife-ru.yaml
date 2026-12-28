@@ -14,3 +14,5 @@ resources:
   extension: .zip
 url: https://russlife.ru
 created: '2017-07-05T20:38:30'
+status: собран
+status_id: collected

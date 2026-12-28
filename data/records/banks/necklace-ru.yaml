@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://necklace.ru
 created: '2014-05-15T15:30:52'
+status: собран
+status_id: collected

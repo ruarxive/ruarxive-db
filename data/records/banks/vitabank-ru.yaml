@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://vitabank.ru
 created: '2014-05-10T20:32:52'
+status: собран
+status_id: collected

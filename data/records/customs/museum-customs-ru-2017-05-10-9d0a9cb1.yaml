@@ -4,7 +4,7 @@ domain: museum.customs.ru
 collection:
   id: customs
   slug: customs
-  name: Таможенная служба
+  name: Федеральная таможенная служба, 2017
 resources:
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/customs/museum.customs.ru-2017-05-10-9d0a9cb1/wpull.db
@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://museum.customs.ru
 created: '2017-05-10'
+status: собран
+status_id: collected

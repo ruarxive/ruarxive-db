@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://avbbank.ru
 created: '2014-05-08T22:56:24'
+status: собран
+status_id: collected

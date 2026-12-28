@@ -4,7 +4,7 @@ domain: mow.vkks.ru
 collection:
   id: sud
   slug: sud
-  name: Суды в РФ
+  name: Квалификационные коллегии судей, 2017
 resources:
 - name: mow.vkks.ru-2017-05-29-9fd1541f-meta.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/sud/mow.vkks.ru-2017-05-29-9fd1541f/mow.vkks.ru-2017-05-29-9fd1541f-meta.warc.gz
@@ -38,3 +38,5 @@ resources:
   extension: .db
 url: https://mow.vkks.ru
 created: '2017-05-29'
+status: собран
+status_id: collected

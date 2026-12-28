@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://job.sochi2014.com
 created: '2014-03-08T06:37:31'
+status: собран
+status_id: collected

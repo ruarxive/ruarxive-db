@@ -4,7 +4,7 @@ domain: old.kds.mosreg.ru.warc.gz
 collection:
   id: mosreg2014
   slug: mosreg2014
-  name: Региональное правительство Москвы 2014
+  name: 'Правительство Московской области: старые сайты ведомств'
 resources:
 - name: old.kds.mosreg.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect/mosreg2014/old.kds.mosreg.ru.warc.gz
@@ -14,3 +14,5 @@ resources:
   extension: .warc.gz
 url: https://old.kds.mosreg.ru.warc.gz
 created: '2017-05-06T10:07:59'
+status: собран
+status_id: collected

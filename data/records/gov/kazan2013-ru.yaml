@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://kazan2013.ru
 created: '2013-11-04T11:39:30'
+status: собран
+status_id: collected

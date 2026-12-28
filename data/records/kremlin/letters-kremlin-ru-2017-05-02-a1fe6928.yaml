@@ -10,12 +10,12 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/kremlin/letters.kremlin.ru-2017-05-02-a1fe6928/stop
   size: 0
   modified: '2017-05-02T21:59:31'
-  type: ''
+  type: service
 - name: tmp-wpull-resp_cb-qzs42t.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/kremlin/letters.kremlin.ru-2017-05-02-a1fe6928/temp/tmp-wpull-resp_cb-qzs42t.tmp
   size: 176
   modified: '2017-05-02T21:59:31'
-  type: ''
+  type: service
   extension: .tmp
 - name: data.mdb
   url: https://cdn.ruarxive.org/public/webcollect2017/kremlin/letters.kremlin.ru-2017-05-02-a1fe6928/dupes_db/data.mdb
@@ -49,3 +49,5 @@ resources:
   extension: .warc.gz
 url: https://letters.kremlin.ru
 created: '2017-05-02'
+status: собран
+status_id: collected

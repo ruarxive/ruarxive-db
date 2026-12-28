@@ -4,7 +4,7 @@ domain: memorial-nic.org
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: memorial-nic.org-2017-06-06-b5e1a01b.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/memorial/memorial-nic.org-2017-06-06-b5e1a01b/memorial-nic.org-2017-06-06-b5e1a01b.cdx
@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://memorial-nic.org
 created: '2017-06-06'
+status: собран
+status_id: collected

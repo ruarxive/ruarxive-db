@@ -38,3 +38,5 @@ resources:
   extension: .cdx
 url: https://28.rospotrebnadzor.ru
 created: '2017-05-13'
+status: собран
+status_id: collected

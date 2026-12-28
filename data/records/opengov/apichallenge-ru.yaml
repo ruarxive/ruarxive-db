@@ -4,7 +4,7 @@ domain: apichallenge.ru
 collection:
   id: opengov
   slug: opengov
-  name: Открытое правительство РФ
+  name: Открытое правительство, 2015
 resources:
 - name: apichallenge.ru.7z
   url: https://cdn.ruarxive.org/public/webcollect/opengov/apichallenge.ru/apichallenge.ru.7z
@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://apichallenge.ru
 created: '2015-04-03T14:05:34'
+status: собран
+status_id: collected

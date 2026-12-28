@@ -15,13 +15,28 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_garage
-  name: Искусство и культура
   slug: artculturemedia_garage
+  name: Медиа об искусстве и культуре (список музея «Гараж»)
 source:
   id: garage-museum
   name: Garage Museum
 priority: высокий
 resources:
-- type: storage
-  name: artprotest.org
-  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artprotest.org/
+- name: artprotest.org.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artprotest.org/artprotest.org.log
+  size: 5050048
+  modified: '2022-03-23T16:12:23'
+  type: wpull log
+  extension: .log
+- name: artprotest.org.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artprotest.org/artprotest.org.warc.gz
+  size: 341966238
+  modified: '2022-03-23T16:12:24'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-artprotest.org.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artprotest.org/sitearchive-artprotest.org.db
+  size: 14249984
+  modified: '2022-03-23T16:12:24'
+  type: wpull database
+  extension: .db

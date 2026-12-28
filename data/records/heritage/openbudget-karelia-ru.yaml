@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://openbudget.karelia.ru
 created: '2013-11-08T18:50:43'
+status: собран
+status_id: collected

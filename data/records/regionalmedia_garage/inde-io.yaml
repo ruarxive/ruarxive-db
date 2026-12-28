@@ -4,8 +4,8 @@ url: https://inde.io/
 domain: inde.io
 created: '2022-03-29T16:16:48.000Z'
 date: '2022-04-11T16:31:00.000Z'
-status: ожидает загрузки в хранилище
-status_id: awaiting-storage
+status: собран
+status_id: collected
 resource_type: сайт проекта
 resource_type_id: project-site
 reason: Сохранение культурного наследия
@@ -23,3 +23,28 @@ source:
   id: garage-museum
   name: Garage Museum
 priority: высокий
+resources:
+- name: inde.io.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/inde.io/inde.io.cdx
+  size: 40750911
+  modified: '2022-06-24T17:32:38.512251'
+  type: CDX
+  extension: .cdx
+- name: inde.io.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/inde.io/inde.io.log
+  size: 465352032
+  modified: '2022-06-24T17:35:16.000572'
+  type: wpull log
+  extension: .log
+- name: inde.io.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/inde.io/inde.io.warc.gz
+  size: 42183281379
+  modified: '2022-06-24T19:01:33.746681'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-inde.io.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/inde.io/sitearchive-inde.io.db
+  size: 54427648
+  modified: '2022-06-24T17:41:42.501518'
+  type: wpull database
+  extension: .db

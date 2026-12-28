@@ -4,7 +4,7 @@ domain: sztu.customs.ru
 collection:
   id: customs
   slug: customs
-  name: Таможенная служба
+  name: Федеральная таможенная служба, 2017
 resources:
 - name: data.mdb
   url: https://cdn.ruarxive.org/public/webcollect2017/customs/sztu.customs.ru-2017-05-10-f6363d3b/dupes_db/data.mdb
@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://sztu.customs.ru
 created: '2017-05-10'
+status: собран
+status_id: collected

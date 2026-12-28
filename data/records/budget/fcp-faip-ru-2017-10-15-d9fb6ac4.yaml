@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://fcp-faip.ru
 created: '2017-10-15'
+status: собран
+status_id: collected

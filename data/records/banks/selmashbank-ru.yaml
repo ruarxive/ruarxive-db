@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://selmashbank.ru
 created: '2014-05-09T15:05:22'
+status: собран
+status_id: collected

@@ -18,7 +18,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2025/armenia/armstat.am-2025-05-14-776a7ead/wpull.db-shm
   size: 32768
   modified: '2025-05-15T01:59:48'
-  type: ''
+  type: service
   extension: .db-shm
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2025/armenia/armstat.am-2025-05-14-776a7ead/wpull.db
@@ -30,7 +30,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2025/armenia/armstat.am-2025-05-14-776a7ead/wpull.db-wal
   size: 4742152
   modified: '2025-05-15T01:59:51'
-  type: ''
+  type: service
   extension: .db-wal
 - name: armstat.am-2025-05-14-776a7ead-00001.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2025/armenia/armstat.am-2025-05-14-776a7ead/armstat.am-2025-05-14-776a7ead-00001.warc.gz
@@ -66,37 +66,37 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2025/armenia/armstat.am-2025-05-14-776a7ead/temp/tmp-wpull-warcsesrsp-l0eqvgvk.tmp
   size: 0
   modified: '2025-05-15T01:59:51'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-lffiwewp.tmp
   url: https://cdn.ruarxive.org/public/webcollect2025/armenia/armstat.am-2025-05-14-776a7ead/temp/tmp-wpull-resp_cb-lffiwewp.tmp
   size: 0
   modified: '2025-05-15T01:59:52'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesrsp-poo39tlj.tmp
   url: https://cdn.ruarxive.org/public/webcollect2025/armenia/armstat.am-2025-05-14-776a7ead/temp/tmp-wpull-warcsesrsp-poo39tlj.tmp
   size: 60850176
   modified: '2025-05-15T02:00:02'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesreq-i38v092s.tmp
   url: https://cdn.ruarxive.org/public/webcollect2025/armenia/armstat.am-2025-05-14-776a7ead/temp/tmp-wpull-warcsesreq-i38v092s.tmp
   size: 378
   modified: '2025-05-15T01:34:20'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesreq-jhps7d69.tmp
   url: https://cdn.ruarxive.org/public/webcollect2025/armenia/armstat.am-2025-05-14-776a7ead/temp/tmp-wpull-warcsesreq-jhps7d69.tmp
   size: 372
   modified: '2025-05-15T01:59:51'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-myktguwl.tmp
   url: https://cdn.ruarxive.org/public/webcollect2025/armenia/armstat.am-2025-05-14-776a7ead/temp/tmp-wpull-resp_cb-myktguwl.tmp
   size: 60850176
   modified: '2025-05-15T02:00:02'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warc-47uzcd11.log.gz
   url: https://cdn.ruarxive.org/public/webcollect2025/armenia/armstat.am-2025-05-14-776a7ead/temp/tmp-wpull-warc-47uzcd11.log.gz

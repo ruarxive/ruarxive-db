@@ -8,6 +8,9 @@ collection_type: единовременная
 collection_date: '2022-03-14'
 reason: Высокая вероятность исчезновения связанная с блокировкой Роскомнадзором, решения
   авторов издания не продолжать их вести и тд.
+storage_paths:
+- webcollect2022/media2022/
+- webcollect2023/media/
 num_records: 25
 records:
 - id: agentura-ru

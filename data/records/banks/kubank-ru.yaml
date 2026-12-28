@@ -56,3 +56,5 @@ resources:
   extension: .xz
 url: https://kubank.ru
 created: '2014-05-08T22:30:35'
+status: собран
+status_id: collected

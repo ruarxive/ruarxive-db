@@ -32,3 +32,5 @@ resources:
   extension: .cdx
 url: https://r16.rosfinnadzor.ru
 created: '2016-05-03T09:57:45'
+status: собран
+status_id: collected

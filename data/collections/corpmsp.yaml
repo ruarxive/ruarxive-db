@@ -1,41 +1,57 @@
 id: corpmsp
 slug: corpmsp
 name: Корпорация "МСП"
+storage_paths:
+- webcollect2017/corpmsp/
 num_records: 7
 records:
 - id: conf-corpmsp-ru-2017-05-15-1aeb9e65
   name: conf.corpmsp.ru (2017-05-15)
   url: https://conf.corpmsp.ru
+  status: собран
+  status_id: collected
   created: '2017-05-15'
   domain: conf.corpmsp.ru
 - id: corpmsp-ru-2017-05-15-c530a4c4
   name: corpmsp.ru (2017-05-15)
   url: https://corpmsp.ru
+  status: собран
+  status_id: collected
   created: '2017-05-15'
   domain: corpmsp.ru
 - id: monitoring-corpmsp-ru-2017-05-15-83d5fff1
   name: monitoring.corpmsp.ru (2017-05-15)
   url: https://monitoring.corpmsp.ru
+  status: собран
+  status_id: collected
   created: '2017-05-15'
   domain: monitoring.corpmsp.ru
 - id: navigator-smbn-ru-2017-05-15-626c905c
   name: navigator.smbn.ru (2017-05-15)
   url: https://navigator.smbn.ru
+  status: собран
+  status_id: collected
   created: '2017-05-15'
   domain: navigator.smbn.ru
 - id: potok-smbn-ru-2017-05-15-aa838240
   name: potok.smbn.ru (2017-05-15)
   url: https://potok.smbn.ru
+  status: собран
+  status_id: collected
   created: '2017-05-15'
   domain: potok.smbn.ru
 - id: smbn-ru-2017-05-15-1c422072
   name: smbn.ru (2017-05-15)
   url: https://smbn.ru
+  status: собран
+  status_id: collected
   created: '2017-05-15'
   domain: smbn.ru
 - id: smeforum-ru-2017-05-15-09a6381e
   name: smeforum.ru (2017-05-15)
   url: https://smeforum.ru
+  status: собран
+  status_id: collected
   created: '2017-05-15'
   domain: smeforum.ru
 files:

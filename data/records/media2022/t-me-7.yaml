@@ -26,3 +26,6 @@ resources:
 - type: storage
   name: trv-science-telegram_2022-03-25.zip
   url: https://cdn.ruarxive.org/public/webcollect2022/media2022/trv-science.ru_telegram/trv-science-telegram_2022-03-25.zip
+  size: 1951560229
+  modified: '2022-03-28T14:16:27'
+  extension: .zip

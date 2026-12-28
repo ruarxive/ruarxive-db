@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://energomashbank.ru
 created: '2014-05-08T23:40:45'
+status: собран
+status_id: collected

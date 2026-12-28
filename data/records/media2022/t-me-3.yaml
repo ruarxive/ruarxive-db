@@ -24,6 +24,6 @@ source:
   name: Сообщество
 priority: высокий
 resources:
-- type: storage
+- type: folder
   name: tv2news1-telegram
   url: https://cdn.ruarxive.org/public/webcollect2023/media/tv2news1-telegram/

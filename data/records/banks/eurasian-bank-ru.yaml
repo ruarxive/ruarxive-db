@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://eurasian-bank.ru
 created: '2013-12-19T12:29:00'
+status: собран
+status_id: collected

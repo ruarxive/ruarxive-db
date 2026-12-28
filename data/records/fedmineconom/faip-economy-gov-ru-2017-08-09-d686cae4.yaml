@@ -4,7 +4,7 @@ domain: faip.economy.gov.ru
 collection:
   id: fedmineconom
   slug: fedmineconom
-  name: Министерство экономического развития РФ
+  name: Минэкономразвития России, 2017
 resources:
 - name: faip.economy.gov.ru-2017-08-09-d686cae4-00000.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/fedmineconom/faip.economy.gov.ru-2017-08-09-d686cae4/faip.economy.gov.ru-2017-08-09-d686cae4-00000.warc.gz
@@ -38,3 +38,5 @@ resources:
   extension: .db
 url: https://faip.economy.gov.ru
 created: '2017-08-09'
+status: собран
+status_id: collected

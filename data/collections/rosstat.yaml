@@ -4,6 +4,8 @@ name: Росстат
 description: Сайты Росстата и его территориальных органов
 reason: Планируемый вывод ЕМИСС из эксплуатации
 reason_url: https://t.me/ruarxive/159
+storage_paths:
+- webcollect2025/rosstat/
 num_records: 68
 records:
 - id: 10-rosstat-gov-ru-2025-05-14-92eb2f02

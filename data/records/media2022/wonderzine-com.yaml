@@ -23,3 +23,28 @@ source:
   id: community
   name: Сообщество
 priority: низкий
+resources:
+- name: sitearchive-wonderzine.com.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/wonderzine.com/sitearchive-wonderzine.com.db
+  size: 274022400
+  modified: '2022-04-12T15:42:29'
+  type: wpull database
+  extension: .db
+- name: wonderzine.com.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/wonderzine.com/wonderzine.com.cdx
+  size: 53000076
+  modified: '2022-04-12T15:42:25'
+  type: CDX
+  extension: .cdx
+- name: wonderzine.com.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/wonderzine.com/wonderzine.com.log
+  size: 821283232
+  modified: '2022-04-12T15:42:29'
+  type: wpull log
+  extension: .log
+- name: wonderzine.com.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/wonderzine.com/wonderzine.com.warc.gz
+  size: 10181702965
+  modified: '2022-04-12T15:42:25'
+  type: WARC
+  extension: .warc.gz

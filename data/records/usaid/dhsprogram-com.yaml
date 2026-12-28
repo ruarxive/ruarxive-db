@@ -12,7 +12,7 @@ format_id: warc
 collection:
   id: usaid
   slug: usaid
-  name: USAID
+  name: Программа DHS (USAID), 2025
 resources:
 - name: dhsprogram.com.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2025/usaid/dhsprogram.com/dhsprogram.com.warc.gz

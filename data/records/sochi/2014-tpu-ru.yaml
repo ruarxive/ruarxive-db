@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://2014.tpu.ru
 created: '2014-02-03T22:26:44'
+status: собран
+status_id: collected

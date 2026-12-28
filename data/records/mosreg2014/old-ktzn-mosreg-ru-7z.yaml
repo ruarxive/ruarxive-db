@@ -4,7 +4,7 @@ domain: old.ktzn.mosreg.ru.7z
 collection:
   id: mosreg2014
   slug: mosreg2014
-  name: Региональное правительство Москвы 2014
+  name: 'Правительство Московской области: старые сайты ведомств'
 resources:
 - name: old.ktzn.mosreg.ru.7z
   url: https://cdn.ruarxive.org/public/webcollect/mosreg2014/old.ktzn.mosreg.ru.7z
@@ -14,3 +14,5 @@ resources:
   extension: .7z
 url: https://old.ktzn.mosreg.ru.7z
 created: '2017-05-06T10:09:39'
+status: собран
+status_id: collected

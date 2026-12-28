@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://transparentbudget.ru
 created: '2013-12-13T02:04:45'
+status: собран
+status_id: collected

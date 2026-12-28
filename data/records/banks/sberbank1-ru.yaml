@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://sberbank1.ru
 created: '2014-05-15T07:09:47'
+status: собран
+status_id: collected

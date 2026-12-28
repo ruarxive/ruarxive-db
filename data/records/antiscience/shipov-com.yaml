@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://shipov.com
 created: '2013-12-14T07:40:06'
+status: собран
+status_id: collected

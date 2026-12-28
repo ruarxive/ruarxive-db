@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://mathesis.ru
 created: '2014-08-22T05:02:02'
+status: собран
+status_id: collected

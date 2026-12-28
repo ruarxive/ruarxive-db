@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://smart.mn.ru
 created: '2013-12-11T04:28:59'
+status: собран
+status_id: collected

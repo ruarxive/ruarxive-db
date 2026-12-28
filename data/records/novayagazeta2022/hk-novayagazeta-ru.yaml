@@ -28,6 +28,8 @@ resources:
 - type: WARC
   name: hk.novayagazeta.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/novayagazeta2022/hk.novayagazeta.ru/hk.novayagazeta.ru.warc.gz
-- type: WARC
-  name: hk.novayagazeta.ru.warc.gz
-  url: https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2022/novayagazeta2022/hk.novayagazeta.ru/hk.novayagazeta.ru.warc.gz
+  mirrors:
+  - https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2022/novayagazeta2022/hk.novayagazeta.ru/hk.novayagazeta.ru.warc.gz
+  size: 15886152
+  modified: '2022-03-03T21:57:55'
+  extension: .warc.gz

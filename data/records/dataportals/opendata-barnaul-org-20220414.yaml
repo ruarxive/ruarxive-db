@@ -7,7 +7,7 @@ date: '2022-04-14'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: opendata.barnaul.org.cdx
   url: https://cdn.ruarxive.org/public/dataportals/opendata.barnaul.org/2022-04-14/opendata.barnaul.org.cdx
@@ -33,3 +33,5 @@ resources:
   modified: '2022-04-13T16:56:11'
   type: ''
   extension: .db
+status: собран
+status_id: collected

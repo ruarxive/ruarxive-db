@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://apps.sputnik.ru
 created: '2018-02-05'
+status: собран
+status_id: collected

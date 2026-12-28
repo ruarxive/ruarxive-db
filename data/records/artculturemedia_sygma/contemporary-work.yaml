@@ -16,8 +16,8 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_sygma
-  name: Искусство и культура
   slug: artculturemedia_sygma
+  name: Медиа об искусстве и культуре (список syg.ma)
 source:
   id: sygma
   name: Syg.ma
@@ -26,3 +26,6 @@ resources:
 - type: WARC
   name: contemporary.work.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/contemporary.work/contemporary.work.warc.gz
+  size: 212805911
+  modified: '2022-03-31T16:57:00'
+  extension: .warc.gz

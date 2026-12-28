@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://energobusiness.com
 created: '2014-03-26T10:15:37'
+status: собран
+status_id: collected

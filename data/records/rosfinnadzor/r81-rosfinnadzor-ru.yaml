@@ -32,3 +32,5 @@ resources:
   extension: .log
 url: https://r81.rosfinnadzor.ru
 created: '2016-05-05T20:04:07'
+status: собран
+status_id: collected

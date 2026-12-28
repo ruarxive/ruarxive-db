@@ -16,12 +16,12 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/koptevo.mos.ru-2017-09-15-7ebe416c/stop
   size: 0
   modified: '2017-09-19T12:59:33'
-  type: ''
+  type: service
 - name: tmp-wpull-resp_cb-u75va4.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/koptevo.mos.ru-2017-09-15-7ebe416c/temp/tmp-wpull-resp_cb-u75va4.tmp
   size: 139119
   modified: '2017-09-19T12:59:33'
-  type: ''
+  type: service
   extension: .tmp
 - name: koptevo.mos.ru-2017-09-15-7ebe416c.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/koptevo.mos.ru-2017-09-15-7ebe416c/koptevo.mos.ru-2017-09-15-7ebe416c.cdx
@@ -49,3 +49,5 @@ resources:
   extension: .warc.gz
 url: https://koptevo.mos.ru
 created: '2017-09-15'
+status: собран
+status_id: collected

@@ -28,6 +28,8 @@ resources:
 - type: WARC
   name: schoolnano.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2021/rusnano2021/schoolnano.ru/schoolnano.ru.warc.gz
-- type: WARC
-  name: schoolnano.ru.warc.gz
-  url: https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2021/rusnano2021/schoolnano.ru/schoolnano.ru.warc.gz
+  mirrors:
+  - https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2021/rusnano2021/schoolnano.ru/schoolnano.ru.warc.gz
+  size: 1860827926
+  modified: '2021-11-29T12:39:02'
+  extension: .warc.gz

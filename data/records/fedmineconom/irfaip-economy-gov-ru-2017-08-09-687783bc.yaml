@@ -4,7 +4,7 @@ domain: irfaip.economy.gov.ru
 collection:
   id: fedmineconom
   slug: fedmineconom
-  name: Министерство экономического развития РФ
+  name: Минэкономразвития России, 2017
 resources:
 - name: irfaip.economy.gov.ru-2017-08-09-687783bc-meta.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/fedmineconom/irfaip.economy.gov.ru-2017-08-09-687783bc/irfaip.economy.gov.ru-2017-08-09-687783bc-meta.warc.gz
@@ -50,3 +50,5 @@ resources:
   extension: .cdx
 url: https://irfaip.economy.gov.ru
 created: '2017-08-09'
+status: собран
+status_id: collected

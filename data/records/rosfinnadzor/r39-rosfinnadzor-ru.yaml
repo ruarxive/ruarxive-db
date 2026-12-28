@@ -32,3 +32,5 @@ resources:
   extension: .log
 url: https://r39.rosfinnadzor.ru
 created: '2016-05-04T11:17:40'
+status: собран
+status_id: collected

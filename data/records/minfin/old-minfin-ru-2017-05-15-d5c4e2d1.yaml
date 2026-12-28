@@ -4,7 +4,7 @@ domain: old.minfin.ru
 collection:
   id: minfin
   slug: minfin
-  name: Министерство финансов РФ
+  name: Минфин России, 2017
 resources:
 - name: old.minfin.ru-2017-05-15-d5c4e2d1-00003.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/minfin/old.minfin.ru-2017-05-15-d5c4e2d1/old.minfin.ru-2017-05-15-d5c4e2d1-00003.warc.gz
@@ -34,7 +34,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/minfin/old.minfin.ru-2017-05-15-d5c4e2d1/temp/tmp-wpull-resp_cb-u3kmcd.tmp
   size: 63198
   modified: '2017-05-16T18:01:04'
-  type: ''
+  type: service
   extension: .tmp
 - name: data.mdb
   url: https://cdn.ruarxive.org/public/webcollect2017/minfin/old.minfin.ru-2017-05-15-d5c4e2d1/dupes_db/data.mdb
@@ -52,7 +52,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/minfin/old.minfin.ru-2017-05-15-d5c4e2d1/stop
   size: 0
   modified: '2017-05-16T18:01:03'
-  type: ''
+  type: service
 - name: old.minfin.ru-2017-05-15-d5c4e2d1-00004.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/minfin/old.minfin.ru-2017-05-15-d5c4e2d1/old.minfin.ru-2017-05-15-d5c4e2d1-00004.warc.gz
   size: 2471676776
@@ -73,3 +73,5 @@ resources:
   extension: .warc.gz
 url: https://old.minfin.ru
 created: '2017-05-15'
+status: собран
+status_id: collected

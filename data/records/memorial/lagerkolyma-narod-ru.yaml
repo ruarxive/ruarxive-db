@@ -4,7 +4,7 @@ domain: lagerkolyma.narod.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: www.lagerkolyma.narod.ru.log.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/www.lagerkolyma.narod.ru/www.lagerkolyma.narod.ru.log.xz
@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://lagerkolyma.narod.ru
 created: '2013-12-30T12:38:12'
+status: собран
+status_id: collected

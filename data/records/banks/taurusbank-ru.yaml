@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://taurusbank.ru
 created: '2014-05-12T22:47:20'
+status: собран
+status_id: collected

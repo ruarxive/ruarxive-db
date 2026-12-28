@@ -38,3 +38,5 @@ resources:
   extension: .db
 url: https://xn--2017-43dma2cjij0b9af0v.xn--p1ai
 created: '2017-09-07'
+status: собран
+status_id: collected

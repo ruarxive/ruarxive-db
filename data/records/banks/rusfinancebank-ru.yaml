@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://rusfinancebank.ru
 created: '2013-12-17T23:15:04'
+status: собран
+status_id: collected

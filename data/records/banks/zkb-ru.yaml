@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://zkb.ru
 created: '2014-05-12T16:22:09'
+status: собран
+status_id: collected

@@ -4,7 +4,7 @@ domain: sea.customs.ru
 collection:
   id: customs
   slug: customs
-  name: Таможенная служба
+  name: Федеральная таможенная служба, 2017
 resources:
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/customs/sea.customs.ru-2017-05-10-8d9176fc/wpull.db
@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://sea.customs.ru
 created: '2017-05-10'
+status: собран
+status_id: collected

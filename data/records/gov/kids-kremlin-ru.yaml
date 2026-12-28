@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://kids.kremlin.ru
 created: '2013-10-04T10:07:46'
+status: собран
+status_id: collected

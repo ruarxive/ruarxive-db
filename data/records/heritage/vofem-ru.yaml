@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://vofem.ru
 created: '2014-08-23T11:33:30'
+status: собран
+status_id: collected

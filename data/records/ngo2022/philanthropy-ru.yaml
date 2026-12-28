@@ -23,3 +23,22 @@ source:
   id: community
   name: Сообщество
 priority: высокий
+resources:
+- name: philanthropy.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/ngo2022/philanthropy.ru/philanthropy.ru.log
+  size: 80018194
+  modified: '2022-03-29T18:33:16'
+  type: wpull log
+  extension: .log
+- name: philanthropy.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/ngo2022/philanthropy.ru/philanthropy.ru.warc.gz
+  size: 8220577909
+  modified: '2022-03-29T18:33:21'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-philanthropy.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/ngo2022/philanthropy.ru/sitearchive-philanthropy.ru.db
+  size: 389124096
+  modified: '2022-03-29T18:33:21'
+  type: wpull database
+  extension: .db

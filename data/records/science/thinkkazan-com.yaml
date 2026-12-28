@@ -23,3 +23,28 @@ source:
   id: community
   name: Сообщество
 priority: низкий
+resources:
+- name: sitearchive-thinkkazan.com.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/thinkkazan.com/sitearchive-thinkkazan.com.db
+  size: 278528
+  modified: '2022-04-05T08:02:56'
+  type: wpull database
+  extension: .db
+- name: thinkkazan.com.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/thinkkazan.com/thinkkazan.com.cdx
+  size: 176262
+  modified: '2022-04-05T08:02:56'
+  type: CDX
+  extension: .cdx
+- name: thinkkazan.com.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/thinkkazan.com/thinkkazan.com.log
+  size: 10514
+  modified: '2022-04-05T08:25:00'
+  type: wpull log
+  extension: .log
+- name: thinkkazan.com.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/thinkkazan.com/thinkkazan.com.warc.gz
+  size: 22534682
+  modified: '2022-04-05T08:25:00'
+  type: WARC
+  extension: .warc.gz

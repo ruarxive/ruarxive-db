@@ -12,13 +12,28 @@ reason: Сайт остановил работу
 reason_id: site-stopped
 collection:
   id: artculturemedia_garage
-  name: Искусство и культура
   slug: artculturemedia_garage
+  name: Медиа об искусстве и культуре (список музея «Гараж»)
 source:
   id: garage-museum
   name: Garage Museum
 priority: высокий
 resources:
-- type: storage
-  name: kultpro.ru
-  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/kultpro.ru/
+- name: kultpro.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/kultpro.ru/kultpro.ru.log
+  size: 267
+  modified: '2022-03-22T11:28:20'
+  type: wpull log
+  extension: .log
+- name: kultpro.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/kultpro.ru/kultpro.ru.warc.gz
+  size: 2227335849
+  modified: '2022-03-22T11:28:20'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-kultpro.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/kultpro.ru/sitearchive-kultpro.ru.db
+  size: 9027584
+  modified: '2022-03-22T01:53:04'
+  type: wpull database
+  extension: .db

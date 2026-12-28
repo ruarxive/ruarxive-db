@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://federalspace.ru
 created: '2016-05-16T14:41:59'
+status: собран
+status_id: collected

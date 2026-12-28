@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://djstocks.ru
 created: '2013-12-11T06:16:14'
+status: собран
+status_id: collected

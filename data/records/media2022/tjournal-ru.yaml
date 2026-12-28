@@ -27,3 +27,6 @@ resources:
 - type: WARC
   name: tjournal.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/media2022/tjournal.ru/tjournal.ru.warc.gz
+  size: 7707720720
+  modified: '2022-03-22T23:14:05'
+  extension: .warc.gz

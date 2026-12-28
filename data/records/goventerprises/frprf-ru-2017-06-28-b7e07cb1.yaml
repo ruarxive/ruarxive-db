@@ -40,12 +40,14 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/goventerprises/frprf.ru-2017-06-28-b7e07cb1/stop
   size: 0
   modified: '2017-07-02T20:02:19'
-  type: ''
+  type: service
 - name: tmp-wpull-resp_cb-04d5mv.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/goventerprises/frprf.ru-2017-06-28-b7e07cb1/temp/tmp-wpull-resp_cb-04d5mv.tmp
   size: 55294
   modified: '2017-07-02T20:02:18'
-  type: ''
+  type: service
   extension: .tmp
 url: https://frprf.ru
 created: '2017-06-28'
+status: собран
+status_id: collected

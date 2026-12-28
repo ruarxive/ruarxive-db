@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://daletbank.ru
 created: '2013-12-19T09:44:08'
+status: собран
+status_id: collected

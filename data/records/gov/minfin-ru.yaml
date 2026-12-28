@@ -80,3 +80,5 @@ resources:
   extension: .xz
 url: https://minfin.ru
 created: '2015-01-13T17:30:56'
+status: собран
+status_id: collected

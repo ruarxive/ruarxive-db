@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://fskn.rkomi.ru
 created: '2016-06-02T05:31:24'
+status: собран
+status_id: collected

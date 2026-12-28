@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://eao.arbitr.ru
 created: '2014-08-02T20:31:02'
+status: собран
+status_id: collected

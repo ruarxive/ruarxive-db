@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://vtb24.ru
 created: '2014-05-25T10:40:42'
+status: собран
+status_id: collected

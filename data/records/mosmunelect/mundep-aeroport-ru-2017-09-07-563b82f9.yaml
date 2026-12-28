@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://mundep-aeroport.ru
 created: '2017-09-07'
+status: собран
+status_id: collected

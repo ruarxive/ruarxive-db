@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://z-bank.ru
 created: '2013-12-31T09:23:03'
+status: собран
+status_id: collected

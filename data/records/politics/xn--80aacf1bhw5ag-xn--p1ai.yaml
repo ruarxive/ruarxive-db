@@ -4,7 +4,7 @@ domain: xn--80aacf1bhw5ag.xn--p1ai
 collection:
   id: politics
   slug: politics
-  name: Политика
+  name: Политические партии и движения
 resources:
 - name: xn--80aacf1bhw5ag.xn--p1ai.7z.007
   url: https://cdn.ruarxive.org/public/webcollect/politics/xn--80aacf1bhw5ag.xn--p1ai/xn--80aacf1bhw5ag.xn--p1ai.7z.007
@@ -74,3 +74,5 @@ resources:
   extension: .cdx
 url: https://xn--80aacf1bhw5ag.xn--p1ai
 created: '2016-05-06T17:38:07'
+status: собран
+status_id: collected

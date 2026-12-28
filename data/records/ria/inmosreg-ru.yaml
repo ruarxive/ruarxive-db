@@ -44,3 +44,5 @@ resources:
   extension: .xz
 url: https://inmosreg.ru
 created: '2013-12-23T08:24:17'
+status: собран
+status_id: collected

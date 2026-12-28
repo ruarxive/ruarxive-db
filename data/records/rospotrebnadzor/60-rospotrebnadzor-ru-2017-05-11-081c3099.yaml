@@ -34,7 +34,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/rospotrebnadzor/60.rospotrebnadzor.ru-2017-05-11-081c3099/stop
   size: 0
   modified: '2017-05-13T04:55:22'
-  type: ''
+  type: service
 - name: 60.rospotrebnadzor.ru-2017-05-11-081c3099-meta.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/rospotrebnadzor/60.rospotrebnadzor.ru-2017-05-11-081c3099/60.rospotrebnadzor.ru-2017-05-11-081c3099-meta.warc.gz
   size: 3796303
@@ -45,7 +45,9 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/rospotrebnadzor/60.rospotrebnadzor.ru-2017-05-11-081c3099/temp/tmp-wpull-resp_cb-xi9wvf.tmp
   size: 183
   modified: '2017-05-13T04:56:03'
-  type: ''
+  type: service
   extension: .tmp
 url: https://60.rospotrebnadzor.ru
 created: '2017-05-11'
+status: собран
+status_id: collected

@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://talisman.sochi2014.com
 created: '2014-03-08T06:41:06'
+status: собран
+status_id: collected

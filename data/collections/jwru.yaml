@@ -1,26 +1,36 @@
 id: jwru
 slug: jwru
 name: Свидетели Иеговы
+storage_paths:
+- webcollect2017/jwru/
 num_records: 4
 records:
 - id: jw-org-livejournal-com-2017-04-21-611cbd01
   name: jw-org.livejournal.com (2017-04-21)
   url: https://jw-org.livejournal.com
+  status: собран
+  status_id: collected
   created: '2017-04-21'
   domain: jw-org.livejournal.com
 - id: jw-ru-blogspot-ru-2017-04-21-8bda07e8
   name: jw-ru.blogspot.ru (2017-04-21)
   url: https://jw-ru.blogspot.ru
+  status: собран
+  status_id: collected
   created: '2017-04-21'
   domain: jw-ru.blogspot.ru
 - id: jw-russia-org-2017-04-21-14ee1e81
   name: jw-russia.org (2017-04-21)
   url: https://jw-russia.org
+  status: собран
+  status_id: collected
   created: '2017-04-21'
   domain: jw-russia.org
 - id: jwww-ru-2017-04-21-5e19af37
   name: jwww.ru (2017-04-21)
   url: https://jwww.ru
+  status: собран
+  status_id: collected
   created: '2017-04-21'
   domain: jwww.ru
 files:

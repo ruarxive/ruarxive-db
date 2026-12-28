@@ -7,7 +7,7 @@ date: '2012-08-20'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: dbfreader.py
   url: https://cdn.ruarxive.org/public/datacollect/fias.nalog.ru/20120820/dbfreader.py
@@ -39,3 +39,5 @@ resources:
   modified: '2013-09-14T06:01:48'
   type: ''
   extension: .txt
+status: собран
+status_id: collected

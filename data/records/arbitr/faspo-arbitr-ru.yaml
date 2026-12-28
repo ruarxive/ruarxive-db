@@ -44,3 +44,5 @@ resources:
   extension: .xz
 url: https://faspo.arbitr.ru
 created: '2014-07-31T21:34:30'
+status: собран
+status_id: collected

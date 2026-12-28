@@ -48,11 +48,11 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/www.rosstat.gov.ru-2025-05-20-fb7f90af/wpull.db-shm
   size: 32768
   modified: '2025-05-20T21:01:47'
-  type: ''
+  type: service
   extension: .db-shm
 - name: wpull.db-wal
   url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/www.rosstat.gov.ru-2025-05-20-fb7f90af/wpull.db-wal
   size: 4128272
   modified: '2025-05-20T21:01:53'
-  type: ''
+  type: service
   extension: .db-wal

@@ -64,6 +64,8 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/grants/home-_data-preservation-preserved-russia-grants-grantsurls.txt-2017-04-13-d5f62d4d/input_file
   size: 694
   modified: '2017-04-13T13:10:55'
-  type: ''
+  type: service
 url: https://data-preservation-preserved-russia-grants-grantsurls.txt
 created: '2017-04-13'
+status: собран
+status_id: collected

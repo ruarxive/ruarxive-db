@@ -12,19 +12,19 @@ format_id: warc
 collection:
   id: opendata
   slug: opendata
-  name: Порталы открытых данных 2024
+  name: Порталы открытых данных, март 2024
 resources:
 - name: sitearchive-opendata.49gov.ru.db-shm
   url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.49gov.ru/sitearchive-opendata.49gov.ru.db-shm
   size: 32768
   modified: '2024-03-28T11:36:15'
-  type: ''
+  type: service
   extension: .db-shm
 - name: sitearchive-opendata.49gov.ru.db-wal
   url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.49gov.ru/sitearchive-opendata.49gov.ru.db-wal
   size: 7197672
   modified: '2024-03-28T11:36:20'
-  type: ''
+  type: service
   extension: .db-wal
 - name: sitearchive-opendata.49gov.ru.db
   url: https://cdn.ruarxive.org/public/webcollect2024/opendata/opendata.49gov.ru/sitearchive-opendata.49gov.ru.db

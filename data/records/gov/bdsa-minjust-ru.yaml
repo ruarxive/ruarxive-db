@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://bdsa.minjust.ru
 created: '2013-11-04T12:52:58'
+status: собран
+status_id: collected

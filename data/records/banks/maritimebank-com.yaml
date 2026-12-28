@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://maritimebank.com
 created: '2014-05-09T16:07:58'
+status: собран
+status_id: collected

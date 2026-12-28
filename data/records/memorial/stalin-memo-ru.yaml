@@ -4,7 +4,7 @@ domain: stalin.memo.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: stalin.memo.ru.cdx.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/stalin.memo.ru/stalin.memo.ru.cdx.xz
@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://stalin.memo.ru
 created: '2013-10-21T18:14:58'
+status: собран
+status_id: collected

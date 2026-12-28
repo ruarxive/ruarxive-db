@@ -10,24 +10,24 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/science/biblio.dissernet.org-2017-04-17-4fcf28e3/stop
   size: 0
   modified: '2017-04-22T09:07:05'
-  type: ''
+  type: service
 - name: tmp-wpull-resp_cb-obyqpjdo.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/science/biblio.dissernet.org-2017-04-17-4fcf28e3/temp/tmp-wpull-resp_cb-obyqpjdo.tmp
   size: 25388
   modified: '2017-04-22T09:07:07'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesrsp-z1ve4byh.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/science/biblio.dissernet.org-2017-04-17-4fcf28e3/temp/tmp-wpull-warcsesrsp-z1ve4byh.tmp
   size: 0
   modified: '2017-04-22T09:07:05'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesreq-jb8x5yr2.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/science/biblio.dissernet.org-2017-04-17-4fcf28e3/temp/tmp-wpull-warcsesreq-jb8x5yr2.tmp
   size: 449
   modified: '2017-04-22T09:07:05'
-  type: ''
+  type: service
   extension: .tmp
 - name: biblio.dissernet.org-2017-04-17-4fcf28e3.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/science/biblio.dissernet.org-2017-04-17-4fcf28e3/biblio.dissernet.org-2017-04-17-4fcf28e3.cdx
@@ -61,3 +61,5 @@ resources:
   extension: .db
 url: https://biblio.dissernet.org
 created: '2017-04-17'
+status: собран
+status_id: collected

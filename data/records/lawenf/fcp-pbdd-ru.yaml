@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://fcp-pbdd.ru
 created: '2014-01-30T23:20:23'
+status: собран
+status_id: collected

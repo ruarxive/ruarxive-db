@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://ksgp-cis.ru
 created: '2014-01-21T19:53:37'
+status: собран
+status_id: collected

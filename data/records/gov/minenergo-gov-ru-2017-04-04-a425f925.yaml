@@ -812,3 +812,5 @@ resources:
   extension: .warc.gz
 url: https://minenergo.gov.ru
 created: '2017-04-04'
+status: собран
+status_id: collected

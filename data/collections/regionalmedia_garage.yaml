@@ -2,13 +2,15 @@ id: regionalmedia_garage
 slug: regionalmedia_garage
 name: Региональные медиа
 created: '2022-03-29T16:19:40.000Z'
+storage_paths:
+- webcollect2022/culture2022/
 num_records: 11
 records:
 - id: inde-io
   name: Интернет-журнал Инде (Казань)
   url: https://inde.io/
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T16:16:48.000Z'
   domain: inde.io
 - id: kavkaz-uzel-eu

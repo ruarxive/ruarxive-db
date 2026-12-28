@@ -15,13 +15,28 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_garage
-  name: Искусство и культура
   slug: artculturemedia_garage
+  name: Медиа об искусстве и культуре (список музея «Гараж»)
 source:
   id: garage-museum
   name: Garage Museum
 priority: высокий
 resources:
-- type: storage
-  name: stengazeta.net
-  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/stengazeta.net/
+- name: sitearchive-stengazeta.net.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/stengazeta.net/sitearchive-stengazeta.net.db
+  size: 11153408
+  modified: '2022-03-24T15:51:47'
+  type: wpull database
+  extension: .db
+- name: stengazeta.net.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/stengazeta.net/stengazeta.net.log
+  size: 12547946
+  modified: '2022-03-24T15:51:46'
+  type: wpull log
+  extension: .log
+- name: stengazeta.net.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/stengazeta.net/stengazeta.net.warc.gz
+  size: 2198336560
+  modified: '2022-03-24T15:51:47'
+  type: WARC
+  extension: .warc.gz

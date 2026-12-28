@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://newsarmenia.ru
 created: '2013-12-11T09:11:20'
+status: собран
+status_id: collected

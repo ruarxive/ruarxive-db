@@ -4,7 +4,7 @@ domain: pkk.memo.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: pkk.memo.ru.log.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/pkk.memo.ru/pkk.memo.ru.log.xz
@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://pkk.memo.ru
 created: '2013-10-27T17:28:25'
+status: собран
+status_id: collected

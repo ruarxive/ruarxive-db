@@ -4,8 +4,8 @@ url: https://theblueprint.ru/culture
 domain: theblueprint.ru
 created: '2022-03-29T16:16:48.000Z'
 date: '2022-04-05T14:22:00.000Z'
-status: ожидает загрузки в хранилище
-status_id: awaiting-storage
+status: собран
+status_id: collected
 resource_type: сайт проекта
 resource_type_id: project-site
 reason: Сохранение культурного наследия
@@ -17,8 +17,27 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_garage
-  name: Искусство и культура
   slug: artculturemedia_garage
+  name: Медиа об искусстве и культуре (список музея «Гараж»)
 source:
   id: garage-museum
   name: Garage Museum
+resources:
+- name: theblueprint.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/theblueprint.ru/theblueprint.ru.cdx
+  size: 627500
+  modified: '2022-05-11T20:11:32.189195'
+  type: CDX
+  extension: .cdx
+- name: theblueprint.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/theblueprint.ru/theblueprint.ru.log
+  size: 315
+  modified: '2022-05-11T20:11:32.229217'
+  type: wpull log
+  extension: .log
+- name: theblueprint.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/theblueprint.ru/theblueprint.ru.warc.gz
+  size: 891427381
+  modified: '2022-05-11T20:14:25.869566'
+  type: WARC
+  extension: .warc.gz

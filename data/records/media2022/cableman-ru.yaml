@@ -24,3 +24,28 @@ source:
   id: community
   name: Сообщество
 priority: средний
+resources:
+- name: cableman.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/cableman.ru/cableman.ru.cdx
+  size: 32324308
+  modified: '2022-04-02T19:40:14'
+  type: CDX
+  extension: .cdx
+- name: cableman.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/cableman.ru/cableman.ru.log
+  size: 32079232
+  modified: '2022-04-04T06:48:15'
+  type: wpull log
+  extension: .log
+- name: cableman.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/cableman.ru/cableman.ru.warc.gz
+  size: 9418652716
+  modified: '2022-04-04T06:48:16'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-cableman.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/cableman.ru/sitearchive-cableman.ru.db
+  size: 756252672
+  modified: '2022-04-04T06:48:16'
+  type: wpull database
+  extension: .db

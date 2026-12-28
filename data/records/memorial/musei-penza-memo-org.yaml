@@ -4,7 +4,7 @@ domain: musei.penza-memo.org
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: musei.penza-memo.org.log.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/musei.penza-memo.org/musei.penza-memo.org.log.xz
@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://musei.penza-memo.org
 created: '2014-08-16T22:29:52'
+status: собран
+status_id: collected

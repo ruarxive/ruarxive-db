@@ -23,3 +23,22 @@ source:
   id: community
   name: Сообщество
 priority: высокий
+resources:
+- name: blago.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/ngo2022/blago.ru/blago.ru.log
+  size: 4546730
+  modified: '2022-03-29T21:07:04'
+  type: wpull log
+  extension: .log
+- name: blago.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/ngo2022/blago.ru/blago.ru.warc.gz
+  size: 6664582101
+  modified: '2022-03-29T21:07:05'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-blago.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/ngo2022/blago.ru/sitearchive-blago.ru.db
+  size: 265474048
+  modified: '2022-03-29T21:07:05'
+  type: wpull database
+  extension: .db

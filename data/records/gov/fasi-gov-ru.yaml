@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://fasi.gov.ru
 created: '2013-10-23T14:16:52'
+status: собран
+status_id: collected

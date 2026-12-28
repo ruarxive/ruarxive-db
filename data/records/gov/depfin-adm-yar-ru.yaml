@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://depfin.adm.yar.ru
 created: '2013-10-11T06:43:30'
+status: собран
+status_id: collected

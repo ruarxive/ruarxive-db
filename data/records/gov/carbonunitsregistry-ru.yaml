@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://carbonunitsregistry.ru
 created: '2013-10-02T15:20:22'
+status: собран
+status_id: collected

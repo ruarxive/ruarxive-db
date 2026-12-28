@@ -4,7 +4,7 @@ domain: cektu.customs.ru
 collection:
   id: customs
   slug: customs
-  name: Таможенная служба
+  name: Федеральная таможенная служба, 2017
 resources:
 - name: cektu.customs.ru-2017-05-10-d6501127.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/customs/cektu.customs.ru-2017-05-10-d6501127/cektu.customs.ru-2017-05-10-d6501127.cdx
@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://cektu.customs.ru
 created: '2017-05-10'
+status: собран
+status_id: collected

@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://perspektiva.oprf.ru
 created: '2017-05-07'
+status: собран
+status_id: collected

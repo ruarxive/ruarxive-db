@@ -38,3 +38,5 @@ resources:
   extension: .xz
 url: https://sp-bank.ru
 created: '2013-12-17T17:20:46'
+status: собран
+status_id: collected

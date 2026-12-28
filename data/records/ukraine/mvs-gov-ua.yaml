@@ -4,7 +4,7 @@ domain: mvs.gov.ua
 collection:
   id: ukraine
   slug: ukraine
-  name: Украина
+  name: Государственные органы Украины, 2014
 resources:
 - name: mvs.gov.ua.log.xz
   url: https://cdn.ruarxive.org/public/webcollect/ukraine/mvs.gov.ua/mvs.gov.ua.log.xz
@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://mvs.gov.ua
 created: '2014-02-22T16:28:15'
+status: собран
+status_id: collected

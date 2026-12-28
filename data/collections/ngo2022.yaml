@@ -2,6 +2,8 @@ id: ngo2022
 slug: ngo2022
 name: НКО 2022
 created: '2022-03-25T07:16:39.000Z'
+storage_paths:
+- webcollect2022/ngo2022/
 num_records: 9
 records:
 - id: alfa-endo-ru

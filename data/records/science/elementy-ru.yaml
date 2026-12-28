@@ -26,3 +26,5 @@ resources:
   extension: .7z
 url: https://elementy.ru
 created: '2015-06-02T08:43:01'
+status: собран
+status_id: collected

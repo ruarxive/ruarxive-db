@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://vyborg-bank.ru
 created: '2014-05-13T09:54:59'
+status: собран
+status_id: collected

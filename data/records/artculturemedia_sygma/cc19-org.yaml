@@ -4,8 +4,8 @@ url: https://cc19.org
 domain: cc19.org
 created: '2022-03-29T15:43:19.000Z'
 date: '2022-04-11T16:02:00.000Z'
-status: ожидает загрузки в хранилище
-status_id: awaiting-storage
+status: собран
+status_id: collected
 resource_type: сайт проекта
 resource_type_id: project-site
 reason: Центр культуры и реформируемая институция
@@ -17,9 +17,34 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_sygma
-  name: Искусство и культура
   slug: artculturemedia_sygma
+  name: Медиа об искусстве и культуре (список syg.ma)
 source:
   id: sygma
   name: Syg.ma
 priority: высокий
+resources:
+- name: cc19.org.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/cc19.org/cc19.org.cdx
+  size: 2690919
+  modified: '2022-06-24T16:37:00.020747'
+  type: CDX
+  extension: .cdx
+- name: cc19.org.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/cc19.org/cc19.org.log
+  size: 30014657
+  modified: '2022-06-24T16:37:07.119292'
+  type: wpull log
+  extension: .log
+- name: cc19.org.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/cc19.org/cc19.org.warc.gz
+  size: 3078079825
+  modified: '2022-06-24T16:47:44.387861'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-cc19.org.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/cc19.org/sitearchive-cc19.org.db
+  size: 3354624
+  modified: '2022-06-24T16:47:45.803787'
+  type: wpull database
+  extension: .db

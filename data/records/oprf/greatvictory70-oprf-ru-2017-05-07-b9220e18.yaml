@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://greatvictory70.oprf.ru
 created: '2017-05-07'
+status: собран
+status_id: collected

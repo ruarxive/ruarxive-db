@@ -44,3 +44,5 @@ resources:
   extension: .csv
 url: https://akademrusbank.ru
 created: '2014-05-12T16:15:09'
+status: собран
+status_id: collected

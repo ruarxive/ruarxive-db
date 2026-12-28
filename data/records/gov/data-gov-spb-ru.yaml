@@ -44,3 +44,5 @@ resources:
   extension: .7z
 url: https://data.gov.spb.ru
 created: '2017-02-21T15:53:01'
+status: собран
+status_id: collected

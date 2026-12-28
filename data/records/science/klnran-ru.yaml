@@ -23,3 +23,28 @@ source:
   id: community
   name: Сообщество
 priority: низкий
+resources:
+- name: klnran.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/klnran.ru/klnran.ru.cdx
+  size: 416443
+  modified: '2022-04-05T06:18:00'
+  type: CDX
+  extension: .cdx
+- name: klnran.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/klnran.ru/klnran.ru.log
+  size: 5392564
+  modified: '2022-04-05T06:23:24'
+  type: wpull log
+  extension: .log
+- name: klnran.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/klnran.ru/klnran.ru.warc.gz
+  size: 75349052
+  modified: '2022-04-05T06:23:24'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-klnran.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/klnran.ru/sitearchive-klnran.ru.db
+  size: 548864
+  modified: '2022-04-05T06:18:00'
+  type: wpull database
+  extension: .db

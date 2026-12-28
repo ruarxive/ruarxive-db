@@ -76,19 +76,19 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/govprojects/publication.pravo.gov.ru-2017-06-29-1aaa7dd9/temp/tmp-wpull-resp_cb-wkd23l.tmp
   size: 12288
   modified: '2017-07-29T03:34:31'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesreq-i040cg.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/govprojects/publication.pravo.gov.ru-2017-06-29-1aaa7dd9/temp/tmp-wpull-warcsesreq-i040cg.tmp
   size: 647
   modified: '2017-07-29T03:34:31'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesrsp-tsrb29.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/govprojects/publication.pravo.gov.ru-2017-06-29-1aaa7dd9/temp/tmp-wpull-warcsesrsp-tsrb29.tmp
   size: 16384
   modified: '2017-07-29T03:34:32'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warc-wyirfo.log.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/govprojects/publication.pravo.gov.ru-2017-06-29-1aaa7dd9/temp/tmp-wpull-warc-wyirfo.log.gz
@@ -142,7 +142,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/govprojects/publication.pravo.gov.ru-2017-06-29-1aaa7dd9/publication.pravo.gov.ru-2017-06-29-1aaa7dd9-meta.warc.gz-wpullinc
   size: 0
   modified: '2017-07-29T03:34:33'
-  type: ''
+  type: service
   extension: .gz-wpullinc
 - name: publication.pravo.gov.ru-2017-06-29-1aaa7dd9-00010.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/govprojects/publication.pravo.gov.ru-2017-06-29-1aaa7dd9/publication.pravo.gov.ru-2017-06-29-1aaa7dd9-00010.warc.gz
@@ -158,3 +158,5 @@ resources:
   extension: .warc.gz
 url: https://publication.pravo.gov.ru
 created: '2017-06-29'
+status: собран
+status_id: collected

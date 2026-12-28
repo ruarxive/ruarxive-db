@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://gelbank.ru
 created: '2014-05-13T09:58:26'
+status: собран
+status_id: collected

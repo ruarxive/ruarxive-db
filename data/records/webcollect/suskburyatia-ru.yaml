@@ -4,7 +4,7 @@ domain: suskburyatia.ru.7z
 collection:
   id: webcollect
   slug: webcollect
-  name: Архивные коллекции файлов (httrack)
+  name: Зеркала сайтов (HTTrack), 2010–2013
 resources:
 - name: suskburyatia.ru.7z
   url: https://cdn.ruarxive.org/public/mirrors/suskburyatia.ru.7z
@@ -14,3 +14,5 @@ resources:
   extension: .7z
 url: https://suskburyatia.ru.7z
 created: '2013-09-18T22:23:49'
+status: собран
+status_id: collected

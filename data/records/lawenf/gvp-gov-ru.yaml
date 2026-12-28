@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://gvp.gov.ru
 created: '2014-01-21T06:56:06'
+status: собран
+status_id: collected

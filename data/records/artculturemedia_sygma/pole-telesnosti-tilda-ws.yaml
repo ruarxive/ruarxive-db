@@ -17,8 +17,8 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_sygma
-  name: Искусство и культура
   slug: artculturemedia_sygma
+  name: Медиа об искусстве и культуре (список syg.ma)
 source:
   id: sygma
   name: Syg.ma
@@ -27,3 +27,6 @@ resources:
 - type: WARC
   name: pole.telesnosti.tilda.ws.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/pole.telesnosti.tilda.ws/pole.telesnosti.tilda.ws.warc.gz
+  size: 150345430
+  modified: '2022-03-30T14:41:54'
+  extension: .warc.gz

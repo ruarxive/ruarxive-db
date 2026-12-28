@@ -394,7 +394,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/mvd/xn--b1aew.xn--p1ai-2017-07-04-c8e9dcdf/temp/tmp-wpull-resp_cb-_iorgk.tmp
   size: 239212916
   modified: '2017-07-29T03:34:19'
-  type: ''
+  type: service
   extension: .tmp
 - name: xn--b1aew.xn--p1ai-2017-07-04-c8e9dcdf-00023.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/mvd/xn--b1aew.xn--p1ai-2017-07-04-c8e9dcdf/xn--b1aew.xn--p1ai-2017-07-04-c8e9dcdf-00023.warc.gz
@@ -500,3 +500,5 @@ resources:
   extension: .warc.gz
 url: https://xn--b1aew.xn--p1ai
 created: '2017-07-04'
+status: собран
+status_id: collected

@@ -1,8 +1,10 @@
 id: opendata
 slug: opendata
-name: Порталы открытых данных 2024
+name: Порталы открытых данных, март 2024
 description: Региональные и муниципальные порталы открытых данных, собранные в марте
   2024 года
+storage_paths:
+- webcollect2024/opendata/
 num_records: 7
 records:
 - id: data-gov35-ru

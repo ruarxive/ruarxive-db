@@ -80,3 +80,5 @@ resources:
   extension: .7z
 url: https://economy.gov.ru
 created: '2015-01-13T17:30:50'
+status: собран
+status_id: collected

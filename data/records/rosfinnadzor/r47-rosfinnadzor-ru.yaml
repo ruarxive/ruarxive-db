@@ -32,3 +32,5 @@ resources:
   extension: .cdx
 url: https://r47.rosfinnadzor.ru
 created: '2016-05-04T16:36:20'
+status: собран
+status_id: collected

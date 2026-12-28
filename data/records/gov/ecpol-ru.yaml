@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://ecpol.ru
 created: '2013-12-13T08:15:37'
+status: собран
+status_id: collected

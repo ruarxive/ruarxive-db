@@ -11,8 +11,8 @@ reason: Сохранение культурного наследия
 reason_id: cultural-heritage
 collection:
   id: artists_garagemca
-  name: Артисты
   slug: artists_garagemca
+  name: Художники
 source:
   id: garage-museum
   name: Garage Museum

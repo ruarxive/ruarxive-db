@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://r37.rosfinnadzor.ru
 created: '2016-05-04T10:37:26'
+status: собран
+status_id: collected

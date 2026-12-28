@@ -23,3 +23,10 @@ source:
   id: community
   name: Сообщество
 priority: высокий
+resources:
+- name: echomskru_mp3.zip
+  url: https://cdn.ruarxive.org/public/webcollect2022/echomskru2022/echomskru_victory_mp3/echomskru_mp3.zip
+  size: 1913233803
+  modified: '2022-03-07T10:15:17'
+  type: ''
+  extension: .zip

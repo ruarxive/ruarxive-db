@@ -4,7 +4,7 @@ domain: socialist.memo.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: socialist.memo.ru.log.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/socialist.memo.ru/socialist.memo.ru.log.xz
@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://socialist.memo.ru
 created: '2013-10-28T06:23:13'
+status: собран
+status_id: collected

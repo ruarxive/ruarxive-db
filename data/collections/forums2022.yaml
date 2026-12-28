@@ -2,6 +2,8 @@ id: forums2022
 slug: forums2022
 name: Интернет Форумы в 2022 г
 created: '2022-03-16T19:30:57.000Z'
+storage_paths:
+- webcollect2022/forums2022/
 num_records: 1
 records:
 - id: jediru-net

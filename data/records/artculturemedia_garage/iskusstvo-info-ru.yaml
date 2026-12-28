@@ -4,8 +4,8 @@ url: https://iskusstvo-info.ru/
 domain: iskusstvo-info.ru
 created: '2022-03-29T16:16:48.000Z'
 date: '2022-06-09T08:20:00.000Z'
-status: ожидает загрузки в хранилище
-status_id: awaiting-storage
+status: собран
+status_id: collected
 resource_type: сайт проекта
 resource_type_id: project-site
 reason: Сохранение культурного наследия
@@ -17,8 +17,33 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_garage
-  name: Искусство и культура
   slug: artculturemedia_garage
+  name: Медиа об искусстве и культуре (список музея «Гараж»)
 source:
   id: garage-museum
   name: Garage Museum
+resources:
+- name: iskusstvo-info.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/iskusstvo-info.ru/iskusstvo-info.ru.cdx
+  size: 3225507
+  modified: '2022-06-24T17:32:18.950400'
+  type: CDX
+  extension: .cdx
+- name: iskusstvo-info.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/iskusstvo-info.ru/iskusstvo-info.ru.log
+  size: 35224869
+  modified: '2022-06-24T17:32:31.134259'
+  type: wpull log
+  extension: .log
+- name: iskusstvo-info.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/iskusstvo-info.ru/iskusstvo-info.ru.warc.gz
+  size: 1683710074
+  modified: '2022-06-24T17:41:30.615782'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-iskusstvo-info.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/iskusstvo-info.ru/sitearchive-iskusstvo-info.ru.db
+  size: 3923968
+  modified: '2022-06-24T17:32:31.757379'
+  type: wpull database
+  extension: .db

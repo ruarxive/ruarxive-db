@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://donteksbank.ru
 created: '2013-12-19T11:30:28'
+status: собран
+status_id: collected

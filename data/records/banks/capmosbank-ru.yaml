@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://capmosbank.ru
 created: '2013-12-19T16:11:58'
+status: собран
+status_id: collected

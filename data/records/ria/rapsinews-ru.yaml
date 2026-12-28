@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://rapsinews.ru
 created: '2013-12-14T12:20:02'
+status: собран
+status_id: collected

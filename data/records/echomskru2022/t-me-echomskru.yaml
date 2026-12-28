@@ -26,6 +26,8 @@ resources:
 - type: storage
   name: echomskru_20220303.zip
   url: https://cdn.ruarxive.org/public/webcollect2022/echomskru2022/echomskru_telegram/echomskru_20220303.zip
-- type: cloud
-  name: echomskru_20220303.zip
-  url: https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2022/echomskru2022/echomskru_telegram/echomskru_20220303.zip
+  mirrors:
+  - https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2022/echomskru2022/echomskru_telegram/echomskru_20220303.zip
+  size: 18308304735
+  modified: '2022-03-03T18:04:27'
+  extension: .zip

@@ -1,11 +1,15 @@
 id: spbgov
 slug: spbgov
-name: Правительство Санкт-Петербурга
+name: Комитет финансов Санкт-Петербурга, 2017
+storage_paths:
+- webcollect2017/spbgov/
 num_records: 1
 records:
 - id: old-fincom-gov-spb-ru-2017-09-20-8c95ed4f
   name: old.fincom.gov.spb.ru (2017-09-20)
   url: https://old.fincom.gov.spb.ru
+  status: собран
+  status_id: collected
   created: '2017-09-20'
   domain: old.fincom.gov.spb.ru
 files:

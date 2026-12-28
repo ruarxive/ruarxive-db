@@ -4,7 +4,7 @@ domain: lib.memo.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: lib.memo.ru.warc.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/lib.memo.ru/lib.memo.ru.warc.xz
@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://lib.memo.ru
 created: '2013-10-27T17:28:40'
+status: собран
+status_id: collected

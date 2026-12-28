@@ -7,7 +7,7 @@ status: собран
 status_id: collected
 resource_type: сайт портфолио
 resource_type_id: portfolio
-reason: Авторский сайт художницв и фотографа Юлии Абзальтдиновой. Внешний запрос.
+reason: Авторский сайт художницы и фотографа Юлии Абзальтдиновой. Внешний запрос.
 reason_id: author-site-request
 strategy: стандартная веб архивация
 tools:
@@ -16,8 +16,8 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_sygma
-  name: Искусство и культура
   slug: artculturemedia_sygma
+  name: Медиа об искусстве и культуре (список syg.ma)
 source:
   id: sygma
   name: Syg.ma
@@ -26,3 +26,6 @@ resources:
 - type: WARC
   name: julia-abz.com.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/julia-abz.com/julia-abz.com.warc.gz
+  size: 1163241905
+  modified: '2022-03-31T20:30:52'
+  extension: .warc.gz

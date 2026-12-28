@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://pkbank.ru
 created: '2014-05-10T23:23:10'
+status: собран
+status_id: collected

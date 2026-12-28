@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://akademsberbank.ru
 created: '2014-05-12T16:14:32'
+status: собран
+status_id: collected

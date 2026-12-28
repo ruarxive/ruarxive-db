@@ -27,3 +27,6 @@ resources:
 - type: WARC
   name: alfa-endo.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/ngo2022/alfa-endo.ru/alfa-endo.ru.warc.gz
+  size: 868812552
+  modified: '2022-03-26T09:30:18'
+  extension: .warc.gz

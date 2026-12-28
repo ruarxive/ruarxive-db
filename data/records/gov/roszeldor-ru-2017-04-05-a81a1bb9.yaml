@@ -44,3 +44,5 @@ resources:
   extension: .warc.gz
 url: https://roszeldor.ru
 created: '2017-04-05'
+status: собран
+status_id: collected

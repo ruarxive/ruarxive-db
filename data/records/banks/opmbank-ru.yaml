@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://opmbank.ru
 created: '2013-12-18T18:52:49'
+status: собран
+status_id: collected

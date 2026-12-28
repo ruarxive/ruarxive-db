@@ -38,3 +38,5 @@ resources:
   extension: .xz
 url: https://pshbank.ru
 created: '2013-12-19T16:04:27'
+status: собран
+status_id: collected

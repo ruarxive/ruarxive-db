@@ -28,3 +28,6 @@ resources:
 - type: WARC
   name: jediru.net.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/forums2022/jediru.net/jediru.net.warc.gz
+  size: 284715891
+  modified: '2022-03-17T11:06:47'
+  extension: .warc.gz

@@ -1,7 +1,9 @@
 id: artculturemedia_garage
 slug: artculturemedia_garage
-name: Искусство и культура
+name: Медиа об искусстве и культуре (список музея «Гараж»)
 created: '2022-03-29T16:19:40.000Z'
+storage_paths:
+- webcollect2022/culture2022/
 num_records: 22
 records:
 - id: archives-colta-ru
@@ -42,8 +44,8 @@ records:
 - id: artuzel-com
   name: ART Узел
   url: http://artuzel.com/
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T16:16:48.000Z'
   domain: artuzel.com
 - id: di-mmoma-ru
@@ -55,21 +57,21 @@ records:
   domain: di.mmoma.ru
 - id: gorky-media
   name: Сетевое издание “Горький”
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T16:16:48.000Z'
   domain: gorky.media
 - id: iskusstvo-info-ru
   name: Журнал “Искусство”
   url: https://iskusstvo-info.ru/
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T16:16:48.000Z'
   domain: iskusstvo-info.ru
 - id: knife-media
   name: Онлайн-журнал “Нож”
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T16:16:48.000Z'
   domain: knife.media
 - id: krapiva-org
@@ -132,8 +134,8 @@ records:
 - id: spectate-ru
   name: Spectate.ru
   url: https://spectate.ru/
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T16:16:48.000Z'
   domain: spectate.ru
 - id: stengazeta-net
@@ -152,7 +154,7 @@ records:
 - id: theblueprint-ru
   name: Издание “The Blueprint”
   url: https://theblueprint.ru/culture
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T16:16:48.000Z'
   domain: theblueprint.ru

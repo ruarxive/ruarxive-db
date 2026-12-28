@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://xn--m1afn.xn--p1ai
 created: '2017-06-28'
+status: собран
+status_id: collected

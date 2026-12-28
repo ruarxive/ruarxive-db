@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://sc-os.ru
 created: '2014-02-05T09:48:30'
+status: собран
+status_id: collected

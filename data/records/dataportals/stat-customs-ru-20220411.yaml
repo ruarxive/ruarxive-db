@@ -7,7 +7,7 @@ date: '2022-04-11'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: stat_customs_20220411.csv.gz
   url: https://cdn.ruarxive.org/public/dataportals/stat.customs.ru/2022-04-11/stat_customs_20220411.csv.gz
@@ -15,3 +15,5 @@ resources:
   modified: '2022-04-11T11:46:12'
   type: ''
   extension: .gz
+status: собран
+status_id: collected

@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://kbrouble.ru
 created: '2013-12-24T08:17:04'
+status: собран
+status_id: collected

@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://r51.rosfinnadzor.ru
 created: '2016-05-04T17:46:10'
+status: собран
+status_id: collected

@@ -4,7 +4,7 @@ domain: budget.gov.ru
 collection:
   id: minfin
   slug: minfin
-  name: Министерство финансов РФ
+  name: Минфин России, 2017
 resources:
 - name: budget.gov.ru-2017-05-15-fc312fb9.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/minfin/budget.gov.ru-2017-05-15-fc312fb9/budget.gov.ru-2017-05-15-fc312fb9.cdx
@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://budget.gov.ru
 created: '2017-05-15'
+status: собран
+status_id: collected

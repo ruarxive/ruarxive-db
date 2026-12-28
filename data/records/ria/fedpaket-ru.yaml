@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://fedpaket.ru
 created: '2013-12-10T08:44:38'
+status: собран
+status_id: collected

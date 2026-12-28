@@ -18,8 +18,8 @@ format: warc
 format_id: warc
 collection:
   id: memorial2021
-  name: Мемориал 2021
   slug: memorial2021
+  name: «Мемориал», 2021
 source:
   id: international-memorial
   name: Международный мемориал
@@ -28,6 +28,8 @@ resources:
 - type: WARC
   name: histor-ipt-kt.memo.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/histor-ipt-kt.memo.ru/histor-ipt-kt.memo.ru.warc.gz
-- type: WARC
-  name: histor-ipt-kt.memo.ru.warc.gz
-  url: https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2021/memorial2021/histor-ipt-kt.memo.ru/histor-ipt-kt.memo.ru.warc.gz
+  mirrors:
+  - https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2021/memorial2021/histor-ipt-kt.memo.ru/histor-ipt-kt.memo.ru.warc.gz
+  size: 220689475
+  modified: '2021-11-13T09:59:15'
+  extension: .warc.gz

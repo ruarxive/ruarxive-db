@@ -44,3 +44,5 @@ resources:
   extension: .warc.gz
 url: https://vote.duma.gov.ru
 created: '2017-04-20'
+status: собран
+status_id: collected

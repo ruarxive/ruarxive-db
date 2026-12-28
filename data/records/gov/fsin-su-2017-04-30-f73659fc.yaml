@@ -10,25 +10,25 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fsin.su-2017-04-30-f73659fc/temp/tmp-wpull-warcsesrsp-8jhi7a.tmp
   size: 51192116
   modified: '2017-04-30T08:45:44'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-l6eo9b.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fsin.su-2017-04-30-f73659fc/temp/tmp-wpull-resp_cb-l6eo9b.tmp
   size: 84182
   modified: '2017-04-30T08:45:44'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesreq-ejjur9.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fsin.su-2017-04-30-f73659fc/temp/tmp-wpull-warcsesreq-ejjur9.tmp
   size: 350
   modified: '2017-04-30T08:44:01'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-xszc_i.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fsin.su-2017-04-30-f73659fc/temp/tmp-wpull-resp_cb-xszc_i.tmp
   size: 51191808
   modified: '2017-04-30T08:45:44'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warc-8_4c58.log.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fsin.su-2017-04-30-f73659fc/temp/tmp-wpull-warc-8_4c58.log.gz
@@ -62,3 +62,5 @@ resources:
   extension: .db
 url: https://fsin.su
 created: '2017-04-30'
+status: собран
+status_id: collected

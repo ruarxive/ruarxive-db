@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://aversbank.ru
 created: '2014-05-10T20:14:08'
+status: собран
+status_id: collected

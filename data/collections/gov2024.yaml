@@ -1,6 +1,8 @@
 id: gov2024
 slug: gov2024
 name: Государственные сайты 2024
+storage_paths:
+- webcollect2024/gov2024/
 num_records: 8
 records:
 - id: 28-rosstat-gov-ru

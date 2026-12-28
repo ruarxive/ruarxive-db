@@ -1,6 +1,8 @@
 id: usaid
 slug: usaid
-name: USAID
+name: Программа DHS (USAID), 2025
+storage_paths:
+- webcollect2025/usaid/
 num_records: 1
 records:
 - id: dhsprogram-com

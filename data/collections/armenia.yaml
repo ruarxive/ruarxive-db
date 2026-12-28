@@ -1,6 +1,8 @@
 id: armenia
 slug: armenia
 name: Армения
+storage_paths:
+- webcollect2025/armenia/
 num_records: 2
 records:
 - id: armstat-am-2025-05-14-776a7ead

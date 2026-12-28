@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://r25.rosfinnadzor.ru
 created: '2016-05-03T09:58:49'
+status: собран
+status_id: collected

@@ -4,7 +4,7 @@ domain: 1917-1991.org
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: www.1917-1991.org.warc.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/www.1917-1991.org/www.1917-1991.org.warc.xz
@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://1917-1991.org
 created: '2014-08-03T03:06:03'
+status: собран
+status_id: collected

@@ -26,3 +26,6 @@ resources:
 - type: storage
   name: tvrain.ru_telegram_msg-2022-03-08.zip
   url: https://cdn.ruarxive.org/public/webcollect2022/media2022/tvrain_ru_telegram_msg/tvrain.ru_telegram_msg-2022-03-08.zip
+  size: 9215241
+  modified: '2022-03-28T17:23:25'
+  extension: .zip

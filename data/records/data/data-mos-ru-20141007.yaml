@@ -4,7 +4,7 @@ domain: data.mos.ru
 collection:
   id: data
   slug: data
-  name: Государственные данные
+  name: Порталы открытых данных, 2014
 resources:
 - name: data.mos.ru.cdx.xz
   url: https://cdn.ruarxive.org/public/webcollect/data/data.mos.ru/data.mos.ru.cdx.xz
@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://data.mos.ru
 created: '2014-10-07T01:26:14'
+status: собран
+status_id: collected

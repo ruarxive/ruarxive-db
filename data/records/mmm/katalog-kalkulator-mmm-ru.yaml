@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://katalog.kalkulator-mmm.ru
 created: '2013-10-28T06:12:32'
+status: собран
+status_id: collected

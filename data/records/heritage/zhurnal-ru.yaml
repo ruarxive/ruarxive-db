@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://zhurnal.ru
 created: '2013-10-23T14:10:49'
+status: собран
+status_id: collected

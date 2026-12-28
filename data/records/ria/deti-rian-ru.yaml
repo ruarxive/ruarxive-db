@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://deti.rian.ru
 created: '2013-12-10T14:54:41'
+status: собран
+status_id: collected

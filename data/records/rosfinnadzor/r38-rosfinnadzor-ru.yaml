@@ -32,3 +32,5 @@ resources:
   extension: .warc.gz
 url: https://r38.rosfinnadzor.ru
 created: '2016-05-04T10:58:28'
+status: собран
+status_id: collected

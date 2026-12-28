@@ -4,7 +4,7 @@ domain: opendata.govvrn.ru
 collection:
   id: opengov2017
   slug: opengov2017
-  name: Открытое правительство РФ 2017
+  name: Открытое правительство, 2017
 resources:
 - name: opendata.govvrn.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect/opengov2017/opendata.govvrn.ru/opendata.govvrn.ru.warc.gz
@@ -32,3 +32,5 @@ resources:
   extension: .cdx
 url: https://opendata.govvrn.ru
 created: '2017-02-18T15:34:59'
+status: собран
+status_id: collected

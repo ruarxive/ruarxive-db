@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://bspb.ru
 created: '2014-05-11T23:53:14'
+status: собран
+status_id: collected

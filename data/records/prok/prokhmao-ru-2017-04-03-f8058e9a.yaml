@@ -22,30 +22,30 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/prokhmao.ru-2017-04-03-f8058e9a/stop
   size: 0
   modified: '2017-04-03T15:55:59'
-  type: ''
+  type: service
 - name: tmp-wpull-warcsesrsp-fwycwsb1.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/prokhmao.ru-2017-04-03-f8058e9a/temp/tmp-wpull-warcsesrsp-fwycwsb1.tmp
   size: 518464
   modified: '2017-04-03T15:40:46'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-6uphr3uq.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/prokhmao.ru-2017-04-03-f8058e9a/temp/tmp-wpull-resp_cb-6uphr3uq.tmp
   size: 10692
   modified: '2017-04-03T15:56:00'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-ks28nc04.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/prokhmao.ru-2017-04-03-f8058e9a/temp/tmp-wpull-resp_cb-ks28nc04.tmp
   size: 518079
   modified: '2017-04-03T15:40:46'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesreq-nd0ynl_d.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/prokhmao.ru-2017-04-03-f8058e9a/temp/tmp-wpull-warcsesreq-nd0ynl_d.tmp
   size: 319
   modified: '2017-04-03T15:40:45'
-  type: ''
+  type: service
   extension: .tmp
 - name: data.mdb
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/prokhmao.ru-2017-04-03-f8058e9a/dupes_db/data.mdb
@@ -67,3 +67,5 @@ resources:
   extension: .cdx
 url: https://prokhmao.ru
 created: '2017-04-03'
+status: собран
+status_id: collected

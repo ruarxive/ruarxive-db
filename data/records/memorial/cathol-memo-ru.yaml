@@ -4,7 +4,7 @@ domain: cathol.memo.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: cathol.memo.ru.warc.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/cathol.memo.ru/cathol.memo.ru.warc.xz
@@ -32,3 +32,5 @@ resources:
   extension: .log
 url: https://cathol.memo.ru
 created: '2016-11-25T18:54:50'
+status: собран
+status_id: collected

@@ -26,3 +26,6 @@ resources:
 - type: storage
   name: poligon.media_telegram-2022-03-25.zip
   url: https://cdn.ruarxive.org/public/webcollect2022/media2022/poligon.media_telegram/poligon.media_telegram-2022-03-25.zip
+  size: 2517039879
+  modified: '2022-03-28T16:43:23'
+  extension: .zip

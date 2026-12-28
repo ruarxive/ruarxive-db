@@ -4,7 +4,7 @@ domain: histor-ipt-kt.org
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: www.histor-ipt-kt.org.cdx.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/www.histor-ipt-kt.org/www.histor-ipt-kt.org.cdx.xz
@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://histor-ipt-kt.org
 created: '2014-08-03T03:23:48'
+status: собран
+status_id: collected

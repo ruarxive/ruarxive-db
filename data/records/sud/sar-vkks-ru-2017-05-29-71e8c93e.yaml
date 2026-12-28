@@ -4,7 +4,7 @@ domain: sar.vkks.ru
 collection:
   id: sud
   slug: sud
-  name: Суды в РФ
+  name: Квалификационные коллегии судей, 2017
 resources:
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/sud/sar.vkks.ru-2017-05-29-71e8c93e/wpull.db
@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://sar.vkks.ru
 created: '2017-05-29'
+status: собран
+status_id: collected

@@ -1,11 +1,15 @@
 id: lidros
 slug: lidros
 name: Лидеры России
+storage_paths:
+- webcollect2017/lidros/
 num_records: 1
 records:
 - id: xn--d1achcanypala0j-xn--p1ai-2018-02-13-534cd3f6
   name: xn--d1achcanypala0j.xn--p1ai (2018-02-13)
   url: https://xn--d1achcanypala0j.xn--p1ai
+  status: собран
+  status_id: collected
   created: '2018-02-13'
   domain: xn--d1achcanypala0j.xn--p1ai
 files:

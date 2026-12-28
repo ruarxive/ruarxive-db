@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://edu.crowdexpert.ru
 created: '2013-11-05T14:01:01'
+status: собран
+status_id: collected

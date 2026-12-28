@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://s-c-bank.ru
 created: '2014-03-18T17:47:07'
+status: собран
+status_id: collected
