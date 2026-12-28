@@ -4,7 +4,7 @@ domain: ar.mon.gov.ru.7z
 collection:
   id: webcollect
   slug: webcollect
-  name: Архивные коллекции файлов (httrack)
+  name: Зеркала сайтов (HTTrack), 2010–2013
 resources:
 - name: ar.mon.gov.ru.7z
   url: https://cdn.ruarxive.org/public/mirrors/ar.mon.gov.ru.7z
@@ -14,3 +14,5 @@ resources:
   extension: .7z
 url: https://ar.mon.gov.ru.7z
 created: '2012-10-22T09:36:53'
+status: собран
+status_id: collected

@@ -27,3 +27,6 @@ resources:
 - type: WARC
   name: news.doxajournal.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/media2022/news.doxajournal.ru/news.doxajournal.ru.warc.gz
+  size: 112750945
+  modified: '2022-03-14T11:06:03'
+  extension: .warc.gz

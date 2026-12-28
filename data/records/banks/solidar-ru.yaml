@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://solidar.ru
 created: '2014-05-15T07:36:11'
+status: собран
+status_id: collected

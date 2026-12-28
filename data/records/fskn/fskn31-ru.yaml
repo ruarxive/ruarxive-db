@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://fskn31.ru
 created: '2016-05-31T22:54:38'
+status: собран
+status_id: collected

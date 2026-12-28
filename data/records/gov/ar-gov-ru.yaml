@@ -38,3 +38,5 @@ resources:
   extension: .py
 url: https://ar.gov.ru
 created: '2013-12-11T05:43:36'
+status: собран
+status_id: collected

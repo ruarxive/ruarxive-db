@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://dir.dogm.mos.ru
 created: '2017-08-09'
+status: собран
+status_id: collected

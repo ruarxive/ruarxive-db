@@ -34,13 +34,13 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/talent.mos.ru-2017-08-20-23675dd6/temp/tmp-wpull-resp_cb-5zvatr.tmp
   size: 28964
   modified: '2017-08-21T22:51:51'
-  type: ''
+  type: service
   extension: .tmp
 - name: stop
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/talent.mos.ru-2017-08-20-23675dd6/stop
   size: 0
   modified: '2017-08-21T22:51:50'
-  type: ''
+  type: service
 - name: data.mdb
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/talent.mos.ru-2017-08-20-23675dd6/dupes_db/data.mdb
   size: 37650432
@@ -49,3 +49,5 @@ resources:
   extension: .mdb
 url: https://talent.mos.ru
 created: '2017-08-20'
+status: собран
+status_id: collected

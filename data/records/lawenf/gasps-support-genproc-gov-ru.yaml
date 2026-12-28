@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://gasps-support.genproc.gov.ru
 created: '2015-04-23T17:12:14'
+status: собран
+status_id: collected

@@ -4,7 +4,7 @@ domain: fl.customs.ru
 collection:
   id: customs
   slug: customs
-  name: Таможенная служба
+  name: Федеральная таможенная служба, 2017
 resources:
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/customs/fl.customs.ru-2017-05-10-bb8e78e5/wpull.db
@@ -38,3 +38,5 @@ resources:
   extension: .cdx
 url: https://fl.customs.ru
 created: '2017-05-10'
+status: собран
+status_id: collected

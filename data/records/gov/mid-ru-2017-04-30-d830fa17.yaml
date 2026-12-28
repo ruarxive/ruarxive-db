@@ -34,7 +34,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.mid.ru-2017-04-30-d830fa17/temp/tmp-wpull-warcsesrsp-1dg7bq.tmp
   size: 0
   modified: '2017-04-30T08:45:44'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warc-_5olq4.log.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.mid.ru-2017-04-30-d830fa17/temp/tmp-wpull-warc-_5olq4.log.gz
@@ -46,7 +46,9 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.mid.ru-2017-04-30-d830fa17/temp/tmp-wpull-warcsesreq-b517ma.tmp
   size: 342
   modified: '2017-04-30T08:45:44'
-  type: ''
+  type: service
   extension: .tmp
 url: https://mid.ru
 created: '2017-04-30'
+status: собран
+status_id: collected

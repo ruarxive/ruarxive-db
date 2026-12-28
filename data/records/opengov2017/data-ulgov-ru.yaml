@@ -4,7 +4,7 @@ domain: data.ulgov.ru
 collection:
   id: opengov2017
   slug: opengov2017
-  name: Открытое правительство РФ 2017
+  name: Открытое правительство, 2017
 resources:
 - name: data.ulgov.ru.cdx
   url: https://cdn.ruarxive.org/public/webcollect/opengov2017/data.ulgov.ru/data.ulgov.ru.cdx
@@ -32,3 +32,5 @@ resources:
   extension: .log
 url: https://data.ulgov.ru
 created: '2017-02-19T03:28:11'
+status: собран
+status_id: collected

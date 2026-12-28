@@ -7,7 +7,7 @@ date: '2022-02-02'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: datagovru_20220202.zip
   url: https://cdn.ruarxive.org/public/dataportals/data.gov.ru/2022-02-02/datagovru_20220202.zip
@@ -15,3 +15,5 @@ resources:
   modified: '2022-02-02T14:31:13'
   type: ''
   extension: .zip
+status: собран
+status_id: collected

@@ -44,3 +44,5 @@ resources:
   extension: .7z
 url: https://fasszo.arbitr.ru
 created: '2014-08-01T06:13:17'
+status: собран
+status_id: collected

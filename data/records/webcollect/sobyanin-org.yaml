@@ -4,7 +4,7 @@ domain: sobyanin.org.7z
 collection:
   id: webcollect
   slug: webcollect
-  name: Архивные коллекции файлов (httrack)
+  name: Зеркала сайтов (HTTrack), 2010–2013
 resources:
 - name: sobyanin.org.7z
   url: https://cdn.ruarxive.org/public/mirrors/sobyanin.org.7z
@@ -14,3 +14,5 @@ resources:
   extension: .7z
 url: https://sobyanin.org.7z
 created: '2013-09-14T05:57:48'
+status: собран
+status_id: collected

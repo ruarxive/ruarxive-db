@@ -44,3 +44,5 @@ resources:
   extension: .warc.gz
 url: https://udprf.ru
 created: '2017-04-04'
+status: собран
+status_id: collected

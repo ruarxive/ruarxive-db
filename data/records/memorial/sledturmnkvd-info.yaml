@@ -4,7 +4,7 @@ domain: sledturmnkvd.info
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: sledturmnkvd.info.7z
   url: https://cdn.ruarxive.org/public/webcollect/memorial/sledturmnkvd.info/sledturmnkvd.info.7z
@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://sledturmnkvd.info
 created: '2014-08-03T03:11:35'
+status: собран
+status_id: collected

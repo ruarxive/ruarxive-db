@@ -4,7 +4,7 @@ domain: ekmemorial.com
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: ekmemorial.com.log.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/ekmemorial.com/ekmemorial.com.log.xz
@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://ekmemorial.com
 created: '2014-08-04T21:57:26'
+status: собран
+status_id: collected

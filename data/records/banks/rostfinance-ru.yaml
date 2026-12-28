@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://rostfinance.ru
 created: '2014-05-10T20:09:28'
+status: собран
+status_id: collected

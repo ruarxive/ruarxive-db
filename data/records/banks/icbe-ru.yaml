@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://icbe.ru
 created: '2014-05-15T16:29:00'
+status: собран
+status_id: collected

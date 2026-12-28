@@ -1,36 +1,53 @@
 id: science
 slug: science
 name: Наука
+storage_paths:
+- webcollect/science/
+- webcollect2017/science/
+- webcollect2022/science/
+- webcollect2023/science/
 num_records: 19
 records:
 - id: biblio-dissernet-org-2017-04-17-4fcf28e3
   name: biblio.dissernet.org (2017-04-17)
   url: https://biblio.dissernet.org
+  status: собран
+  status_id: collected
   created: '2017-04-17'
   domain: biblio.dissernet.org
 - id: climatechange-igce-ru
   name: climatechange.igce.ru (2014-08-03)
   url: https://climatechange.igce.ru
+  status: собран
+  status_id: collected
   created: '2014-08-03T16:18:17'
   domain: climatechange.igce.ru
 - id: dissernet-org-2017-04-17-db09d79d
   name: dissernet.org (2017-04-17)
   url: https://dissernet.org
+  status: собран
+  status_id: collected
   created: '2017-04-17'
   domain: dissernet.org
 - id: dynamic-igce-ru
   name: dynamic.igce.ru (2014-08-03)
   url: https://dynamic.igce.ru
+  status: собран
+  status_id: collected
   created: '2014-08-03T12:42:00'
   domain: dynamic.igce.ru
 - id: dynastyfdn-com
   name: dynastyfdn.com (2015-05-27)
   url: https://dynastyfdn.com
+  status: собран
+  status_id: collected
   created: '2015-05-27T13:44:58'
   domain: dynastyfdn.com
 - id: elementy-ru
   name: elementy.ru (2015-06-02)
   url: https://elementy.ru
+  status: собран
+  status_id: collected
   created: '2015-06-02T08:43:01'
   domain: elementy.ru
 - id: evolutionfund-ru
@@ -57,11 +74,15 @@ records:
 - id: mathnet-ru
   name: mathnet.ru (2014-08-09)
   url: https://mathnet.ru
+  status: собран
+  status_id: collected
   created: '2014-08-09T10:55:47'
   domain: mathnet.ru
 - id: mos-time-ru
   name: mos-time.ru (2015-05-27)
   url: https://mos-time.ru
+  status: собран
+  status_id: collected
   created: '2015-05-27T11:49:51'
   domain: mos-time.ru
 - id: nauchka-ru
@@ -74,16 +95,22 @@ records:
 - id: ristat-org
   name: ristat.org (2015-04-23)
   url: https://ristat.org
+  status: собран
+  status_id: collected
   created: '2015-04-23T18:03:55'
   domain: ristat.org
 - id: rosvuz-dissernet-org-2017-04-17-50c2548d
   name: rosvuz.dissernet.org (2017-04-17)
   url: https://rosvuz.dissernet.org
+  status: собран
+  status_id: collected
   created: '2017-04-17'
   domain: rosvuz.dissernet.org
 - id: seakc-meteoinfo-ru
   name: seakc.meteoinfo.ru (2014-08-03)
   url: https://seakc.meteoinfo.ru
+  status: собран
+  status_id: collected
   created: '2014-08-03T13:01:22'
   domain: seakc.meteoinfo.ru
 - id: thinkkazan-com

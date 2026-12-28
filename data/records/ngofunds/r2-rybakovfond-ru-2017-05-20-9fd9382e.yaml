@@ -4,7 +4,7 @@ domain: r2.rybakovfond.ru
 collection:
   id: ngofunds
   slug: ngofunds
-  name: Фонды НКО
+  name: Рыбаков Фонд и Комитет гражданских инициатив, 2017
 resources:
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/ngofunds/r2.rybakovfond.ru-2017-05-20-9fd9382e/wpull.db
@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://r2.rybakovfond.ru
 created: '2017-05-20'
+status: собран
+status_id: collected

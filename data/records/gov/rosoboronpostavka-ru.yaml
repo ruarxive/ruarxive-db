@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://rosoboronpostavka.ru
 created: '2014-09-14T10:20:29'
+status: собран
+status_id: collected

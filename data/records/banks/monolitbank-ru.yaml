@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://monolitbank.ru
 created: '2014-03-08T20:13:24'
+status: собран
+status_id: collected

@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://cgemo.ru
 created: '2017-05-14'
+status: собран
+status_id: collected

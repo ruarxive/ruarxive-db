@@ -27,3 +27,6 @@ resources:
 - type: storage
   name: istories_media_telegram_2022-03-05.zip
   url: https://cdn.ruarxive.org/public/webcollect2022/media2022/istories.media_telegram/istories_media_telegram_2022-03-05.zip
+  size: 1925105204
+  modified: '2022-03-05T23:07:18'
+  extension: .zip

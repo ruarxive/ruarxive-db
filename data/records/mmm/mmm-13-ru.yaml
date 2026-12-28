@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://mmm-13.ru
 created: '2013-10-28T06:14:15'
+status: собран
+status_id: collected

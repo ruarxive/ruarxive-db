@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://ej.ru
 created: '2014-03-15T05:02:19'
+status: собран
+status_id: collected

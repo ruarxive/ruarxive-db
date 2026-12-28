@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://navalny.livejournal.com
 created: '2014-03-25T11:22:49'
+status: собран
+status_id: collected

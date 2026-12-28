@@ -28,3 +28,6 @@ resources:
 - type: WARC
   name: w-o-s.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/media2022/w-o-s.ru/w-o-s.ru.warc.gz
+  size: 75339262
+  modified: '2022-03-05T12:37:10'
+  extension: .warc.gz

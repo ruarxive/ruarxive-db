@@ -4,7 +4,7 @@ domain: ek12km.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: ek12km.ru.7z
   url: https://cdn.ruarxive.org/public/webcollect/memorial/ek12km.ru/ek12km.ru.7z
@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://ek12km.ru
 created: '2014-08-03T02:53:43'
+status: собран
+status_id: collected

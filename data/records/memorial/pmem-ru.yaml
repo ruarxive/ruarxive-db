@@ -4,7 +4,7 @@ domain: pmem.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: www.pmem.ru.log.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/www.pmem.ru/www.pmem.ru.log.xz
@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://pmem.ru
 created: '2014-08-03T03:48:23'
+status: собран
+status_id: collected

@@ -38,3 +38,5 @@ resources:
   extension: .xz
 url: https://kurskprombank.ru
 created: '2014-05-13T21:38:57'
+status: собран
+status_id: collected

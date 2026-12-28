@@ -17,8 +17,8 @@ format: warc
 format_id: warc
 collection:
   id: politics
-  name: Политика
   slug: politics
+  name: Политические партии и движения
 source:
   id: community
   name: Сообщество
@@ -27,3 +27,6 @@ resources:
 - type: WARC
   name: derjivora.org.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/deathwatch/derjivora.org/derjivora.org.warc.gz
+  size: 449288833
+  modified: '2022-11-09T22:22:31'
+  extension: .warc.gz

@@ -1,16 +1,18 @@
 id: memorial2021
 slug: memorial2021
-name: Мемориал 2021
+name: «Мемориал», 2021
 created: '2021-11-22T08:25:09.000Z'
 description: Архив Мемориала
 collection_type: единовременная
 collection_date: '2021-11-22'
 reason: Требование Генпрокуратуры РФ ликвидировать Международный Мемориал
 reason_url: https://www.memo.ru/ru-ru/memorial/departments/intermemorial/news/626
+storage_paths:
+- webcollect2021/memorial2021/
 num_records: 45
 records:
 - id: 1937-memo-ru
-  name: 1937-год к 70 летию большошо террора
+  name: 1937-год к 70 летию большого террора
   url: https://1937.memo.ru
   status: собран
   status_id: collected

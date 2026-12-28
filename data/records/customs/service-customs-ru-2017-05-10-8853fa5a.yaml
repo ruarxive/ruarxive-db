@@ -4,7 +4,7 @@ domain: service.customs.ru
 collection:
   id: customs
   slug: customs
-  name: Таможенная служба
+  name: Федеральная таможенная служба, 2017
 resources:
 - name: service.customs.ru-2017-05-10-8853fa5a-00002.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/customs/service.customs.ru-2017-05-10-8853fa5a/service.customs.ru-2017-05-10-8853fa5a-00002.warc.gz
@@ -46,12 +46,12 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/customs/service.customs.ru-2017-05-10-8853fa5a/stop
   size: 0
   modified: '2017-05-11T08:52:10'
-  type: ''
+  type: service
 - name: tmp-wpull-resp_cb-1332on.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/customs/service.customs.ru-2017-05-10-8853fa5a/temp/tmp-wpull-resp_cb-1332on.tmp
   size: 6489
   modified: '2017-05-11T08:52:11'
-  type: ''
+  type: service
   extension: .tmp
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/customs/service.customs.ru-2017-05-10-8853fa5a/wpull.db
@@ -67,3 +67,5 @@ resources:
   extension: .warc.gz
 url: https://service.customs.ru
 created: '2017-05-10'
+status: собран
+status_id: collected

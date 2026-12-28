@@ -26,7 +26,8 @@ priority: высокий
 resources:
 - type: WARC
   name: echo.msk.ru.warc.gz
-  url: https://cdn.ruarxive.org/public/webcollect2022/echomskru2022/echo.msk.ru/echo.msk.ru.warc.gz
-- type: WARC
-  name: echo.msk.ru.warc.gz
   url: https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2022/echomskru2022/echo.msk.ru/echo.msk.ru.warc.gz
+  mirrors:
+  - https://cdn.ruarxive.org/public/webcollect2022/echomskru2022/echo.msk.ru/echo.msk.ru.warc.gz
+  size: 186234035346
+  extension: .warc.gz

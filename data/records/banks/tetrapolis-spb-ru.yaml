@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://tetrapolis.spb.ru
 created: '2014-05-15T07:35:10'
+status: собран
+status_id: collected

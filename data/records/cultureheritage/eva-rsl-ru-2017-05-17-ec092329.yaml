@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://eva.rsl.ru
 created: '2017-05-17'
+status: собран
+status_id: collected

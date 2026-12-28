@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://old.kronvestnik.ru
 created: '2013-11-06T20:58:40'
+status: собран
+status_id: collected

@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://edvig-arhiv.narod.ru
 created: '2018-05-08'
+status: собран
+status_id: collected

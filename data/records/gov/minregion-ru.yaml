@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://minregion.ru
 created: '2014-09-11T09:46:21'
+status: собран
+status_id: collected

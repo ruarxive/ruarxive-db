@@ -4,13 +4,13 @@ domain: python.math-hse.info
 collection:
   id: hse
   slug: hse
-  name: НИУ ВШЭ
+  name: Курсы Python матфака НИУ ВШЭ, 2018
 resources:
 - name: stop
   url: https://cdn.ruarxive.org/public/webcollect2017/hse/python.math-hse.info-8080-github-ischurov-2018-03-13-45456b74/stop
   size: 0
   modified: '2018-03-13T19:41:36'
-  type: ''
+  type: service
 - name: data.mdb
   url: https://cdn.ruarxive.org/public/webcollect2017/hse/python.math-hse.info-8080-github-ischurov-2018-03-13-45456b74/dupes_db/data.mdb
   size: 8192
@@ -43,3 +43,5 @@ resources:
   extension: .db
 url: http://python.math-hse.info:8080/github/ischurov
 created: '2018-03-13'
+status: собран
+status_id: collected

@@ -1,11 +1,15 @@
 id: civildata
 slug: civildata
 name: Общественная интернет-статистика
+storage_paths:
+- webcollect2017/civildata/
 num_records: 1
 records:
 - id: webcensus-ru-2017-05-25-7c2ed8e4
   name: webcensus.ru (2017-05-25)
   url: https://webcensus.ru
+  status: собран
+  status_id: collected
   created: '2017-05-25'
   domain: webcensus.ru
 files:

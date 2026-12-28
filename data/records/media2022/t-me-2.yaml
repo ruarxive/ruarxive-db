@@ -27,3 +27,6 @@ resources:
 - type: storage
   name: doxajournal_telegram_2022-03-05.zip
   url: https://cdn.ruarxive.org/public/webcollect2022/media2022/doxajournal.ru_telegram/doxajournal_telegram_2022-03-05.zip
+  size: 4988731707
+  modified: '2022-03-05T13:49:56'
+  extension: .zip

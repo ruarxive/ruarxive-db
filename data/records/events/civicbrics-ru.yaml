@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://civicbrics.ru
 created: '2016-05-08T10:32:21'
+status: собран
+status_id: collected

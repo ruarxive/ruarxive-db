@@ -4,7 +4,7 @@ domain: gulagmuseum.org
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: www.gulagmuseum.org.warc.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/www.gulagmuseum.org/www.gulagmuseum.org.warc.xz
@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://gulagmuseum.org
 created: '2013-10-28T18:23:08'
+status: собран
+status_id: collected

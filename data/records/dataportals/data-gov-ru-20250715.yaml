@@ -7,7 +7,7 @@ date: '2025-07-15'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: datagovru_acts.parquet
   url: https://cdn.ruarxive.org/public/dataportals/data.gov.ru/2025-07-15/datagovru_acts.parquet
@@ -57,3 +57,5 @@ resources:
   modified: '2025-07-18T11:22:13'
   type: ''
   extension: .zip
+status: собран
+status_id: collected

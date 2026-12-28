@@ -10,24 +10,24 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/grants/www.ruy.ru-2017-04-14-7a0d0efa/stop
   size: 0
   modified: '2017-04-15T22:05:04'
-  type: ''
+  type: service
 - name: tmp-wpull-warcsesrsp-tc6fu5oe.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/grants/www.ruy.ru-2017-04-14-7a0d0efa/temp/tmp-wpull-warcsesrsp-tc6fu5oe.tmp
   size: 0
   modified: '2017-04-15T22:05:03'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-whpzxhit.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/grants/www.ruy.ru-2017-04-14-7a0d0efa/temp/tmp-wpull-resp_cb-whpzxhit.tmp
   size: 131623
   modified: '2017-04-15T22:05:04'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesreq-5weyk1sy.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/grants/www.ruy.ru-2017-04-14-7a0d0efa/temp/tmp-wpull-warcsesreq-5weyk1sy.tmp
   size: 514
   modified: '2017-04-15T22:05:03'
-  type: ''
+  type: service
   extension: .tmp
 - name: www.ruy.ru-2017-04-14-7a0d0efa-meta.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/grants/www.ruy.ru-2017-04-14-7a0d0efa/www.ruy.ru-2017-04-14-7a0d0efa-meta.warc.gz
@@ -61,3 +61,5 @@ resources:
   extension: .warc.gz
 url: https://ruy.ru
 created: '2017-04-14'
+status: собран
+status_id: collected

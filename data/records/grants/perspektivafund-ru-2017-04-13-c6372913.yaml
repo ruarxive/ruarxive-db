@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://perspektivafund.ru
 created: '2017-04-13'
+status: собран
+status_id: collected

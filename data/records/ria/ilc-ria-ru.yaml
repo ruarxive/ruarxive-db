@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://ilc.ria.ru
 created: '2013-12-10T09:08:25'
+status: собран
+status_id: collected

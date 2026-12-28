@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://digit.ru
 created: '2013-12-12T22:23:41'
+status: собран
+status_id: collected

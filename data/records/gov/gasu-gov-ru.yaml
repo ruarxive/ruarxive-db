@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://gasu.gov.ru
 created: '2015-12-07T08:43:40'
+status: собран
+status_id: collected

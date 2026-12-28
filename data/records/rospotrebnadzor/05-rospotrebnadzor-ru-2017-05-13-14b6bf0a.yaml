@@ -44,3 +44,5 @@ resources:
   extension: .cdx
 url: https://05.rospotrebnadzor.ru
 created: '2017-05-13'
+status: собран
+status_id: collected

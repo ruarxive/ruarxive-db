@@ -38,3 +38,5 @@ resources:
   extension: .cdx
 url: https://zakupki.mos.ru
 created: '2017-09-20'
+status: собран
+status_id: collected

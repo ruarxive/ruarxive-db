@@ -4,7 +4,7 @@ domain: open.gov.ru
 collection:
   id: opengov
   slug: opengov
-  name: Открытое правительство РФ
+  name: Открытое правительство, 2015
 resources:
 - name: open.gov.ru.tar.xz
   url: https://cdn.ruarxive.org/public/webcollect/opengov/open.gov.ru/open.gov.ru.tar.xz
@@ -62,3 +62,5 @@ resources:
   extension: .xz
 url: https://open.gov.ru
 created: '2015-09-25T16:50:11'
+status: собран
+status_id: collected

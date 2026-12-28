@@ -21,3 +21,22 @@ source:
   id: community
   name: Сообщество
 priority: высокий
+resources:
+- name: sitearchive-trv-science.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/trv-science.ru/sitearchive-trv-science.ru.db
+  size: 432230400
+  modified: '2022-04-01T08:53:48'
+  type: wpull database
+  extension: .db
+- name: trv-science.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/trv-science.ru/trv-science.ru.log
+  size: 11353330
+  modified: '2022-04-01T08:53:48'
+  type: wpull log
+  extension: .log
+- name: trv-science.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/trv-science.ru/trv-science.ru.warc.gz
+  size: 7328918565
+  modified: '2022-04-01T08:53:48'
+  type: WARC
+  extension: .warc.gz

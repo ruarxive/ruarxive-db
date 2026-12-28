@@ -4,7 +4,7 @@ domain: mff.minfin.ru
 collection:
   id: minfin
   slug: minfin
-  name: Министерство финансов РФ
+  name: Минфин России, 2017
 resources:
 - name: www.mff.minfin.ru-2017-07-06-687bf8f0.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/minfin/www.mff.minfin.ru-2017-07-06-687bf8f0/www.mff.minfin.ru-2017-07-06-687bf8f0.cdx
@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://mff.minfin.ru
 created: '2017-07-06'
+status: собран
+status_id: collected

@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://first.ru.com
 created: '2013-11-05T08:12:03'
+status: собран
+status_id: collected

@@ -50,3 +50,5 @@ resources:
   extension: .mdb
 url: https://um.mos.ru
 created: '2017-09-15'
+status: собран
+status_id: collected

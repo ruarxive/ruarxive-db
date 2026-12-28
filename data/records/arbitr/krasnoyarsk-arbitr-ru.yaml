@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://krasnoyarsk.arbitr.ru
 created: '2014-08-03T07:45:19'
+status: собран
+status_id: collected

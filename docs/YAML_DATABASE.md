@@ -44,7 +44,7 @@ Record and metadata IDs are slugs of lowercase Latin letters, digits and hyphens
 
 **Required fields:**
 - `id`, `slug`: the collection slug (equal to the file name)
-- `name`: display name, e.g. `Мемориал 2021`
+- `name`: display name, unique among the collections: the subject, then the period after a comma, e.g. `«Мемориал», 2021`. The slug never changes, because it is part of addresses; correct the name instead
 - `num_records`: number of records in `data/records/<slug>/`
 - `records`: summary of every record in the collection (`id`, `name`, and when known `url`, `domain`, `created`, `status`, `status_id`)
 
@@ -54,25 +54,28 @@ Record and metadata IDs are slugs of lowercase Latin letters, digits and hyphens
 - `collection_type`: e.g. `единовременная`
 - `collection_date`: YYYY-MM-DD
 - `reason`, `reason_url`: why the collection was archived
+- `storage_paths`: storage folders with the files of the collection, relative to `https://cdn.ruarxive.org/public/`, e.g. `webcollect2017/gov/`. Built from the records; the folder name may differ from the slug
 - `files`: storage statistics recorded at import time — `total_count`, `total_size` (bytes), `directories` (top-level storage folders)
 
-`records` and `num_records` must match the record files exactly; after adding, moving or deleting records run `python3 scripts/update_collections_from_records.py`.
+`records`, `num_records` and `storage_paths` must match the record files exactly; after adding, moving or deleting records run `python3 scripts/update_collections_from_records.py`.
 
 **Example:**
 ```yaml
 id: memorial2021
 slug: memorial2021
-name: Мемориал 2021
+name: «Мемориал», 2021
 created: '2021-11-22T08:25:09.000Z'
 description: Архив Мемориала
 collection_type: единовременная
 collection_date: '2021-11-22'
 reason: Требование Генпрокуратуры РФ ликвидировать Международный Мемориал
 reason_url: https://www.memo.ru/ru-ru/memorial/departments/intermemorial/news/626
+storage_paths:
+- webcollect2021/memorial2021/
 num_records: 45
 records:
 - id: 1937-memo-ru
-  name: 1937-год к 70 летию большошо террора
+  name: 1937-год к 70 летию большого террора
   url: https://1937.memo.ru
   status: собран
   status_id: collected
@@ -104,25 +107,26 @@ records:
 - `priority`: e.g. `высокий`
 - `resources`: archived files (see below)
 
-Status, source, reason and resource type are filled for the records curated in Airtable (about 10% of the records, mostly since 2021). Records imported from the storage file lists (2010–2020 captures) usually have only `id`, `name`, `url`, `domain`, `created`, `collection` and `resources`.
+Source, reason and resource type are filled for the records curated in Airtable (about 10% of the records, mostly since 2021). Records imported from the storage file lists (2010–2020 captures) usually have only `id`, `name`, `url`, `domain`, `created`, `status`, `collection` and `resources`. A record without a status has no archived content that could be recognised: an empty WARC, a list of addresses or files of the crawler only.
 
 ### Resources
 
 `resources` lists the files of the capture in storage. Each resource has:
 
 - `name`: file name
-- `url`: download URL — `https://cdn.ruarxive.org/public/...` (main storage) or a mirror such as Backblaze B2
-- `type`: kind of file — `WARC`, `CDX`, `wpull database`, `wpull log`, `httrack archive`, `storage`, `cloud`, or empty when unknown
+- `url`: download URL of the file, normally `https://cdn.ruarxive.org/public/...` (main storage)
+- `mirrors`: addresses of copies of the same file, e.g. in Backblaze B2 (optional). A copy is never a resource of its own
+- `type`: kind of file — `WARC`, `CDX`, `wpull database`, `wpull log`, `httrack archive`, `storage`, `service` (temporary and control files of the crawler, of no use to readers), `folder`, or empty when unknown
 - `size`: size in bytes (optional)
 - `modified`: modification time in storage (optional)
 - `extension`: e.g. `.warc.gz` (optional)
 
-A few resources point to a folder (`url` ends with `/`) rather than to a single file.
+Link files, not folders. `type: folder` with a `url` that ends with `/` is allowed only while the files in the folder are unknown; the validator reports it as a warning.
 
 **Example:**
 ```yaml
 id: 1937-memo-ru
-name: 1937-год к 70 летию большошо террора
+name: 1937-год к 70 летию большого террора
 url: https://1937.memo.ru
 domain: 1937.memo.ru
 created: '2021-11-22T14:19:47.000Z'
@@ -140,7 +144,7 @@ format: warc
 format_id: warc
 collection:
   id: memorial2021
-  name: Мемориал 2021
+  name: «Мемориал», 2021
   slug: memorial2021
 source:
   id: international-memorial
@@ -150,6 +154,11 @@ resources:
 - type: WARC
   name: 1937.memo.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/1937.memo.ru/1937.memo.ru.warc.gz
+  mirrors:
+  - https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2021/memorial2021/1937.memo.ru/1937.memo.ru.warc.gz
+  size: 82428
+  modified: '2021-11-13T10:55:51'
+  extension: .warc.gz
 ```
 
 ## Metadata Schema
@@ -180,12 +189,15 @@ python3 scripts/validate_yaml.py
 
 Errors (exit code 1):
 - a collection without `id`, `slug` or `name`, or whose `id`/`slug` differ from the file name;
-- `records` or `num_records` of a collection out of sync with `data/records/<slug>/`;
+- a collection name used twice;
+- `records`, `num_records` or `storage_paths` of a collection out of sync with `data/records/<slug>/`;
 - a record without `id`, `name` or `collection`, a duplicate record ID, a file name different from the ID, a record folder without a collection file, or a `collection` reference different from the folder;
 - unknown metadata IDs;
-- malformed resources (no `name`/`url`, relative URL, non-integer `size`).
+- malformed resources (no `name`/`url`, relative URL, non-integer `size`);
+- a link to a folder without `type: folder`;
+- a copy of a file listed as a resource of its own instead of `mirrors`.
 
-Warnings: empty collections, collection names out of sync, and — when `data/filelists/` is present — resource URLs on `cdn.ruarxive.org` that are not found in any storage listing (skip with `--skip-storage`).
+Warnings: empty collections, collection names out of sync, folders with unknown files, a status that contradicts the files, and — when `data/filelists/` is present — URLs on `cdn.ruarxive.org` that are not found in any storage listing (skip with `--skip-storage`).
 
 ## Building Datasets
 

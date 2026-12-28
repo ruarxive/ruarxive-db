@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://mlm.marksman.su
 created: '2013-10-28T06:14:28'
+status: собран
+status_id: collected

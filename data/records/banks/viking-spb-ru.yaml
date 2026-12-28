@@ -50,3 +50,5 @@ resources:
   extension: .7z
 url: https://viking.spb.ru
 created: '2014-05-09T02:13:37'
+status: собран
+status_id: collected

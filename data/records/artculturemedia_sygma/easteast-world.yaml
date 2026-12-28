@@ -3,8 +3,8 @@ name: EastEast
 domain: easteast.world
 created: '2022-03-29T15:43:19.000Z'
 date: '2022-06-23T09:34:00.000Z'
-status: ожидает загрузки в хранилище
-status_id: awaiting-storage
+status: собран
+status_id: collected
 resource_type: сайт проекта
 resource_type_id: project-site
 reason: Онлайн-издание о культуре
@@ -17,9 +17,34 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_sygma
-  name: Искусство и культура
   slug: artculturemedia_sygma
+  name: Медиа об искусстве и культуре (список syg.ma)
 source:
   id: sygma
   name: Syg.ma
 priority: высокий
+resources:
+- name: easteast.world.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/easteast.world/easteast.world.cdx
+  size: 2614089
+  modified: '2023-12-12T12:24:38.195214'
+  type: CDX
+  extension: .cdx
+- name: easteast.world.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/easteast.world/easteast.world.log
+  size: 27620995
+  modified: '2023-12-12T12:24:50.755464'
+  type: wpull log
+  extension: .log
+- name: easteast.world.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/easteast.world/easteast.world.warc.gz
+  size: 1160524546
+  modified: '2023-12-12T12:24:50.382906'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-easteast.world.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/easteast.world/sitearchive-easteast.world.db
+  size: 4014080
+  modified: '2023-12-12T12:24:51.232552'
+  type: wpull database
+  extension: .db

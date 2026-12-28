@@ -7,7 +7,7 @@ date: '2022-04-14'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: opendata.49gov.ru.cdx
   url: https://cdn.ruarxive.org/public/dataportals/opendata.49gov.ru/2022-04-14/opendata.49gov.ru.cdx
@@ -37,11 +37,13 @@ resources:
   url: https://cdn.ruarxive.org/public/dataportals/opendata.49gov.ru/2022-04-14/sitearchive-opendata.49gov.ru.db-shm
   size: 32768
   modified: '2022-04-14T03:56:04'
-  type: ''
+  type: service
   extension: .db-shm
 - name: sitearchive-opendata.49gov.ru.db-wal
   url: https://cdn.ruarxive.org/public/dataportals/opendata.49gov.ru/2022-04-14/sitearchive-opendata.49gov.ru.db-wal
   size: 4181832
   modified: '2022-04-14T03:56:04'
-  type: ''
+  type: service
   extension: .db-wal
+status: собран
+status_id: collected

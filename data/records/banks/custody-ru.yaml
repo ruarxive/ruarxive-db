@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://custody.ru
 created: '2013-12-17T17:24:42'
+status: собран
+status_id: collected

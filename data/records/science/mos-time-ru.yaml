@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://mos-time.ru
 created: '2015-05-27T11:49:51'
+status: собран
+status_id: collected

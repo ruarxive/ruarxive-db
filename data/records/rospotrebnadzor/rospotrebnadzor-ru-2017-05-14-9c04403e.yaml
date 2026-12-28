@@ -38,3 +38,5 @@ resources:
   extension: .db
 url: https://rospotrebnadzor.ru
 created: '2017-05-14'
+status: собран
+status_id: collected

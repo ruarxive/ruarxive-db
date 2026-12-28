@@ -4,7 +4,7 @@ domain: young.oldsmb.economy.gov.ru
 collection:
   id: fedmineconom
   slug: fedmineconom
-  name: Министерство экономического развития РФ
+  name: Минэкономразвития России, 2017
 resources:
 - name: young.oldsmb.economy.gov.ru-2017-08-09-d69ad8ef.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/fedmineconom/young.oldsmb.economy.gov.ru-2017-08-09-d69ad8ef/young.oldsmb.economy.gov.ru-2017-08-09-d69ad8ef.cdx
@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://young.oldsmb.economy.gov.ru
 created: '2017-08-09'
+status: собран
+status_id: collected

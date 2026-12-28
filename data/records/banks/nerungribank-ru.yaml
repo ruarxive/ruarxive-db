@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://nerungribank.ru
 created: '2014-05-13T09:55:44'
+status: собран
+status_id: collected

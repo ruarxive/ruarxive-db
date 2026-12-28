@@ -18,8 +18,8 @@ format: warc
 format_id: warc
 collection:
   id: memorial2021
-  name: Мемориал 2021
   slug: memorial2021
+  name: «Мемориал», 2021
 source:
   id: international-memorial
   name: Международный мемориал
@@ -28,6 +28,8 @@ resources:
 - type: WARC
   name: memorial.krsk.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2021/memorial2021/memorial.krsk.ru/memorial.krsk.ru.warc.gz
-- type: WARC
-  name: memorial.krsk.ru.warc.gz
-  url: https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2021/memorial2021/memorial.krsk.ru/memorial.krsk.ru.warc.gz
+  mirrors:
+  - https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2021/memorial2021/memorial.krsk.ru/memorial.krsk.ru.warc.gz
+  size: 108959227
+  modified: '2021-11-22T21:47:54'
+  extension: .warc.gz

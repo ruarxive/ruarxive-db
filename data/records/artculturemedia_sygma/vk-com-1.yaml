@@ -10,8 +10,8 @@ reason: Паблик о современном авторском кино. Вн
 reason_id: external-request-14
 collection:
   id: artculturemedia_sygma
-  name: Искусство и культура
   slug: artculturemedia_sygma
+  name: Медиа об искусстве и культуре (список syg.ma)
 source:
   id: sygma
   name: Syg.ma

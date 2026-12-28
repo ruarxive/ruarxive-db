@@ -32,3 +32,5 @@ resources:
   extension: .cdx
 url: https://r70.rosfinnadzor.ru
 created: '2016-05-05T16:37:03'
+status: собран
+status_id: collected

@@ -34,13 +34,13 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/govcouncils/www.president-sovet.ru-2017-06-01-d2c6454d/temp/tmp-wpull-resp_cb-4hp5ap.tmp
   size: 37459
   modified: '2017-06-02T09:38:38'
-  type: ''
+  type: service
   extension: .tmp
 - name: stop
   url: https://cdn.ruarxive.org/public/webcollect2017/govcouncils/www.president-sovet.ru-2017-06-01-d2c6454d/stop
   size: 0
   modified: '2017-06-02T09:31:30'
-  type: ''
+  type: service
 - name: www.president-sovet.ru-2017-06-01-d2c6454d-meta.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/govcouncils/www.president-sovet.ru-2017-06-01-d2c6454d/www.president-sovet.ru-2017-06-01-d2c6454d-meta.warc.gz
   size: 5789983
@@ -55,3 +55,5 @@ resources:
   extension: .cdx
 url: https://president-sovet.ru
 created: '2017-06-01'
+status: собран
+status_id: collected

@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://perechen.vak2.ed.gov.ru
 created: '2017-05-27'
+status: собран
+status_id: collected

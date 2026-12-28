@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://forabank.ru
 created: '2013-12-18T15:31:09'
+status: собран
+status_id: collected

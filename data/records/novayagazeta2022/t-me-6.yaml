@@ -24,9 +24,9 @@ source:
   name: Сообщество
 priority: средний
 resources:
-- type: storage
-  name: novayagazeta_telegram_20220304.zip
-  url: https://cdn.ruarxive.org/public/webcollect2022/novayagazeta2022/novayagazeta.ru_telegram/novayagazeta_telegram_20220304.zip
-- type: cloud
-  name: novayagazeta_telegram_20220304.zip
-  url: https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2022/novayagazeta2022/novayagazeta.ru_telegram/novayagazeta_telegram_20220304.zip
+- name: novayagazeta_telegram_20220408.zip
+  url: https://cdn.ruarxive.org/public/webcollect2022/novayagazeta2022/novayagazeta.ru_telegram/novayagazeta_telegram_20220408.zip
+  size: 20341516236
+  modified: '2022-04-08T22:13:56'
+  type: ''
+  extension: .zip

@@ -15,13 +15,40 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_garage
-  name: Искусство и культура
   slug: artculturemedia_garage
+  name: Медиа об искусстве и культуре (список музея «Гараж»)
 source:
   id: garage-museum
   name: Garage Museum
 priority: высокий
 resources:
-- type: storage
-  name: artchronika.ru
-  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artchronika.ru/
+- name: artchronika.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artchronika.ru/artchronika.ru.log
+  size: 2750568
+  modified: '2022-03-23T20:52:51'
+  type: wpull log
+  extension: .log
+- name: artchronika.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artchronika.ru/artchronika.ru.warc.gz
+  size: 282544591
+  modified: '2022-03-26T09:03:42'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-artchronika.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artchronika.ru/sitearchive-artchronika.ru.db
+  size: 6123520
+  modified: '2022-03-26T08:47:09'
+  type: wpull database
+  extension: .db
+- name: sitearchive-artchronika.ru.db-shm
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artchronika.ru/sitearchive-artchronika.ru.db-shm
+  size: 32768
+  modified: '2022-03-26T08:47:41'
+  type: service
+  extension: .db-shm
+- name: sitearchive-artchronika.ru.db-wal
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artchronika.ru/sitearchive-artchronika.ru.db-wal
+  size: 4260112
+  modified: '2022-03-26T08:47:14'
+  type: service
+  extension: .db-wal

@@ -32,3 +32,5 @@ resources:
   extension: .warc.gz
 url: https://data.gov.ru
 created: '2017-02-21T15:43:13'
+status: собран
+status_id: collected

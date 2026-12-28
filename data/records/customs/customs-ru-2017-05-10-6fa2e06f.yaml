@@ -4,7 +4,7 @@ domain: customs.ru
 collection:
   id: customs
   slug: customs
-  name: Таможенная служба
+  name: Федеральная таможенная служба, 2017
 resources:
 - name: customs.ru-2017-05-10-6fa2e06f-00001.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/customs/customs.ru-2017-05-10-6fa2e06f/customs.ru-2017-05-10-6fa2e06f-00001.warc.gz
@@ -56,3 +56,5 @@ resources:
   extension: .warc.gz
 url: https://customs.ru
 created: '2017-05-10'
+status: собран
+status_id: collected

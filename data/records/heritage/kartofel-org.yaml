@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://kartofel.org
 created: '2013-12-17T13:42:07'
+status: собран
+status_id: collected

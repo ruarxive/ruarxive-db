@@ -4,7 +4,7 @@ domain: lists.memo.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: lists.memo.ru.cdx.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/lists.memo.ru/lists.memo.ru.cdx.xz
@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://lists.memo.ru
 created: '2013-10-28T06:17:08'
+status: собран
+status_id: collected

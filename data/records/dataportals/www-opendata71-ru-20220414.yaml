@@ -7,7 +7,7 @@ date: '2022-04-14'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: sitearchive-www.opendata71.ru.db
   url: https://cdn.ruarxive.org/public/dataportals/www.opendata71.ru/2022-04-14/sitearchive-www.opendata71.ru.db
@@ -33,3 +33,5 @@ resources:
   modified: '2022-04-14T14:32:20'
   type: WARC
   extension: .warc.gz
+status: собран
+status_id: collected

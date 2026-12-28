@@ -38,3 +38,5 @@ resources:
   extension: .7z
 url: https://fassko.arbitr.ru
 created: '2014-07-31T19:01:21'
+status: собран
+status_id: collected

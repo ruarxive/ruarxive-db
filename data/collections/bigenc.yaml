@@ -6,6 +6,8 @@ description: 'Сайты Большой российской энциклопе�
 reason: Предупреждение руководства проекта о возможном закрытии сайта 17 июня 2024
   года
 reason_url: https://t.me/ruarxive/129
+storage_paths:
+- webcollect2024/bigenc/
 num_records: 2
 records:
 - id: bigenc-ru

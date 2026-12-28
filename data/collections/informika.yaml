@@ -1,31 +1,43 @@
 id: informika
 slug: informika
 name: Информика
+storage_paths:
+- webcollect2017/informika/
 num_records: 5
 records:
 - id: budget-edu-ru-2017-04-18-fc7afcc6
   name: budget.edu.ru (2017-04-18)
   url: https://budget.edu.ru
+  status: собран
+  status_id: collected
   created: '2017-04-18'
   domain: budget.edu.ru
 - id: eor-edu-ru-2017-04-17-944bf050
   name: eor.edu.ru (2017-04-17)
   url: https://eor.edu.ru
+  status: собран
+  status_id: collected
   created: '2017-04-17'
   domain: eor.edu.ru
 - id: schools-informika-ru-2017-04-17-862dcf6a
   name: schools.informika.ru (2017-04-17)
   url: https://schools.informika.ru
+  status: собран
+  status_id: collected
   created: '2017-04-17'
   domain: schools.informika.ru
 - id: sci-innov-ru-2017-04-17-d263344e
   name: sci-innov.ru (2017-04-17)
   url: https://sci-innov.ru
+  status: собран
+  status_id: collected
   created: '2017-04-17'
   domain: sci-innov.ru
 - id: sed-informika-ru-2017-04-17-575baad4
   name: sed.informika.ru (2017-04-17)
   url: https://sed.informika.ru
+  status: собран
+  status_id: collected
   created: '2017-04-17'
   domain: sed.informika.ru
 files:

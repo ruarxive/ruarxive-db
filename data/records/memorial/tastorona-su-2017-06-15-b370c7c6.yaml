@@ -4,7 +4,7 @@ domain: tastorona.su
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: tastorona.su-2017-06-15-b370c7c6-00000.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/memorial/tastorona.su-2017-06-15-b370c7c6/tastorona.su-2017-06-15-b370c7c6-00000.warc.gz
@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://tastorona.su
 created: '2017-06-15'
+status: собран
+status_id: collected

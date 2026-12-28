@@ -154,7 +154,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/kremlin/kremlin.ru-2017-05-02-44482e85/temp/tmp-wpull-resp_cb-fu5sjx.tmp
   size: 2324236574
   modified: '2017-05-04T16:13:12'
-  type: ''
+  type: service
   extension: .tmp
 - name: kremlin.ru-2017-05-02-44482e85-00027.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/kremlin/kremlin.ru-2017-05-02-44482e85/kremlin.ru-2017-05-02-44482e85-00027.warc.gz
@@ -196,7 +196,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/kremlin/kremlin.ru-2017-05-02-44482e85/stop
   size: 0
   modified: '2017-05-04T16:14:26'
-  type: ''
+  type: service
 - name: kremlin.ru-2017-05-02-44482e85-00042.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/kremlin/kremlin.ru-2017-05-02-44482e85/kremlin.ru-2017-05-02-44482e85-00042.warc.gz
   size: 5720576426
@@ -427,3 +427,5 @@ resources:
   extension: .db
 url: https://kremlin.ru
 created: '2017-05-02'
+status: собран
+status_id: collected

@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://nkmb.ru
 created: '2013-12-24T12:12:35'
+status: собран
+status_id: collected

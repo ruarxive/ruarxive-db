@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://olympdep.ru
 created: '2014-02-01T10:09:55'
+status: собран
+status_id: collected

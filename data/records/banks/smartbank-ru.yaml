@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://smartbank.ru
 created: '2013-12-19T12:35:24'
+status: собран
+status_id: collected

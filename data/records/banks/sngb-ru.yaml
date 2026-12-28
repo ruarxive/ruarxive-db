@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://sngb.ru
 created: '2014-05-16T14:30:29'
+status: собран
+status_id: collected

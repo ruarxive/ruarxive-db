@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://queue.snbank.ru
 created: '2015-04-12T09:20:25'
+status: собран
+status_id: collected

@@ -18,13 +18,13 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/wa/bigenc.ru/sitearchive-bigenc.ru.db-wal
   size: 4161232
   modified: '2024-07-05T16:11:40'
-  type: ''
+  type: service
   extension: .db-wal
 - name: sitearchive-bigenc.ru.db-shm
   url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/wa/bigenc.ru/sitearchive-bigenc.ru.db-shm
   size: 32768
   modified: '2024-07-05T16:11:36'
-  type: ''
+  type: service
   extension: .db-shm
 - name: warcindex.db
   url: https://cdn.ruarxive.org/public/webcollect2024/bigenc/wa/bigenc.ru/warcindex.db

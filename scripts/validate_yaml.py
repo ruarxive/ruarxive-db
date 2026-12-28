@@ -3,14 +3,15 @@
 Validate YAML database structure and reference consistency.
 
 Errors (exit code 1):
-- collections: missing id/slug/name, id or slug differs from the file name, records list or
-  num_records out of sync with data/records/<slug>/;
+- collections: missing id/slug/name, id or slug differs from the file name, a name used twice,
+  records list, num_records or storage_paths out of sync with data/records/<slug>/;
 - records: missing id/name/collection, duplicate IDs, file name differs from the ID, folder without
   a collection file, collection reference differs from the folder, unknown metadata IDs,
-  malformed resources.
+  malformed resources, links to folders, a copy of a file listed as a resource of its own.
 
-Warnings: empty collections, collection names out of sync, and, when data/filelists/ is present,
-resource URLs on cdn.ruarxive.org that are not found in any storage listing.
+Warnings: empty collections, collection names out of sync, folders whose files are unknown
+(type: folder), a status that contradicts the files, and, when data/filelists/ is present,
+URLs on cdn.ruarxive.org that are not found in any storage listing.
 """
 
 import argparse
@@ -27,6 +28,10 @@ except ImportError:
     from yaml import SafeLoader
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(PROJECT_ROOT / 'scripts'))
+
+from update_collections_from_records import STORAGE_PREFIXES, storage_paths  # noqa: E402
+
 PUBLIC_PREFIX = 'https://cdn.ruarxive.org/public/'
 
 METADATA_FIELDS = {
@@ -82,8 +87,14 @@ def load_metadata(metadata_dir: Path, report: Report) -> Dict[str, Set[str]]:
 
 
 def validate_collections(collections: Dict[Path, Dict], records_by_slug: Dict[str, Dict[str, Path]],
-                         report: Report) -> None:
+                         records: Dict[Path, Dict], report: Report) -> None:
+    names: Dict[str, Path] = {}
     for path, collection in collections.items():
+        name = collection.get('name')
+        if name and name in names:
+            report.error(path, f"name '{name}' is also used by {names[name].name}")
+        elif name:
+            names[name] = path
         missing = [field for field in ('id', 'slug', 'name') if not collection.get(field)]
         if missing:
             report.error(path, f"missing {', '.join(missing)}")
@@ -106,6 +117,9 @@ def validate_collections(collections: Dict[Path, Dict], records_by_slug: Dict[st
             report.error(path, f"num_records is {collection.get('num_records')}, data/records has {len(actual)}")
         if not actual:
             report.warning(path, 'collection has no records')
+        paths = storage_paths([records[p] for p in actual.values()])
+        if (collection.get('storage_paths') or []) != paths:
+            report.error(path, f"storage_paths must be {paths} (run scripts/update_collections_from_records.py)")
 
 
 def validate_resources(path: Path, record: Dict, report: Report) -> None:
@@ -116,18 +130,33 @@ def validate_resources(path: Path, record: Dict, report: Report) -> None:
         report.error(path, 'resources must be a list')
         return
     urls = Counter()
+    stored = Counter()
     for i, resource in enumerate(resources):
         if not isinstance(resource, dict) or not resource.get('name') or not resource.get('url'):
             report.error(path, f'resources[{i}] needs name and url')
             continue
-        if not str(resource['url']).startswith(('https://', 'http://')):
-            report.error(path, f"resources[{i}] url is not absolute: {resource['url']}")
+        url = str(resource['url'])
+        if not url.startswith(('https://', 'http://')):
+            report.error(path, f'resources[{i}] url is not absolute: {url}')
+        if url.endswith('/') and resource.get('type') != 'folder':
+            report.error(path, f'resources[{i}] links to a folder, list its files: {url}')
+        elif resource.get('type') == 'folder':
+            report.warning(path, f'files of the folder are unknown: {url}')
+        for prefix in STORAGE_PREFIXES:
+            if url.startswith(prefix):
+                stored[url[len(prefix):]] += 1
+        mirrors = resource.get('mirrors', [])
+        if not isinstance(mirrors, list) or not all(str(m).startswith(('https://', 'http://')) for m in mirrors):
+            report.error(path, f'resources[{i}] mirrors must be a list of absolute URLs')
         if 'size' in resource and not isinstance(resource['size'], int):
             report.error(path, f"resources[{i}] size is not an integer: {resource['size']!r}")
         urls[resource['url']] += 1
     for url, count in urls.items():
         if count > 1:
             report.warning(path, f'resource listed {count} times: {url}')
+    for stored_path, count in stored.items():
+        if count > 1 and not any(urls[prefix + stored_path] > 1 for prefix in STORAGE_PREFIXES):
+            report.error(path, f'copies of one file must be mirrors of one resource: {stored_path}')
 
 
 def validate_records(records: Dict[Path, Dict], collections_by_slug: Dict[str, Dict],
@@ -165,6 +194,10 @@ def validate_records(records: Dict[Path, Dict], collections_by_slug: Dict[str, D
             report.error(path, f"unknown source id '{source.get('id')}' (data/metadata/sources.yaml)")
 
         validate_resources(path, record, report)
+        if record.get('resources') and record.get('status_id') not in (None, 'collected'):
+            report.warning(path, f"has files but status '{record['status_id']}'")
+        elif record.get('status_id') == 'collected' and not record.get('resources'):
+            report.warning(path, "status 'collected' but no files")
 
     for record_id, paths in paths_by_id.items():
         if len(paths) > 1:
@@ -185,12 +218,14 @@ def load_storage_paths(filelists_dir: Path) -> Optional[Set[str]]:
     return {r['dir'] + r['filename'] for listing in listings for r in listing['rows']}
 
 
-def validate_storage_links(records: Dict[Path, Dict], storage_paths: Set[str], report: Report) -> None:
+def validate_storage_links(records: Dict[Path, Dict], known_paths: Set[str], report: Report) -> None:
     for path, record in records.items():
         for resource in record.get('resources') or []:
-            url = resource.get('url', '') if isinstance(resource, dict) else ''
-            if url.startswith(PUBLIC_PREFIX) and url[len(PUBLIC_PREFIX):] not in storage_paths:
-                report.warning(path, f'not found in storage listings: {url}')
+            if not isinstance(resource, dict) or resource.get('type') == 'folder':
+                continue
+            for url in [resource.get('url', ''), *(resource.get('mirrors') or [])]:
+                if url.startswith(PUBLIC_PREFIX) and url[len(PUBLIC_PREFIX):] not in known_paths:
+                    report.warning(path, f'not found in storage listings: {url}')
 
 
 def main(argv: Optional[List[str]] = None) -> int:
@@ -218,15 +253,15 @@ def main(argv: Optional[List[str]] = None) -> int:
         if record.get('id'):
             records_by_slug[path.parent.name][record['id']] = path
 
-    validate_collections(collections, records_by_slug, report)
+    validate_collections(collections, records_by_slug, records, report)
     validate_records(records, collections_by_slug, metadata, report)
 
-    storage_paths = None if args.skip_storage else load_storage_paths(data_dir / 'filelists')
-    if storage_paths is None:
+    known_paths = None if args.skip_storage else load_storage_paths(data_dir / 'filelists')
+    if known_paths is None:
         print('  Storage check: skipped (no file lists in data/filelists/)')
     else:
-        print(f'  Storage check: {len(storage_paths)} files in listings')
-        validate_storage_links(records, storage_paths, report)
+        print(f'  Storage check: {len(known_paths)} files in listings')
+        validate_storage_links(records, known_paths, report)
 
     if report.errors:
         print(f'\nErrors ({len(report.errors)}):')

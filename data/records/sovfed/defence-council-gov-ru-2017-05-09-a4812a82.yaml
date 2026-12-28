@@ -38,3 +38,5 @@ resources:
   extension: .cdx
 url: https://defence.council.gov.ru
 created: '2017-05-09'
+status: собран
+status_id: collected

@@ -10,7 +10,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/government.ru-2017-05-01-9d803f6a/stop
   size: 0
   modified: '2017-05-02T18:13:39'
-  type: ''
+  type: service
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/government.ru-2017-05-01-9d803f6a/wpull.db
   size: 16493568
@@ -43,3 +43,5 @@ resources:
   extension: .warc.gz
 url: https://government.ru
 created: '2017-05-01'
+status: собран
+status_id: collected

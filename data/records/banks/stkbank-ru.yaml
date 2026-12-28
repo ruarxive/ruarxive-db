@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://stkbank.ru
 created: '2014-05-13T09:42:32'
+status: собран
+status_id: collected

@@ -17,8 +17,8 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_sygma
-  name: Искусство и культура
   slug: artculturemedia_sygma
+  name: Медиа об искусстве и культуре (список syg.ma)
 source:
   id: sygma
   name: Syg.ma

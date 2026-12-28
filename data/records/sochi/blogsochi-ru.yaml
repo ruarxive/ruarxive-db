@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://blogsochi.ru
 created: '2014-02-01T10:57:51'
+status: собран
+status_id: collected

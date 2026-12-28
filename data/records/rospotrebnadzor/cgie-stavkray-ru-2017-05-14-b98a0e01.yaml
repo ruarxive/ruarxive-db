@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://cgie.stavkray.ru
 created: '2017-05-14'
+status: собран
+status_id: collected

@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://archive.pnzreg.ru
 created: '2013-10-14T20:36:05'
+status: собран
+status_id: collected

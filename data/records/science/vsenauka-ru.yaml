@@ -24,6 +24,27 @@ source:
   name: Сообщество
 priority: высокий
 resources:
-- type: storage
-  name: vsenauka.ru
-  url: https://cdn.ruarxive.org/public/webcollect2023/science/vsenauka.ru/
+- name: sitearchive-vsenauka.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2023/science/vsenauka.ru/sitearchive-vsenauka.ru.db
+  size: 917504
+  modified: '2022-12-23T15:08:09.801774'
+  type: wpull database
+  extension: .db
+- name: vsenauka.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2023/science/vsenauka.ru/vsenauka.ru.cdx
+  size: 768453
+  modified: '2022-12-23T15:07:03.219615'
+  type: CDX
+  extension: .cdx
+- name: vsenauka.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2023/science/vsenauka.ru/vsenauka.ru.log
+  size: 12919338
+  modified: '2022-12-23T15:08:09.753775'
+  type: wpull log
+  extension: .log
+- name: vsenauka.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2023/science/vsenauka.ru/vsenauka.ru.warc.gz
+  size: 3425877060
+  modified: '2022-12-23T15:08:09.801774'
+  type: WARC
+  extension: .warc.gz

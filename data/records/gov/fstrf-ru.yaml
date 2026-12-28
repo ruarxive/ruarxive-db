@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://fstrf.ru
 created: '2015-10-25T22:33:35'
+status: собран
+status_id: collected

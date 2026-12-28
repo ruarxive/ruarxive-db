@@ -92,3 +92,5 @@ resources:
   extension: .warc.gz
 url: https://mcx.ru
 created: '2016-07-01T09:27:00'
+status: собран
+status_id: collected

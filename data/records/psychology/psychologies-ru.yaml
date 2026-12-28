@@ -27,3 +27,6 @@ resources:
 - type: WARC
   name: psychologies.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/deathwatch/psychologies.ru/psychologies.ru.warc.gz
+  size: 4220179597
+  modified: '2022-11-13T14:59:23'
+  extension: .warc.gz

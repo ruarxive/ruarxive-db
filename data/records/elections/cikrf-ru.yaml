@@ -92,3 +92,5 @@ resources:
   extension: .cdx
 url: https://cikrf.ru
 created: '2015-12-24T20:23:29'
+status: собран
+status_id: collected

@@ -164,3 +164,5 @@ resources:
   extension: .cdx
 url: https://sberbank.ru
 created: '2016-11-28T19:38:40'
+status: собран
+status_id: collected

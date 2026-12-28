@@ -22,3 +22,28 @@ source:
   id: community
   name: Сообщество
 priority: низкий
+resources:
+- name: sitearchive-zapovednik.space.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/zapovednik.space/sitearchive-zapovednik.space.db
+  size: 180224
+  modified: '2022-04-05T06:28:23'
+  type: wpull database
+  extension: .db
+- name: zapovednik.space.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/zapovednik.space/zapovednik.space.cdx
+  size: 107368
+  modified: '2022-04-05T06:28:23'
+  type: CDX
+  extension: .cdx
+- name: zapovednik.space.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/zapovednik.space/zapovednik.space.log
+  size: 1331786
+  modified: '2022-04-05T06:28:23'
+  type: wpull log
+  extension: .log
+- name: zapovednik.space.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/zapovednik.space/zapovednik.space.warc.gz
+  size: 7164359
+  modified: '2022-04-05T06:28:23'
+  type: WARC
+  extension: .warc.gz

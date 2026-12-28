@@ -38,3 +38,5 @@ resources:
   extension: .cdx
 url: https://17cgie.ru
 created: '2017-05-14'
+status: собран
+status_id: collected

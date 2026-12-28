@@ -32,3 +32,5 @@ resources:
   extension: .cdx
 url: https://r05.rosfinnadzor.ru
 created: '2016-04-25T08:23:16'
+status: собран
+status_id: collected

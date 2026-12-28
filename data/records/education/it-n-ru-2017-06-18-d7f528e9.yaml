@@ -16,13 +16,13 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/education/it-n.ru-2017-06-18-d7f528e9/temp/tmp-wpull-resp_cb-miuulw.tmp
   size: 83886
   modified: '2017-06-25T11:00:41'
-  type: ''
+  type: service
   extension: .tmp
 - name: stop
   url: https://cdn.ruarxive.org/public/webcollect2017/education/it-n.ru-2017-06-18-d7f528e9/stop
   size: 0
   modified: '2017-06-24T23:49:26'
-  type: ''
+  type: service
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/education/it-n.ru-2017-06-18-d7f528e9/wpull.db
   size: 115630080

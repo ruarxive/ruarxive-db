@@ -7,7 +7,7 @@ date: '2022-04-16'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: data.n-vartovsk.ru.cdx
   url: https://cdn.ruarxive.org/public/dataportals/data.n-vartovsk.ru/2022-04-16/data.n-vartovsk.ru.cdx
@@ -33,3 +33,5 @@ resources:
   modified: '2022-04-16T16:32:31'
   type: ''
   extension: .db
+status: собран
+status_id: collected

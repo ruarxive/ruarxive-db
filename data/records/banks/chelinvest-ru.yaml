@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://chelinvest.ru
 created: '2014-05-11T01:42:40'
+status: собран
+status_id: collected

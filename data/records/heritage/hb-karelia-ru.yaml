@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://hb.karelia.ru
 created: '2013-12-17T13:31:24'
+status: собран
+status_id: collected

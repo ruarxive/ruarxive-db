@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://otradnoe2017.info
 created: '2017-09-07'
+status: собран
+status_id: collected

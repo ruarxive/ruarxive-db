@@ -4,7 +4,7 @@ domain: poslednyadres.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: www.poslednyadres.ru-2017-06-06-af811264-00000.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/memorial/www.poslednyadres.ru-2017-06-06-af811264/www.poslednyadres.ru-2017-06-06-af811264-00000.warc.gz
@@ -34,7 +34,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/memorial/www.poslednyadres.ru-2017-06-06-af811264/temp/tmp-wpull-resp_cb-0rxtd4.tmp
   size: 52376
   modified: '2017-06-25T17:23:02'
-  type: ''
+  type: service
   extension: .tmp
 - name: www.poslednyadres.ru-2017-06-06-af811264.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/memorial/www.poslednyadres.ru-2017-06-06-af811264/www.poslednyadres.ru-2017-06-06-af811264.cdx
@@ -52,6 +52,8 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/memorial/www.poslednyadres.ru-2017-06-06-af811264/stop
   size: 0
   modified: '2017-06-25T17:17:33'
-  type: ''
+  type: service
 url: https://poslednyadres.ru
 created: '2017-06-06'
+status: собран
+status_id: collected

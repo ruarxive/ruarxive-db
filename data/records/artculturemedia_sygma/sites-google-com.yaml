@@ -11,8 +11,8 @@ reason: Сайт-портфолио художницы Ники Сандлер
 reason_id: sayt-portfolio-hudozhnitsy-niki
 collection:
   id: artculturemedia_sygma
-  name: Искусство и культура
   slug: artculturemedia_sygma
+  name: Медиа об искусстве и культуре (список syg.ma)
 source:
   id: sygma
   name: Syg.ma

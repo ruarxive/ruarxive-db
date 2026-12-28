@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://ogi.ru
 created: '2013-12-23T05:47:54'
+status: собран
+status_id: collected

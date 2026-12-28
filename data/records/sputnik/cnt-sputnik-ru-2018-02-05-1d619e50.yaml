@@ -38,3 +38,5 @@ resources:
   extension: .db
 url: https://cnt.sputnik.ru
 created: '2018-02-05'
+status: собран
+status_id: collected

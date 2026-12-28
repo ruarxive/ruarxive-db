@@ -4,7 +4,7 @@ domain: gasu.gov.ru-strategy-2035
 collection:
   id: reforms
   slug: reforms
-  name: Реформы
+  name: ЦСР и «Стратегия-2035», 2017
 resources:
 - name: gasu.gov.ru-strategy-2035-2017-04-05-123d5b73-00000.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/reforms/gasu.gov.ru-strategy-2035-2017-04-05-123d5b73/gasu.gov.ru-strategy-2035-2017-04-05-123d5b73-00000.warc.gz
@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://gasu.gov.ru-strategy-2035
 created: '2017-04-05'
+status: собран
+status_id: collected

@@ -32,3 +32,5 @@ resources:
   extension: .log
 url: https://dynastyfdn.com
 created: '2015-05-27T13:44:58'
+status: собран
+status_id: collected

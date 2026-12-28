@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://mosproc.ru
 created: '2014-01-22T11:30:31'
+status: собран
+status_id: collected

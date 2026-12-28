@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://support.eias.ru
 created: '2017-06-01'
+status: собран
+status_id: collected

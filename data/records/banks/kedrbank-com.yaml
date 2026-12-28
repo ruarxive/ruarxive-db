@@ -38,3 +38,5 @@ resources:
   extension: .xz
 url: https://kedrbank.com
 created: '2013-12-19T16:23:08'
+status: собран
+status_id: collected

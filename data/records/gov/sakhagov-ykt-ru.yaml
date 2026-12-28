@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://sakhagov.ykt.ru
 created: '2014-08-17T22:30:10'
+status: собран
+status_id: collected

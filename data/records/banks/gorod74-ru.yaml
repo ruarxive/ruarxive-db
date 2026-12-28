@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://gorod74.ru
 created: '2014-05-10T23:19:45'
+status: собран
+status_id: collected

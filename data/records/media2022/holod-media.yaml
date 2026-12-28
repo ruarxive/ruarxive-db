@@ -22,3 +22,28 @@ source:
   id: community
   name: Сообщество
 priority: высокий
+resources:
+- name: holod.media.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/holod.media/holod.media.cdx
+  size: 3553429
+  modified: '2022-04-11T08:41:57'
+  type: CDX
+  extension: .cdx
+- name: holod.media.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/holod.media/holod.media.log
+  size: 44689758
+  modified: '2022-04-11T08:41:57'
+  type: wpull log
+  extension: .log
+- name: holod.media.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/holod.media/holod.media.warc.gz
+  size: 3293678159
+  modified: '2022-04-11T08:41:57'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-holod.media.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/media2022/holod.media/sitearchive-holod.media.db
+  size: 6856704
+  modified: '2022-04-11T08:41:57'
+  type: wpull database
+  extension: .db

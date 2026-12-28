@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://vzaimobank.ru
 created: '2014-05-15T16:43:26'
+status: собран
+status_id: collected

@@ -56,3 +56,5 @@ resources:
   extension: .7z
 url: https://morbank.com
 created: '2014-05-09T16:03:47'
+status: собран
+status_id: collected

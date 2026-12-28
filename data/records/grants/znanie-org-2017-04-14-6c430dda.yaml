@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://znanie.org
 created: '2017-04-14'
+status: собран
+status_id: collected

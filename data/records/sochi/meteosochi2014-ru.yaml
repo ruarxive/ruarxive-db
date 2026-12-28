@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://meteosochi2014.ru
 created: '2014-02-04T10:20:51'
+status: собран
+status_id: collected

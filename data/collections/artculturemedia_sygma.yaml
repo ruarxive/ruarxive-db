@@ -1,7 +1,9 @@
 id: artculturemedia_sygma
 slug: artculturemedia_sygma
-name: Искусство и культура
+name: Медиа об искусстве и культуре (список syg.ma)
 created: '2022-12-28T11:24:15.000Z'
+storage_paths:
+- webcollect2022/culture2022/
 num_records: 40
 records:
 - id: 48-hours-nsk-com
@@ -26,22 +28,22 @@ records:
 - id: ayarkut-com
   name: Фонд поддержки современного искусства AyarKut
   url: http://ayarkut.com/
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T15:43:19.000Z'
   domain: ayarkut.com
 - id: belyprize-ru
   name: 'Премия Андрея Белого '
   url: http://belyprize.ru/
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T15:43:19.000Z'
   domain: belyprize.ru
 - id: cc19-org
   name: ЦК19
   url: https://cc19.org
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T15:43:19.000Z'
   domain: cc19.org
 - id: cineminers-com
@@ -54,8 +56,8 @@ records:
 - id: conceptualism-letov-ru
   name: Архив московского концептуализма
   url: https://conceptualism.letov.ru/
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T15:43:19.000Z'
   domain: conceptualism.letov.ru
 - id: contemporary-work
@@ -67,8 +69,8 @@ records:
   domain: contemporary.work
 - id: easteast-world
   name: EastEast
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T15:43:19.000Z'
   domain: easteast.world
 - id: ekaterinavasilyeva-ru
@@ -184,8 +186,8 @@ records:
 - id: siberian-archive-ru
   name: Сибирский архив современного искусства
   url: https://siberian-archive.ru/
-  status: ожидает загрузки в хранилище
-  status_id: awaiting-storage
+  status: собран
+  status_id: collected
   created: '2022-03-29T15:43:19.000Z'
   domain: siberian-archive.ru
 - id: sites-google-com

@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://fsfrorel.torr.besaba.com
 created: '2013-09-23T00:04:47'
+status: собран
+status_id: collected

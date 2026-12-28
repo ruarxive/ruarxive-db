@@ -16,24 +16,24 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fapmc.ru-2017-04-06-90ff9b65/stop
   size: 0
   modified: '2017-04-07T23:41:38'
-  type: ''
+  type: service
 - name: tmp-wpull-warcsesrsp-4l8467a_.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fapmc.ru-2017-04-06-90ff9b65/temp/tmp-wpull-warcsesrsp-4l8467a_.tmp
   size: 0
   modified: '2017-04-07T23:41:02'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-phevvvcd.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fapmc.ru-2017-04-06-90ff9b65/temp/tmp-wpull-resp_cb-phevvvcd.tmp
   size: 182
   modified: '2017-04-07T23:43:00'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesreq-gf7v3z0i.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fapmc.ru-2017-04-06-90ff9b65/temp/tmp-wpull-warcsesreq-gf7v3z0i.tmp
   size: 425
   modified: '2017-04-07T23:41:02'
-  type: ''
+  type: service
   extension: .tmp
 - name: www.fapmc.ru-2017-04-06-90ff9b65.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/www.fapmc.ru-2017-04-06-90ff9b65/www.fapmc.ru-2017-04-06-90ff9b65.cdx
@@ -67,3 +67,5 @@ resources:
   extension: .mdb
 url: https://fapmc.ru
 created: '2017-04-06'
+status: собран
+status_id: collected

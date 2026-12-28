@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://cmbank.ru
 created: '2014-05-08T19:49:13'
+status: собран
+status_id: collected

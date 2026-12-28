@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://r72.rosfinnadzor.ru
 created: '2016-05-05T17:13:38'
+status: собран
+status_id: collected

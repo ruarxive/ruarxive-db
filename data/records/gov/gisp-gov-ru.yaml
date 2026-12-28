@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://gisp.gov.ru
 created: '2016-05-06T07:17:56'
+status: собран
+status_id: collected

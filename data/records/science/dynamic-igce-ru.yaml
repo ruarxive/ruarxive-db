@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://dynamic.igce.ru
 created: '2014-08-03T12:42:00'
+status: собран
+status_id: collected

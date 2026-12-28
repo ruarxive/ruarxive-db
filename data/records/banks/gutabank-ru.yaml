@@ -38,3 +38,5 @@ resources:
   extension: .xz
 url: https://gutabank.ru
 created: '2013-12-19T16:26:20'
+status: собран
+status_id: collected

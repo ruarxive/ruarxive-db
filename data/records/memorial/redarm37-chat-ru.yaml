@@ -4,7 +4,7 @@ domain: redarm37.chat.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: redarm37.chat.ru.log.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/redarm37.chat.ru/redarm37.chat.ru.log.xz
@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://redarm37.chat.ru
 created: '2013-12-30T12:41:32'
+status: собран
+status_id: collected

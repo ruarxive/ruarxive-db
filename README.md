@@ -35,7 +35,7 @@ pip install -r requirements-dev.txt   # also the file list collectors and migrat
 The YAML files in `data/collections/`, `data/records/` and `data/metadata/` are the source of truth and are edited directly. After adding or moving records, sync the collection files:
 
 ```bash
-python3 scripts/update_collections_from_records.py   # records lists and num_records in collections
+python3 scripts/update_collections_from_records.py   # records, num_records and storage_paths in collections
 python3 scripts/update_record_collections.py         # collection names in records
 ```
 
@@ -90,7 +90,7 @@ See [docs/YAML_DATABASE.md](docs/YAML_DATABASE.md) for detailed documentation on
 - `builder.py` - Build datasets in multiple formats (JSONL, Parquet, DuckDB) from YAML database
 - `site_export.py` - Build the website export (`data/datasets/site/`)
 - `scripts/validate_yaml.py` - Validate YAML database structure
-- `scripts/update_collections_from_records.py` - Rebuild record lists and counts in collection files
+- `scripts/update_collections_from_records.py` - Rebuild record lists, counts and storage folders in collection files
 - `scripts/update_record_collections.py` - Sync collection names into record files
 - `scripts/collect_cdn.py` - Collect file metadata from the public listing https://cdn.ruarxive.org/public/ into `data/filelists/`
 - `scripts/collect_files.py` - Collect file metadata from the SFTP storage into `data/filelists/`

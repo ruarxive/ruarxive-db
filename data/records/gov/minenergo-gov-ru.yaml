@@ -32,3 +32,5 @@ resources:
   extension: .warc.gz
 url: https://minenergo.gov.ru
 created: '2015-12-28T08:06:39'
+status: собран
+status_id: collected

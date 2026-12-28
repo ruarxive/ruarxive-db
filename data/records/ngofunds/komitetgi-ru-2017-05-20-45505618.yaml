@@ -4,7 +4,7 @@ domain: komitetgi.ru
 collection:
   id: ngofunds
   slug: ngofunds
-  name: Фонды НКО
+  name: Рыбаков Фонд и Комитет гражданских инициатив, 2017
 resources:
 - name: data.mdb
   url: https://cdn.ruarxive.org/public/webcollect2017/ngofunds/komitetgi.ru-2017-05-20-45505618/dupes_db/data.mdb
@@ -44,3 +44,5 @@ resources:
   extension: .warc.gz
 url: https://komitetgi.ru
 created: '2017-05-20'
+status: собран
+status_id: collected

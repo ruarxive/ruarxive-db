@@ -4,8 +4,8 @@ url: http://artuzel.com/
 domain: artuzel.com
 created: '2022-03-29T16:16:48.000Z'
 date: '2022-06-22T09:33:00.000Z'
-status: ожидает загрузки в хранилище
-status_id: awaiting-storage
+status: собран
+status_id: collected
 resource_type: сайт проекта
 resource_type_id: project-site
 reason: Сохранение культурного наследия
@@ -17,9 +17,34 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_garage
-  name: Искусство и культура
   slug: artculturemedia_garage
+  name: Медиа об искусстве и культуре (список музея «Гараж»)
 source:
   id: garage-museum
   name: Garage Museum
 priority: высокий
+resources:
+- name: artuzel.com.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artuzel.com/artuzel.com.cdx
+  size: 16785369
+  modified: '2022-06-24T16:53:32.413409'
+  type: CDX
+  extension: .cdx
+- name: artuzel.com.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artuzel.com/artuzel.com.log
+  size: 179311568
+  modified: '2022-06-24T16:53:47.225955'
+  type: wpull log
+  extension: .log
+- name: artuzel.com.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artuzel.com/artuzel.com.warc.gz
+  size: 3983588953
+  modified: '2022-06-24T17:00:56.304481'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-artuzel.com.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/artuzel.com/sitearchive-artuzel.com.db
+  size: 23203840
+  modified: '2022-06-24T16:53:52.659999'
+  type: wpull database
+  extension: .db

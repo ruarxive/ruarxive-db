@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://informpb.ru
 created: '2013-12-18T15:30:15'
+status: собран
+status_id: collected

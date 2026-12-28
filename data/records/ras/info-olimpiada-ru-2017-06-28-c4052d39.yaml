@@ -46,6 +46,8 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/ras/info.olimpiada.ru-2017-06-28-c4052d39/stop
   size: 0
   modified: '2017-07-02T20:04:28'
-  type: ''
+  type: service
 url: https://info.olimpiada.ru
 created: '2017-06-28'
+status: собран
+status_id: collected

@@ -4,7 +4,7 @@ domain: lenmartirolog.memorial-nic.org
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: lenmartirolog.memorial-nic.org.log
   url: https://cdn.ruarxive.org/public/webcollect/memorial/lenmartirolog.memorial-nic.org/lenmartirolog.memorial-nic.org.log
@@ -32,3 +32,5 @@ resources:
   extension: .warc.gz
 url: https://lenmartirolog.memorial-nic.org
 created: '2016-12-11T19:48:55'
+status: собран
+status_id: collected

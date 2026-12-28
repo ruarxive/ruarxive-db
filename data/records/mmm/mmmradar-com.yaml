@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://mmmradar.com
 created: '2013-10-28T06:12:55'
+status: собран
+status_id: collected

@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://gd2003.cikrf.ru
 created: '2016-05-24T19:46:56'
+status: собран
+status_id: collected

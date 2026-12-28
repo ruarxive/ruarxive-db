@@ -3,8 +3,8 @@ name: Сетевое издание “Горький”
 domain: gorky.media
 created: '2022-03-29T16:16:48.000Z'
 date: '2022-04-05T14:22:00.000Z'
-status: ожидает загрузки в хранилище
-status_id: awaiting-storage
+status: собран
+status_id: collected
 resource_type: сайт проекта
 resource_type_id: project-site
 reason: Сохранение культурного наследия
@@ -16,8 +16,39 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_garage
-  name: Искусство и культура
   slug: artculturemedia_garage
+  name: Медиа об искусстве и культуре (список музея «Гараж»)
 source:
   id: garage-museum
   name: Garage Museum
+resources:
+- name: gorky.media.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/gorky.media/gorky.media.cdx
+  size: 79457180
+  modified: '2022-07-07T14:56:02.718124'
+  type: CDX
+  extension: .cdx
+- name: gorky.media.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/gorky.media/gorky.media.gz
+  size: 15038816413
+  modified: '2022-07-07T17:08:45.326653'
+  type: ''
+  extension: .gz
+- name: gorky.media.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/gorky.media/gorky.media.log
+  size: 901834690
+  modified: '2022-07-07T15:39:33.081257'
+  type: wpull log
+  extension: .log
+- name: gorky.media.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/gorky.media/gorky.media.warc.gz
+  size: 3245935903
+  modified: '2022-07-07T16:05:03.016418'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-gorky.media.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/gorky.media/sitearchive-gorky.media.db
+  size: 118964224
+  modified: '2022-07-07T16:06:22.461368'
+  type: wpull database
+  extension: .db

@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://bankirs.ru
 created: '2014-05-09T21:17:40'
+status: собран
+status_id: collected

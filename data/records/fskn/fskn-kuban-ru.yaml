@@ -32,3 +32,5 @@ resources:
   extension: .cdx
 url: https://fskn-kuban.ru
 created: '2016-06-06T15:28:04'
+status: собран
+status_id: collected

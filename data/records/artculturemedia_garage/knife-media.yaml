@@ -3,8 +3,8 @@ name: Онлайн-журнал “Нож”
 domain: knife.media
 created: '2022-03-29T16:16:48.000Z'
 date: '2022-04-05T14:22:00.000Z'
-status: ожидает загрузки в хранилище
-status_id: awaiting-storage
+status: собран
+status_id: collected
 resource_type: сайт проекта
 resource_type_id: project-site
 reason: Сохранение культурного наследия
@@ -16,8 +16,27 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_garage
-  name: Искусство и культура
   slug: artculturemedia_garage
+  name: Медиа об искусстве и культуре (список музея «Гараж»)
 source:
   id: garage-museum
   name: Garage Museum
+resources:
+- name: knife.media.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/knife.media/knife.media.cdx
+  size: 8477349
+  modified: '2022-05-06T14:32:19.359829'
+  type: CDX
+  extension: .cdx
+- name: knife.media.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/knife.media/knife.media.log
+  size: 15682610
+  modified: '2022-05-06T14:32:20.001639'
+  type: wpull log
+  extension: .log
+- name: knife.media.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/knife.media/knife.media.warc.gz
+  size: 4997361355
+  modified: '2022-05-11T15:51:04.553337'
+  type: WARC
+  extension: .warc.gz

@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://newsmoldova.ru
 created: '2013-12-12T10:52:42'
+status: собран
+status_id: collected

@@ -38,3 +38,5 @@ resources:
   extension: .cdx
 url: https://welcome2018.com
 created: '2017-04-04'
+status: собран
+status_id: collected

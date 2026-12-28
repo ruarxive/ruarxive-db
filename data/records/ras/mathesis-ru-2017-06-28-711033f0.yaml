@@ -62,3 +62,5 @@ resources:
   extension: .warc.gz
 url: https://mathesis.ru
 created: '2017-06-28'
+status: собран
+status_id: collected

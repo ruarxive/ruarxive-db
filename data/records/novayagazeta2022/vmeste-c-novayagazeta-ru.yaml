@@ -28,6 +28,8 @@ resources:
 - type: WARC
   name: vmeste-c.novayagazeta.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/novayagazeta2022/vmeste-c.novayagazeta.ru/vmeste-c.novayagazeta.ru.warc.gz
-- type: WARC
-  name: vmeste-c.novayagazeta.ru.warc.gz
-  url: https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2022/novayagazeta2022/vmeste-c.novayagazeta.ru/vmeste-c.novayagazeta.ru.warc.gz
+  mirrors:
+  - https://f001.backblazeb2.com/file/IKPUBLIC/webcollect2022/novayagazeta2022/vmeste-c.novayagazeta.ru/vmeste-c.novayagazeta.ru.warc.gz
+  size: 15632643
+  modified: '2022-03-03T22:12:05'
+  extension: .warc.gz

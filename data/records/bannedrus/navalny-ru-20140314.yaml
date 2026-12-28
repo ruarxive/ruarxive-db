@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://navalny.ru
 created: '2014-03-14T09:17:57'
+status: собран
+status_id: collected

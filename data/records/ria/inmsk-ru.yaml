@@ -44,3 +44,5 @@ resources:
   extension: .xz
 url: https://inmsk.ru
 created: '2013-12-23T08:17:01'
+status: собран
+status_id: collected

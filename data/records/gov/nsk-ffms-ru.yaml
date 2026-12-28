@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://nsk.ffms.ru
 created: '2013-09-28T09:34:41'
+status: собран
+status_id: collected

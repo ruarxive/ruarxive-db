@@ -2,6 +2,8 @@ id: govinst2022
 slug: govinst2022
 name: Госаккаунты в Инстаграм
 created: '2022-03-28T13:20:52.000Z'
+storage_paths:
+- webcollect2022/govinst2022/
 num_records: 1
 records:
 - id: instagram-com-govinst

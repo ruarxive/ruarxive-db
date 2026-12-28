@@ -7,7 +7,7 @@ date: '2021-07-01'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: datamosru_2021_07_01.zip
   url: https://cdn.ruarxive.org/public/dataportals/data.mos.ru/2021-07-01/datamosru_2021_07_01.zip
@@ -15,3 +15,5 @@ resources:
   modified: '2022-04-11T08:42:35'
   type: ''
   extension: .zip
+status: собран
+status_id: collected

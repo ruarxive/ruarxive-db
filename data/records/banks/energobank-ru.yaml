@@ -38,3 +38,5 @@ resources:
   extension: .xz
 url: https://energobank.ru
 created: '2013-12-19T16:09:44'
+status: собран
+status_id: collected

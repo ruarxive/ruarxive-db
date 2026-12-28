@@ -4,7 +4,7 @@ domain: memorial.krsk.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: www.memorial.krsk.ru-2017-06-06-74c22e22-meta.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/memorial/www.memorial.krsk.ru-2017-06-06-74c22e22/www.memorial.krsk.ru-2017-06-06-74c22e22-meta.warc.gz
@@ -32,3 +32,5 @@ resources:
   extension: .db
 url: https://memorial.krsk.ru
 created: '2017-06-06'
+status: собран
+status_id: collected

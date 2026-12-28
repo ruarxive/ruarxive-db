@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://che.rus4all.ru
 created: '2013-12-10T08:28:01'
+status: собран
+status_id: collected

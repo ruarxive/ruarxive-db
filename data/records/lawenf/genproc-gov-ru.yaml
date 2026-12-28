@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://genproc.gov.ru
 created: '2014-01-21T19:55:49'
+status: собран
+status_id: collected

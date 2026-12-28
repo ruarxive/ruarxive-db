@@ -38,3 +38,5 @@ resources:
   extension: .7z
 url: https://solid.ru
 created: '2013-12-20T14:03:18'
+status: собран
+status_id: collected

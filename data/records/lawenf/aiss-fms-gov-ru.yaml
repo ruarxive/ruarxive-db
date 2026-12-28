@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://aiss.fms.gov.ru
 created: '2016-05-05T17:27:37'
+status: собран
+status_id: collected

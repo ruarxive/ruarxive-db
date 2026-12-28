@@ -7,7 +7,7 @@ date: '2022-04-14'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: data.admhmao.ru.cdx
   url: https://cdn.ruarxive.org/public/dataportals/data.admhmao.ru/2022-04-14/data.admhmao.ru.cdx
@@ -37,11 +37,13 @@ resources:
   url: https://cdn.ruarxive.org/public/dataportals/data.admhmao.ru/2022-04-14/sitearchive-data.admhmao.ru.db-shm
   size: 32768
   modified: '2022-04-14T14:34:02'
-  type: ''
+  type: service
   extension: .db-shm
 - name: sitearchive-data.admhmao.ru.db-wal
   url: https://cdn.ruarxive.org/public/dataportals/data.admhmao.ru/2022-04-14/sitearchive-data.admhmao.ru.db-wal
   size: 4140632
   modified: '2022-04-14T14:34:02'
-  type: ''
+  type: service
   extension: .db-wal
+status: собран
+status_id: collected

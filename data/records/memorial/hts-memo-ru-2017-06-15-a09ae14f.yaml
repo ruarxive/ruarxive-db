@@ -4,7 +4,7 @@ domain: hts.memo.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: hts.memo.ru-2017-06-15-a09ae14f-meta.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/memorial/hts.memo.ru-2017-06-15-a09ae14f/hts.memo.ru-2017-06-15-a09ae14f-meta.warc.gz
@@ -38,3 +38,5 @@ resources:
   extension: .cdx
 url: https://hts.memo.ru
 created: '2017-06-15'
+status: собран
+status_id: collected

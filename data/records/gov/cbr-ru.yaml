@@ -38,3 +38,5 @@ resources:
   extension: '.003'
 url: https://cbr.ru
 created: '2014-01-07T05:46:49'
+status: собран
+status_id: collected

@@ -4,7 +4,7 @@ domain: csr.ru
 collection:
   id: reforms
   slug: reforms
-  name: Реформы
+  name: ЦСР и «Стратегия-2035», 2017
 resources:
 - name: csr.ru-2017-04-05-673c6cdf.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/reforms/csr.ru-2017-04-05-673c6cdf/csr.ru-2017-04-05-673c6cdf.cdx
@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://csr.ru
 created: '2017-04-05'
+status: собран
+status_id: collected

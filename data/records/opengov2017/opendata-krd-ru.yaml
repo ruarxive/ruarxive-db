@@ -4,7 +4,7 @@ domain: opendata.krd.ru
 collection:
   id: opengov2017
   slug: opengov2017
-  name: Открытое правительство РФ 2017
+  name: Открытое правительство, 2017
 resources:
 - name: opendata.krd.ru.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect/opengov2017/opendata.krd.ru/opendata.krd.ru.warc.gz
@@ -32,3 +32,5 @@ resources:
   extension: .cdx
 url: https://opendata.krd.ru
 created: '2017-02-18T17:09:59'
+status: собран
+status_id: collected

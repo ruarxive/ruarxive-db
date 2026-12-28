@@ -56,3 +56,5 @@ resources:
   extension: .7z
 url: https://skbbank.ru
 created: '2014-05-12T23:57:45'
+status: собран
+status_id: collected

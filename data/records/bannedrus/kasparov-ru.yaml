@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://kasparov.ru
 created: '2014-03-14T17:06:51'
+status: собран
+status_id: collected

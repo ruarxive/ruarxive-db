@@ -44,3 +44,5 @@ resources:
   extension: .xz
 url: https://irkutsk.arbitr.ru
 created: '2014-08-03T00:10:49'
+status: собран
+status_id: collected

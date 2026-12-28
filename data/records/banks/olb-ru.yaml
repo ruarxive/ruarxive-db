@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://olb.ru
 created: '2014-05-25T00:41:38'
+status: собран
+status_id: collected

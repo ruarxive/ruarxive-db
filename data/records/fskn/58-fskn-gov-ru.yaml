@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://58.fskn.gov.ru
 created: '2016-06-07T20:48:48'
+status: собран
+status_id: collected

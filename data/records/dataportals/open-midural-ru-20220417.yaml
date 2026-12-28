@@ -7,7 +7,7 @@ date: '2022-04-17'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: open.midural.ru.cdx
   url: https://cdn.ruarxive.org/public/dataportals/open.midural.ru/2022-04-17/open.midural.ru.cdx
@@ -33,3 +33,5 @@ resources:
   modified: '2022-04-17T19:59:44'
   type: ''
   extension: .db
+status: собран
+status_id: collected

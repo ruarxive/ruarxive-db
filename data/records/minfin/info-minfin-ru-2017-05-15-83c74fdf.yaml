@@ -4,7 +4,7 @@ domain: info.minfin.ru
 collection:
   id: minfin
   slug: minfin
-  name: Министерство финансов РФ
+  name: Минфин России, 2017
 resources:
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/minfin/info.minfin.ru-2017-05-15-83c74fdf/wpull.db
@@ -38,3 +38,5 @@ resources:
   extension: .cdx
 url: https://info.minfin.ru
 created: '2017-05-15'
+status: собран
+status_id: collected

@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://cgsen89.ru
 created: '2017-05-14'
+status: собран
+status_id: collected

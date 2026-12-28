@@ -11,8 +11,8 @@ reason: Блокировка / небезопасность платформы
 reason_id: platform-unsafe
 collection:
   id: institutions_garage
-  name: Институты
   slug: institutions_garage
+  name: Институции современного искусства
 source:
   id: garage-museum
   name: Garage Museum

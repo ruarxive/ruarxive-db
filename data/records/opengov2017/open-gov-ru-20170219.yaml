@@ -4,7 +4,7 @@ domain: open.gov.ru
 collection:
   id: opengov2017
   slug: opengov2017
-  name: Открытое правительство РФ 2017
+  name: Открытое правительство, 2017
 resources:
 - name: open.gov.ru.cdx
   url: https://cdn.ruarxive.org/public/webcollect/opengov2017/open.gov.ru/open.gov.ru.cdx
@@ -26,3 +26,5 @@ resources:
   extension: .log
 url: https://open.gov.ru
 created: '2017-02-19T04:03:29'
+status: собран
+status_id: collected

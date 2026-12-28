@@ -40,7 +40,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/education/edugalaxy.intel.ru-2017-07-03-cdb56b1e/temp/tmp-wpull-resp_cb-a7y6lt.tmp
   size: 141984
   modified: '2017-07-23T02:04:42'
-  type: ''
+  type: service
   extension: .tmp
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/education/edugalaxy.intel.ru-2017-07-03-cdb56b1e/wpull.db
@@ -52,7 +52,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/education/edugalaxy.intel.ru-2017-07-03-cdb56b1e/stop
   size: 0
   modified: '2017-07-23T02:04:41'
-  type: ''
+  type: service
 - name: edugalaxy.intel.ru-2017-07-03-cdb56b1e.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/education/edugalaxy.intel.ru-2017-07-03-cdb56b1e/edugalaxy.intel.ru-2017-07-03-cdb56b1e.cdx
   size: 443468342
@@ -79,3 +79,5 @@ resources:
   extension: .warc.gz
 url: https://edugalaxy.intel.ru
 created: '2017-07-03'
+status: собран
+status_id: collected

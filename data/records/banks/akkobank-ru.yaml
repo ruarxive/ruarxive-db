@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://akkobank.ru
 created: '2014-05-15T16:29:28'
+status: собран
+status_id: collected

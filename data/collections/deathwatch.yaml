@@ -2,6 +2,9 @@ id: deathwatch
 slug: deathwatch
 name: Мониторинг закрытия сайтов
 created: '2022-11-14T14:56:08.000Z'
+storage_paths:
+- webcollect2022/deathwatch/
+- webcollect2024/deathwatch/
 num_records: 5
 records:
 - id: chesspro-ru

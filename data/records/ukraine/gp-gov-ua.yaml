@@ -4,7 +4,7 @@ domain: gp.gov.ua
 collection:
   id: ukraine
   slug: ukraine
-  name: Украина
+  name: Государственные органы Украины, 2014
 resources:
 - name: www.gp.gov.ua.warc.xz
   url: https://cdn.ruarxive.org/public/webcollect/ukraine/www.gp.gov.ua/www.gp.gov.ua.warc.xz
@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://gp.gov.ua
 created: '2014-02-21T16:23:30'
+status: собран
+status_id: collected

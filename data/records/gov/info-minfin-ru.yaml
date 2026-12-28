@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://info.minfin.ru
 created: '2014-08-20T11:28:18'
+status: собран
+status_id: collected

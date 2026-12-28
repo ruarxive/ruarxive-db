@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://belsocbank.ru
 created: '2014-05-13T09:42:29'
+status: собран
+status_id: collected

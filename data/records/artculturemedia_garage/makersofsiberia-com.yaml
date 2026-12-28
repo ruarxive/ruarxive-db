@@ -13,8 +13,8 @@ reason: Сохранение культурного наследия
 reason_id: cultural-heritage
 collection:
   id: artculturemedia_garage
-  name: Искусство и культура
   slug: artculturemedia_garage
+  name: Медиа об искусстве и культуре (список музея «Гараж»)
 source:
   id: garage-museum
   name: Garage Museum

@@ -4,7 +4,7 @@ domain: apps4russia.ru
 collection:
   id: opengov
   slug: opengov
-  name: Открытое правительство РФ
+  name: Открытое правительство, 2015
 resources:
 - name: apps4russia.ru.log.xz
   url: https://cdn.ruarxive.org/public/webcollect/opengov/apps4russia.ru/apps4russia.ru.log.xz
@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://apps4russia.ru
 created: '2015-04-03T13:59:31'
+status: собран
+status_id: collected

@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://kbsammit.ru
 created: '2014-05-09T16:20:36'
+status: собран
+status_id: collected

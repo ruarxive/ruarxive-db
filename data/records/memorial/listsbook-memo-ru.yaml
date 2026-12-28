@@ -4,7 +4,7 @@ domain: listsbook.memo.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: listsbook.memo.ru.log
   url: https://cdn.ruarxive.org/public/webcollect/memorial/listsbook.memo.ru/listsbook.memo.ru.log
@@ -32,3 +32,5 @@ resources:
   extension: .warc.gz
 url: https://listsbook.memo.ru
 created: '2016-12-11T09:25:18'
+status: собран
+status_id: collected

@@ -56,3 +56,5 @@ resources:
   extension: .xz
 url: https://trust.ru
 created: '2013-12-18T09:50:34'
+status: собран
+status_id: collected

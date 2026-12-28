@@ -23,3 +23,28 @@ source:
   id: community
   name: Сообщество
 priority: средний
+resources:
+- name: sitearchive-www.rusteam.permian.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/history/www.rusteam.permian.ru/sitearchive-www.rusteam.permian.ru.db
+  size: 21147648
+  modified: '2022-05-17T20:03:57'
+  type: wpull database
+  extension: .db
+- name: www.rusteam.permian.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/history/www.rusteam.permian.ru/www.rusteam.permian.ru.cdx
+  size: 14974596
+  modified: '2022-05-17T20:03:56'
+  type: CDX
+  extension: .cdx
+- name: www.rusteam.permian.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/history/www.rusteam.permian.ru/www.rusteam.permian.ru.log
+  size: 185312247
+  modified: '2022-05-17T20:03:56'
+  type: wpull log
+  extension: .log
+- name: www.rusteam.permian.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/history/www.rusteam.permian.ru/www.rusteam.permian.ru.warc.gz
+  size: 829176474
+  modified: '2022-05-17T20:03:57'
+  type: WARC
+  extension: .warc.gz

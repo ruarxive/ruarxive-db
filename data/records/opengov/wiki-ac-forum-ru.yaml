@@ -4,7 +4,7 @@ domain: wiki.ac-forum.ru
 collection:
   id: opengov
   slug: opengov
-  name: Открытое правительство РФ
+  name: Открытое правительство, 2015
 resources:
 - name: wiki.ac-forum.ru.log.xz
   url: https://cdn.ruarxive.org/public/webcollect/opengov/wiki.ac-forum.ru/wiki.ac-forum.ru.log.xz
@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://wiki.ac-forum.ru
 created: '2015-12-07T08:43:30'
+status: собран
+status_id: collected

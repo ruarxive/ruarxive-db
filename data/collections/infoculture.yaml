@@ -1,6 +1,8 @@
 id: infoculture
 slug: infoculture
 name: Инфокультура
+storage_paths:
+- webcollect2017/infoculture/
 num_records: 6
 records:
 - id: domains-txt-20180221
@@ -11,26 +13,36 @@ records:
 - id: infoculture-ru-2018-02-21-c03e3c6d
   name: infoculture.ru (2018-02-21)
   url: https://infoculture.ru
+  status: собран
+  status_id: collected
   created: '2018-02-21'
   domain: infoculture.ru
 - id: opengovdata-ru-2018-02-21-97dc1333
   name: opengovdata.ru (2018-02-21)
   url: https://opengovdata.ru
+  status: собран
+  status_id: collected
   created: '2018-02-21'
   domain: opengovdata.ru
 - id: opengovdataru-pbworks-com-2018-02-21-0ce4fc88
   name: opengovdataru.pbworks.com (2018-02-21)
   url: https://opengovdataru.pbworks.com
+  status: собран
+  status_id: collected
   created: '2018-02-21'
   domain: opengovdataru.pbworks.com
 - id: openpolice-ru-2018-02-21-b95b33c4
   name: openpolice.ru (2018-02-21)
   url: https://openpolice.ru
+  status: собран
+  status_id: collected
   created: '2018-02-21'
   domain: openpolice.ru
 - id: plainrussian-ru-2018-02-21-a1ce310d
   name: plainrussian.ru (2018-02-21)
   url: https://plainrussian.ru
+  status: собран
+  status_id: collected
   created: '2018-02-21'
   domain: plainrussian.ru
 files:

@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://vnii-mvd.ru
 created: '2014-01-21T19:53:51'
+status: собран
+status_id: collected

@@ -4,7 +4,7 @@ domain: topschool.rybakovfond.ru
 collection:
   id: ngofunds
   slug: ngofunds
-  name: Фонды НКО
+  name: Рыбаков Фонд и Комитет гражданских инициатив, 2017
 resources:
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/ngofunds/topschool.rybakovfond.ru-2017-05-20-6147c07a/wpull.db
@@ -38,3 +38,5 @@ resources:
   extension: .mdb
 url: https://topschool.rybakovfond.ru
 created: '2017-05-20'
+status: собран
+status_id: collected

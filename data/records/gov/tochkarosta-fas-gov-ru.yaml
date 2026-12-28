@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://tochkarosta.fas.gov.ru
 created: '2017-03-22T06:34:40'
+status: собран
+status_id: collected

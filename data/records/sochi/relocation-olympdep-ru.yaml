@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://relocation.olympdep.ru
 created: '2014-01-31T21:40:21'
+status: собран
+status_id: collected

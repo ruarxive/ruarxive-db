@@ -4,7 +4,7 @@ domain: memory.irk.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: memory.irk.ru.log.xz
   url: https://cdn.ruarxive.org/public/webcollect/memorial/memory.irk.ru/memory.irk.ru.log.xz
@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://memory.irk.ru
 created: '2013-12-31T09:21:20'
+status: собран
+status_id: collected

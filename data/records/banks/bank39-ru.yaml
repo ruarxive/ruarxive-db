@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://bank39.ru
 created: '2014-05-15T15:40:11'
+status: собран
+status_id: collected

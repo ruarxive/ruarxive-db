@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://17aas.arbitr.ru
 created: '2014-08-01T00:32:01'
+status: собран
+status_id: collected

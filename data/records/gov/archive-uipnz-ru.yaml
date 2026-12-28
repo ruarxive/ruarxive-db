@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://archive.uipnz.ru
 created: '2013-09-30T17:03:42'
+status: собран
+status_id: collected

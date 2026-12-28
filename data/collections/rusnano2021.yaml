@@ -8,6 +8,8 @@ collection_type: единовременная
 collection_date: '2021-11-22'
 reason: Предбанкротное состояние организации
 reason_url: https://www.rusnano.com/news/20211119-rosnano-obyavlyaet-o-provedenii-vstrechi-s-kreditorami-i-krupnymi-derzhatelyami-obligatsiy/
+storage_paths:
+- webcollect2021/rusnano2021/
 num_records: 10
 records:
 - id: edunano-ru

@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://brics.tpprf.ru
 created: '2016-05-08T10:48:20'
+status: собран
+status_id: collected

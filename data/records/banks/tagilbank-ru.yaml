@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://tagilbank.ru
 created: '2014-05-15T16:04:22'
+status: собран
+status_id: collected

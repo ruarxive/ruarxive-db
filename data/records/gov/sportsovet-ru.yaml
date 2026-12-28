@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://sportsovet.ru
 created: '2017-03-22T06:26:20'
+status: собран
+status_id: collected

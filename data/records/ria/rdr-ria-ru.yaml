@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://rdr.ria.ru
 created: '2013-12-10T08:27:07'
+status: собран
+status_id: collected

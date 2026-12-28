@@ -2,6 +2,8 @@ id: psychology
 slug: psychology
 name: Психология
 created: '2022-10-10T15:06:56.000Z'
+storage_paths:
+- webcollect2022/deathwatch/
 num_records: 1
 records:
 - id: psychologies-ru

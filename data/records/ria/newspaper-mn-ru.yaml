@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://newspaper.mn.ru
 created: '2013-12-10T09:40:42'
+status: собран
+status_id: collected

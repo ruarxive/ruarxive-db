@@ -4,7 +4,7 @@ domain: vnk.customs.ru
 collection:
   id: customs
   slug: customs
-  name: Таможенная служба
+  name: Федеральная таможенная служба, 2017
 resources:
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/customs/vnk.customs.ru-2017-05-10-293aa975/wpull.db
@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://vnk.customs.ru
 created: '2017-05-10'
+status: собран
+status_id: collected

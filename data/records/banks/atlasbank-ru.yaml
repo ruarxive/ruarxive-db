@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://atlasbank.ru
 created: '2014-05-05T10:46:31'
+status: собран
+status_id: collected

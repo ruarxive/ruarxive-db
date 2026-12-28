@@ -10,7 +10,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/science/rosvuz.dissernet.org-2017-04-17-50c2548d/stop
   size: 0
   modified: '2017-04-22T09:07:10'
-  type: ''
+  type: service
 - name: rosvuz.dissernet.org-2017-04-17-50c2548d-00000.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/science/rosvuz.dissernet.org-2017-04-17-50c2548d/rosvuz.dissernet.org-2017-04-17-50c2548d-00000.warc.gz
   size: 960844221
@@ -27,19 +27,19 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/science/rosvuz.dissernet.org-2017-04-17-50c2548d/temp/tmp-wpull-warcsesrsp-e1pnzxqd.tmp
   size: 0
   modified: '2017-04-22T09:07:07'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesreq-j44_wdqm.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/science/rosvuz.dissernet.org-2017-04-17-50c2548d/temp/tmp-wpull-warcsesreq-j44_wdqm.tmp
   size: 429
   modified: '2017-04-22T09:07:07'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-e67q6d9t.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/science/rosvuz.dissernet.org-2017-04-17-50c2548d/temp/tmp-wpull-resp_cb-e67q6d9t.tmp
   size: 27996
   modified: '2017-04-22T09:07:10'
-  type: ''
+  type: service
   extension: .tmp
 - name: rosvuz.dissernet.org-2017-04-17-50c2548d.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/science/rosvuz.dissernet.org-2017-04-17-50c2548d/rosvuz.dissernet.org-2017-04-17-50c2548d.cdx
@@ -61,3 +61,5 @@ resources:
   extension: .db
 url: https://rosvuz.dissernet.org
 created: '2017-04-17'
+status: собран
+status_id: collected

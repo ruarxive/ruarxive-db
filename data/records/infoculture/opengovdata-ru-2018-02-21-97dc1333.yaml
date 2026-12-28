@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://opengovdata.ru
 created: '2018-02-21'
+status: собран
+status_id: collected

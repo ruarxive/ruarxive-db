@@ -32,3 +32,5 @@ resources:
   extension: .log
 url: https://veb.ru
 created: '2016-01-04T02:22:41'
+status: собран
+status_id: collected

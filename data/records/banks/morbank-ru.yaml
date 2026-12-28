@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://morbank.ru
 created: '2014-05-09T16:02:41'
+status: собран
+status_id: collected

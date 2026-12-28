@@ -4,8 +4,8 @@ url: https://siberian-archive.ru/
 domain: siberian-archive.ru
 created: '2022-03-29T15:43:19.000Z'
 date: '2022-06-22T09:35:00.000Z'
-status: ожидает загрузки в хранилище
-status_id: awaiting-storage
+status: собран
+status_id: collected
 resource_type: сайт проекта
 resource_type_id: project-site
 reason: Важный архив современной художественной жизни в Сибири.
@@ -17,9 +17,34 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_sygma
-  name: Искусство и культура
   slug: artculturemedia_sygma
+  name: Медиа об искусстве и культуре (список syg.ma)
 source:
   id: sygma
   name: Syg.ma
 priority: высокий
+resources:
+- name: siberian-archive.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/siberian-archive.ru/siberian-archive.ru.cdx
+  size: 2404685
+  modified: '2023-12-12T12:42:45.194987'
+  type: CDX
+  extension: .cdx
+- name: siberian-archive.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/siberian-archive.ru/siberian-archive.ru.log
+  size: 26353720
+  modified: '2023-12-12T12:42:44.915959'
+  type: wpull log
+  extension: .log
+- name: siberian-archive.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/siberian-archive.ru/siberian-archive.ru.warc.gz
+  size: 1859391315
+  modified: '2023-12-12T12:42:44.479626'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-siberian-archive.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/siberian-archive.ru/sitearchive-siberian-archive.ru.db
+  size: 3743744
+  modified: '2023-12-12T12:42:45.031336'
+  type: wpull database
+  extension: .db

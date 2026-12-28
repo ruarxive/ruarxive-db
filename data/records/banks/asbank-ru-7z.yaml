@@ -14,3 +14,5 @@ resources:
   extension: .7z
 url: https://asbank.ru.7z
 created: '2014-08-19T00:25:20'
+status: собран
+status_id: collected

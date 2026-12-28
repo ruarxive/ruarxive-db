@@ -44,3 +44,5 @@ resources:
   extension: .xz
 url: https://vvmvd.ru
 created: '2014-01-21T10:58:30'
+status: собран
+status_id: collected

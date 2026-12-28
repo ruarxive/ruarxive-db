@@ -64,24 +64,24 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/www.prockomi.ru-2017-04-03-57e25ce5/stop
   size: 0
   modified: '2017-04-04T06:08:56'
-  type: ''
+  type: service
 - name: tmp-wpull-warcsesreq-6v82qau0.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/www.prockomi.ru-2017-04-03-57e25ce5/temp/tmp-wpull-warcsesreq-6v82qau0.tmp
   size: 389
   modified: '2017-04-04T06:08:57'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-resp_cb-bm7n54aw.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/www.prockomi.ru-2017-04-03-57e25ce5/temp/tmp-wpull-resp_cb-bm7n54aw.tmp
   size: 62811
   modified: '2017-04-04T06:08:57'
-  type: ''
+  type: service
   extension: .tmp
 - name: tmp-wpull-warcsesrsp-f4z7m4bb.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/www.prockomi.ru-2017-04-03-57e25ce5/temp/tmp-wpull-warcsesrsp-f4z7m4bb.tmp
   size: 0
   modified: '2017-04-04T06:08:57'
-  type: ''
+  type: service
   extension: .tmp
 - name: www.prockomi.ru-2017-04-03-57e25ce5-00000.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/prok/www.prockomi.ru-2017-04-03-57e25ce5/www.prockomi.ru-2017-04-03-57e25ce5-00000.warc.gz
@@ -121,3 +121,5 @@ resources:
   extension: .mdb
 url: https://prockomi.ru
 created: '2017-04-03'
+status: собран
+status_id: collected

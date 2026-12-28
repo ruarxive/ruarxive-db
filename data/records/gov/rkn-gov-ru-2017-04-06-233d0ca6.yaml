@@ -40,7 +40,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/rkn.gov.ru-2017-04-06-233d0ca6/stop
   size: 0
   modified: '2017-04-07T11:54:54'
-  type: ''
+  type: service
 - name: data.mdb
   url: https://cdn.ruarxive.org/public/webcollect2017/gov/rkn.gov.ru-2017-04-06-233d0ca6/dupes_db/data.mdb
   size: 8232960
@@ -49,3 +49,5 @@ resources:
   extension: .mdb
 url: https://rkn.gov.ru
 created: '2017-04-06'
+status: собран
+status_id: collected

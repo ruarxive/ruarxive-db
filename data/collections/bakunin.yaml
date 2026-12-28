@@ -2,6 +2,8 @@ id: bakunin
 slug: bakunin
 name: Борис Акунин
 description: Сайты и блог писателя Бориса Акунина
+storage_paths:
+- webcollect2024/bakunin/
 num_records: 5
 records:
 - id: akunin-ru

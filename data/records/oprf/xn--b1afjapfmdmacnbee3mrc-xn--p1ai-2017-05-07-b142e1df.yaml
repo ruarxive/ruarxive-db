@@ -38,3 +38,5 @@ resources:
   extension: .warc.gz
 url: https://xn--b1afjapfmdmacnbee3mrc.xn--p1ai
 created: '2017-05-07'
+status: собран
+status_id: collected

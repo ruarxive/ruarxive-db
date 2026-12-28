@@ -22,7 +22,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/oprf/expo.oprf.ru-2017-05-07-333e2784/temp/tmp-wpull-resp_cb-2ziwt0.tmp
   size: 1270
   modified: '2017-05-09T19:13:16'
-  type: ''
+  type: service
   extension: .tmp
 - name: expo.oprf.ru-2017-05-07-333e2784-meta.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2017/oprf/expo.oprf.ru-2017-05-07-333e2784/expo.oprf.ru-2017-05-07-333e2784-meta.warc.gz
@@ -34,7 +34,7 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/oprf/expo.oprf.ru-2017-05-07-333e2784/stop
   size: 0
   modified: '2017-05-09T19:13:15'
-  type: ''
+  type: service
 - name: expo.oprf.ru-2017-05-07-333e2784.cdx
   url: https://cdn.ruarxive.org/public/webcollect2017/oprf/expo.oprf.ru-2017-05-07-333e2784/expo.oprf.ru-2017-05-07-333e2784.cdx
   size: 225448453
@@ -49,3 +49,5 @@ resources:
   extension: .mdb
 url: https://expo.oprf.ru
 created: '2017-05-07'
+status: собран
+status_id: collected

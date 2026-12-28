@@ -6,6 +6,8 @@ description: Сайт и другие онлайн ресурсы Эхо Мос�
 collection_type: единовременная
 collection_date: '2022-03-04'
 reason: Ликвидация организации после отзыва лицензии на вещание у радиостанции
+storage_paths:
+- webcollect2022/echomskru2022/
 num_records: 4
 records:
 - id: echo-msk-ru-1

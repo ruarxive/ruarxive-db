@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://info.mn.ru
 created: '2013-12-10T08:07:10'
+status: собран
+status_id: collected

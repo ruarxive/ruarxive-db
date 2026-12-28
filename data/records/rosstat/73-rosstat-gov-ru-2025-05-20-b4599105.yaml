@@ -18,13 +18,13 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/73.rosstat.gov.ru-2025-05-20-b4599105/wpull.db-wal
   size: 4301312
   modified: '2025-05-20T15:45:33'
-  type: ''
+  type: service
   extension: .db-wal
 - name: wpull.db-shm
   url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/73.rosstat.gov.ru-2025-05-20-b4599105/wpull.db-shm
   size: 32768
   modified: '2025-05-20T15:45:25'
-  type: ''
+  type: service
   extension: .db-shm
 - name: 73.rosstat.gov.ru-2025-05-20-b4599105.cdx
   url: https://cdn.ruarxive.org/public/webcollect2025/rosstat/73.rosstat.gov.ru-2025-05-20-b4599105/73.rosstat.gov.ru-2025-05-20-b4599105.cdx

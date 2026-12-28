@@ -1,11 +1,16 @@
 id: politics
 slug: politics
-name: Политика
+name: Политические партии и движения
+storage_paths:
+- webcollect/politics/
+- webcollect2022/deathwatch/
 num_records: 5
 records:
 - id: delo-sps-ru
   name: delo.sps.ru (2013-12-11)
   url: https://delo.sps.ru
+  status: собран
+  status_id: collected
   created: '2013-12-11T20:06:52'
   domain: delo.sps.ru
 - id: derjivora-org
@@ -18,16 +23,22 @@ records:
 - id: parnasparty-ru
   name: parnasparty.ru (2016-12-19)
   url: https://parnasparty.ru
+  status: собран
+  status_id: collected
   created: '2016-12-19T18:29:02'
   domain: parnasparty.ru
 - id: sps-ru
   name: sps.ru (2013-12-12)
   url: https://sps.ru
+  status: собран
+  status_id: collected
   created: '2013-12-12T09:49:37'
   domain: sps.ru
 - id: xn--80aacf1bhw5ag-xn--p1ai
   name: xn--80aacf1bhw5ag.xn--p1ai (2016-05-06)
   url: https://xn--80aacf1bhw5ag.xn--p1ai
+  status: собран
+  status_id: collected
   created: '2016-05-06T17:38:07'
   domain: xn--80aacf1bhw5ag.xn--p1ai
 files:

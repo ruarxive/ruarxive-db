@@ -32,3 +32,5 @@ resources:
   extension: .warc.gz
 url: https://gnk89.ru
 created: '2016-06-07T18:06:16'
+status: собран
+status_id: collected

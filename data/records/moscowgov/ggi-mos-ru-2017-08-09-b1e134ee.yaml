@@ -22,12 +22,12 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/ggi.mos.ru-2017-08-09-b1e134ee/stop
   size: 0
   modified: '2017-08-15T19:30:04'
-  type: ''
+  type: service
 - name: tmp-wpull-resp_cb-y6duzz.tmp
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/ggi.mos.ru-2017-08-09-b1e134ee/temp/tmp-wpull-resp_cb-y6duzz.tmp
   size: 81801
   modified: '2017-08-15T19:30:04'
-  type: ''
+  type: service
   extension: .tmp
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/moscowgov/ggi.mos.ru-2017-08-09-b1e134ee/wpull.db
@@ -55,3 +55,5 @@ resources:
   extension: .warc.gz
 url: https://ggi.mos.ru
 created: '2017-08-09'
+status: собран
+status_id: collected

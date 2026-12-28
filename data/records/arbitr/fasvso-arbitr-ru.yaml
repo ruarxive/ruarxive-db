@@ -44,3 +44,5 @@ resources:
   extension: .7z
 url: https://fasvso.arbitr.ru
 created: '2014-07-31T21:12:36'
+status: собран
+status_id: collected

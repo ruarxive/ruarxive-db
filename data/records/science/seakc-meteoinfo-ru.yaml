@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://seakc.meteoinfo.ru
 created: '2014-08-03T13:01:22'
+status: собран
+status_id: collected

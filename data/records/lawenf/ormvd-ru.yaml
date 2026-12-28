@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://ormvd.ru
 created: '2014-01-21T19:47:28'
+status: собран
+status_id: collected

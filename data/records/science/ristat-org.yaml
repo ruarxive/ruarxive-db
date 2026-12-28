@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://ristat.org
 created: '2015-04-23T18:03:55'
+status: собран
+status_id: collected

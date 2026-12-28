@@ -1,16 +1,22 @@
 id: ukraine
 slug: ukraine
-name: Украина
+name: Государственные органы Украины, 2014
+storage_paths:
+- webcollect/ukraine/
 num_records: 2
 records:
 - id: gp-gov-ua
   name: gp.gov.ua (2014-02-21)
   url: https://gp.gov.ua
+  status: собран
+  status_id: collected
   created: '2014-02-21T16:23:30'
   domain: gp.gov.ua
 - id: mvs-gov-ua
   name: mvs.gov.ua (2014-02-22)
   url: https://mvs.gov.ua
+  status: собран
+  status_id: collected
   created: '2014-02-22T16:28:15'
   domain: mvs.gov.ua
 files:

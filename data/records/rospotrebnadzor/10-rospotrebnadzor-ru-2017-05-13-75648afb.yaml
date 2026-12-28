@@ -10,13 +10,13 @@ resources:
   url: https://cdn.ruarxive.org/public/webcollect2017/rospotrebnadzor/10.rospotrebnadzor.ru-2017-05-13-75648afb/temp/tmp-wpull-resp_cb-nyudyk.tmp
   size: 98645
   modified: '2017-05-15T00:14:53'
-  type: ''
+  type: service
   extension: .tmp
 - name: stop
   url: https://cdn.ruarxive.org/public/webcollect2017/rospotrebnadzor/10.rospotrebnadzor.ru-2017-05-13-75648afb/stop
   size: 0
   modified: '2017-05-15T00:14:52'
-  type: ''
+  type: service
 - name: wpull.db
   url: https://cdn.ruarxive.org/public/webcollect2017/rospotrebnadzor/10.rospotrebnadzor.ru-2017-05-13-75648afb/wpull.db
   size: 124988416
@@ -49,3 +49,5 @@ resources:
   extension: .warc.gz
 url: https://10.rospotrebnadzor.ru
 created: '2017-05-13'
+status: собран
+status_id: collected

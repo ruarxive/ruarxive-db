@@ -11,8 +11,8 @@ reason: Высокая вероятность блокировки в Росси
 reason_id: high-blocking-risk-1
 collection:
   id: artculturemedia_garage
-  name: Искусство и культура
   slug: artculturemedia_garage
+  name: Медиа об искусстве и культуре (список музея «Гараж»)
 source:
   id: garage-museum
   name: Garage Museum

@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://newsgeorgia.ru
 created: '2013-12-17T20:03:44'
+status: собран
+status_id: collected

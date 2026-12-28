@@ -4,7 +4,7 @@ domain: pokayanie-komi.narod.ru
 collection:
   id: memorial
   slug: memorial
-  name: Мемориал
+  name: «Мемориал», 2013–2017
 resources:
 - name: pokayanie-komi.narod.ru.7z
   url: https://cdn.ruarxive.org/public/webcollect/memorial/pokayanie-komi.narod.ru/pokayanie-komi.narod.ru.7z
@@ -32,3 +32,5 @@ resources:
   extension: .xz
 url: https://pokayanie-komi.narod.ru
 created: '2014-08-03T02:54:19'
+status: собран
+status_id: collected

@@ -32,3 +32,5 @@ resources:
   extension: .cdx
 url: https://family.fskn.gov.ru
 created: '2016-05-04T17:47:23'
+status: собран
+status_id: collected

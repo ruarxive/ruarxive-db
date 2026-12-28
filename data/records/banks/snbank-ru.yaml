@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://snbank.ru
 created: '2014-05-15T07:04:48'
+status: собран
+status_id: collected

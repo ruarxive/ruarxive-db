@@ -4,7 +4,7 @@ domain: 01112.ru.7z
 collection:
   id: webcollect
   slug: webcollect
-  name: Архивные коллекции файлов (httrack)
+  name: Зеркала сайтов (HTTrack), 2010–2013
 resources:
 - name: 01112.ru.7z
   url: https://cdn.ruarxive.org/public/mirrors/01112.ru.7z
@@ -14,3 +14,5 @@ resources:
   extension: .7z
 url: https://01112.ru.7z
 created: '2012-10-22T09:33:57'
+status: собран
+status_id: collected

@@ -7,7 +7,7 @@ date: '2022-04-14'
 collection:
   id: dataportals
   slug: dataportals
-  name: Порталы открытых данных
+  name: 'Порталы открытых данных: выгрузки, 2013–2025'
 resources:
 - name: niron.inion.ru.cdx
   url: https://cdn.ruarxive.org/public/dataportals/niron.inion.ru/2022-04-14/niron.inion.ru.cdx
@@ -33,3 +33,5 @@ resources:
   modified: '2022-04-14T10:46:38'
   type: ''
   extension: .db
+status: собран
+status_id: collected

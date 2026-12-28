@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://letters.kremlin.ru
 created: '2013-10-04T20:48:24'
+status: собран
+status_id: collected

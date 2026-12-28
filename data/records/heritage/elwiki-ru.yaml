@@ -26,3 +26,5 @@ resources:
   extension: .xz
 url: https://elwiki.ru
 created: '2013-12-28T13:57:12'
+status: собран
+status_id: collected

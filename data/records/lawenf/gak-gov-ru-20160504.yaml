@@ -32,3 +32,5 @@ resources:
   extension: .cdx
 url: https://gak.gov.ru
 created: '2016-05-04T16:54:11'
+status: собран
+status_id: collected

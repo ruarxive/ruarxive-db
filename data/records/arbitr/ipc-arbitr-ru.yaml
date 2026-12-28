@@ -32,3 +32,5 @@ resources:
   extension: .7z
 url: https://ipc.arbitr.ru
 created: '2014-07-31T18:59:00'
+status: собран
+status_id: collected

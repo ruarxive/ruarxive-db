@@ -15,8 +15,8 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_sygma
-  name: Искусство и культура
   slug: artculturemedia_sygma
+  name: Медиа об искусстве и культуре (список syg.ma)
 source:
   id: sygma
   name: Syg.ma
@@ -25,3 +25,6 @@ resources:
 - type: WARC
   name: groundingwith.space.warc.gz
   url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/groundingwith.space/groundingwith.space.warc.gz
+  size: 55506510
+  modified: '2022-03-31T15:13:07'
+  extension: .warc.gz

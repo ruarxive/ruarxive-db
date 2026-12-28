@@ -23,3 +23,28 @@ source:
   id: community
   name: Сообщество
 priority: низкий
+resources:
+- name: futurist.ru.cdx
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/futurist.ru/futurist.ru.cdx
+  size: 38593321
+  modified: '2022-04-06T23:18:00'
+  type: CDX
+  extension: .cdx
+- name: futurist.ru.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/futurist.ru/futurist.ru.log
+  size: 442847015
+  modified: '2022-04-07T00:25:00'
+  type: wpull log
+  extension: .log
+- name: futurist.ru.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/futurist.ru/futurist.ru.warc.gz
+  size: 11177339666
+  modified: '2022-04-07T00:25:00'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-futurist.ru.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/science/futurist.ru/sitearchive-futurist.ru.db
+  size: 40062976
+  modified: '2022-04-06T23:18:07'
+  type: wpull database
+  extension: .db

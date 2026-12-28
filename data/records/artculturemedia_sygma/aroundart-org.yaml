@@ -13,13 +13,28 @@ format: warc
 format_id: warc
 collection:
   id: artculturemedia_sygma
-  name: Искусство и культура
   slug: artculturemedia_sygma
+  name: Медиа об искусстве и культуре (список syg.ma)
 source:
   id: sygma
   name: Syg.ma
 priority: высокий
 resources:
-- type: storage
-  name: aroundart.org
-  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/aroundart.org/
+- name: aroundart.org.log
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/aroundart.org/aroundart.org.log
+  size: 2489303
+  modified: '2022-03-22T14:32:57'
+  type: wpull log
+  extension: .log
+- name: aroundart.org.warc.gz
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/aroundart.org/aroundart.org.warc.gz
+  size: 872324304
+  modified: '2022-03-22T14:32:51'
+  type: WARC
+  extension: .warc.gz
+- name: sitearchive-aroundart.org.db
+  url: https://cdn.ruarxive.org/public/webcollect2022/culture2022/aroundart.org/sitearchive-aroundart.org.db
+  size: 86634496
+  modified: '2022-03-22T14:32:57'
+  type: wpull database
+  extension: .db
