@@ -54,34 +54,15 @@ DOWNLOADS = [
     ('ruarxive.duckdb', 'База DuckDB с таблицами collections, records и resources'),
     (v2.FILES_NAME, 'Все известные файлы хранилища, включая файлы без записей'),
 ]
-FILE_SUFFIX = re.compile(r'(\.(warc|wacz|cdx|log|7z|zip|gz|xz|zst|txt))+$')
-DATE_SUFFIX = re.compile(r'_(\d{8}|\d{4})$')
 
 logger = logging.getLogger('website')
 
 
-# Names and addresses of sites
-
-def convert_labels(host: str, convert) -> str:
-    labels = []
-    for label in host.split('.'):
-        try:
-            labels.append(convert(label))
-        except UnicodeError:
-            labels.append(label)
-    return '.'.join(labels)
-
-
-def site_name(name: str) -> str:
-    """One name for all captures of a site: no www., Unicode instead of Punycode, no file extension or date."""
-    name = name.lower().strip('\ufeff ').removeprefix('www.')
-    name = DATE_SUFFIX.sub('', FILE_SUFFIX.sub('', name)) or name
-    return convert_labels(name.strip('\ufeff '), lambda s: s.encode('ascii').decode('idna'))
-
+# Addresses of sites
 
 def site_slug(name: str) -> str:
     """ASCII folder name; it must not start with a dot, because GitHub Pages leaves such folders out."""
-    ascii_name = convert_labels(name, lambda s: s.encode('idna').decode('ascii') if s else s)
+    ascii_name = v2.convert_labels(name, lambda s: s.encode('idna').decode('ascii') if s else s)
     return re.sub(r'[^a-z0-9._-]+', '-', ascii_name).strip('.-') or 'site'
 
 
@@ -211,16 +192,12 @@ class Website:
         self.folders = self.make_folders()
 
     def make_record(self, data: Dict, files: List[Dict]) -> Dict:
-        # A copy in the same storage is shown as a link next to the original, not as one more file.
-        # A copy in Backblaze has the path of the original.
-        copies = {path for f in files for url in f['mirrors'] if (path := v2.storage_path(url)) != f['path']}
-        files = [f for f in files if f['path'] not in copies]
-        domain = data.get('domain') or next((f['resource'] for f in files), '')
+        files = v2.without_copies(files)
         # `created` is the capture date of the records imported from the storage; the curated ones have a source.
         captured = str(data.get('date') or ('' if data.get('source') else data.get('created')) or '')[:10]
         url = (data.get('url') or '').strip()
         return {
-            'id': data['id'], 'data': Fields(data), 'name': data['name'], 'site': site_name(domain) if domain else '',
+            'id': data['id'], 'data': Fields(data), 'name': data['name'], 'site': v2.record_site(data, files),
             'url': url if url.startswith(('http://', 'https://')) else '',
             'captured': captured, 'created': str(data.get('created') or '')[:10],
             'collection': data['collection']['slug'], 'files': files, 'size': v2.total(files),
@@ -245,7 +222,7 @@ class Website:
                 site(r['site'])['records'].append(r)
         for f in self.files:
             if not f['record'] and f['resource']:
-                site(site_name(f['resource']))['files'].append(f)
+                site(v2.site_name(f['resource']))['files'].append(f)
 
         taken = set()
         for name in sorted(sites):
@@ -265,7 +242,7 @@ class Website:
     def loose_sites(self, files: List[Dict]) -> List[Dict]:
         """Sites with files that belong to no record."""
         found = []
-        for name, own in v2.group([f for f in files if f['resource']], lambda f: site_name(f['resource'])).items():
+        for name, own in v2.group([f for f in files if f['resource']], lambda f: v2.site_name(f['resource'])).items():
             found.append({'site': self.sites[name], 'files': len(own), 'size': v2.total(own),
                           'years': years([f['modified'] for f in own])})
         return sorted(found, key=lambda s: s['site']['name'])

@@ -7,6 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'website'))
 
 import build as website
+import site_export_v2 as v2
 from small_project import B2, CDN, CRAWL, SmallProject
 
 
@@ -22,7 +23,7 @@ class NamesTest(unittest.TestCase):
         }
         for name, expected in cases.items():
             with self.subTest(name=name):
-                self.assertEqual(website.site_name(name), expected)
+                self.assertEqual(v2.site_name(name), expected)
 
     def test_site_slug(self):
         cases = {
@@ -142,6 +143,10 @@ class BuildTest(SmallProject):
         self.build()
         self.assertFalse((self.out / 'records/example-org').exists())
         self.assertIn('example.org-00000.warc.gz', self.page('sites/example.org'))
+
+    def test_number_of_sites_equals_the_export(self):
+        summary = json.loads((self.site / 'v2' / 'summary.json').read_text(encoding='utf-8'))
+        self.assertEqual(len(self.build().sites), summary['totals']['sites'])
 
     def test_search_index(self):
         self.build()

@@ -192,7 +192,9 @@ The fields are those of schema 1, except:
 
 - `sources` may include `kind: catalog`: files known only from the catalog.
 - `catalog.files`, `catalog.bytes` — files that belong to a record. `catalog.uncatalogued` — uncatalogued folders in `collections`.
-- `totals.resources` instead of `totals.domains`.
+- `totals.sites` — sites and data sets that have a page on [db.ruarxive.org](https://db.ruarxive.org), the number to show to readers. Names come from the records, and from the paths only for files without a record; `www.`, file extensions and dates are dropped.
+- `totals.resources` instead of `totals.domains`: entries of `v2/resources.json`, named after the paths. Some of them are folder or file names rather than sites, so the number differs from `totals.sites`.
+- `totals.collections` counts the entries of `collections`, including uncatalogued folders; `catalog.collections` is the number of collections in the catalog, some of which have no files.
 - `byYear`, `kinds` and `collections` have both `files` and `bytes`.
 - `kinds` instead of `formats`: `warc`, `archive`, `data`, `media`, `document`, `index`, `log`, `crawl-db`, `service` (control and temporary files of the crawlers), `other`. A `-meta.warc.gz` file holds only the crawl log, so its kind is `log`.
 - `collections` — `id` (slug or folder), `title`, `catalogued`, `folders` (storage folders with the files), `files`, `bytes`, `resources`, `records`.

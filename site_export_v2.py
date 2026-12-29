@@ -14,12 +14,12 @@ import json
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
-from typing import Dict, Iterator, List, Optional
+from typing import Dict, Iterator, List, Optional, Set
 from urllib.parse import quote
 
 import zstandard as zstd
 
-from site_export import CRAWL_DIR_SUFFIX, PUBLIC_PREFIX, classify_path
+from site_export import CRAWL_DIR_SUFFIX, PUBLIC_PREFIX, classify_path, load_catalog
 
 SCHEMA_VERSION = 2
 B2_PREFIX = 'https://f001.backblazeb2.com/file/IKPUBLIC/'
@@ -54,6 +54,9 @@ CONTROL_FILES = {
     'warc-extractor.py',
 }
 
+FILE_SUFFIX = re.compile(r'(\.(warc|wacz|cdx|log|7z|zip|gz|xz|zst|txt))+$')
+DATE_SUFFIX = re.compile(r'_(\d{8}|\d{4})$')
+
 
 def file_kind(path: str) -> str:
     folders, _, name = path.rpartition('/')
@@ -74,6 +77,23 @@ def storage_path(url: str) -> Optional[str]:
         if url.startswith(prefix):
             return url[len(prefix):]
     return None
+
+
+def convert_labels(host: str, convert) -> str:
+    labels = []
+    for label in host.split('.'):
+        try:
+            labels.append(convert(label))
+        except UnicodeError:
+            labels.append(label)
+    return '.'.join(labels)
+
+
+def site_name(name: str) -> str:
+    """One name for all captures of a site: no www., Unicode instead of Punycode, no file extension or date."""
+    name = name.lower().strip('\ufeff ').removeprefix('www.')
+    name = DATE_SUFFIX.sub('', FILE_SUFFIX.sub('', name)) or name
+    return convert_labels(name.strip('\ufeff '), lambda s: s.encode('ascii').decode('idna'))
 
 
 def folder_of(path: str) -> str:
@@ -196,6 +216,29 @@ def group(files: List[Dict], key) -> Dict[str, List[Dict]]:
     return groups
 
 
+def without_copies(files: List[Dict]) -> List[Dict]:
+    """Files of a record; a copy in the same storage is a link next to the original, not one more file.
+
+    A copy in Backblaze has the path of the original.
+    """
+    copies = {path for f in files for url in f['mirrors'] if (path := storage_path(url)) != f['path']}
+    return [f for f in files if f['path'] not in copies]
+
+
+def record_site(record: Dict, files: List[Dict]) -> str:
+    """Site or data set of a record; `files` are its files without copies."""
+    domain = record.get('domain') or next((f['resource'] for f in files), '')
+    return site_name(domain) if domain else ''
+
+
+def site_names(files: List[Dict], catalog: Dict) -> Set[str]:
+    """Sites and data sets that have a page on db.ruarxive.org: those of the records and of the files without one."""
+    by_record = group([f for f in files if f['record']], lambda f: f['record'])
+    names = {record_site(r, without_copies(by_record.get(r['id'], []))) for r in catalog['records']}
+    names |= {site_name(f['resource']) for f in files if not f['record'] and f['resource']}
+    return names - {''}
+
+
 def build_resources(files: List[Dict]) -> List[Dict]:
     resources = []
     for name, own in sorted(group([f for f in files if f['resource']], lambda f: f['resource']).items()):
@@ -259,7 +302,13 @@ def build_summary(files: List[Dict], v1: Dict, catalog: Dict, resources: int) ->
             'bytes': total(with_record),
             'uncatalogued': sum(not c['catalogued'] for c in collections),
         },
-        'totals': {'bytes': total(files), 'files': len(files), 'resources': resources, 'collections': len(collections)},
+        'totals': {
+            'bytes': total(files),
+            'files': len(files),
+            'sites': len(site_names(files, catalog)),
+            'resources': resources,
+            'collections': len(collections),
+        },
         'byYear': [
             {'year': year, 'bytes': total(own), 'files': len(own)}
             for year, own in sorted(group(files, lambda f: f['modified'][:4]).items())
@@ -334,6 +383,11 @@ def check(output_dir: Path, project_root: Path) -> List[str]:
                 problems.append(f'v2/summary.json: {part}.{field} = {value}, totals.{field} = {totals[field]}')
     if len(index['resources']) != totals['resources']:
         problems.append(f"v2/resources.json: {len(index['resources'])} resources, totals say {totals['resources']}")
+
+    sites = len(site_names(list(files.values()), load_catalog(project_root)))
+    if sites != totals.get('sites'):
+        problems.append(f"v2/summary.json: totals.sites = {totals.get('sites')}, the catalog and {FILES_NAME} "
+                        f'have {sites}; build the export again')
 
     broken = Counter()
     for resource in index['resources']:

@@ -129,6 +129,16 @@ class ExportTest(SmallProject):
         (self.site / 'v2' / 'resources.json').write_text(json.dumps(index), encoding='utf-8')
         self.assertTrue(any('links are not in' in p for p in self.check()))
 
+    def test_sites_are_named_after_the_records(self):
+        self.record('gov', 'example-org', [{'url': f'{CDN}{CRAWL}example.org-00000.warc.gz', 'name': 'a'}])
+        path = self.root / 'data/records/gov/example-org.yaml'
+        path.write_text(path.read_text(encoding='utf-8') + 'domain: www.News.example\n', encoding='utf-8')
+        self.assertTrue(any('totals.sites = 5' in p and 'have 4' in p for p in self.check()))
+        site_export.build(self.root, self.site)
+        self.assertEqual(self.load('v2/summary.json')['totals']['sites'], 4)
+        self.assertEqual(self.load('v2/summary.json')['totals']['resources'], 5)
+        self.assertEqual(self.check(), [])
+
     def test_check_finds_a_removed_record(self):
         (self.root / 'data/records/gov/example-org.yaml').unlink()
         self.assertTrue(any('example-org' in p for p in self.check()))
