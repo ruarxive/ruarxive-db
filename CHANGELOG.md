@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Instructions on the website** for `cdn.ruarxive.org`, which no longer checks the browser: every record with files has commands for curl and maruvan, not only the 81 with a copy in Backblaze.
+- **Instructions for maruvan**, checked with 0.5.1: every record has its own project name and project file, because maruvan puts archives with the same file name into one project and does not overwrite a project file. The help page says how `maruvan serve` lists the records of a WARC.
 - **Statuses**: 29 records with an empty WARC are no longer `collected`. Stage 1 of the audit had set the status by mistake: its size limit was below the header of a WARC.
 - **Files of a record** in schema 2 and on the website: files in nested folders, unpacked files of a data set and copies in another storage folder belong to the record too.
 - **Addresses `/folders/<folder>/`** redirect to the record when the folder has only one, otherwise to the collection.

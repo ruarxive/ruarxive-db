@@ -156,22 +156,33 @@ def file_groups(files: List[Dict]) -> Dict:
 
 def instructions(files: List[Dict]) -> Dict:
     """What to run to open the files of a capture; the largest file of each type serves as the example."""
+    main = [f for f in sort_files(files) if f['kind'] in v2.MAIN_KINDS]
+
     def largest(pattern: str) -> Optional[Dict]:
-        found = [f for f in files if f['kind'] in v2.MAIN_KINDS and re.search(pattern, f['path'], re.IGNORECASE)]
+        found = [f for f in main if re.search(pattern, f['path'], re.IGNORECASE)]
         return max(found, key=lambda f: f['size'] or 0, default=None)
 
     def example(f: Optional[Dict]) -> Optional[Dict]:
         return f and {'name': shlex.quote(f['path'].rpartition('/')[2]), 'size': f['size']}
 
+    def download(f: Dict) -> Dict:
+        name, url = f['path'].rpartition('/')[2], shlex.quote(f['url'])
+        # curl -O would keep the %XX of the address in the name of the file
+        same_name = f['url'].rpartition('/')[2] == name
+        return {
+            'name': name, 'url': url,
+            'curl': f'curl -LO {url}' if same_name else f'curl -L -o {shlex.quote(name)} {url}',
+            'is_warc': bool(re.search(r'\.warc(\.gz)?$', name)),
+            'has_more': len(main) > 1,
+        }
+
     warc = largest(r'\.(warc|warc\.gz|wacz)$')
-    direct = next((url for f in sort_files(files) if f['kind'] in v2.MAIN_KINDS
-                   for url in [f['url'], *f['mirrors']] if url.startswith(v2.B2_PREFIX)), None)
     return {
         'warc': example(warc),
         'in_browser': bool(warc) and (warc['size'] or 0) <= MAX_BROWSER_WARC,
         'warc_xz': example(largest(r'\.warc\.xz$')),
         'archive': example(largest(r'\.(7z|zip|rar)$')),
-        'direct': direct and shlex.quote(direct),
+        'download': download(main[0]) if main else None,
     }
 
 

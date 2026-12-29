@@ -2,6 +2,7 @@ import json
 import sys
 import unittest
 from pathlib import Path
+from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'website'))
@@ -83,11 +84,34 @@ class BuildTest(SmallProject):
         self.assertNotIn(f'href="{CDN}{CRAWL}"', page)
         self.assertIn('список файлов неизвестен', self.page('records/only-folder'))
 
-    def test_instructions_depend_on_the_storage(self):
+    def test_every_record_with_files_has_commands(self):
+        self.record('gov', 'only-folder', [{'url': f'{CDN}{CRAWL}unknown/', 'type': 'folder'}])
         self.build()
-        address = f'{B2}webcollect2022/news/news.example/news.example.warc.gz'
-        self.assertIn(f'maruvan project new {address} -o project.yaml', self.page('records/only-in-catalog'))
-        self.assertNotIn('maruvan project new', self.page('records/example-org'))
+        addresses = {
+            'example-org': f'{CDN}{CRAWL}example.org-00000.warc.gz',
+            'only-in-catalog': f'{B2}webcollect2022/news/news.example/news.example.warc.gz',
+        }
+        for record, address in addresses.items():
+            with self.subTest(record=record):
+                page = self.page(f'records/{record}')
+                self.assertIn(f'curl -LO {address}<', page)
+                self.assertIn(f'maruvan project new {address} --name {record} -o {record}.yaml\n'
+                              f'maruvan run {record}.yaml<', page)
+        self.assertNotIn('maruvan', self.page('records/only-folder'))
+
+    def test_instructions_for_the_download(self):
+        def download(*names):
+            return website.instructions([
+                {'path': f'a/{name}', 'url': f'{CDN}a/{quote(name)}', 'mirrors': [], 'size': 1,
+                 'kind': 'archive' if name.endswith('.zip') else 'warc'} for name in names])['download']
+
+        for name, is_warc in {'a.warc.gz': True, 'a.warc': True, 'a.warc.xz': False, 'a.zip': False}.items():
+            with self.subTest(name=name):
+                self.assertIs(download(name)['is_warc'], is_warc)
+        self.assertEqual(download('мвд.рф.warc')['curl'], f"curl -L -o 'мвд.рф.warc' {CDN}a/{quote('мвд.рф.warc')}")
+        self.assertFalse(download('a.warc')['has_more'])
+        self.assertTrue(download('a.warc', 'b.warc')['has_more'])
+        self.assertIsNone(website.instructions([])['download'])
 
     def test_files_without_a_record_have_a_page(self):
         self.build()
