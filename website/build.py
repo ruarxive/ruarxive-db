@@ -191,6 +191,7 @@ def instructions(files: List[Dict]) -> Dict:
         'warc_xz': example(largest(r'\.warc\.xz$')),
         'archive': example(largest(r'\.(7z|zip|rar)$')),
         'direct': direct and shlex.quote(direct),
+        'direct_warc': bool(direct and re.search(r'\.warc(\.gz)?$', direct)),
     }
 
 

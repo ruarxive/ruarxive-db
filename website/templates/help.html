@@ -46,9 +46,15 @@ xz -t example.warc.xz
 <p><a href="https://github.com/maruvan/maruvan">Maruvan</a> сохраняет сайты, каналы и файлы в собственное хранилище с контрольными суммами. Установка:</p>
 <pre><code>uv tool install maruvan</code></pre>
 <p><strong>Файл из Backblaze</strong> импортируется двумя командами. Готовые команды есть на странице каждой записи с такой копией.</p>
-<pre><code>maruvan project new &lt;ссылка на Backblaze&gt; -o project.yaml
-maruvan run project.yaml</code></pre>
-<p>Maruvan сохранит WARC как файл. Просматривать его как сайт программа пока не умеет: импорт WARC ещё не готов.</p>
+<pre><code>maruvan project new &lt;ссылка на Backblaze&gt; -o example.yaml
+maruvan run example.yaml</code></pre>
+<p>Для каждого архива нужен свой файл проекта. Если файл с таким именем уже есть, maruvan его не заменит и остановится.</p>
+<p>Maruvan сохранит WARC как файл. Просматривать его как сайт программа пока не умеет: импорт WARC ещё не готов. Но с версии 0.4 она показывает, что лежит внутри <code>.warc</code> и <code>.warc.gz</code>:</p>
+<ol class="steps">
+  <li>Запустите <code>maruvan serve</code>. Интерфейс откроется в браузере.</li>
+  <li>Откройте проект и вкладку «Файлы снимка».</li>
+  <li>Выберите файл в папке <code>data/files</code>. Появится список записей с поиском по адресу. У каждой записи видны заголовки и начало содержимого, страницы показаны исходным кодом.</li>
+</ol>
 <p><strong>Файл с cdn.ruarxive.org</strong> maruvan скачать не может, потому что сервер проверяет браузер. Скачайте файл в браузере и храните его рядом. Команда <code>maruvan import</code> для него не подходит: она принимает только пакеты, созданные самим maruvan.</p>
 
 <h2 id="cite">Сослаться</h2>

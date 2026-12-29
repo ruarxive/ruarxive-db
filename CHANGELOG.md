@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Instructions for maruvan** on the website, checked with 0.5.1: every record has its own project file, because `maruvan project new` does not overwrite one, and the help page says how `maruvan serve` lists the records of a WARC.
 - **Statuses**: 29 records with an empty WARC are no longer `collected`. Stage 1 of the audit had set the status by mistake: its size limit was below the header of a WARC.
 - **Files of a record** in schema 2 and on the website: files in nested folders, unpacked files of a data set and copies in another storage folder belong to the record too.
 - **Addresses `/folders/<folder>/`** redirect to the record when the folder has only one, otherwise to the collection.

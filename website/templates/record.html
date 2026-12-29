@@ -53,9 +53,9 @@ wayback</code></pre>Сайт откроется по адресу <code>http://l
 <h2>Импорт в maruvan</h2>
 {% if how.direct %}
 <p>Команды сохранят файл в хранилище maruvan вместе с контрольной суммой SHA-256:</p>
-<pre><code>maruvan project new {{ how.direct }} -o project.yaml
-maruvan run project.yaml</code></pre>
-<p>Просматривать WARC как сайт maruvan пока не умеет. <a href="{{ link('/help/#maruvan') }}">Подробнее об импорте</a>.</p>
+<pre><code>maruvan project new {{ how.direct }} -o {{ record.id }}.yaml
+maruvan run {{ record.id }}.yaml</code></pre>
+<p>{% if how.direct_warc %}Просматривать WARC как сайт maruvan пока не умеет, но команда <code>maruvan serve</code> покажет список его записей. {% endif %}<a href="{{ link('/help/#maruvan') }}">Подробнее об импорте</a>.</p>
 {% else %}
 <p>Файлы этой записи maruvan пока не скачает: хранилище не пропускает программы. <a href="{{ link('/help/#maruvan') }}">Что можно сделать сейчас</a>.</p>
 {% endif %}

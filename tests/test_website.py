@@ -85,8 +85,17 @@ class BuildTest(SmallProject):
     def test_instructions_depend_on_the_storage(self):
         self.build()
         address = f'{B2}webcollect2022/news/news.example/news.example.warc.gz'
-        self.assertIn(f'maruvan project new {address} -o project.yaml', self.page('records/only-in-catalog'))
+        page = self.page('records/only-in-catalog')
+        self.assertIn(f'maruvan project new {address} -o only-in-catalog.yaml\nmaruvan run only-in-catalog.yaml', page)
+        self.assertIn('maruvan serve', page)
         self.assertNotIn('maruvan project new', self.page('records/example-org'))
+
+    def test_only_a_warc_is_said_to_open_as_records(self):
+        for name, expected in {'a.warc.gz': True, 'a.warc': True, 'a.warc.xz': False, 'a.zip': False}.items():
+            with self.subTest(name=name):
+                kind = 'archive' if name.endswith('.zip') else 'warc'
+                files = [{'path': name, 'url': B2 + name, 'mirrors': [], 'kind': kind, 'size': 1}]
+                self.assertIs(website.instructions(files)['direct_warc'], expected)
 
     def test_files_without_a_record_have_a_page(self):
         self.build()
